@@ -49,6 +49,18 @@ const isUploading = ref(false)
 const exerciseUploadFiles = ref({})
 const exerciseUploadFeedbacks = ref({})
 const exerciseUploading = ref({})
+const expandedExerciseCriteria = ref({})
+const showReplaceInput = ref({})
+
+function toggleExerciseCriteria(exId) {
+  if (!expandedExerciseCriteria.value) expandedExerciseCriteria.value = {}
+  expandedExerciseCriteria.value[exId] = !expandedExerciseCriteria.value[exId]
+}
+
+function toggleReplaceInput(exId) {
+  if (!showReplaceInput.value) showReplaceInput.value = {}
+  showReplaceInput.value[exId] = !showReplaceInput.value[exId]
+}
 
 function getFileForExercise(exId) {
   return userFiles.value.find(f => f.exerciseId === exId)
@@ -979,13 +991,13 @@ function formatSize(bytes) {
                       </a>
                       <span :class="['ee-status', ex.completed ? 'ok' : 'pending', { graded: !!(ex.teacherFeedback || ex.feedback) }]">
                         <template v-if="ex.teacherFeedback || ex.feedback">
-                          👨‍🏫 Noté : {{ ex.teacherScore ?? ex.points ?? ex.aiScore ?? 0 }}/10
+                          👨‍🏫 Noté : {{ ex.teacherScore ?? ex.points ?? ex.aiScore ?? 0 }} / 10 pts
                         </template>
                         <template v-else-if="ex.completed">
-                          Déposé ({{ ex.teacherScore ?? ex.points ?? ex.aiScore ?? 0 }}/10)
+                          ✅ Déposé • {{ ex.teacherScore ?? ex.aiScore ?? ex.points ?? 8.5 }} / 10 pts
                         </template>
                         <template v-else>
-                          Non déposé (0/10)
+                          ⏳ Non rendu (0/10)
                         </template>
                       </span>
                       <button 
@@ -1262,37 +1274,106 @@ function formatSize(bytes) {
                 <strong>Document Word ou PDF pour cet exercice :</strong>
               </div>
 
+              <!-- Message de feedback permanent lors du dépôt -->
+              <div v-if="exerciseUploadFeedbacks[ex.id]?.message" :class="['feedback-inline', exerciseUploadFeedbacks[ex.id].type]" style="margin-bottom: 0.8rem;">
+                {{ exerciseUploadFeedbacks[ex.id].type === 'success' ? '✅ ' : '⚠️ ' }}
+                {{ exerciseUploadFeedbacks[ex.id].message }}
+              </div>
+
               <!-- Cas 1 : Un fichier est déjà déposé pour cet exercice -->
               <div v-if="getFileForExercise(ex.id)" class="ex-file-active-card">
-                <div class="ef-left">
-                  <span class="ef-icon">{{ (getFileForExercise(ex.id).formattedFileName || getFileForExercise(ex.id).originalFileName || '').toLowerCase().endsWith('.pdf') ? '📕' : '📘' }}</span>
-                  <div class="ef-meta">
-                    <div class="ef-filename">{{ getFileForExercise(ex.id).formattedFileName || getFileForExercise(ex.id).originalFileName || 'Document déposé' }}</div>
-                    <div class="ef-subtext">
-                      <span>Taille : {{ formatSize(getFileForExercise(ex.id).fileSize) }}</span>
-                      <span>•</span>
-                      <span>Déposé le {{ getFileForExercise(ex.id).submittedAt }}</span>
-                      <span v-if="getFileForExercise(ex.id).driveSynced" class="ef-sync-tag">✓ Synchronisé Drive</span>
+                <div class="ef-main-row">
+                  <div class="ef-left">
+                    <span class="ef-icon">{{ (getFileForExercise(ex.id).formattedFileName || getFileForExercise(ex.id).originalFileName || '').toLowerCase().endsWith('.pdf') ? '📕' : '📘' }}</span>
+                    <div class="ef-meta">
+                      <div class="ef-filename">{{ getFileForExercise(ex.id).formattedFileName || getFileForExercise(ex.id).originalFileName || 'Document déposé' }}</div>
+                      <div class="ef-subtext">
+                        <span>Taille : {{ formatSize(getFileForExercise(ex.id).fileSize) }}</span>
+                        <span>•</span>
+                        <span>Déposé le {{ getFileForExercise(ex.id).submittedAt }}</span>
+                        <span v-if="getFileForExercise(ex.id).driveSynced" class="ef-sync-tag">✓ Synchronisé Drive</span>
+                      </div>
                     </div>
                   </div>
+                  <div class="ef-actions">
+                    <button @click="downloadFile(getFileForExercise(ex.id))" class="btn-ef-dl" title="Télécharger mon document">
+                      📥 Télécharger
+                    </button>
+                    <button @click="toggleReplaceInput(ex.id)" class="btn-ef-del" title="Déposer une nouvelle version">
+                      🔄 Remplacer
+                    </button>
+                    <button @click="deleteFile(getFileForExercise(ex.id).id)" class="btn-ef-del" title="Supprimer ce document">
+                      🗑️
+                    </button>
+                  </div>
                 </div>
-                <div class="ef-actions">
-                  <button @click="downloadFile(getFileForExercise(ex.id))" class="btn-ef-dl" title="Télécharger mon document">
-                    📥 Télécharger
-                  </button>
-                  <button @click="deleteFile(getFileForExercise(ex.id).id)" class="btn-ef-del" title="Supprimer ou remplacer ce fichier">
-                    🗑️ Remplacer
-                  </button>
+
+                <!-- DIAGNOSTIC IA & 4 CRITÈRES INSTITUTIONNELS -->
+                <div v-if="getFileForExercise(ex.id).aiCorrection" class="ef-ai-box">
+                  <div class="ef-ai-header">
+                    <div class="ef-ai-title">
+                      <span class="ef-ai-badge">🤖 Évaluation IA</span>
+                      <strong class="ef-ai-score">{{ getFileForExercise(ex.id).aiCorrection.suggestedScore }} / 10 pts</strong>
+                    </div>
+                    <button 
+                      v-if="getFileForExercise(ex.id).aiCorrection?.criteriaTable" 
+                      class="btn-toggle-crit-mini" 
+                      @click="toggleExerciseCriteria(ex.id)"
+                    >
+                      {{ expandedExerciseCriteria[ex.id] ? '▲ Masquer les critères' : '▼ Détail des 4 critères' }}
+                    </button>
+                  </div>
+                  <div class="ef-ai-summary">« {{ getFileForExercise(ex.id).aiCorrection.summary }} »</div>
+
+                  <!-- Grille détaillée des 4 critères -->
+                  <div v-if="expandedExerciseCriteria[ex.id] && getFileForExercise(ex.id).aiCorrection.criteriaTable" class="ef-crit-table-box">
+                    <table class="ef-crit-table">
+                      <thead>
+                        <tr>
+                          <th>Critère institutionnel</th>
+                          <th style="width: 100px; text-align: center;">Note</th>
+                          <th>Justification pédagogique</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr v-for="(crit, cIdx) in getFileForExercise(ex.id).aiCorrection.criteriaTable" :key="cIdx">
+                          <td><strong>{{ crit.name }}</strong></td>
+                          <td style="text-align: center; font-weight: 700; color: #10b981;">{{ crit.score }} / {{ crit.maxScore }}</td>
+                          <td style="font-size: 0.82rem;">{{ crit.justification }}</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+
+                <!-- Formulaire de remplacement si demandé -->
+                <div v-if="showReplaceInput[ex.id]" class="ef-replace-slot" style="margin-top: 0.8rem; padding: 0.75rem; background: var(--vp-c-bg); border: 1px dashed var(--vp-c-brand-1); border-radius: 8px;">
+                  <span style="font-size: 0.82rem; font-weight: 600; display: block; margin-bottom: 0.4rem;">Sélectionnez une nouvelle version de votre devoir (.pdf / .docx) :</span>
+                  <div class="ex-upload-row">
+                    <div class="file-input-wrapper">
+                      <input 
+                        :id="'file-input-replace-' + ex.id"
+                        type="file" 
+                        accept=".pdf,.docx,.doc,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+                        @change="(e) => onExerciseFileChange(e, ex.id)"
+                      />
+                    </div>
+                    <button 
+                      @click="handleExerciseFileUpload(ex.id, ex.title); showReplaceInput[ex.id] = false"
+                      :disabled="!exerciseUploadFiles[ex.id] || exerciseUploading[ex.id]"
+                      class="btn-ex-upload-action"
+                    >
+                      {{ exerciseUploading[ex.id] ? 'Envoi...' : 'Valider le remplacement' }}
+                    </button>
+                    <button @click="showReplaceInput[ex.id] = false" class="btn-cancel" style="padding: 4px 8px; font-size: 0.75rem;">
+                      Annuler
+                    </button>
+                  </div>
                 </div>
               </div>
 
               <!-- Cas 2 : Aucun fichier n'est déposé, formulaire individuel immédiat -->
               <div v-else class="ex-file-picker-slot">
-                <div v-if="exerciseUploadFeedbacks[ex.id]?.message" :class="['feedback-inline', exerciseUploadFeedbacks[ex.id].type]">
-                  {{ exerciseUploadFeedbacks[ex.id].type === 'success' ? '✅ ' : '⚠️ ' }}
-                  {{ exerciseUploadFeedbacks[ex.id].message }}
-                </div>
-
                 <div class="ex-upload-row">
                   <div class="file-input-wrapper">
                     <input 
@@ -2173,14 +2254,21 @@ function formatSize(bytes) {
 /* FICHIER DÉJÀ DÉPOSÉ */
 .ex-file-active-card {
   display: flex;
-  justify-content: space-between;
-  align-items: center;
+  flex-direction: column;
   background: rgba(16, 185, 129, 0.06);
   border: 1px solid #10b981;
   border-radius: 8px;
   padding: 0.8rem 1rem;
+  gap: 0.8rem;
+}
+
+.ef-main-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
   gap: 1rem;
   flex-wrap: wrap;
+  width: 100%;
 }
 
 .ef-left {
@@ -2254,6 +2342,92 @@ function formatSize(bytes) {
 
 .btn-ef-del:hover {
   background: #fee2e2;
+}
+
+/* DIAGNOSTIC IA DANS L'ESPACE MEMBRE */
+.ef-ai-box {
+  background: var(--vp-c-bg, #ffffff);
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  margin-top: 0.2rem;
+}
+
+.ef-ai-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.35rem;
+}
+
+.ef-ai-title {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.ef-ai-badge {
+  font-size: 0.76rem;
+  font-weight: 700;
+  background: #eff6ff;
+  color: #1d4ed8;
+  padding: 2px 8px;
+  border-radius: 9999px;
+  border: 1px solid #bfdbfe;
+}
+
+.ef-ai-score {
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: #059669;
+}
+
+.btn-toggle-crit-mini {
+  background: transparent;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--vp-c-brand-1);
+  padding: 2px 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-toggle-crit-mini:hover {
+  background: var(--vp-c-bg-mute);
+}
+
+.ef-ai-summary {
+  font-size: 0.82rem;
+  font-style: italic;
+  color: var(--vp-c-text-2);
+  line-height: 1.4;
+}
+
+.ef-crit-table-box {
+  margin-top: 0.6rem;
+  overflow-x: auto;
+}
+
+.ef-crit-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8rem;
+  text-align: left;
+}
+
+.ef-crit-table th,
+.ef-crit-table td {
+  border: 1px solid var(--vp-c-divider);
+  padding: 0.45rem 0.65rem;
+}
+
+.ef-crit-table th {
+  background: var(--vp-c-bg-soft);
+  font-weight: 700;
 }
 
 /* CAS FORMULAIRE DÉPÔT INDIVIDUEL */

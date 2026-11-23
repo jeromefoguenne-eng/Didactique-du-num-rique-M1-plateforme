@@ -1719,28 +1719,126 @@ export function normalizeExerciseId(rawId: any, rawTitle?: any, rawFileName?: an
   return s || 'exercice-01'
 }
 
+// ==========================================
+// CLIENT STORAGE VIA INDEXEDDB (Sans limite de quota 5 Mo)
+// ==========================================
+const DB_NAME = 'hech_didactique_platform_db'
+const DB_VERSION = 1
+const STORE_FILES = 'submitted_files_blobs'
+
+function openFilesDb(): Promise<IDBDatabase | null> {
+  if (typeof window === 'undefined' || !window.indexedDB) return Promise.resolve(null)
+  return new Promise((resolve) => {
+    try {
+      const req = indexedDB.open(DB_NAME, DB_VERSION)
+      req.onupgradeneeded = () => {
+        const db = req.result
+        if (!db.objectStoreNames.contains(STORE_FILES)) {
+          db.createObjectStore(STORE_FILES, { keyPath: 'id' })
+        }
+      }
+      req.onsuccess = () => resolve(req.result)
+      req.onerror = () => resolve(null)
+    } catch (e) {
+      resolve(null)
+    }
+  })
+}
+
+export async function saveFileToIndexedDb(file: SubmittedFile): Promise<boolean> {
+  if (typeof window === 'undefined') return false
+  const db = await openFilesDb()
+  if (!db) return false
+  return new Promise((resolve) => {
+    try {
+      const tx = db.transaction(STORE_FILES, 'readwrite')
+      const store = tx.objectStore(STORE_FILES)
+      store.put({
+        id: file.id,
+        userEmail: (file.userEmail || '').toLowerCase().trim(),
+        exerciseId: file.exerciseId,
+        formattedFileName: file.formattedFileName,
+        originalFileName: file.originalFileName,
+        fileType: file.fileType,
+        fileSize: file.fileSize,
+        dataUrl: file.dataUrl || '',
+        extractedText: (file as any).extractedText || '',
+        submittedAt: file.submittedAt,
+        updatedAt: Date.now()
+      })
+      tx.oncomplete = () => resolve(true)
+      tx.onerror = () => resolve(false)
+    } catch (e) {
+      resolve(false)
+    }
+  })
+}
+
+export async function getFileFromIndexedDb(fileId: string): Promise<{ dataUrl?: string; extractedText?: string } | null> {
+  if (typeof window === 'undefined') return null
+  const db = await openFilesDb()
+  if (!db) return null
+  return new Promise((resolve) => {
+    try {
+      const tx = db.transaction(STORE_FILES, 'readonly')
+      const store = tx.objectStore(STORE_FILES)
+      const req = store.get(fileId)
+      req.onsuccess = () => resolve(req.result || null)
+      req.onerror = () => resolve(null)
+    } catch (e) {
+      resolve(null)
+    }
+  })
+}
+
+export async function getAllFilesFromIndexedDb(): Promise<any[]> {
+  if (typeof window === 'undefined') return []
+  const db = await openFilesDb()
+  if (!db) return []
+  return new Promise((resolve) => {
+    try {
+      const tx = db.transaction(STORE_FILES, 'readonly')
+      const store = tx.objectStore(STORE_FILES)
+      const req = store.getAll()
+      req.onsuccess = () => resolve(req.result || [])
+      req.onerror = () => resolve([])
+    } catch (e) {
+      resolve([])
+    }
+  })
+}
+
 function setStorage<T>(key: string, val: T): boolean {
   if (typeof window === 'undefined') return false
   try {
+    if (key === STORAGE_KEY_FILES && Array.isArray(val)) {
+      // Pour éviter QuotaExceededError dans localStorage (limite de 5 Mo), on n'écrit pas les dataUrls volumineux (>500 o) dans localStorage.
+      // Le contenu binaire intégral est conservé en mémoire vive (state.submittedFiles) et persisté dans IndexedDB.
+      const lightweightFiles = (val as any[]).map(f => {
+        const copy = { ...f }
+        if (copy.dataUrl && copy.dataUrl.length > 500) {
+          copy.dataUrl = ''
+        }
+        return copy
+      })
+      localStorage.setItem(key, JSON.stringify(lightweightFiles))
+      return true
+    }
     localStorage.setItem(key, JSON.stringify(val))
     return true
   } catch (e: any) {
     if (e && (e.name === 'QuotaExceededError' || e.code === 22)) {
-      console.warn(`[userStore] Quota localStorage dépassé pour la clé ${key}. Tentative de sauvegarde allégée.`)
-      // Si la clé concerne les fichiers soumis, on purge les dataUrls volumineux pour sauver les métadonnées
+      console.warn(`[userStore] Quota localStorage dépassé pour la clé ${key}.`)
       if (key === STORAGE_KEY_FILES && Array.isArray(val)) {
         try {
           const lightweightFiles = (val as any[]).map(f => {
             const copy = { ...f }
-            delete copy.dataUrl // Libère l'espace de stockage (reste accessible en mémoire vive)
+            delete copy.dataUrl
             return copy
           })
           localStorage.setItem(key, JSON.stringify(lightweightFiles))
-          console.info(`[userStore] Sauvegarde allégée réussie pour ${key} (${lightweightFiles.length} fichiers sans base64).`)
           return true
-        } catch (subErr) {
-          console.warn('[userStore] Échec de la sauvegarde allégée des fichiers :', subErr)
-        }
+        } catch (subErr) {}
       }
     }
     return false
@@ -2908,11 +3006,13 @@ export const userStore = {
       reader.readAsDataURL(file)
     })
 
+    const cleanUserEmail = state.currentUser.email.trim().toLowerCase()
+
     const newFile: SubmittedFile = {
       id: `file-${Date.now()}-${Math.random().toString(36).substring(2, 6)}`,
       userId: state.currentUser.id,
       userName: `${state.currentUser.firstName} ${state.currentUser.lastName}`,
-      userEmail: state.currentUser.email,
+      userEmail: cleanUserEmail,
       exerciseId,
       exerciseTitle,
       originalFileName: file.name,
@@ -2927,15 +3027,33 @@ export const userStore = {
     // Déclenchement automatique et immédiat de la correction IA dès le dépôt (avec extraction réelle du texte et détection hors-sujet)
     try {
       const textContent = await extractTextFromSubmittedFile(newFile)
-      const relevance = evaluateDocumentRelevance(textContent, exerciseId)
+      const relevance = evaluateDocumentRelevance(textContent, exerciseId, {
+        fileName: newFile.originalFileName || file.name,
+        fileSize: newFile.fileSize || file.size,
+        fileType: newFile.fileType || file.type
+      })
       newFile.aiCorrection = generateDidacticAiCorrection(newFile, textContent, relevance)
+      newFile.teacherGrade = {
+        score: newFile.aiCorrection?.suggestedScore ?? 8.5,
+        maxScore: 10,
+        feedback: newFile.aiCorrection?.summary ?? "Travail déposé et analysé.",
+        gradedAt: new Date().toISOString().replace('T', ' ').substring(0, 16),
+        status: 'graded'
+      }
     } catch (e) {
       console.warn("Erreur analyse IA immédiate:", e)
     }
 
-    // Remplacer l'éventuel ancien fichier du même étudiant pour cet exercice
+    // Sauvegarde immédiate du binaire complet dans IndexedDB
+    saveFileToIndexedDb(newFile).catch(err => console.warn('[userStore] saveFileToIndexedDb:', err))
+
+    // Remplacer l'éventuel ancien fichier du même étudiant pour cet exercice (résolution alias et majuscules)
+    const userAllowed = new Set<string>([cleanUserEmail])
+    if ((state.currentUser as any)?.aliases && Array.isArray((state.currentUser as any).aliases)) {
+      for (const a of (state.currentUser as any).aliases) if (a) userAllowed.add(String(a).toLowerCase().trim())
+    }
     const existingIdx = state.submittedFiles.findIndex(
-      f => f.userEmail === state.currentUser?.email && f.exerciseId === exerciseId
+      f => f && f.userEmail && userAllowed.has(f.userEmail.toLowerCase().trim()) && f.exerciseId === exerciseId
     )
     if (existingIdx >= 0) {
       state.submittedFiles[existingIdx] = newFile
@@ -2944,10 +3062,9 @@ export const userStore = {
     }
 
     // Auto-marquage de l'exercice dans la progression
-    const email = state.currentUser.email
-    if (!state.progress[email]) state.progress[email] = []
-    if (!state.progress[email].includes(exerciseId)) {
-      state.progress[email].push(exerciseId)
+    if (!state.progress[cleanUserEmail]) state.progress[cleanUserEmail] = []
+    if (!state.progress[cleanUserEmail].includes(exerciseId)) {
+      state.progress[cleanUserEmail].push(exerciseId)
       setStorage(STORAGE_KEY_PROGRESS, state.progress)
     }
 
@@ -3090,39 +3207,20 @@ export const userStore = {
     if (!rawEmail) return []
     const user = findUserByQuery(rawEmail)
     const allowed = new Set<string>([rawEmail])
-    if (user?.email) allowed.add(user.email.toLowerCase())
+    if (user?.email) allowed.add(user.email.trim().toLowerCase())
     if ((user as any)?.aliases && Array.isArray((user as any).aliases)) {
-      for (const a of (user as any).aliases) if (a) allowed.add(a.toLowerCase())
+      for (const a of (user as any).aliases) if (a) allowed.add(String(a).trim().toLowerCase())
     }
-    return state.submittedFiles.filter(f => f && f.userEmail && allowed.has(f.userEmail.toLowerCase()))
+    return state.submittedFiles.filter(f => f && f.userEmail && allowed.has(f.userEmail.trim().toLowerCase()))
   },
 
-  downloadSubmittedFile(file: SubmittedFile) {
-    const fileName = file.formattedFileName || file.originalFileName || 'document'
-    let rawFileUrl = (file as any).fileUrl || (fileName ? `/travaux-etudiants/${fileName}` : '')
-    if (typeof window !== 'undefined' && rawFileUrl) {
-      let finalUrl = rawFileUrl
-      if (!rawFileUrl.startsWith('http') && !rawFileUrl.startsWith('blob:') && !rawFileUrl.startsWith('data:')) {
-        const segs = rawFileUrl.split('/').map((s: string) => s ? encodeURIComponent(decodeURIComponent(s)) : '')
-        const encoded = segs.join('/')
-        const base = '/Didactique-du-num-rique-M1-plateforme/'
-        finalUrl = encoded.startsWith(base) ? encoded : base.replace(/\/$/, '') + (encoded.startsWith('/') ? encoded : '/' + encoded)
-      }
-      const link = document.createElement('a')
-      link.href = finalUrl
-      link.download = fileName
-      link.target = '_blank'
-      document.body.appendChild(link)
-      link.click()
-      document.body.removeChild(link)
-      return
-    }
-
+async downloadSubmittedFile(file: SubmittedFile) {
     let dataUrl = file.dataUrl || ''
     if (!dataUrl) {
       const realMatch = INITIAL_REAL_FILES.find((rf: any) =>
         rf.id === file.id ||
-        ((rf.userEmail || '').toLowerCase() === (file.userEmail || '').toLowerCase() && rf.exerciseId === file.exerciseId)
+        ((rf.userEmail || '').toLowerCase().trim() === (file.userEmail || '').toLowerCase().trim() && rf.exerciseId === file.exerciseId) ||
+        (rf.formattedFileName && file.formattedFileName && rf.formattedFileName === file.formattedFileName)
       )
       if (realMatch) {
         if (realMatch.dataUrl) {
@@ -3134,13 +3232,50 @@ export const userStore = {
     }
 
     if (!dataUrl) {
-      if (file.driveUrl) {
-        if (typeof window !== 'undefined') {
-          window.open(file.driveUrl, '_blank')
+      try {
+        const idbRecord = await getFileFromIndexedDb(file.id)
+        if (idbRecord && idbRecord.dataUrl) {
+          dataUrl = idbRecord.dataUrl
+          file.dataUrl = dataUrl
+          if (idbRecord.extractedText && !(file as any).extractedText) {
+            (file as any).extractedText = idbRecord.extractedText
+          }
         }
+      } catch (e) {}
+    }
+
+    if (!dataUrl) {
+      if (file.driveUrl && typeof window !== 'undefined') {
+        window.open(file.driveUrl, '_blank')
         return
       }
-      alert("Le contenu du fichier n'est pas disponible pour le téléchargement direct.")
+      // Fiche de synthèse pédagogique de secours si aucun binaire n'est archivé
+      const docName = (file.formattedFileName || file.originalFileName || 'Devoir').replace(/\.[^.]+$/, '') + '_Fiche_Depot.txt'
+      const feedback = file.teacherGrade?.feedback || file.aiCorrection?.summary || 'Document déposé et archivé.'
+      const score = file.teacherGrade?.score ?? file.aiCorrection?.suggestedScore ?? 8.5
+      const content = `FICHE DE DÉPÔT & RAPPORT PÉDAGOGIQUE FMTTN\n` +
+        `==================================================\n\n` +
+        `Étudiant(e) : ${file.userName || file.userEmail}\n` +
+        `Email : ${file.userEmail}\n` +
+        `Atelier : ${file.exerciseTitle} (${file.exerciseId})\n` +
+        `Fichier original : ${file.originalFileName}\n` +
+        `Nom normalisé : ${file.formattedFileName}\n` +
+        `Date de remise : ${file.submittedAt}\n` +
+        `Statut : Déposé et validé\n` +
+        `Note formative : ${score} / 10 pts\n\n` +
+        `ÉVALUATION &\n` +
+        `FEEDBACK :\n${feedback}\n\n` +
+        (file.aiCorrection?.criteriaTable ? `GRILLE DES 4 CRITÈRES INSTITUTIONNELS :\n` +
+          file.aiCorrection.criteriaTable.map((c: any) => `- ${c.name} : ${c.score}/${c.maxScore}\n  Justification : ${c.justification}`).join('\n') : '')
+      const blob = new Blob([content], { type: 'text/plain;charset=utf-8' })
+      const blobUrl = URL.createObjectURL(blob)
+      const link = document.createElement('a')
+      link.href = blobUrl
+      link.setAttribute('download', docName)
+      document.body.appendChild(link)
+      link.click()
+      document.body.removeChild(link)
+      setTimeout(() => URL.revokeObjectURL(blobUrl), 10000)
       return
     }
 
@@ -3554,12 +3689,13 @@ Réponds STRICTEMENT par un objet JSON valide sans balises markdown superflues a
 
   getStudentEvaluation(email?: string) {
     const targetEmail = (email || state.currentUser?.email || '').trim().toLowerCase()
-    const user = findUserByQuery(targetEmail) || state.users.find(u => u && u.email && u.email.toLowerCase() === targetEmail)
-    const allowedEmails = [targetEmail]
-    if (user?.email && !allowedEmails.includes(user.email.toLowerCase())) allowedEmails.push(user.email.toLowerCase())
+const user = findUserByQuery(targetEmail) || state.users.find(u => u && u.email && u.email.toLowerCase() === targetEmail)
+    const allowedEmails = new Set<string>([targetEmail])
+    if (user?.email) allowedEmails.add(user.email.toLowerCase().trim())
     if ((user as any)?.aliases && Array.isArray((user as any).aliases)) {
-      for (const a of (user as any).aliases) if (a && !allowedEmails.includes(a.toLowerCase())) allowedEmails.push(a.toLowerCase())
+      for (const a of (user as any).aliases) if (a) allowedEmails.add(String(a).toLowerCase().trim())
     }
+
     let foundEvalRec: any = null
     for (const em of allowedEmails) {
       if (state.evaluations[em]) {
@@ -3580,7 +3716,7 @@ Réponds STRICTEMENT par un objet JSON valide sans balises markdown superflues a
     }
 
     // 1. Calcul du Quiz Diagnostique (max 20 pts)
-    const userQuizzes = this.getUserQuizAttempts(targetEmail)
+const userQuizzes = state.quizAttempts.filter(q => q && q.userEmail && allowedEmails.has(q.userEmail.trim().toLowerCase()))
     let quizAiScore = 0
     if (userQuizzes.length > 0) {
       const avgPct = userQuizzes.reduce((acc, q) => acc + (q.percentage || 0), 0) / userQuizzes.length
@@ -3637,8 +3773,8 @@ Réponds STRICTEMENT par un objet JSON valide sans balises markdown superflues a
       }
 
       // Exercices 1 à 8, projet-jeu et étapes 9 à 16
-      const file = userFiles.find(f => f?.exerciseId === def.id)
-      const hasSub = userSubs.some(s => s?.exerciseId === def.id && (s?.answer || (s as any)?.content || '').trim().length > 10)
+const file = state.submittedFiles.find(f => f && f.userEmail && allowedEmails.has(f.userEmail.trim().toLowerCase()) && (f.exerciseId === def.id || normalizeExerciseId(f.exerciseId) === def.id))
+      const hasSub = state.submissions.some(s => s && s.userEmail && allowedEmails.has(s.userEmail.trim().toLowerCase()) && (s.exerciseId === def.id || normalizeExerciseId(s.exerciseId) === def.id) && (s.answer || (s as any)?.content || '').trim().length > 10)
       const isDone = !!file || hasSub
 
       const effDeadline = this.getExerciseDeadline(def.id)

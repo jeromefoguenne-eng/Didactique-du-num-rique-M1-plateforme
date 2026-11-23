@@ -168,15 +168,44 @@ async function toggleDocumentPreview(file) {
   let fileExtractedText = file.extractedText || ''
   let fileUrl = getDocumentPublicUrl(file)
 
-  const realMatch = INITIAL_REAL_FILES.find((rf) => 
-    rf.id === file.id || 
-    ((rf.userEmail || '').toLowerCase() === (file.userEmail || '').toLowerCase() && rf.exerciseId === file.exerciseId)
-  )
-  if (realMatch) {
-    if (!fileDataUrl && realMatch.dataUrl) fileDataUrl = realMatch.dataUrl
-    if (!fileExtractedText && realMatch.extractedText) fileExtractedText = realMatch.extractedText
-    if (!fileUrl && realMatch.fileUrl) fileUrl = getDocumentPublicUrl(realMatch)
-    if (!file.fileSize && realMatch.fileSize) file.fileSize = realMatch.fileSize
+  if (!fileDataUrl || fileDataUrl.length < 50) {
+    const realMatch = INITIAL_REAL_FILES.find((rf) => 
+      rf.id === file.id || 
+      ((rf.userEmail || '').toLowerCase().trim() === (file.userEmail || '').toLowerCase().trim() && rf.exerciseId === file.exerciseId) ||
+      (rf.formattedFileName && file.formattedFileName && rf.formattedFileName === file.formattedFileName)
+    )
+    if (realMatch) {
+      if (realMatch.dataUrl) fileDataUrl = realMatch.dataUrl
+      if (realMatch.extractedText) fileExtractedText = realMatch.extractedText
+      if (!fileUrl && realMatch.fileUrl) fileUrl = getDocumentPublicUrl(realMatch)
+      file.dataUrl = fileDataUrl
+      if (!file.fileSize && realMatch.fileSize) file.fileSize = realMatch.fileSize
+    }
+  }
+
+  // Tenter de récupérer depuis IndexedDB si manquant
+  if (!fileDataUrl || fileDataUrl.length < 50) {
+    try {
+      const fromDb = await userStore.getFileFromIndexedDb(file.id)
+      if (fromDb && fromDb.dataUrl) {
+        fileDataUrl = fromDb.dataUrl
+        file.dataUrl = fileDataUrl
+        if (fromDb.extractedText) fileExtractedText = fromDb.extractedText
+      }
+    } catch (e) {}
+  }
+
+  // Si pas de texte extrait brut, construire une fiche lisible complète à partir de l'évaluation IA
+  if (!fileExtractedText && file.aiCorrection) {
+    fileExtractedText = `FICHE DE DÉPÔT ET RAPPORT D'ANALYSE DIDACTIQUE FMTTN\n=======================================================\n\n` +
+      `Atelier : ${file.exerciseTitle} (${file.exerciseId})\n` +
+      `Fichier déposé : ${file.formattedFileName || file.originalFileName}\n` +
+      `Date de remise : ${file.submittedAt}\n` +
+      `Diagnostic IA : ${file.aiCorrection.suggestedScore} / 10 pts\n\n` +
+      `SYNTHÈSE DU TRAVAIL :\n${file.aiCorrection.summary}\n\n` +
+      (file.aiCorrection.detailedFeedback ? `FEEDBACK DÉTAILLÉ :\n${file.aiCorrection.detailedFeedback}\n\n` : '') +
+      (file.aiCorrection.criteriaTable ? `GRILLE DES 4 CRITÈRES INSTITUTIONNELS :\n` +
+        file.aiCorrection.criteriaTable.map(c => `• ${c.name} : ${c.score}/${c.maxScore}\n  Justification : ${c.justification}`).join('\n') : '')
   }
 
   const fileName = file.formattedFileName || file.originalFileName || 'Document'
@@ -209,9 +238,9 @@ async function toggleDocumentPreview(file) {
     dataUrl: fileDataUrl,
     blobUrl,
     extractedText: fileExtractedText,
-    viewMode: isPdf ? 'pdf' : (isDocx ? 'docx' : 'text'),
+    viewMode: (isPdf && (fileDataUrl || fileUrl)) ? 'pdf' : ((isDocx && (fileDataUrl || fileUrl)) ? 'docx' : 'text'),
     htmlContent: '',
-    loading: isDocx,
+    loading: isDocx && (!!fileDataUrl || !!fileUrl),
     error: ''
   }
 

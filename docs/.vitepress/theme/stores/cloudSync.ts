@@ -147,9 +147,10 @@ export class CloudSync {
           deadlines: localState.deadlines || {},
           quizAttempts: newQuizzes,
           evaluations: localState.evaluations || {},
+          exerciseFeedbacks: localState.exerciseFeedbacks || {},
           submittedFiles: lightweightFiles
         }
-      }, 10000)
+      }, 25000)
 
       if (response && response.status === 'success') {
         const now = Date.now()
@@ -162,7 +163,7 @@ export class CloudSync {
       }
 
       // Fallback via GET si le POST a retourné une réponse inattendue
-      const getData = await this.getJson({ action: 'syncAll' }, 10000)
+      const getData = await this.getJson({ action: 'syncAll' }, 25000)
       if (getData && getData.status === 'success') {
         const now = Date.now()
         cloudSyncState.lastSyncTime = now
@@ -175,6 +176,67 @@ export class CloudSync {
       cloudSyncState.isSyncing = false
       cloudSyncState.syncError = err.message
       return { success: false, message: err.message }
+    }
+  }
+
+  /**
+   * Récupère uniquement les données d'un étudiant (route légère pour l'Espace Membre)
+   */
+  async fetchStudentData(email: string, aliases: string[] = []): Promise<{ success: boolean; data?: any; message?: string }> {
+    const url = this.getUrl()
+    if (!url || !email) {
+      return { success: false, message: 'URL Cloud ou email manquant.' }
+    }
+    cloudSyncState.isSyncing = true
+    cloudSyncState.syncError = null
+    try {
+      const cleanEmail = email.trim().toLowerCase()
+      const aliasesCsv = (aliases || []).map(a => String(a || '').trim().toLowerCase()).filter(Boolean).join(',')
+      const res = await this.getJson({ action: 'getStudentData', email: cleanEmail, aliases: aliasesCsv }, 12000)
+      if (res && res.status === 'success' && res.data) {
+        const now = Date.now()
+        cloudSyncState.lastSyncTime = now
+        if (typeof window !== 'undefined') {
+          localStorage.setItem(STORAGE_KEY_LAST_SYNC, String(now))
+        }
+        cloudSyncState.isSyncing = false
+        return { success: true, data: res.data }
+      }
+      cloudSyncState.isSyncing = false
+      return { success: false, message: res?.message || 'Données étudiant introuvables.' }
+    } catch (err: any) {
+      cloudSyncState.isSyncing = false
+      cloudSyncState.syncError = err.message
+      return { success: false, message: err.message }
+    }
+  }
+
+  /**
+   * Purge les doublons accumulés dans Google Sheets (batch rapide)
+   */
+  async cleanupDuplicates(): Promise<{ success: boolean; stats?: any; message?: string }> {
+    if (!this.hasConfiguredUrl()) return { success: false, message: 'URL Cloud non configurée.' }
+    try {
+      const res = await this.getJson({ action: 'cleanupDuplicates' }, 30000)
+      if (res && res.status === 'success') {
+        return { success: true, stats: res.stats, message: res.message || 'Doublons purgés.' }
+      }
+      return { success: false, message: res?.message || 'Échec du nettoyage.' }
+    } catch (err: any) {
+      return { success: false, message: err.message }
+    }
+  }
+
+  /**
+   * Envoie une note / commentaire enseignant sur un exercice
+   */
+  async pushExerciseFeedback(feedbackRecord: any): Promise<boolean> {
+    if (!this.hasConfiguredUrl() || !feedbackRecord) return false
+    try {
+      await this.postJson({ action: 'saveExerciseFeedback', feedbackRecord })
+      return true
+    } catch (e) {
+      return false
     }
   }
 

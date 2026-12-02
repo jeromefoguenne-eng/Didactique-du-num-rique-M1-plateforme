@@ -2,7 +2,7 @@
 import { ref, computed, watch, onMounted, onUnmounted } from 'vue'
 import { userStore, OFFICIAL_EVALUATION_ITEMS, formatDeadlineDisplay, getAlarmLevelInfo, parseDeadline, normalizeQuizModuleId } from '../stores/userStore'
 import { INITIAL_REAL_FILES } from '../stores/studentSubmissionsData'
-import { DEFAULT_CLOUD_URL } from '../stores/cloudSync'
+import { DEFAULT_CLOUD_URL, cloudSync } from '../stores/cloudSync'
 import { withBase } from 'vitepress'
 
 const enteredPin = ref('')
@@ -260,7 +260,7 @@ const cloudSyncTimeText = computed(() => {
 async function triggerCloudSync() {
   isCloudSyncing.value = true
   cloudSyncFeedback.value = 'Synchronisation en cours...'
-  const res = await userStore.syncWithCloud()
+  const res = await userStore.syncWithCloud(true)
   isCloudSyncing.value = false
   if (res.success) {
     cloudSyncFeedback.value = '✓ Données synchronisées !'
@@ -268,6 +268,21 @@ async function triggerCloudSync() {
   } else {
     cloudSyncFeedback.value = `⚠️ ${res.message}`
   }
+}
+
+async function triggerCloudCleanup() {
+  isCloudSyncing.value = true
+  cloudSyncFeedback.value = 'Nettoyage des doublons en cours...'
+  const res = await cloudSync.cleanupDuplicates()
+  if (res.success) {
+    const s = res.stats || {}
+    await userStore.syncWithCloud(true)
+    cloudSyncFeedback.value = `✓ Purgé (Quiz: ${s.quizBefore || 0} → ${s.quizAfter || 0}, Fichiers: ${s.filesBefore || 0} → ${s.filesAfter || 0})`
+    setTimeout(() => { cloudSyncFeedback.value = '' }, 6000)
+  } else {
+    cloudSyncFeedback.value = `⚠️ ${res.message}`
+  }
+  isCloudSyncing.value = false
 }
 
 const users = computed(() => userStore.users)
@@ -928,8 +943,8 @@ function checkPin() {
     return
   }
 
-  // Bypass immédiat si mot de passe maître 'hech2026' (insensible à la casse) ou validé par userStore
-  if (cleanPin.toLowerCase() === 'hech2026' || userStore.verifyAdminPin(cleanPin)) {
+  // Validation sécurisée par empreinte SHA-256 via userStore
+  if (userStore.verifyAdminPin(cleanPin)) {
     userStore.clearAdminLockout()
     lockoutSeconds.value = 0
     if (lockoutTimer) {
@@ -950,7 +965,7 @@ function checkPin() {
 
   updateLockoutState()
   if (lockoutSeconds.value > 0) {
-    loginErrorMessage.value = `Accès temporairement suspendu (${lockoutSeconds.value}s). Saisissez le code maître d'urgence hech2026 ou patientez.`
+    loginErrorMessage.value = `🔒 Accès temporairement suspendu (${lockoutSeconds.value}s). Veuillez patienter avant de réessayer.`
     return
   }
 
@@ -1593,7 +1608,7 @@ async function toggleDocumentPreview(file) {
         const mammothModule = await import('mammoth/mammoth.browser.js')
         const mammoth = mammothModule.default || mammothModule
         const res = await mammoth.convertToHtml({ arrayBuffer })
-        activeDocPreview.value.htmlContent = res.value || ''
+        activeDocPreview.value.htmlContent = userStore.sanitizeDocxHtml(res.value || '')
         activeDocPreview.value.loading = false
       } else {
         if (fileExtractedText) {
@@ -1723,6 +1738,9 @@ function toggleQuizExpand(id) {
         </div>
         <div class="cloud-sync-right">
           <span v-if="cloudSyncFeedback" class="cloud-feedback-tag">{{ cloudSyncFeedback }}</span>
+          <button @click="triggerCloudCleanup" :disabled="isCloudSyncing" class="btn-sync-action" title="Supprimer les lignes en double dans Google Sheets (Quiz et Fichiers)">
+            🧹 Purger doublons Cloud
+          </button>
           <button @click="triggerCloudSync" :disabled="isCloudSyncing" class="btn-sync-action">
             {{ isCloudSyncing ? '⏳ Synchronisation...' : '🔄 Synchroniser maintenant' }}
           </button>

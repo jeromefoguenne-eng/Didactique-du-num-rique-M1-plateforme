@@ -3542,6 +3542,9 @@ Réponds STRICTEMENT par un objet JSON valide sans balises markdown superflues a
 
     setStorage(STORAGE_KEY_FILES, state.submittedFiles)
     setStorage(STORAGE_KEY_EXERCISE_FEEDBACKS, state.exerciseFeedbacks)
+    try {
+      cloudSync.pushExerciseFeedback(state.exerciseFeedbacks[fbKey]).catch(() => {})
+    } catch (e) {}
     return { 
       success: true, 
       file,
@@ -3600,8 +3603,11 @@ Réponds STRICTEMENT par un objet JSON valide sans balises markdown superflues a
       setStorage(STORAGE_KEY_FILES, state.submittedFiles)
     }
 
-    // Persistance dans le stockage local
+    // Persistance dans le stockage local + Cloud
     setStorage(STORAGE_KEY_EXERCISE_FEEDBACKS, state.exerciseFeedbacks)
+    try {
+      cloudSync.pushExerciseFeedback(record).catch(() => {})
+    } catch (e) {}
 
     return {
       success: true,
@@ -4197,6 +4203,9 @@ const file = state.submittedFiles.find(f => f && f.userEmail && allowedEmails.ha
 
     Object.assign(state.evaluations[targetEmail], update)
     setStorage(STORAGE_KEY_EVALUATIONS, state.evaluations)
+    try {
+      cloudSync.pushEvaluation(targetEmail, state.evaluations[targetEmail]).catch(() => {})
+    } catch (e) {}
     return { success: true, message: "Évaluation mise à jour avec succès !" }
   },
 
@@ -4639,18 +4648,31 @@ const file = state.submittedFiles.find(f => f && f.userEmail && allowedEmails.ha
     setStorage(STORAGE_KEY_WEBHOOK, state.driveWebhook)
   },
 
-  async syncWithCloud(): Promise<{ success: boolean; message: string; count?: number }> {
+  async syncWithCloud(forceFullSync: boolean = false): Promise<{ success: boolean; message: string; count?: number }> {
     if (!cloudSync.hasConfiguredUrl()) {
       return { success: false, message: "URL Cloud non configurée." }
     }
-    // S'assurer que l'utilisateur connecté sur cet appareil est inclus dans le flux de synchronisation
-    if (state.currentUser && state.currentUser.email && state.currentUser.role === 'student') {
+    // Éviter les appels redondants si une synchro vient de réussir il y a moins de 20 secondes (sauf si forcée)
+    const lastSync = cloudSyncState.lastSyncTime || 0
+    if (!forceFullSync && Date.now() - lastSync < 20000 && !cloudSyncState.syncError) {
+      return { success: true, message: "Données déjà à jour." }
+    }
+
+    // Route légère pour les étudiants connectés : charge uniquement leurs propres données (~3 Ko au lieu de toute la classe)
+    if (!forceFullSync && state.currentUser && state.currentUser.email && state.currentUser.role === 'student') {
       const exists = state.users.some(u => u.email.toLowerCase() === state.currentUser!.email.toLowerCase())
       if (!exists) {
         state.users.push(state.currentUser)
         setStorage(STORAGE_KEY_USERS, state.users)
       }
+      const aliases = Array.isArray((state.currentUser as any).aliases) ? (state.currentUser as any).aliases : []
+      const studentRes = await cloudSync.fetchStudentData(state.currentUser.email, aliases)
+      if (studentRes.success && studentRes.data) {
+        this.mergeRemoteData(studentRes.data)
+        return { success: true, message: "Espace personnel synchronisé avec le Cloud !" }
+      }
     }
+
     const res = await cloudSync.syncAll(state)
     if (res.success && res.data) {
       this.mergeRemoteData(res.data)
@@ -4799,6 +4821,21 @@ const file = state.submittedFiles.find(f => f && f.userEmail && allowedEmails.ha
         }
       })
       setStorage(STORAGE_KEY_EVALUATIONS, state.evaluations)
+    }
+
+    // 4b. Fusion des feedbacks enseignant par exercice
+    if (data.exerciseFeedbacks && typeof data.exerciseFeedbacks === 'object') {
+      if (!state.exerciseFeedbacks) state.exerciseFeedbacks = {}
+      Object.keys(data.exerciseFeedbacks).forEach(fbKey => {
+        const remFb = data.exerciseFeedbacks[fbKey]
+        if (remFb && remFb.userEmail && remFb.exerciseId) {
+          const localFb = state.exerciseFeedbacks[fbKey]
+          if (!localFb || parseDateSafe(remFb.gradedAt) >= parseDateSafe(localFb.gradedAt)) {
+            state.exerciseFeedbacks[fbKey] = remFb
+          }
+        }
+      })
+      setStorage(STORAGE_KEY_EXERCISE_FEEDBACKS, state.exerciseFeedbacks)
     }
 
     // 5. Fusion des résultats de Quiz passés par les étudiants (Strictement un seul par module par étudiant, le plus récent)

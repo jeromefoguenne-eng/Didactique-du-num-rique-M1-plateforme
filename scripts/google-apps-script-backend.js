@@ -42,6 +42,18 @@ function doGet(e) {
       return createJsonResponse({ status: "success", user: student });
     }
 
+    if (action === 'getStudentData') {
+      var email = (params.email || '').trim().toLowerCase();
+      var aliasesCsv = (params.aliases || '').toString();
+      var studentData = getStudentDataFromSheet(email, aliasesCsv);
+      return createJsonResponse({ status: "success", data: studentData });
+    }
+
+    if (action === 'cleanupDuplicates') {
+      var stats = cleanupDuplicateRows();
+      return createJsonResponse({ status: "success", stats: stats, message: "Doublons nettoyés avec succès." });
+    }
+
     if (action === 'getQuizAttempts') {
       var fullData = getFullDataFromSheet();
       return createJsonResponse({ status: "success", quizAttempts: fullData.quizAttempts || [] });
@@ -87,6 +99,20 @@ function doPost(e) {
       return createJsonResponse({ status: "success", user: student });
     }
 
+    // 2b. Données ciblées d'un seul étudiant (rapide, sans charger toute la classe)
+    if (action === 'getStudentData') {
+      var email = (body.email || '').trim().toLowerCase();
+      var aliasesCsv = Array.isArray(body.aliases) ? body.aliases.join(',') : (body.aliases || '').toString();
+      var studentData = getStudentDataFromSheet(email, aliasesCsv);
+      return createJsonResponse({ status: "success", data: studentData });
+    }
+
+    // 2c. Purge des doublons dans le tableur (batch rapide)
+    if (action === 'cleanupDuplicates') {
+      var stats = cleanupDuplicateRows();
+      return createJsonResponse({ status: "success", stats: stats, message: "Doublons nettoyés avec succès." });
+    }
+
     // 3. Inscription d'un nouvel étudiant
     if (action === 'registerStudent') {
       var savedUser = saveOrUpdateStudent(body.user);
@@ -128,6 +154,12 @@ function doPost(e) {
     if (action === 'saveEvaluation') {
       saveEvaluationToSheet(body.email, body.evaluation);
       return createJsonResponse({ status: "success", message: "Évaluation synchronisée." });
+    }
+
+    // 8b. Sauvegarde d'une note / commentaire enseignant sur un exercice
+    if (action === 'saveExerciseFeedback') {
+      saveExerciseFeedbackToSheet(body.feedbackRecord || body);
+      return createJsonResponse({ status: "success", message: "Note et commentaire enregistrés." });
     }
 
     // 9. Dépôt de fichier binaire (Word, PDF, ZIP) vers Google Drive
@@ -250,11 +282,82 @@ function initSheetTabs(ss) {
     sheetEval.getRange("A1:I1").setFontWeight("bold").setBackground("#fce7f3");
   }
 
+  // Onglet Feedbacks Enseignant par Exercice
+  var sheetFb = ss.getSheetByName("Feedbacks") || ss.insertSheet("Feedbacks");
+  if (sheetFb.getLastRow() === 0) {
+    sheetFb.appendRow(["Email", "ExerciceID", "Score", "MaxScore", "Feedback", "GradedAt", "Status", "NomÉtudiant", "TitreExercice"]);
+    sheetFb.getRange("A1:I1").setFontWeight("bold").setBackground("#dbeafe");
+  }
+
   // Supprimer la feuille par défaut si présente
   var defaultSheet = ss.getSheetByName("Feuille 1");
   if (defaultSheet && ss.getSheets().length > 1) {
     ss.deleteSheet(defaultSheet);
   }
+}
+
+function normalizeModuleIdGas(raw) {
+  var s = (raw || '01-1').toString().trim();
+  if (s.indexOf('GMT') !== -1 || s.indexOf('2026') !== -1 || s.indexOf('Jan') !== -1 || s.indexOf('Feb') !== -1 || s.indexOf('Mar') !== -1 || s.indexOf('Fév') !== -1) {
+    var d = new Date(s);
+    if (!isNaN(d.getTime())) {
+      var day = d.getDate();
+      var month = d.getMonth() + 1;
+      s = (day < 10 ? '0' + day : '' + day) + '-' + month;
+    }
+  }
+  var map = {
+    '01-1': { id: '01-1', title: "1.1 Qu'est-ce qu'une compétence numérique ?" },
+    '1.1': { id: '01-1', title: "1.1 Qu'est-ce qu'une compétence numérique ?" },
+    '01-2': { id: '01-2', title: "1.2 L'éducation aux médias dans les compétences numériques" },
+    '1.2': { id: '01-2', title: "1.2 L'éducation aux médias dans les compétences numériques" },
+    '02-1': { id: '02-1', title: "2.1 Les quatre champs d'apprentissage du numérique" },
+    '2.1': { id: '02-1', title: "2.1 Les quatre champs d'apprentissage du numérique" },
+    '02-2': { id: '02-2', title: "2.2 La progression des apprentissages numériques" },
+    '2.2': { id: '02-2', title: "2.2 La progression des apprentissages numériques" },
+    '02-3': { id: '02-3', title: "2.3 Progression spiralaire" },
+    '2.3': { id: '02-3', title: "2.3 Progression spiralaire" },
+    '03-1': { id: '03-1', title: "3.1 La situation-problème et l'apprentissage par problème" },
+    '3.1': { id: '03-1', title: "3.1 La situation-problème et l'apprentissage par problème" },
+    '03-2': { id: '03-2', title: "3.2 L'apprentissage par projet" },
+    '3.2': { id: '03-2', title: "3.2 L'apprentissage par projet" },
+    '03-3': { id: '03-3', title: "3.3 L'apprentissage par investigation & enquête" },
+    '3.3': { id: '03-3', title: "3.3 L'apprentissage par investigation & enquête" },
+    '03-4': { id: '03-4', title: "3.4 Le défi pédagogique" },
+    '3.4': { id: '03-4', title: "3.4 Le défi pédagogique" },
+    '03-5': { id: '03-5', title: "3.5 La démarche de conception itérative" },
+    '3.5': { id: '03-5', title: "3.5 La démarche de conception itérative" },
+    '03-6': { id: '03-6', title: "3.6 Apprentissage expérientiel et peer learning" },
+    '3.6': { id: '03-6', title: "3.6 Apprentissage expérientiel et peer learning" },
+    '03-7': { id: '03-7', title: "3.7 L'enseignement à distance" },
+    '3.7': { id: '03-7', title: "3.7 L'enseignement à distance" },
+    '04-1': { id: '04-1', title: "4.1 Les éléments indispensables d'une préparation FMTTN" },
+    '4.1': { id: '04-1', title: "4.1 Les éléments indispensables d'une préparation FMTTN" },
+    '05': { id: '05', title: "5. Évaluer un cours de numérique" },
+    '05-1': { id: '05-1', title: "6.1 Ludopédagogie & Édumédias" },
+    '07': { id: '07', title: "6.3 La photographie & composition visuelle" },
+    '08': { id: '08', title: "6.4 Créer des cartes et supports de jeu avec l'IA" },
+    '09-1': { id: '09-1', title: "6.5 Fabriquer le plateau de jeu avec la découpeuse laser" },
+    '09': { id: '09', title: "6.6 Concevoir les pions à l'imprimante 3D" },
+    '10': { id: '10', title: "6.7 Concevoir une capsule vidéo" }
+  };
+  return map[s] || { id: s, title: 'Module ' + s };
+}
+
+function normalizeExerciseIdGas(rawId, rawTitle, rawFileName) {
+  var s = (rawId || '').toString().trim();
+  if (/^exercice-0[1-8]$/.test(s) || s === 'projet-jeu' || s === 'quiz') return s;
+  var combined = (s + ' ' + (rawTitle || '') + ' ' + (rawFileName || '')).toLowerCase();
+  if (combined.indexOf('exercice 1') !== -1 || combined.indexOf('exercice_1') !== -1 || combined.indexOf('atelier 1') !== -1 || combined.indexOf('exercice-01') !== -1 || combined.indexOf('diagnostic') !== -1) return 'exercice-01';
+  if (combined.indexOf('exercice 2') !== -1 || combined.indexOf('exercice_2') !== -1 || combined.indexOf('atelier 2') !== -1 || combined.indexOf('exercice-02') !== -1 || combined.indexOf('confiance') !== -1) return 'exercice-02';
+  if (combined.indexOf('exercice 3') !== -1 || combined.indexOf('exercice_3') !== -1 || combined.indexOf('atelier 3') !== -1 || combined.indexOf('exercice-03') !== -1 || combined.indexOf('guide') !== -1) return 'exercice-03';
+  if (combined.indexOf('exercice 4') !== -1 || combined.indexOf('exercice_4') !== -1 || combined.indexOf('atelier 4') !== -1 || combined.indexOf('exercice-04') !== -1 || combined.indexOf('escape') !== -1) return 'exercice-04';
+  if (combined.indexOf('exercice 5') !== -1 || combined.indexOf('exercice_5') !== -1 || combined.indexOf('atelier 5') !== -1 || combined.indexOf('exercice-05') !== -1 || combined.indexOf('réseaux sociaux') !== -1 || combined.indexOf('reseaux sociaux') !== -1) return 'exercice-05';
+  if (combined.indexOf('exercice 6') !== -1 || combined.indexOf('exercice_6') !== -1 || combined.indexOf('atelier 6') !== -1 || combined.indexOf('exercice-06') !== -1 || combined.indexOf('itérative') !== -1 || combined.indexOf('iterative') !== -1) return 'exercice-06';
+  if (combined.indexOf('exercice 7') !== -1 || combined.indexOf('exercice_7') !== -1 || combined.indexOf('atelier 7') !== -1 || combined.indexOf('exercice-07') !== -1 || combined.indexOf('hardware') !== -1 || combined.indexOf('peer') !== -1) return 'exercice-07';
+  if (combined.indexOf('exercice 8') !== -1 || combined.indexOf('exercice_8') !== -1 || combined.indexOf('atelier 8') !== -1 || combined.indexOf('exercice-08') !== -1 || combined.indexOf('grille') !== -1) return 'exercice-08';
+  if (/^exercice-(09|10|11|12|13|14|15|16|video)$/.test(s) || combined.indexOf('projet') !== -1 || combined.indexOf('etape_') !== -1 || combined.indexOf('regles_du_jeu') !== -1 || combined.indexOf('photographier') !== -1) return 'projet-jeu';
+  return s || 'exercice-01';
 }
 
 // =========================================================================
@@ -390,11 +493,12 @@ function saveSubmissionToSheet(sub) {
   var data = sheet.getDataRange().getValues();
 
   var cleanEmail = sub.userEmail.trim().toLowerCase();
-  var exId = sub.exerciseId || '';
+  var exId = normalizeExerciseIdGas(sub.exerciseId, sub.exerciseTitle, '');
 
   var foundRow = -1;
   for (var i = 1; i < data.length; i++) {
-    if (data[i][1] && data[i][1].toString().trim().toLowerCase() === cleanEmail && data[i][3] === exId) {
+    var rowEx = normalizeExerciseIdGas(data[i][3], data[i][4], '');
+    if (data[i][1] && data[i][1].toString().trim().toLowerCase() === cleanEmail && rowEx === exId) {
       foundRow = i + 1;
       break;
     }
@@ -406,7 +510,7 @@ function saveSubmissionToSheet(sub) {
     sub.userName || '',
     exId,
     sub.exerciseTitle || '',
-    sub.content || '',
+    sub.answer || sub.content || '',
     sub.submittedAt || new Date().toISOString()
   ];
 
@@ -422,26 +526,33 @@ function saveQuizToSheet(q) {
   var ss = getOrCreateSpreadsheet();
   var sheet = ss.getSheetByName("Quiz") || ss.insertSheet("Quiz");
   var cleanEmail = q.userEmail.trim().toLowerCase();
-  var qId = (q.quizId || q.moduleId || '').toString();
+  var normMod = normalizeModuleIdGas(q.quizId || q.moduleId || '01-1');
+  var qId = normMod.id;
   var scr = Number(q.score) || 0;
-  var tot = Number(q.totalQuestions || q.totalPoints) || 0;
-  var pct = Number(q.percentage) || 0;
-  var dt = q.completedAt || q.submittedAt || new Date().toISOString();
+  var tot = Number(q.totalQuestions || q.totalPoints) || 10;
+  var pct = Number(q.percentage) || (tot > 0 ? Math.round((scr / tot) * 100) : 0);
+  var dt = q.completedAt || q.submittedAt || new Date().toISOString().replace('T', ' ').substring(0, 16);
   var ansJson = q.answersJson || (q.answers ? JSON.stringify(q.answers) : '');
 
-  // Déduplication : si même étudiant, même quizId et même score enregistré le même jour, ne pas dupliquer
+  // UPSERT strict : 1 seule ligne par (email, moduleId)
   var data = sheet.getDataRange().getValues();
+  var foundRow = -1;
   for (var i = 1; i < data.length; i++) {
     var r = data[i];
-    if (r[0] && r[0].toString().trim().toLowerCase() === cleanEmail &&
-        r[2] && r[2].toString().trim() === qId &&
-        Number(r[3]) === scr &&
-        (r[6] || '').toString().substring(0, 10) === dt.toString().substring(0, 10)) {
-      return;
+    if (!r[0]) continue;
+    var rowEmail = r[0].toString().trim().toLowerCase();
+    var rowMod = normalizeModuleIdGas(r[2]).id;
+    if (rowEmail === cleanEmail && rowMod === qId) {
+      foundRow = i + 1;
+      // Garder les réponses si le nouvel envoi n'en a pas
+      if ((!ansJson || ansJson === '[]') && r[7]) {
+        ansJson = r[7].toString();
+      }
+      break;
     }
   }
 
-  sheet.appendRow([
+  var rowData = [
     cleanEmail,
     q.userName || '',
     "'" + qId,
@@ -450,7 +561,49 @@ function saveQuizToSheet(q) {
     pct,
     dt,
     ansJson
-  ]);
+  ];
+
+  if (foundRow > 0) {
+    sheet.getRange(foundRow, 1, 1, rowData.length).setValues([rowData]);
+  } else {
+    sheet.appendRow(rowData);
+  }
+}
+
+function saveExerciseFeedbackToSheet(fb) {
+  if (!fb || !fb.userEmail || !fb.exerciseId) return;
+  var ss = getOrCreateSpreadsheet();
+  var sheet = ss.getSheetByName("Feedbacks") || ss.insertSheet("Feedbacks");
+  if (sheet.getLastRow() === 0) {
+    sheet.appendRow(["Email", "ExerciceID", "Score", "MaxScore", "Feedback", "GradedAt", "Status", "NomÉtudiant", "TitreExercice"]);
+  }
+  var cleanEmail = fb.userEmail.trim().toLowerCase();
+  var exId = normalizeExerciseIdGas(fb.exerciseId, fb.exerciseTitle, '');
+  var data = sheet.getDataRange().getValues();
+  var foundRow = -1;
+  for (var i = 1; i < data.length; i++) {
+    if (data[i][0] && data[i][0].toString().trim().toLowerCase() === cleanEmail &&
+        normalizeExerciseIdGas(data[i][1], '', '') === exId) {
+      foundRow = i + 1;
+      break;
+    }
+  }
+  var rowData = [
+    cleanEmail,
+    exId,
+    (fb.score !== undefined && fb.score !== null) ? Number(fb.score) : '',
+    Number(fb.maxScore) || (exId === 'projet-jeu' ? 100 : 10),
+    fb.feedback || '',
+    fb.gradedAt || new Date().toISOString().replace('T', ' ').substring(0, 16),
+    fb.status || 'graded',
+    fb.userName || '',
+    fb.exerciseTitle || exId
+  ];
+  if (foundRow > 0) {
+    sheet.getRange(foundRow, 1, 1, rowData.length).setValues([rowData]);
+  } else {
+    sheet.appendRow(rowData);
+  }
 }
 
 function saveDeadlinesToSheet(deadlines) {
@@ -627,101 +780,131 @@ function getFullDataFromSheet() {
     }
   }
 
-  // 5. Quiz passés par les étudiants
-  var quizAttempts = [];
+  // 5. Quiz passés par les étudiants (Dédupliqués en mémoire par email::moduleId)
+  var quizAttemptsMap = {};
   var sheetQuiz = ss.getSheetByName("Quiz");
   if (sheetQuiz && sheetQuiz.getLastRow() > 1) {
     var dataQ = sheetQuiz.getDataRange().getValues();
     for (var qIdx = 1; qIdx < dataQ.length; qIdx++) {
       var qr = dataQ[qIdx];
-      if (qr[0]) {
-        var ans = [];
-        if (qr[7]) {
-          try { ans = JSON.parse(qr[7]); } catch (e) {}
-        }
-        var rawM = (qr[2] || '01-1').toString().trim();
-        var mId = rawM;
-        var mTitle = 'Module ' + rawM;
-        if (rawM.indexOf('GMT') !== -1 || rawM.indexOf('2026') !== -1 || rawM.indexOf('Jan') !== -1 || rawM.indexOf('Feb') !== -1 || rawM.indexOf('Mar') !== -1 || rawM.indexOf('Fév') !== -1) {
-          var d = new Date(rawM);
-          if (!isNaN(d.getTime())) {
-            var day = d.getDate();
-            var month = d.getMonth() + 1;
-            mId = (day < 10 ? '0' + day : '' + day) + '-' + month;
-          }
-        }
-        if (mId === '01-1' || mId === '1.1') { mId = '01-1'; mTitle = "1.1 Définition & DigComp"; }
-        else if (mId === '01-2' || mId === '1.2') { mId = '01-2'; mTitle = "1.2 Éducation aux médias"; }
-        else if (mId === '02-1' || mId === '2.1') { mId = '02-1'; mTitle = "2.1 Quatre champs FMTTN"; }
-        else if (mId === '02-2' || mId === '2.2') { mId = '02-2'; mTitle = "2.2 Progression apprentissages"; }
-        else if (mId === '02-3' || mId === '2.3') { mId = '02-3'; mTitle = "2.3 Progression spiralaire"; }
-        else if (mId === '03-1' || mId === '3.1') { mId = '03-1'; mTitle = "3.1 Situation-problème"; }
-        else if (mId === '03-2' || mId === '3.2') { mId = '03-2'; mTitle = "3.2 Apprentissage par projet"; }
-        else if (mId === '03-3' || mId === '3.3') { mId = '03-3'; mTitle = "3.3 Investigation & enquête"; }
-        else if (mId === '03-4' || mId === '3.4') { mId = '03-4'; mTitle = "3.4 Le défi pédagogique"; }
-        else if (mId === '03-5' || mId === '3.5') { mId = '03-5'; mTitle = "3.5 Conception itérative"; }
-        else if (mId === '03-6' || mId === '3.6') { mId = '03-6'; mTitle = "3.6 Peer learning"; }
-        else if (mId === '03-7' || mId === '3.7') { mId = '03-7'; mTitle = "3.7 Enseignement à distance"; }
-        else if (mId === '04-1' || mId === '4.1') { mId = '04-1'; mTitle = "4.1 Fiche de préparation"; }
+      if (!qr[0]) continue;
+      var qEmail = qr[0].toString().trim().toLowerCase();
+      var ans = [];
+      if (qr[7]) {
+        try { ans = JSON.parse(qr[7]); } catch (e) {}
+      }
+      var normMod = normalizeModuleIdGas(qr[2]);
+      var mId = normMod.id;
+      var mTitle = normMod.title;
+      var qDateStr = '';
+      try {
+        qDateStr = qr[6] ? new Date(qr[6]).toISOString().replace('T', ' ').substring(0, 16) : '';
+      } catch (e) {
+        qDateStr = String(qr[6] || '');
+      }
+      if (!qDateStr) qDateStr = new Date().toISOString().replace('T', ' ').substring(0, 16);
 
-        quizAttempts.push({
-          id: 'quiz-cloud-' + qIdx + '-' + (qr[0] || '').toString().replace(/[^a-zA-Z0-9]/g, ''),
-          userEmail: (qr[0] || '').toString().trim().toLowerCase(),
-          userName: qr[1] || '',
-          moduleId: mId,
-          quizId: mId,
-          moduleTitle: mTitle,
-          score: Number(qr[3]) || 0,
-          totalPoints: Number(qr[4]) || 0,
-          totalQuestions: Number(qr[4]) || 0,
-          percentage: Number(qr[5]) || 0,
-          submittedAt: qr[6] ? new Date(qr[6]).toISOString().replace('T', ' ').substring(0, 16) : new Date().toISOString().replace('T', ' ').substring(0, 16),
-          answers: ans,
-          evaluationType: 'diagnostic'
-        });
+      var qObj = {
+        id: 'quiz-cloud-' + qEmail.replace(/[^a-z0-9]/g, '') + '-' + mId,
+        userEmail: qEmail,
+        userName: qr[1] || '',
+        moduleId: mId,
+        quizId: mId,
+        moduleTitle: mTitle,
+        score: Number(qr[3]) || 0,
+        totalPoints: Number(qr[4]) || 0,
+        totalQuestions: Number(qr[4]) || 0,
+        percentage: Number(qr[5]) || 0,
+        submittedAt: qDateStr,
+        answers: Array.isArray(ans) ? ans : [],
+        evaluationType: 'diagnostic'
+      };
+
+      var qKey = qEmail + '::' + mId;
+      var prevQ = quizAttemptsMap[qKey];
+      if (!prevQ) {
+        quizAttemptsMap[qKey] = qObj;
+      } else {
+        if (qObj.submittedAt >= prevQ.submittedAt || qObj.percentage > prevQ.percentage) {
+          if ((!qObj.answers || qObj.answers.length === 0) && prevQ.answers && prevQ.answers.length > 0) {
+            qObj.answers = prevQ.answers;
+          }
+          quizAttemptsMap[qKey] = qObj;
+        } else if ((!prevQ.answers || prevQ.answers.length === 0) && qObj.answers && qObj.answers.length > 0) {
+          prevQ.answers = qObj.answers;
+        }
       }
     }
   }
+  var quizAttempts = [];
+  for (var qk in quizAttemptsMap) {
+    quizAttempts.push(quizAttemptsMap[qk]);
+  }
 
-  // 6. Fichiers déposés par les étudiants (Google Drive)
-  var submittedFiles = [];
+  // 6. Fichiers déposés par les étudiants (Google Drive, dédupliqués par email::exerciseId)
+  var filesMap = {};
   var sheetF = ss.getSheetByName("Fichiers");
   if (sheetF && sheetF.getLastRow() > 1) {
     var dataF = sheetF.getDataRange().getValues();
     for (var fIdx = 1; fIdx < dataF.length; fIdx++) {
       var fr = dataF[fIdx];
-      if (fr[1]) {
-        var rawEx = (fr[3] || '').toString().trim();
-        var exId = rawEx;
-        if (rawEx.indexOf('Atelier 1') !== -1 || rawEx.indexOf('exercice-01') !== -1) exId = 'exercice-01';
-        else if (rawEx.indexOf('Atelier 2') !== -1 || rawEx.indexOf('exercice-02') !== -1) exId = 'exercice-02';
-        else if (rawEx.indexOf('Atelier 3') !== -1 || rawEx.indexOf('exercice-03') !== -1) exId = 'exercice-03';
-        else if (rawEx.indexOf('Atelier 4') !== -1 || rawEx.indexOf('exercice-04') !== -1) exId = 'exercice-04';
-        else if (rawEx.indexOf('Atelier 5') !== -1 || rawEx.indexOf('exercice-05') !== -1) exId = 'exercice-05';
-        else if (rawEx.indexOf('Atelier 6') !== -1 || rawEx.indexOf('exercice-06') !== -1) exId = 'exercice-06';
-        else if (rawEx.indexOf('Atelier 7') !== -1 || rawEx.indexOf('exercice-07') !== -1) exId = 'exercice-07';
-        else if (rawEx.indexOf('Atelier 8') !== -1 || rawEx.indexOf('exercice-08') !== -1) exId = 'exercice-08';
-        else if (rawEx.indexOf('exercice-09') !== -1) exId = 'exercice-09';
-        else if (rawEx.indexOf('exercice-10') !== -1) exId = 'exercice-10';
-        else if (rawEx.indexOf('exercice-11') !== -1) exId = 'exercice-11';
-        else if (rawEx.indexOf('exercice-12') !== -1) exId = 'exercice-12';
-        else if (rawEx.indexOf('exercice-13') !== -1) exId = 'exercice-13';
-        else if (rawEx.indexOf('exercice-14') !== -1) exId = 'exercice-14';
-        else if (rawEx.indexOf('exercice-15') !== -1) exId = 'exercice-15';
-        else if (rawEx.indexOf('exercice-16') !== -1) exId = 'exercice-16';
+      if (!fr[1]) continue;
+      var fEmail = (fr[1] || '').toString().trim().toLowerCase();
+      var exId = normalizeExerciseIdGas(fr[3], '', fr[4]);
+      var fDateStr = '';
+      try {
+        fDateStr = fr[6] ? new Date(fr[6]).toISOString().replace('T', ' ').substring(0, 16) : '';
+      } catch (e) {
+        fDateStr = String(fr[6] || '');
+      }
+      if (!fDateStr) fDateStr = new Date().toISOString().replace('T', ' ').substring(0, 16);
 
-        submittedFiles.push({
-          id: (fr[0] || ('file-' + fIdx)).toString(),
-          userEmail: (fr[1] || '').toString().trim().toLowerCase(),
-          userName: fr[2] || '',
-          exerciseId: exId,
-          exerciseTitle: fr[3] || exId,
-          originalFileName: fr[4] || 'Document.pdf',
-          formattedFileName: fr[4] || 'Document.pdf',
-          driveUrl: fr[5] || '',
-          submittedAt: fr[6] ? new Date(fr[6]).toISOString().replace('T', ' ').substring(0, 16) : new Date().toISOString().replace('T', ' ').substring(0, 16),
-          driveSynced: true
-        });
+      var fObj = {
+        id: (fr[0] || ('file-' + fIdx)).toString(),
+        userEmail: fEmail,
+        userName: fr[2] || '',
+        exerciseId: exId,
+        exerciseTitle: fr[3] || exId,
+        originalFileName: fr[4] || 'Document.pdf',
+        formattedFileName: fr[4] || 'Document.pdf',
+        driveUrl: fr[5] || '',
+        submittedAt: fDateStr,
+        driveSynced: true
+      };
+      var fKey = fEmail + '::' + exId;
+      var prevF = filesMap[fKey];
+      if (!prevF || fObj.submittedAt >= prevF.submittedAt) {
+        filesMap[fKey] = fObj;
+      }
+    }
+  }
+  var submittedFiles = [];
+  for (var fk in filesMap) {
+    submittedFiles.push(filesMap[fk]);
+  }
+
+  // 7. Feedbacks Enseignant par exercice
+  var exerciseFeedbacks = {};
+  var sheetFb = ss.getSheetByName("Feedbacks");
+  if (sheetFb && sheetFb.getLastRow() > 1) {
+    var dataFb = sheetFb.getDataRange().getValues();
+    for (var fbIdx = 1; fbIdx < dataFb.length; fbIdx++) {
+      var fbr = dataFb[fbIdx];
+      if (fbr[0] && fbr[1]) {
+        var fbEmail = fbr[0].toString().trim().toLowerCase();
+        var fbEx = normalizeExerciseIdGas(fbr[1], '', '');
+        var fbKey = fbEmail + '_' + fbEx;
+        exerciseFeedbacks[fbKey] = {
+          userEmail: fbEmail,
+          userName: fbr[7] || fbEmail,
+          exerciseId: fbEx,
+          exerciseTitle: fbr[8] || fbEx,
+          score: (fbr[2] !== '' && fbr[2] !== null && fbr[2] !== undefined) ? Number(fbr[2]) : undefined,
+          maxScore: Number(fbr[3]) || (fbEx === 'projet-jeu' ? 100 : 10),
+          feedback: fbr[4] || '',
+          gradedAt: fbr[5] || '',
+          status: fbr[6] || 'graded'
+        };
       }
     }
   }
@@ -731,9 +914,132 @@ function getFullDataFromSheet() {
     submissions: submissions,
     deadlines: deadlines,
     evaluations: evaluations,
+    exerciseFeedbacks: exerciseFeedbacks,
     quizAttempts: quizAttempts,
     submittedFiles: submittedFiles
   };
+}
+
+/**
+ * Route légère pour l'Espace Membre Étudiant : renvoie uniquement les données de l'étudiant connecté
+ */
+function getStudentDataFromSheet(email, aliasesCsv) {
+  var allowed = {};
+  if (email) allowed[email.trim().toLowerCase()] = true;
+  if (aliasesCsv) {
+    aliasesCsv.split(',').forEach(function(a) {
+      var clean = a.trim().toLowerCase();
+      if (clean) allowed[clean] = true;
+    });
+  }
+  var full = getFullDataFromSheet();
+  var matchedUser = null;
+  (full.users || []).forEach(function(u) {
+    if (u.email && allowed[u.email.toLowerCase()]) matchedUser = u;
+  });
+
+  var subs = (full.submissions || []).filter(function(s) {
+    return s.userEmail && allowed[s.userEmail.toLowerCase()];
+  });
+  var quizzes = (full.quizAttempts || []).filter(function(q) {
+    return q.userEmail && allowed[q.userEmail.toLowerCase()];
+  });
+  var files = (full.submittedFiles || []).filter(function(f) {
+    return f.userEmail && allowed[f.userEmail.toLowerCase()];
+  });
+  var evals = {};
+  for (var em in (full.evaluations || {})) {
+    if (allowed[em.toLowerCase()]) evals[em.toLowerCase()] = full.evaluations[em];
+  }
+  var fbs = {};
+  for (var fbKey in (full.exerciseFeedbacks || {})) {
+    var fb = full.exerciseFeedbacks[fbKey];
+    if (fb && fb.userEmail && allowed[fb.userEmail.toLowerCase()]) {
+      fbs[fbKey] = fb;
+    }
+  }
+
+  return {
+    users: matchedUser ? [matchedUser] : [],
+    submissions: subs,
+    deadlines: full.deadlines || {},
+    evaluations: evals,
+    exerciseFeedbacks: fbs,
+    quizAttempts: quizzes,
+    submittedFiles: files
+  };
+}
+
+/**
+ * Purge batch ultra-rapide des doublons dans les onglets Quiz, Fichiers et Devoirs
+ */
+function cleanupDuplicateRows() {
+  var ss = getOrCreateSpreadsheet();
+  var stats = { quizBefore: 0, quizAfter: 0, filesBefore: 0, filesAfter: 0 };
+
+  // 1. Nettoyage Quiz par réécriture batch (évite le timeout de deleteRow en boucle)
+  var sheetQuiz = ss.getSheetByName("Quiz");
+  if (sheetQuiz && sheetQuiz.getLastRow() > 1) {
+    var qData = sheetQuiz.getDataRange().getValues();
+    stats.quizBefore = qData.length - 1;
+    var qMap = {};
+    for (var i = 1; i < qData.length; i++) {
+      var r = qData[i];
+      if (!r[0]) continue;
+      var em = r[0].toString().trim().toLowerCase();
+      var mod = normalizeModuleIdGas(r[2]).id;
+      var key = em + '::' + mod;
+      var dtStr = '';
+      try { dtStr = r[6] ? new Date(r[6]).toISOString().replace('T', ' ').substring(0, 16) : ''; } catch (e) { dtStr = String(r[6] || ''); }
+      var ans = (r[7] || '').toString();
+      var scr = Number(r[3]) || 0;
+      var rowOut = [em, r[1] || '', "'" + mod, scr, Number(r[4]) || 0, Number(r[5]) || 0, dtStr || r[6] || '', ans];
+      if (!qMap[key]) {
+        qMap[key] = { row: rowOut, dt: dtStr, scr: scr, hasAns: ans.length > 2 };
+      } else {
+        var prev = qMap[key];
+        if (dtStr > prev.dt || (dtStr === prev.dt && scr > prev.scr) || (!prev.hasAns && ans.length > 2)) {
+          if (ans.length <= 2 && prev.hasAns) rowOut[7] = prev.row[7];
+          qMap[key] = { row: rowOut, dt: dtStr, scr: scr, hasAns: rowOut[7].length > 2 };
+        }
+      }
+    }
+    var cleanQRows = [["Email", "NomÉtudiant", "QuizID", "Score", "Total", "Pourcentage", "DatePassage", "RéponsesJSON"]];
+    for (var k in qMap) cleanQRows.push(qMap[k].row);
+    stats.quizAfter = cleanQRows.length - 1;
+    sheetQuiz.clearContents();
+    sheetQuiz.getRange(1, 1, cleanQRows.length, 8).setValues(cleanQRows);
+    sheetQuiz.getRange("A1:H1").setFontWeight("bold").setBackground("#f3e8ff");
+  }
+
+  // 2. Nettoyage Fichiers
+  var sheetF = ss.getSheetByName("Fichiers");
+  if (sheetF && sheetF.getLastRow() > 1) {
+    var fData = sheetF.getDataRange().getValues();
+    stats.filesBefore = fData.length - 1;
+    var fMap = {};
+    for (var j = 1; j < fData.length; j++) {
+      var fr = fData[j];
+      if (!fr[1]) continue;
+      var fem = fr[1].toString().trim().toLowerCase();
+      var fex = normalizeExerciseIdGas(fr[3], '', fr[4]);
+      var fkey = fem + '::' + fex;
+      var fdt = '';
+      try { fdt = fr[6] ? new Date(fr[6]).toISOString() : ''; } catch (e) { fdt = String(fr[6] || ''); }
+      var fOut = [fr[0] || Utilities.getUuid(), fem, fr[2] || '', fex, fr[4] || '', fr[5] || '', fr[6] || ''];
+      if (!fMap[fkey] || fdt >= fMap[fkey].dt) {
+        fMap[fkey] = { row: fOut, dt: fdt };
+      }
+    }
+    var cleanFRows = [["ID", "Email", "NomÉtudiant", "ExerciceID", "NomFichier", "LienDrive", "DateDépôt"]];
+    for (var fk in fMap) cleanFRows.push(fMap[fk].row);
+    stats.filesAfter = cleanFRows.length - 1;
+    sheetF.clearContents();
+    sheetF.getRange(1, 1, cleanFRows.length, 7).setValues(cleanFRows);
+    sheetF.getRange("A1:G1").setFontWeight("bold").setBackground("#dcfce7");
+  }
+
+  return stats;
 }
 
 function mergeAndSyncAll(incomingState) {
@@ -774,14 +1080,45 @@ function mergeAndSyncAll(incomingState) {
     }
   });
 
-  // Fusion des quiz
+  // Fusion des quiz (uniquement les nouveaux ou plus complets, via index mémoire)
   if (incomingState.quizAttempts && incomingState.quizAttempts.length > 0) {
+    var existingQMap = {};
+    (remote.quizAttempts || []).forEach(function(rq) {
+      if (rq && rq.userEmail) {
+        existingQMap[rq.userEmail.toLowerCase() + '::' + normalizeModuleIdGas(rq.moduleId || rq.quizId).id] = rq;
+      }
+    });
     incomingState.quizAttempts.forEach(function(q) {
-      saveQuizToSheet(q);
+      if (!q || !q.userEmail) return;
+      var qKey = q.userEmail.trim().toLowerCase() + '::' + normalizeModuleIdGas(q.moduleId || q.quizId).id;
+      if (!existingQMap[qKey]) {
+        saveQuizToSheet(q);
+        existingQMap[qKey] = q;
+      }
     });
   }
 
-  // Fusion des métadonnées de fichiers
+  // Fusion des feedbacks enseignant par exercice
+  if (incomingState.exerciseFeedbacks && typeof incomingState.exerciseFeedbacks === 'object') {
+    Object.keys(incomingState.exerciseFeedbacks).forEach(function(fbKey) {
+      var fb = incomingState.exerciseFeedbacks[fbKey];
+      if (fb && fb.userEmail && fb.exerciseId && (!remote.exerciseFeedbacks || !remote.exerciseFeedbacks[fbKey])) {
+        saveExerciseFeedbackToSheet(fb);
+      }
+    });
+  }
+
+  // Fusion des évaluations globales
+  if (incomingState.evaluations && typeof incomingState.evaluations === 'object') {
+    Object.keys(incomingState.evaluations).forEach(function(evEmail) {
+      var ev = incomingState.evaluations[evEmail];
+      if (ev && (!remote.evaluations || !remote.evaluations[evEmail])) {
+        saveEvaluationToSheet(evEmail, ev);
+      }
+    });
+  }
+
+  // Fusion des métadonnées de fichiers (avec normalisation d'ID)
   if (incomingState.submittedFiles && incomingState.submittedFiles.length > 0) {
     var ss = getOrCreateSpreadsheet();
     var sheetF = ss.getSheetByName("Fichiers") || ss.insertSheet("Fichiers");
@@ -789,23 +1126,25 @@ function mergeAndSyncAll(incomingState) {
     var existingFMap = {};
     for (var f = 1; f < existingFData.length; f++) {
       if (existingFData[f][1] && existingFData[f][3]) {
-        existingFMap[existingFData[f][1].toString().trim().toLowerCase() + '::' + existingFData[f][3]] = true;
+        var normExistingEx = normalizeExerciseIdGas(existingFData[f][3], '', existingFData[f][4]);
+        existingFMap[existingFData[f][1].toString().trim().toLowerCase() + '::' + normExistingEx] = f + 1;
       }
     }
     incomingState.submittedFiles.forEach(function(file) {
       if (file && file.userEmail && file.exerciseId) {
-        var key = file.userEmail.trim().toLowerCase() + '::' + file.exerciseId;
+        var normEx = normalizeExerciseIdGas(file.exerciseId, file.exerciseTitle, file.formattedFileName || file.originalFileName);
+        var key = file.userEmail.trim().toLowerCase() + '::' + normEx;
         if (!existingFMap[key]) {
           sheetF.appendRow([
             file.id || Utilities.getUuid(),
             file.userEmail.trim().toLowerCase(),
             file.userName || '',
-            file.exerciseId,
+            normEx,
             file.formattedFileName || file.originalFileName || 'Document',
             file.driveUrl || '',
             file.submittedAt || new Date().toISOString()
           ]);
-          existingFMap[key] = true;
+          existingFMap[key] = sheetF.getLastRow();
         }
       }
     });
@@ -852,19 +1191,34 @@ function saveFileToDrive(data) {
   var blob = Utilities.newBlob(decoded, mime, data.fileName);
   var file = studentFolder.createFile(blob);
 
-  // 3. Enregistrement dans l'onglet "Fichiers" du tableur
+  // 3. Enregistrement / Mise à jour (UPSERT) dans l'onglet "Fichiers" du tableur
   var ss = getOrCreateSpreadsheet();
   var sheetFiles = ss.getSheetByName("Fichiers") || ss.insertSheet("Fichiers");
-  var exId = data.exerciseId || data.exerciseTitle || '';
-  sheetFiles.appendRow([
+  var cleanEmail = (data.studentEmail || '').toString().trim().toLowerCase();
+  var exId = normalizeExerciseIdGas(data.exerciseId || data.exerciseTitle || '', data.exerciseTitle || '', data.fileName || '');
+  var fData = sheetFiles.getDataRange().getValues();
+  var foundRow = -1;
+  for (var i = 1; i < fData.length; i++) {
+    if (fData[i][1] && fData[i][1].toString().trim().toLowerCase() === cleanEmail &&
+        normalizeExerciseIdGas(fData[i][3], '', fData[i][4]) === exId) {
+      foundRow = i + 1;
+      break;
+    }
+  }
+  var rowValues = [
     file.getId(),
-    data.studentEmail || '',
+    cleanEmail,
     data.studentName || '',
     exId,
     data.fileName,
     file.getUrl(),
-    new Date().toISOString()
-  ]);
+    new Date().toISOString().replace('T', ' ').substring(0, 16)
+  ];
+  if (foundRow > 0) {
+    sheetFiles.getRange(foundRow, 1, 1, rowValues.length).setValues([rowValues]);
+  } else {
+    sheetFiles.appendRow(rowValues);
+  }
 
   return {
     status: "success",

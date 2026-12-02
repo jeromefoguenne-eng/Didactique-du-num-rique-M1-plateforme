@@ -3118,28 +3118,30 @@ export const userStore = {
       } catch (e) {}
     }
 
-    // 4. Envoi automatique vers Google Drive via Google Apps Script (Cloud)
-    cloudSync.uploadFile({
-      studentName: `${state.currentUser.firstName} ${state.currentUser.lastName}`,
-      studentEmail: state.currentUser.email,
-      exerciseId,
-      exerciseTitle,
-      fileName: formattedName,
-      base64Data: dataUrl.split(',')[1] || dataUrl,
-      mimeType: newFile.fileType
-    }).then(res => {
+    // 4. Envoi confirmé vers Google Drive via Google Apps Script (Cloud)
+    let cloudUploaded = false
+    try {
+      const res = await cloudSync.uploadFile({
+        studentName: `${state.currentUser.firstName} ${state.currentUser.lastName}`,
+        studentEmail: state.currentUser.email,
+        exerciseId,
+        exerciseTitle,
+        fileName: formattedName,
+        base64Data: dataUrl.split(',')[1] || dataUrl,
+        mimeType: newFile.fileType
+      })
       if (res && res.success) {
+        cloudUploaded = true
         newFile.driveSynced = true
         if (res.fileUrl) {
           newFile.driveUrl = res.fileUrl
         }
         setStorage(STORAGE_KEY_FILES, state.submittedFiles)
-        this.syncWithCloud().catch(() => {})
       }
-    }).catch(() => {})
+    } catch (e) {}
 
-    // 4b. Webhook direct hérité (si configuré)
-    if (state.driveWebhook) {
+    // 4b. Webhook direct hérité uniquement si la passerelle principale a échoué
+    if (!cloudUploaded && state.driveWebhook && state.driveWebhook !== cloudSync.getUrl()) {
       try {
         fetch(state.driveWebhook, {
           method: 'POST',
@@ -3162,7 +3164,9 @@ export const userStore = {
 
     return {
       success: true,
-      message: `Document déposé avec succès sous le libellé : ${formattedName}`,
+      message: cloudUploaded
+        ? `Document déposé et sauvegardé dans le Cloud sous le libellé : ${formattedName}`
+        : `Document enregistré localement (${formattedName}). La synchronisation Cloud reprendra automatiquement dès que le serveur répondra.`,
       file: newFile
     }
   },
@@ -4503,9 +4507,11 @@ const file = state.submittedFiles.find(f => f && f.userEmail && allowedEmails.ha
     userName?: string
     userEmail?: string
   }) {
-    const email = attempt.userEmail || state.currentUser?.email || 'anonyme@student.hech.be'
-    const name = attempt.userName || (state.currentUser ? `${state.currentUser.firstName} ${state.currentUser.lastName}` : 'Étudiant Démo')
-    const userId = state.currentUser?.id || `user-${Date.now()}`
+    const rawEmail = (attempt.userEmail || state.currentUser?.email || 'anonyme@student.hech.be').trim().toLowerCase()
+    const canonical = findUserByQuery(rawEmail)
+    const email = canonical ? canonical.email.toLowerCase() : rawEmail
+    const name = attempt.userName || (canonical ? `${canonical.firstName} ${canonical.lastName}` : (state.currentUser ? `${state.currentUser.firstName} ${state.currentUser.lastName}` : 'Étudiant Démo'))
+    const userId = canonical?.id || state.currentUser?.id || `user-${Date.now()}`
 
     const norm = normalizeQuizModuleId(attempt.moduleId)
     const cleanModuleId = norm.id
@@ -4526,27 +4532,45 @@ const file = state.submittedFiles.find(f => f && f.userEmail && allowedEmails.ha
       evaluationType: attempt.evaluationType || 'diagnostic'
     }
 
-    state.quizAttempts.unshift(newAttempt)
+    // Remplacer l'éventuelle ancienne tentative pour le même module (zéro doublon local)
+    const existingQIdx = state.quizAttempts.findIndex(
+      q => q && (q.userEmail || '').trim().toLowerCase() === email &&
+           normalizeQuizModuleId(q.moduleId || (q as any).quizId).id === cleanModuleId
+    )
+    if (existingQIdx >= 0) {
+      state.quizAttempts[existingQIdx] = newAttempt
+    } else {
+      state.quizAttempts.unshift(newAttempt)
+    }
     setStorage(STORAGE_KEY_QUIZZES, state.quizAttempts)
 
-    // Push immédiat vers le Cloud en arrière-plan
+    // Push immédiat vers le Cloud en arrière-plan (avec 1 tentative de réessai en cas de micro-coupure)
+    const quizPayload = {
+      ...newAttempt,
+      quizId: newAttempt.moduleId,
+      totalQuestions: newAttempt.totalPoints,
+      completedAt: newAttempt.submittedAt,
+      answersJson: JSON.stringify(newAttempt.answers || [])
+    }
     try {
-      cloudSync.pushQuizAttempt({
-        ...newAttempt,
-        quizId: newAttempt.moduleId,
-        totalQuestions: newAttempt.totalPoints,
-        completedAt: newAttempt.submittedAt,
-        answersJson: JSON.stringify(newAttempt.answers || [])
-      }).catch(e => console.warn('[CloudSync] saveQuizAttempt push error:', e))
-    } catch (e) {}
-
-    try {
-      this.syncWithCloud().catch(() => {})
+      cloudSync.pushQuizAttempt(quizPayload).then(ok => {
+        if (!ok) {
+          setTimeout(() => { cloudSync.pushQuizAttempt(quizPayload).catch(() => {}) }, 3000)
+        }
+      }).catch(() => {
+        setTimeout(() => { cloudSync.pushQuizAttempt(quizPayload).catch(() => {}) }, 3000)
+      })
     } catch (e) {}
 
     // Marquer aussi dans la progression si seuil réussi >= 50%
     if (attempt.percentage >= 50 && state.currentUser) {
-      this.toggleProgress(`quiz-${attempt.moduleId}`)
+      const pEmail = state.currentUser.email
+      if (!state.progress[pEmail]) state.progress[pEmail] = []
+      const qKey = `quiz-${cleanModuleId}`
+      if (!state.progress[pEmail].includes(qKey)) {
+        state.progress[pEmail].push(qKey)
+        setStorage(STORAGE_KEY_PROGRESS, state.progress)
+      }
     }
 
     return {
@@ -4770,7 +4794,7 @@ const file = state.submittedFiles.find(f => f && f.userEmail && allowedEmails.ha
           s => s && s.userEmail && String(s.userEmail).trim().toLowerCase() === cleanSubEmail && s.exerciseId === remSub.exerciseId
         )
         if (idx >= 0) {
-          if (new Date(normalizedSub.submittedAt).getTime() > new Date(state.submissions[idx].submittedAt).getTime()) {
+          if (parseDateSafe(normalizedSub.submittedAt) > parseDateSafe(state.submissions[idx].submittedAt)) {
             state.submissions[idx] = normalizedSub
           }
         } else {
@@ -4876,8 +4900,8 @@ const file = state.submittedFiles.find(f => f && f.userEmail && allowedEmails.ha
 
         if (existingIdx >= 0) {
           const existing = state.quizAttempts[existingIdx]
-          const existingTime = new Date(existing.submittedAt || 0).getTime()
-          const remTime = new Date(remDate || 0).getTime()
+          const existingTime = parseDateSafe(existing.submittedAt)
+          const remTime = parseDateSafe(remDate)
           if (remTime > existingTime) {
             if ((!normalizedAttempt.answers || normalizedAttempt.answers.length === 0) && existing.answers && existing.answers.length > 0) {
               normalizedAttempt.answers = existing.answers
@@ -4893,7 +4917,7 @@ const file = state.submittedFiles.find(f => f && f.userEmail && allowedEmails.ha
 
       // Déduplication finale par (email, moduleId)
       const dedupQuizzesMap = new Map<string, QuizAttempt>()
-      const sortedQuizzes = [...state.quizAttempts].sort((a, b) => new Date(a.submittedAt || 0).getTime() - new Date(b.submittedAt || 0).getTime())
+      const sortedQuizzes = [...state.quizAttempts].sort((a, b) => parseDateSafe(a.submittedAt) - parseDateSafe(b.submittedAt))
       for (const q of sortedQuizzes) {
         if (!q || !q.userEmail) continue
         const norm = normalizeQuizModuleId(q.moduleId || (q as any).quizId)
@@ -4954,8 +4978,8 @@ const file = state.submittedFiles.find(f => f && f.userEmail && allowedEmails.ha
 
         if (existingIdx >= 0) {
           const local = state.submittedFiles[existingIdx]
-          const localTime = new Date(local.submittedAt || 0).getTime()
-          const remTime = new Date(remDate || 0).getTime()
+          const localTime = parseDateSafe(local.submittedAt)
+          const remTime = parseDateSafe(remDate)
           if (remTime > localTime) {
             if (!newSubmitted.dataUrl && local.dataUrl) newSubmitted.dataUrl = local.dataUrl
             if (!(newSubmitted as any).extractedText && (local as any).extractedText) {
@@ -4975,7 +4999,7 @@ const file = state.submittedFiles.find(f => f && f.userEmail && allowedEmails.ha
 
       // Déduplication finale par (email, exerciseId)
       const dedupFilesMap = new Map<string, SubmittedFile>()
-      const sortedFiles = [...state.submittedFiles].sort((a, b) => new Date(a.submittedAt || 0).getTime() - new Date(b.submittedAt || 0).getTime())
+      const sortedFiles = [...state.submittedFiles].sort((a, b) => parseDateSafe(a.submittedAt) - parseDateSafe(b.submittedAt))
       for (const f of sortedFiles) {
         if (!f || !f.userEmail || !f.exerciseId) continue
         const key = `${String(f.userEmail).trim().toLowerCase()}::${f.exerciseId}`

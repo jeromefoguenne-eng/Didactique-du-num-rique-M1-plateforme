@@ -264,7 +264,8 @@ export const INITIAL_REAL_USERS: User[] = [
     "role": "student",
     "aliases": [
       "caroline.hockers@student.hech.be",
-      "hockers.caroline@student.hech.be"
+      "hockers.caroline@student.hech.be",
+      "caroline.hockers@outlook.com"
     ]
   },
   {
@@ -601,14 +602,15 @@ export const INITIAL_REAL_USERS: User[] = [
     "email": "audrey.vanceulebroeck@student.hech.be",
     "firstName": "Audrey",
     "lastName": "Van Ceulebroeck",
-    "password": "hech2026",
+    "password": "Julia09Charline16/",
     "passwordSet": true,
     "registeredAt": "2026-09-22T14:00:00.000Z",
     "status": "active",
     "role": "student",
     "aliases": [
       "a.vanceulebroeck@student.hech.be",
-      "audrey.van.ceulebroeck@student.hech.be"
+      "audrey.van.ceulebroeck@student.hech.be",
+      "audrey998@hotmail.com"
     ]
   },
   {
@@ -964,6 +966,143 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
   },
   {
     "id": "file-real-0005",
+    "userId": "user-adrienne.david@student.hech.be",
+    "userName": "Adrienne David",
+    "userEmail": "adrienne.david@student.hech.be",
+    "exerciseId": "exercice-07",
+    "exerciseTitle": "Atelier 7 : Défi Hardware & Peer Learning (Démonter/Remonter un PC)",
+    "originalFileName": "DAVID_Adrienne_Exercice_7_Defi_Hardware_Peer__2026-12-17.docx",
+    "formattedFileName": "DAVID_Adrienne_Exercice_7_Defi_Hardware_Peer__2026-12-17.docx",
+    "fileType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "fileSize": 9041277,
+    "fileUrl": "/travaux-etudiants/DAVID_Adrienne_Exercice_7_Defi_Hardware_Peer__2026-12-17.docx",
+    "dataUrl": "",
+    "driveUrl": "",
+    "extractedText": "Démontage d’ordinateur\nVictor, Amélie, Emma, Daphné\nLa carte mère ASUS PRIME B250M-K : relier les différents composants de l’ordinateur et leurs permet de communiquer entre eux.\nLe processeur : marque intel core i3 (cerveau) \nLes barettes de rams (vertes) : mémoire temporaire. exécuter plusieurs programmes en même temps, accès aux données nécessères pour le processeur, rendre l’ordi plus fluide et réactif\nLes ports : ports ps/2 (vert et bleu) : pour brancher une souris et un clavier ; port vga : pour connecter un écran ou un projecteur ; port dvi : pour connecter un écran ; 4 ports usb 3.0 : pour connecter une clé sur, une souris, un clavier ; deux ports usb 2.0 (noirs) : pour connecter des périphériques usb ; port ethernet :pour connecter l’ordinateur à internet avec un cable réseau ; trois ports audios (bleu : entrée audio ; vert : sortie audio ; rose : entrée microphone)\nLe ventilateur Intel E97 379-003 : refroidrir le processeur (collé à celui-ci avec de la pâte thermique afin d’améliorer le transfert de chaleur entre les deux pour éviter la surchauffe) \nSpeaker : Permet à l’ordi de faire « bip » au démarrage ou quand problème de RAM, problème de carte graphique, erreur matérielle détectée (non indispensable) \nLe bloc d’alimentation POWER LC420H-12 : Relié à la carte mère avec des câbles.Fournir l’énergie électrique à tous les composants de l’ordinateur. \n Ventilateur : évacuer la chaleur produite par l’alimentation \nLe lecteur CD/DVD LG : fixé sur le haut de la tour. Lire et parfois bekkjklddn,registrer des données sur des disques optiques.\nLe SSD (solid stage drive) SAMSUNG : Fixé sur la tour, sous la boite à CD. Support de stockage qui conserve les données de l’ordinateur.",
+    "submittedAt": "2026-12-17 14:00",
+    "driveSynced": true,
+    "aiCorrection": {
+      "status": "analyzed",
+      "suggestedScore": 8.6,
+      "maxScore": 10,
+      "rubricScores": {
+        "concordance": 2.24,
+        "didacticQuality": 2.15,
+        "criticalAnalysis": 2.15,
+        "formAndStructure": 2.06
+      },
+      "summary": "Très bon dossier Hardware et tutorat (8.6/10) : Identification rigoureuse des composants PC et scénarisation de l'apprentissage entre pairs.",
+      "strengths": [
+        "Identification précise des composants matériels (CPU, RAM, carte mère, stockage, bloc d'alimentation).",
+        "Intégration rigoureuse des consignes de sécurité physique et antistatique.",
+        "Scénarisation didactique du tutorat entre pairs avec étapes pas-à-pas et questionnement guidé.",
+        "Posture réflexive valorisant l'apprentissage actif par la manipulation."
+      ],
+      "improvements": [
+        "Expliciter les critères de validation que le tuteur pair vérifie avant de passer à l'étape suivante."
+      ],
+      "nextSteps": "Poursuivre sur cette dynamique pour les prochaines étapes du projet.",
+      "detailedFeedback": "Votre travail sur Atelier 7 (Hardware & Tutorat par les pairs) témoigne d'un investissement sérieux. L'analyse est argumentée et les concepts clés sont bien assimilés (8.6/10).",
+      "criteriaTable": [
+        {
+          "name": "Concordance aux consignes & Identification des composants PC (Critère A)",
+          "score": 2.24,
+          "maxScore": 2.5,
+          "justification": "Consignes respectées, traitement sérieux et cohérent du sujet."
+        },
+        {
+          "name": "Exactitude technique & Sécurité matérielle/antistatique (Critère B)",
+          "score": 2.15,
+          "maxScore": 2.5,
+          "justification": "Bonne exactitude conceptuelle et ancrage dans les compétences visées."
+        },
+        {
+          "name": "Dispositif de tutorat par les pairs & Clarté du guidage pas-à-pas (Critère C)",
+          "score": 2.15,
+          "maxScore": 2.5,
+          "justification": "Posture critique développée et pistes didactiques applicables."
+        },
+        {
+          "name": "Qualité de la communication & Réflexivité pédagogique (Critères E & H)",
+          "score": 2.06,
+          "maxScore": 2.5,
+          "justification": "Document clair, structuration lisible et rédaction soignée."
+        }
+      ],
+      "correctedAt": "2026-12-17 14:05",
+      "modelUsed": "Évaluateur Didactique FMTTN (Révision critériée 2026)"
+    }
+  },
+  {
+    "id": "file-real-0006",
+    "userId": "user-adrienne.david@student.hech.be",
+    "userName": "Adrienne David",
+    "userEmail": "adrienne.david@student.hech.be",
+    "exerciseId": "exercice-08",
+    "exerciseTitle": "Atelier 8 : Construire des grilles d'évaluation critériées",
+    "originalFileName": "DAVID_Adrienne_Exercice_8_Construire_des_gril_2026-12-09.docx",
+    "formattedFileName": "DAVID_Adrienne_Exercice_8_Construire_des_gril_2026-12-09.docx",
+    "fileType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "fileSize": 30077,
+    "fileUrl": "/travaux-etudiants/DAVID_Adrienne_Exercice_8_Construire_des_gril_2026-12-09.docx",
+    "dataUrl": "",
+    "driveUrl": "",
+    "extractedText": "Exercice 08 – Construire des grilles d’évaluation critériées\nCas 1 : Recherche d’information\nRechercher des informations sur Internet concernant une personnalité scientifique, sélectionner des informations pertinentes et identifier des sources fiables.\nIdentifier les apprentissages visés : \nSavoir : savoir utiliser internet, savoir comment taper dans la barre de recherche, Les critères permettant de reconnaître une source fiable (auteur, date de publication, organisme responsable, références), les règles pour citer des sources (normes APA)\nSavoir-faire : trouver les bons mots-clés pour faire la recherche, utiliser un moteur de recherche, sélectionner les informations utiles au travail (bonnes sources, …), savoir reformuler avec ses propres mots pour éviter le plagiat.\nCompétence : recherche d’information\nCapacité réflexive : \nEsprit critique : prendre du recul face aux informations trouvées et ne pas considérer que tout ce qui est publié sur Internet est nécessairement vrai.\nAutonomie : savoir-faire ses recherches seul et trouver soi-même des informations pertinentes \nCapacité réflexive : expliquer pourquoi choisir cette source et pas celle-là\nGrille d’évaluation : \nCritère 1 : pertinence de la recherche\nCritère 2 : sélection et traitement de l’information \nCritère 3 : Esprit critique et autonomie\nPrécisez le dispositif d’évaluation : \nCette grille critériée est selon moi très intéressante dans le cadre d’une information formative et sommative. \nLors du premier exercice, les élèves pourraient ainsi se situer grâce aux indications du professeur et par conséquent profiter des conseils de l’évaluation formative pour performer davantage lors de l’évaluation sommative. \nJustifier nos choix : \nCes critères rentrent complètement dans les savoirs et savoir-faire que les élèves vont devoir acquérir. On y prend en compte la recherche des mots-clés, le développement de l’autonomie, le développement de l’esprit critique, …\nCe sont des indicateurs concrets et observables pour voir l’évolution de l’élève dans son apprentissage. \nLa progression se construit progressivement :\nNiveau 1 : À renforcer : l'élève rencontre des difficultés importantes et nécessite un accompagnement régulier.\nNiveau 2 : En développement : l'élève commence à réaliser certaines tâches, mais a encore besoin d'aide et commet certaines erreurs.\nNiveau 3 : Maîtrisé : l'élève réalise les tâches attendues de manière correcte et autonome.\nNiveau 4 : Très bonne maîtrise : l'élève va plus loin dans sa démarche, approfondit ses recherches, adapte ses stratégies et justifie ses choix avec précision.\nPour moi, utiliser une même grille pour l’évaluation formative et sommative ne peut qu’être bénéfique pour les élèves qui voient exactement où coince leur apprentissage. \nCas 2 : Présentation multimédia \nCréer une présentation destinée à sensibiliser les élèves au cyberharcèlement en sélectionnant et organisant des informations et des contenus multimédias pertinents.\n1. Identifiez les apprentissages visés\nDéterminez ce que l’élève doit :\nSavoir : qu’est-ce que le cyberharcèlement, comment il se manifeste, les conséquences que le cyberharcèlement peut provoquer chez les victimes, quelle aide peut être apportée, qui contacter lorsqu’on constate du cyberharcèlement (à qui en parler), les règles de base pour une présentation du style PP ou autre.\nSavoir-faire : reconnaître du cyberharcèlement, intégrer des contenus multimédia dans une présentation, adapter son vocabulaire au public devant soi, contacter les bonnes personnes en cas de besoin, utiliser des outils numériques pour créer la présentation. \nMobiliser comme compétence : prendre la parole devant un groupe (diction), création de contenu numérique. À la fin de son travail, l’élève doit être capable de concevoir une présentation multimédia structurée et adaptée à son public afin de transmettre des informations pertinentes et de sensibiliser les autres élèves au cyberharcèlement.\nÉventuellement développer comme capacité réflexive, autonomie ou esprit critique : \nEsprit critique : vérifier la fiabilité des informations (exemple qui contacter quand on remarque du cyberharcèlement)\nAutonomie : Savoir réaliser toute une présentation en s’informant sur un sujet de manière autonome\nCréativité : choix des exemples, de la documentation ou des supports utilisés pour la présentation\nRéflexion : prendre conscience des conséquences du cyberharcèlement et réfléchir aux comportements permettant de le prévenir.\nGrille d’évaluation : \nCritère 1 : Pertinence et fiabilité des informations \nCritère 2 : Adaptation au public et sensibilisation \nCritère 3 : organisation et présentation de la présentation \nPréciser le dispositif d’évaluation : \nComme pour le cas 1, il y aurait deux évaluations du même type, une formative et une sommative (sur des sujets différents mais qui prendraient en compte les mêmes critères et indicateurs). \nJustifications des choix : \nJ’ai choisi ces critères et indicateurs car dans cet exercice, les élèves doivent mobiliser plusieurs compétences, savoirs et savoir-faire. Ils doivent faire de la recherche pertinente,  utiliser un vocabulaire adapté sur le PowerPoint et face au reste de la classe (lien avec le cours de français), et apprendre à organiser leurs pensées visuellement tout en gardant un visuel clair, ce qui, pour moi, est essentiel à la création de synthèses plus tard dans leurs études potentielles, par exemple. \nLes niveaux de maîtrise traversent une progression car à chaque fois, soit ils améliorent quelque chose, soit ils ajoutent quelque chose.\nComme pour le cas 1, il y aurait deux évaluations du même type, (sur des sujets différents mais qui prendraient en compte les mêmes critères et indicateurs). Ainsi, je suis persuadée que les élèves pourront évaluer et se sentiront plus à l’aise avec ce type d’exercices. \nCas 3 : Protection des données personnelles\nAnalyser différentes situations numériques, identifier les risques liés aux données personnelles et proposer des comportements adaptés.\nIdentifier les apprentissages visés : \nSavoirs : qu’est-ce que les données personnelles, risques d’exposer ses données sur internet/les réseaux sociaux, notions de confidentialité/vie privée/ sécurité numérique, les différentes options pour protéger ses données personnelles, les conséquences d’une mauvaise utilisation de données personnelles\nSavoir-faire : identifier des données personnelles, repérer les risques pour une situation donnée, proposer des solutions pour protéger des données personnelles\nCompétence : L’élève doit être capable de protéger son identité numérique et ses données personnelles en tenant compte des risques liés à la divulgation de données. \nCapacité réflexive : \nEsprit critique : réfléchir avant de partager des informations personnelles\nL’autonomie : être capable de déceler seul la pertinence de poster telle ou telle information \nLa vigilance numérique : anticiper les conséquences d’un partage de données et reconnaître les situations dangereuses avant qu’elles ne se réalisent. \n2. grille d’évaluation :\nCritère 1 : identification des données personnelles \n*je sais qu’il n’y a qu’un indicateur dans cette grille, ce qui ne correspond pas à la consigne donnée mais ce critère me semble être un des plus important dans ce cas, ce qui m’a poussé à l’écrire.\nCritère 2 : identification et analyse des risques \nCritère 3 : autonomie \n3.Préciser le dispositif d’évaluation : \nJ’aimerais qu’il y ait 3 évaluations pour ce chapitre. \nJe commencerais par une évaluation diagnostique, ainsi les élèves (et par l’occasion moi aussi) sauraient où se situe chacun sur la notion de données personnelles et de leur protection\nEn cours de leçon, je ferai une évaluation formative afin de voir la progression de chacun \nJe finirai le cours par une auto-évaluation pour que les élèves puissent évaluer leur propre avancement. \nJe ne pense pas que cette leçon nécessite une évaluation sommative, car je crains que, dans ce cas, les élèves se focalisent principalement sur",
+    "submittedAt": "2026-12-09 14:00",
+    "driveSynced": true,
+    "aiCorrection": {
+      "status": "analyzed",
+      "suggestedScore": 9.4,
+      "maxScore": 10,
+      "rubricScores": {
+        "concordance": 2.44,
+        "didacticQuality": 2.35,
+        "criticalAnalysis": 2.35,
+        "formAndStructure": 2.26
+      },
+      "summary": "Excellente grille critériée (9.4/10) : Définition d'indicateurs observables et structuration à 4 degrés d'acquisition.",
+      "strengths": [
+        "Critères didactiques indépendants et sans chevauchement.",
+        "Indicateurs observables clairs pour chaque niveau d'acquisition.",
+        "Mobilisation judicieuse de l'évaluation formative et de l'auto-évaluation."
+      ],
+      "improvements": [
+        "Proposer une version simplifiée 'falc' à destination directe de l'élève."
+      ],
+      "nextSteps": "Poursuivre sur cette dynamique pour les prochaines étapes du projet.",
+      "detailedFeedback": "Votre travail sur Atelier 8 (Grilles critériées) témoigne d'un investissement sérieux. L'analyse est argumentée et les concepts clés sont bien assimilés (9.4/10).",
+      "criteriaTable": [
+        {
+          "name": "Concordance aux situations d'apprentissage & Exhaustivité (Critère A)",
+          "score": 2.44,
+          "maxScore": 2.5,
+          "justification": "Consignes respectées, traitement sérieux et cohérent du sujet."
+        },
+        {
+          "name": "Rigueur de la formulation critériée à 4 niveaux & Indicateurs observables (Critère B)",
+          "score": 2.35,
+          "maxScore": 2.5,
+          "justification": "Bonne exactitude conceptuelle et ancrage dans les compétences visées."
+        },
+        {
+          "name": "Articulation formative, auto-évaluation & régulation par les pairs (Critères C & D)",
+          "score": 2.35,
+          "maxScore": 2.5,
+          "justification": "Posture critique développée et pistes didactiques applicables."
+        },
+        {
+          "name": "Qualité rédactionnelle, Clarté & Transposition didactique (Critères E & H)",
+          "score": 2.26,
+          "maxScore": 2.5,
+          "justification": "Document clair, structuration lisible et rédaction soignée."
+        }
+      ],
+      "correctedAt": "2026-12-09 14:05",
+      "modelUsed": "Évaluateur Didactique FMTTN (Révision critériée 2026)"
+    }
+  },
+  {
+    "id": "file-real-0007",
     "userId": "user-alexiane.collard@student.hech.be",
     "userName": "Alexiane Collard",
     "userEmail": "alexiane.collard@student.hech.be",
@@ -1031,7 +1170,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0006",
+    "id": "file-real-0008",
     "userId": "user-alexiane.collard@student.hech.be",
     "userName": "Alexiane Collard",
     "userEmail": "alexiane.collard@student.hech.be",
@@ -1099,7 +1238,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0007",
+    "id": "file-real-0009",
     "userId": "user-alexiane.collard@student.hech.be",
     "userName": "Alexiane Collard",
     "userEmail": "alexiane.collard@student.hech.be",
@@ -1167,7 +1306,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0008",
+    "id": "file-real-0010",
     "userId": "user-alexiane.collard@student.hech.be",
     "userName": "Alexiane Collard",
     "userEmail": "alexiane.collard@student.hech.be",
@@ -1235,7 +1374,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0009",
+    "id": "file-real-0011",
     "userId": "user-alexiane.collard@student.hech.be",
     "userName": "Alexiane Collard",
     "userEmail": "alexiane.collard@student.hech.be",
@@ -1303,7 +1442,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0010",
+    "id": "file-real-0012",
     "userId": "user-alexiane.collard@student.hech.be",
     "userName": "Alexiane Collard",
     "userEmail": "alexiane.collard@student.hech.be",
@@ -1372,7 +1511,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0011",
+    "id": "file-real-0013",
     "userId": "user-alexiane.collard@student.hech.be",
     "userName": "Alexiane Collard",
     "userEmail": "alexiane.collard@student.hech.be",
@@ -1440,7 +1579,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0012",
+    "id": "file-real-0014",
     "userId": "user-alexiane.collard@student.hech.be",
     "userName": "Alexiane Collard",
     "userEmail": "alexiane.collard@student.hech.be",
@@ -1508,33 +1647,33 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0013",
+    "id": "file-real-0015",
     "userId": "user-anita.langhor@student.hech.be",
     "userName": "Anita Langhor",
     "userEmail": "anita.langhor@student.hech.be",
     "exerciseId": "exercice-01",
     "exerciseTitle": "Atelier 1 : Diagnostic de compétences (DigComp 2.2)",
-    "originalFileName": "LANGOHR_Anita_Exercice_1_Diagnostic_de_compe_2026-11-19.docx",
-    "formattedFileName": "LANGOHR_Anita_Exercice_1_Diagnostic_de_compe_2026-11-19.docx",
-    "fileType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-    "fileSize": 17395,
-    "fileUrl": "/travaux-etudiants/LANGOHR_Anita_Exercice_1_Diagnostic_de_compe_2026-11-19.docx",
+    "originalFileName": "LANGOHR_Anita_Exercice_1_Diagnostic_de_compe_2026-12-05.pdf",
+    "formattedFileName": "LANGOHR_Anita_Exercice_1_Diagnostic_de_compe_2026-12-05.pdf",
+    "fileType": "application/pdf",
+    "fileSize": 77552,
+    "fileUrl": "/travaux-etudiants/LANGOHR_Anita_Exercice_1_Diagnostic_de_compe_2026-12-05.pdf",
     "dataUrl": "",
     "driveUrl": "",
-    "extractedText": "Exercice 1.1A : Compétent, partiellement compétent ou incompétent ?\n Les quatre dimensions de la compétenc",
-    "submittedAt": "2026-11-19 14:00",
+    "extractedText": "Exercice 01.docx\nExercice 1.1A — Compétent, partiellement compétent ou incompétent ?\nObjectif\nVous allez analyser différentes situations afin de réfléchir à ce que signifie réellement être\ncompétent numériquement.\nL'objectif n'est pas de déterminer qui maîtrise le plus d'outils, mais d'identifier les\ndifférentes dimensions qui permettent de caractériser une compétence numérique.\nConsigne\nEn groupe de 3 à 4 étudiants, prenez connaissance des profils distribués.\nPour chaque profil, vous devez attribuer une seule des trois catégories suivantes :\n COMPÉTENT\nLa personne dispose de ressources suffisantes pour agir de manière pertinente, autonome et\nresponsable dans les situations décrites.\n PARTIELLEMENT COMPÉTENT\nLa personne maîtrise certaines dimensions de la compétence numérique, mais présente des\nlimites importantes dans d'autres dimensions.\n INCOMPÉTENT\nLa personne ne dispose pas des ressources nécessaires pour agir de manière pertinente dans\nles situations décrites.\nAttention : « incompétent » ne signifie pas que la personne est incapable d'utiliser le\nnumérique. Elle peut posséder certaines habiletés techniques tout en étant insuffisamment\ncompétente dans la situation considérée.\nPour chaque profil\nDiscutez collectivement des questions suivantes :\n1. Que sait faire cette personne ?\nIdentifiez ses connaissances et ses savoir-faire.\n2. Que ne sait-elle pas faire ou ne comprend-elle pas ?\nRepérez ses limites.\n\n3. Est-elle capable de s'adapter ?\nQue fait-elle lorsqu'elle rencontre une situation nouvelle ou un problème ?\n4. Est-elle autonome ?\nPeut-elle trouver seule une solution ou dépend-elle systématiquement d'une personne, d'un\ntutoriel ou d'une procédure ?\n5. Est-elle capable de porter un regard critique ?\nVérifie-t-elle les informations ? Questionne-t-elle les outils et leurs résultats ?\n6. Agit-elle de manière responsable ?\nPrend-elle en compte les questions de sécurité, de vie privée, de droit, d'éthique ou les\nconséquences de ses actions ?\nLes 10 profils\nProfil 1 — Sarah : l'experte en IA\nSarah utilise quotidiennement ChatGPT pour ses études. Elle sait rédiger des prompts\nprécis, demander différentes versions d'une réponse, résumer des textes et générer des\nidées. Elle obtient rapidement des productions qui lui semblent de bonne qualité.\nEn revanche, elle vérifie rarement les informations fournies par l'IA. Lorsqu'une réponse\ncontient une référence ou une statistique, elle considère généralement qu'elle est correcte.\nElle ne cherche pas systématiquement à identifier les sources originales.\nLorsqu'on lui signale qu'une réponse est fausse, elle répond : « Je ne pouvais pas le savoir,\nc'est l'IA qui a répondu. »\nProfil 2 — Thomas : le débrouillard\nThomas ne connaît pas beaucoup de logiciels et n'a jamais utilisé Canva. Il n'est pas\nparticulièrement à l'aise lorsqu'il découvre une nouvelle interface.\nLorsqu'on lui demande de créer une infographie, il commence cependant par rechercher\ndes outils permettant de réaliser cette tâche. Il compare plusieurs possibilités, consulte des\ntutoriels et expérimente.\nAprès plusieurs essais, il parvient à produire une infographie adaptée au public auquel elle\nest destinée.\nLorsqu'il rencontre une difficulté, il cherche généralement une solution avant de demander\nde l'aide.\nProfil 3 — Lina : la spécialiste des réseaux sociaux\n\nLina maîtrise parfaitement Instagram, TikTok et Snapchat. Elle connaît les différentes\nfonctionnalités, sait créer des vidéos, utiliser les tendances et analyser les statistiques de\nses publications.\nElle publie régulièrement des photographies et vidéos de ses amis. Elle considère que les\ncontenus présents sur son smartphone peuvent être publiés librement.\nElle ne s'interroge pas particulièrement sur le consentement des personnes photographiées,\nla conservation des contenus ou les conséquences de leur diffusion.\nElle affirme :\n« Je suis probablement la personne la plus compétente en numérique de ma classe. »\nProfil 4 — Hugo : le sceptique\nHugo utilise peu les réseaux sociaux et ne connaît pas la plupart des applications utilisées\npar ses camarades. Il éprouve parfois des difficultés avec certains logiciels et ne sait pas\nréaliser des montages vidéo complexes.\nLorsqu'il reçoit une information étonnante sur Internet, il ne la partage cependant jamais\nimmédiatement. Il cherche l'origine de l'information, vérifie la date, consulte plusieurs\nsources et tente d'identifier l'auteur.\nLorsqu'il ne comprend pas quelque chose, il cherche généralement une ressource lui\npermettant de progresser.\nProfil 5 — Julie : l'experte des logiciels\nJulie maîtrise très bien Word, Excel, PowerPoint et plusieurs logiciels professionnels. Elle\nconnaît de nombreuses fonctions avancées et ses camarades font régulièrement appel à elle\nlorsqu'ils rencontrent un problème.\nElle refuse cependant presque systématiquement d'utiliser de nouveaux outils.\nLorsqu'un logiciel est remplacé dans son établissement, elle demande qu'on lui explique\nprécisément chaque étape et préfère attendre une formation plutôt que d'expérimenter\nseule.\nElle considère que sa compétence numérique repose principalement sur le nombre de\nlogiciels qu'elle maîtrise.\nProfil 6 — Mehdi : le chercheur rapide\nMehdi sait utiliser efficacement les moteurs de recherche. Lorsqu'un professeur lui donne\n\nune question, il trouve rapidement une réponse sur Internet.\nPour gagner du temps, il consulte généralement les premiers résultats proposés par le\nmoteur de recherche. Il regarde rarement qui a publié l'information et ne vérifie pas\nsystématiquement les sources.\nLorsque plusieurs sites donnent la même information, il considère qu'elle est\nnécessairement vraie.\nIl explique :\n« Je trouve toujours ce que je cherche sur Internet. »\nProfil 7 — Emma : la prudente\nEmma ne maîtrise pas particulièrement les fonctions avancées des logiciels bureautiques.\nElle demande régulièrement de l'aide lorsqu'elle rencontre une difficulté technique.\nElle utilise cependant un gestionnaire de mots de passe, active la double authentification et\nvérifie régulièrement les paramètres de confidentialité de ses comptes.\nElle réfléchit avant de transmettre des données personnelles à une application et fait\nattention aux informations qu'elle publie.\nLorsqu'elle ne sait pas utiliser un outil, elle cherche une solution ou demande de l'aide\nplutôt que de prétendre savoir faire.\nProfil 8 — Lucas : le technicien\nLucas est passionné d'informatique. Il sait installer des logiciels, configurer un ordinateur,\nrésoudre de nombreux problèmes techniques et comprendre les caractéristiques du\nmatériel.\nLorsqu'un problème apparaît, il parvient généralement à trouver une solution par lui-même.\nEn revanche, il considère que les questions relatives aux données personnelles, aux\nalgorithmes, aux biais ou à l'éthique sont secondaires.\nPour lui :\n« Si ça fonctionne et que ça permet de faire ce qu'on veut, c'est que c'est un bon outil. »\nProfil 9 — Chloé : l'utilisatrice critique\nChloé utilise régulièrement des outils d'IA pour ses études. Elle les utilise notamment pour\ngénérer des idées, reformuler certains passages ou explorer différentes pistes.\n\nElle ne considère toutefois jamais une réponse générée comme une vérité définitive. Elle\nvérifie les informations importantes, consulte les sources originales et modifie les\nproductions obtenues.\nAvant d'utiliser un outil, elle se demande également s'il est réellement pertinent pour la\ntâche.\nElle est capable d'expliquer à ses camarades ce que l'outil peut faire, ses limites et les\nsituations dans lesquelles il vaut mieux ne pas l'utiliser.\nProfil 10 — Nathan : le reproducteur\nNathan utilise facilement les applications que ses amis lui montrent. Lorsqu'on lui explique\nune procédure, il est capable de la reproduire rapidement.\nIl sait donc utiliser de nombreux outils.\nEn revanche, lorsqu'une situation légèrement différente se présente, il ne sait généralement\nplus comment procéder. Il demande alors à quelqu'un de lui montrer exactement ce qu'il\ndoit faire.\nLorsqu'un problème ",
+    "submittedAt": "2026-12-05 14:00",
     "driveSynced": true,
     "aiCorrection": {
       "status": "analyzed",
-      "suggestedScore": 8.0,
+      "suggestedScore": 9.3,
       "maxScore": 10,
       "rubricScores": {
-        "concordance": 2.08,
-        "didacticQuality": 2.0,
-        "criticalAnalysis": 2.0,
-        "formAndStructure": 1.92
+        "concordance": 2.42,
+        "didacticQuality": 2.33,
+        "criticalAnalysis": 2.33,
+        "formAndStructure": 2.22
       },
-      "summary": "Très bon diagnostic de compétences (8.0/10) : Distinction acquise entre habileté opératoire et compétence située.",
+      "summary": "Très bon diagnostic de compétences (9.3/10) : Distinction acquise entre habileté opératoire et compétence située.",
       "strengths": [
         "Bonne appropriation des 5 domaines du cadre européen DigComp 2.2.",
         "Identification lucide des fausses compétences numériques et de l'illusion de maîtrise.",
@@ -1544,53 +1683,53 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
         "Préciser davantage les critères observables permettant d'évaluer l'autonomie réelle de l'élève."
       ],
       "nextSteps": "Poursuivre sur cette dynamique pour les prochaines étapes du projet.",
-      "detailedFeedback": "Votre travail sur Atelier 1 (DigComp 2.2) témoigne d'un investissement sérieux. L'analyse est argumentée et les concepts clés sont bien assimilés (8.0/10).",
+      "detailedFeedback": "Votre travail sur Atelier 1 (DigComp 2.2) témoigne d'un investissement sérieux. L'analyse est argumentée et les concepts clés sont bien assimilés (9.3/10).",
       "criteriaTable": [
         {
           "name": "Concordance aux consignes & Pertinence du sujet (Critère A)",
-          "score": 2.08,
+          "score": 2.42,
           "maxScore": 2.5,
           "justification": "Consignes respectées, traitement sérieux et cohérent du sujet."
         },
         {
           "name": "Exactitude conceptuelle & Maîtrise didactique FMTTN (Critère B)",
-          "score": 2.0,
+          "score": 2.33,
           "maxScore": 2.5,
           "justification": "Bonne exactitude conceptuelle et ancrage dans les compétences visées."
         },
         {
           "name": "Analyse critique & Transfert pédagogique vers les élèves (Critères C & D)",
-          "score": 2.0,
+          "score": 2.33,
           "maxScore": 2.5,
           "justification": "Posture critique développée et pistes didactiques applicables."
         },
         {
           "name": "Qualité de la communication & Réflexivité (Critères E & H)",
-          "score": 1.92,
+          "score": 2.22,
           "maxScore": 2.5,
           "justification": "Document clair, structuration lisible et rédaction soignée."
         }
       ],
-      "correctedAt": "2026-11-19 14:05",
+      "correctedAt": "2026-12-05 14:05",
       "modelUsed": "Évaluateur Didactique FMTTN (Révision critériée 2026)"
     }
   },
   {
-    "id": "file-real-0014",
+    "id": "file-real-0016",
     "userId": "user-anita.langhor@student.hech.be",
     "userName": "Anita Langhor",
     "userEmail": "anita.langhor@student.hech.be",
     "exerciseId": "exercice-02",
     "exerciseTitle": "Atelier 2 : Évaluation critique d'une information",
-    "originalFileName": "LANGOHR_Anita_Exercice_2_Peut-on_faire_confi_2026-11-19.docx",
-    "formattedFileName": "LANGOHR_Anita_Exercice_2_Peut-on_faire_confi_2026-11-19.docx",
-    "fileType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-    "fileSize": 18775,
-    "fileUrl": "/travaux-etudiants/LANGOHR_Anita_Exercice_2_Peut-on_faire_confi_2026-11-19.docx",
+    "originalFileName": "LANGOHR_Anita_Exercice_2_Peut-on_faire_confi_2026-12-05.pdf",
+    "formattedFileName": "LANGOHR_Anita_Exercice_2_Peut-on_faire_confi_2026-12-05.pdf",
+    "fileType": "application/pdf",
+    "fileSize": 237712,
+    "fileUrl": "/travaux-etudiants/LANGOHR_Anita_Exercice_2_Peut-on_faire_confi_2026-12-05.pdf",
     "dataUrl": "",
     "driveUrl": "",
-    "extractedText": "Exercice 02 — Peut-on faire confiance à cette information ?\nVotre mission\nVous découvrez sur Internet l'affirmation suivante :\n« Une étude scientifique vient de prouver que regarder son téléphone avant de dormir fait perdre 2 heures de sommeil chaque nuit. »\nAvant de la partager avec des élèves, vous devez déterminer si cette information est suffisamment fiable.\nPar groupes de 3 à 4 :\nConstruisez votre méthode de vérification\nQuelles informations devez-vous rechercher pour pouvoir déterminer si cette affirmation est fiable ?\n rechercher l’étude scientifique qui dicte cette phrase en transformant la phrase de départ en information brute « regarder son téléphone avant de dormir fait perdre 2 heures de sommeil chaque nuit. »\n Les effets néfastes de l’utilisation du gsm avant de dormir (articles scientifiques)\n Une fois plusieurs articles les analyser et voir s’il y a des contradictions/des similitudes entre les différentes sources.\nMenez l'enquête\nUtilisez Internet pour vérifier l'information. Recherchez notamment :\nl'origine de l'affirmation ; sources médicales, press connue, IA mais avec une vérification des sources utilisés en ayant mis une condition « cite tes sources ».\nla source scientifique éventuelle ; des mémoires à condition d’avoir accès à une plateforme de l’université, \nl'auteur ou l'organisme à l'origine de l'information ; \nSur l’affirmation tel lequel nous n’avons pas trouvé.\nd'autres sources permettant de confirmer ou de nuancer l'affirmation.\nInsomnie : Une étude révèle que l'utilisation de téléphones portables avant le coucher est associée à un sommeil de moins bonne qualité - BBC News Afrique (BBC)\nLe manque de sommeil à l'ère du numérique : causes, conséquences et conseils (leading-midicine)\nSommeil et nouvelles technologies - INSV Institut National du Sommeil et de la Vigilance (institut sommeil)\nLe sommeil et les écrans - Étudiant-es Relais Santé - UNIGE  texte d’une université\nPrenez une décision\nRépondez à la question :Selon la source le temps de sommeil est diminuée mais on ne trouve pas exactement les « 2 heures » (il s’agit d’une moyenne symbolique). Cette diminution est liée à plusieurs facteurs : le fait scroller, retard de l’endormissement, effet biologique (hormone du sommeil est réduite)\n« Partageriez-vous cette information avec des élèves ? » Pas tel quel. J’enlève la notion du temps. \nJustifiez votre réponse à partir de sources vérifiables.\nPréparez une restitution de 2 minutes :\nvotre décision ; Nous donnerons cette phrase selon un contexte donnée : Un élève qui devrait vérifier cette phrase dans le cadre du cours de numérique. Peut-on se fier à n’importe quelle citation ? Mais nous n’utiliserons pas cette phrase s’il s’agit d’une affirmation à transmettre aux élèves.\nles éléments qui ont guidé votre choix ; Ce n’est pas une vérité absolue.\nvotre méthode de vérification ; sites scientifique\nune difficulté rencontrée : il y a beaucoup de sites non fiables.\nRessources\nVous pouvez utiliser un moteur de recherche ainsi que :\nGoogle Scholar\nPubMed\nCrossref\nUne IA peut vous aider dans vos recherches, mais ses réponses doivent être vérifiées à partir de sources fiables.",
-    "submittedAt": "2026-11-19 14:00",
+    "extractedText": "Exercice 02 — Peut-on faire confiance à cette information ? \nVotre mission \nVous découvrez sur Internet l'affirmation suivante : \n« Une étude scientifique vient de prouver que regarder son téléphone avant de dormir fait \nperdre 2 heures de sommeil chaque nuit. » \nAvant de la partager avec des élèves, vous devez déterminer si cette information est suffisamment \nfiable. \nPar groupes de 3 à 4 : \n1. Construisez votre méthode de vérification \nQuelles informations devez-vous rechercher pour pouvoir déterminer si cette affirmation est \nfiable ? \n→ rechercher l’étude scientifique qui dicte cette phrase en transformant la phrase de départ \nen information brute « regarder son téléphone avant de dormir fait perdre 2 heures de \nsommeil chaque nuit. » \n→ Les effets néfastes de l’utilisation du gsm avant de dormir (articles scientifiques) \n→ Une fois plusieurs articles les analyser et voir s’il y a des contradictions/des similitudes \nentre les différentes sources. \n2. Menez l'enquête \nUtilisez Internet pour vérifier l'information. Recherchez notamment : \n• \nl'origine de l'affirmation ; sources médicales, press connue, IA mais avec une \nvérification des sources utilisés en ayant mis une condition « cite tes sources ». \n• \nla source scientifique éventuelle ; des mémoires à condition d’avoir accès à une \nplateforme de l’université,  \n• \nl'auteur ou l'organisme à l'origine de l'information ;  \nSur l’affirmation tel lequel nous n’avons pas trouvé. \n• \nd'autres sources permettant de confirmer ou de nuancer l'affirmation. \nInsomnie : Une étude révèle que l'utilisation de téléphones portables avant le \ncoucher est associée à un sommeil de moins bonne qualité - BBC News \nAfrique (BBC) \nLe manque de sommeil à l'ère du numérique : causes, conséquences et conseils \n(leading-midicine) \nSommeil et nouvelles technologies - INSV Institut National du Sommeil et de \nla Vigilance (institut sommeil) \nLe sommeil et les écrans - Étudiant-es Relais Santé - UNIGE → texte d’une \nuniversité \n3. Prenez une décision \nRépondez à la question :Selon la source le temps de sommeil est diminuée mais on ne trouve \npas exactement les « 2 heures » (il s’agit d’une moyenne symbolique). Cette diminution est \nliée à plusieurs facteurs : le fait scroller, retard de l’endormissement, effet biologique \n(hormone du sommeil est réduite) \n« Partageriez-vous cette information avec des élèves ? » Pas tel quel. J’enlève la notion du \ntemps.  \nJustifiez votre réponse à partir de sources vérifiables. \n4. \nPréparez une restitution de 2 minutes : \n• \nvotre décision ; Nous donnerons cette phrase selon un contexte donnée : Un élève \nqui devrait vérifier cette phrase dans le cadre du cours de numérique. Peut-on se fier \n\nà n’importe quelle citation ? Mais nous n’utiliserons pas cette phrase s’il s’agit d’une \naffirmation à transmettre aux élèves. \n• \nles éléments qui ont guidé votre choix ; Ce n’est pas une vérité absolue. \n• \nvotre méthode de vérification ; sites scientifique \n• \nune difficulté rencontrée : il y a beaucoup de sites non fiables. \nRessources \nVous pouvez utiliser un moteur de recherche ainsi que : \n• \nGoogle Scholar \n• \nPubMed \n• \nCrossref \nUne IA peut vous aider dans vos recherches, mais ses réponses doivent être vérifiées à partir \nde sources fiables.",
+    "submittedAt": "2026-12-05 14:00",
     "driveSynced": true,
     "aiCorrection": {
       "status": "analyzed",
@@ -1639,26 +1778,26 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
           "justification": "Document clair, structuration lisible et rédaction soignée."
         }
       ],
-      "correctedAt": "2026-11-19 14:05",
+      "correctedAt": "2026-12-05 14:05",
       "modelUsed": "Évaluateur Didactique FMTTN (Révision critériée 2026)"
     }
   },
   {
-    "id": "file-real-0015",
+    "id": "file-real-0017",
     "userId": "user-anita.langhor@student.hech.be",
     "userName": "Anita Langhor",
     "userEmail": "anita.langhor@student.hech.be",
     "exerciseId": "exercice-03",
     "exerciseTitle": "Atelier 3 : Conception d'un guide numérique élèves",
-    "originalFileName": "LANGOHR_Anita_Exercice_3_Concevoir_un_guide__2026-11-19 (1).docx",
-    "formattedFileName": "LANGOHR_Anita_Exercice_3_Concevoir_un_guide__2026-11-19 (1).docx",
-    "fileType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-    "fileSize": 19113,
-    "fileUrl": "/travaux-etudiants/LANGOHR_Anita_Exercice_3_Concevoir_un_guide__2026-11-19 (1).docx",
+    "originalFileName": "LANGOHR_Anita_Exercice_3_Concevoir_un_guide__2026-12-05.pdf",
+    "formattedFileName": "LANGOHR_Anita_Exercice_3_Concevoir_un_guide__2026-12-05.pdf",
+    "fileType": "application/pdf",
+    "fileSize": 163195,
+    "fileUrl": "/travaux-etudiants/LANGOHR_Anita_Exercice_3_Concevoir_un_guide__2026-12-05.pdf",
     "dataUrl": "",
     "driveUrl": "",
-    "extractedText": "LANGOHR Anita\nSIRAGUSA Sabrina\nVALENZANO Jonathan\nVAN DIJK Mariëlle\nExercice 03 — Concevoir un guide numérique pour les Élèves\nVotre mission\nVotre établissement constate que les nouveaux élèves rencontrent des difficultés pour\ns'organiser et collaborer dans leur environnement numérique.\nVotre groupe doit concevoir un guide numérique destiné à ces élèves pour les aider à\nutiliser efficacement les outils numériques de l'école.\nConsignes\nEn groupes de 3 à 4 :\nIdentifiez les besoins\nDéterminez les principales difficultés auxquelles votre guide devra répondre.\nUtilisation de Teams (la base) :\no comprendre l’environnement (les options de base : voir une notification, lire un message, répondre à un message, comment réaliser un devoir, comment télécharger un document, vidéo, …)\no comprendre le principe d’une équipe et naviguer dans l’équipe (canaux)\no gérer les canaux masqués ou non masqués\no transmettre un fichier ou une information (publication).\nDéfinissez votre projet\nChoisissez les contenus à transmettre, le public cible et le format le plus pertinent : vidéo, tutoriel interactif, site, infographie, podcast…\nContenu : Guide d’utilisation élémentaire de Teams pour des nouveaux élèves arrivant dans l’école.\nPublic : 1re secondaire et tous les nouveaux élèves\nFormat : fichier html, un lien hypertexte, une application disponible sur toutes les plateformes (susceptible de la faire évoluer en fonction des mises à jour de Teams).\nOrganisez votre travail\nRépartissez les rôles en fonction des compétences et des intérêts de chacun et planifiez les différentes étapes de réalisation.\nÉtape 1 (tout le monde) : se mettre d’accord sur le contenu de l’application :\no Explorer l’interface ;\no Écrire un message ;\no Rendre un devoir ;\no Rejoindre la visio ;\no Quizz final.\nÉtape 2 (tout le monde) : réflexion sur la disposition des informations dans l’application.\nLANGOHR Anita\nSIRAGUSA Sabrina\nVALENZANO Jonathan\nVAN DIJK Mariëlle\nÉtape 3 (tout le monde) : rédaction d’un prompt afin de le placer dans une IA pour générer l’application. Nous avons essayé Gemini, Canva Code et Mistral. Après concertation, nous avons validé collectivement le résultat donné par Mistral.\nÉtape 4 (tout le monde mais individuellement) : relecture du contenu de l’application et adaptation/correction :\no Exploration de l’interface interactive ;\no Ajout d’une barre de progression permettant à l’élève de visualiser le nombre de rubriques découvertes ;\no Ajout de petits encadrés indiquant les différences entre le simulateur et la réelle application Teams.\nRédactrice : Sabrina\nCréateur : Jonathan\nRelectrice : Anita\nTesteur interne (prétest) : Mariëlle\nRéalisez votre production\nUtilisez les outils numériques de votre choix pour créer votre guide.\nDiverses IA pour créer l’application afin de comparer les différentes possibilités et finalement, de faire un choix pertinent et adéquat pour les élèves de première année secondaire et les nouveaux élèves. Il est primordial que l’application soit créée pour eux et non pour un autre public.\nTestez et améliorez\nFaites tester votre production par un autre groupe. Recueillez leurs remarques et apportez au moins une amélioration.\nManque de temps durant l’activité.\nPrésentation\nPrésentez votre guide au groupe en 3 minutes.\nVous devrez expliquer :\n• le besoin auquel vous avez répondu ;\n• vos principaux choix ;\n• la contribution des différents membres du groupe ;\n• une amélioration apportée à la suite des tests.\nN’a pas été réalisé en classe mais voici un lien permettant de tester l’application :\nhttps://cheery-valkyrie-834323.netlify.app/",
-    "submittedAt": "2026-11-19 14:00",
+    "extractedText": "LANGOHR Anita \nSIRAGUSA Sabrina \nVALENZANO Jonathan \nVAN DIJK Mariëlle \n \nExercice 03 — Concevoir un guide numérique pour les Élèves \n \nVotre mission \n \nVotre établissement constate que les nouveaux élèves rencontrent des difficultés pour \ns'organiser et collaborer dans leur environnement numérique. \nVotre groupe doit concevoir un guide numérique destiné à ces élèves pour les aider à \nutiliser efficacement les outils numériques de l'école. \n \nConsignes \n \nEn groupes de 3 à 4 : \n \n1. Identifiez les besoins \n \nDéterminez les principales difficultés auxquelles votre guide devra répondre. \n \nUtilisation de Teams (la base) : \n \no comprendre l’environnement (les options de base : voir une notification, lire un message, \nrépondre à un message, comment réaliser un devoir, comment télécharger un document, vidéo, \n…) \n \no comprendre le principe d’une équipe et naviguer dans l’équipe (canaux) \n \no gérer les canaux masqués ou non masqués \n \no transmettre un fichier ou une information (publication). \n \n2. Définissez votre projet \n \nChoisissez les contenus à transmettre, le public cible et le format le plus pertinent : vidéo, tutoriel \ninteractif, site, infographie, podcast… \n \nContenu : Guide d’utilisation élémentaire de Teams pour des nouveaux élèves arrivant dans \nl’école. \n \nPublic : 1re secondaire et tous les nouveaux élèves \n \nFormat : fichier html, un lien hypertexte, une application disponible sur toutes les plateformes \n(susceptible de la faire évoluer en fonction des mises à jour de Teams). \n \n3. Organisez votre travail \n \nRépartissez les rôles en fonction des compétences et des intérêts de chacun et planifiez les \ndifférentes étapes de réalisation. \n \nÉtape 1 (tout le monde) : se mettre d’accord sur le contenu de l’application : \n \no Explorer l’interface ; \n\no Écrire un message ; \no Rendre un devoir ; \no Rejoindre la visio ; \no Quizz final. \n \nÉtape 2 (tout le monde) : réflexion sur la disposition des informations dans l’application. \n \nLANGOHR Anita \nSIRAGUSA Sabrina \nVALENZANO Jonathan \nVAN DIJK Mariëlle \n \nÉtape 3 (tout le monde) : rédaction d’un prompt afin de le placer dans une IA pour générer \nl’application. Nous avons essayé Gemini, Canva Code et Mistral. Après concertation, nous avons \nvalidé collectivement le résultat donné par Mistral. \n \nÉtape 4 (tout le monde mais individuellement) : relecture du contenu de l’application et \nadaptation/correction : \n \no Exploration de l’interface interactive ; \no Ajout d’une barre de progression permettant à l’élève de visualiser le nombre de rubriques \ndécouvertes ; \no Ajout de petits encadrés indiquant les différences entre le simulateur et la réelle application \nTeams. \n \nRédactrice : Sabrina \nCréateur : Jonathan \nRelectrice : Anita \nTesteur interne (prétest) : Mariëlle \n \n4. Réalisez votre production \n \nUtilisez les outils numériques de votre choix pour créer votre guide. \n \nDiverses IA pour créer l’application afin de comparer les différentes possibilités et finalement, de \nfaire un choix pertinent et adéquat pour les élèves de première année secondaire et les nouveaux \nélèves. Il est primordial que l’application soit créée pour eux et non pour un autre public. \n \n5. Testez et améliorez \n \nFaites tester votre production par un autre groupe. Recueillez leurs remarques et apportez au \nmoins une amélioration. \n \nManque de temps durant l’activité. \n \nPrésentation \n \nPrésentez votre guide au groupe en 3 minutes. \nVous devrez expliquer : \n \n• le besoin auquel vous avez répondu ; \n• vos principaux choix ; \n• la contribution des différents membres du groupe ; \n• une amélioration apportée à la suite des tests. \n \n\nN’a pas été réalisé en classe mais voici un lien permettant de tester l’application : \n \nhttps://cheery-valkyrie-834323.netlify.app/",
+    "submittedAt": "2026-12-05 14:00",
     "driveSynced": true,
     "aiCorrection": {
       "status": "analyzed",
@@ -1707,12 +1846,12 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
           "justification": "Document clair, structuration lisible et rédaction soignée."
         }
       ],
-      "correctedAt": "2026-11-19 14:05",
+      "correctedAt": "2026-12-05 14:05",
       "modelUsed": "Évaluateur Didactique FMTTN (Révision critériée 2026)"
     }
   },
   {
-    "id": "file-real-0016",
+    "id": "file-real-0018",
     "userId": "user-anita.langhor@student.hech.be",
     "userName": "Anita Langhor",
     "userEmail": "anita.langhor@student.hech.be",
@@ -1780,7 +1919,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0017",
+    "id": "file-real-0019",
     "userId": "user-anita.langhor@student.hech.be",
     "userName": "Anita Langhor",
     "userEmail": "anita.langhor@student.hech.be",
@@ -1848,7 +1987,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0018",
+    "id": "file-real-0020",
     "userId": "user-anita.langhor@student.hech.be",
     "userName": "Anita Langhor",
     "userEmail": "anita.langhor@student.hech.be",
@@ -1916,7 +2055,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0019",
+    "id": "file-real-0021",
     "userId": "user-anita.langhor@student.hech.be",
     "userName": "Anita Langhor",
     "userEmail": "anita.langhor@student.hech.be",
@@ -1985,7 +2124,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0020",
+    "id": "file-real-0022",
     "userId": "user-anita.langhor@student.hech.be",
     "userName": "Anita Langhor",
     "userEmail": "anita.langhor@student.hech.be",
@@ -2053,7 +2192,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0021",
+    "id": "file-real-0023",
     "userId": "user-anita.langhor@student.hech.be",
     "userName": "Anita Langhor",
     "userEmail": "anita.langhor@student.hech.be",
@@ -2121,7 +2260,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0022",
+    "id": "file-real-0024",
     "userId": "user-audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "userEmail": "audrey.vanceulebroeck@student.hech.be",
@@ -2189,7 +2328,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0023",
+    "id": "file-real-0025",
     "userId": "user-audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "userEmail": "audrey.vanceulebroeck@student.hech.be",
@@ -2257,7 +2396,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0024",
+    "id": "file-real-0026",
     "userId": "user-audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "userEmail": "audrey.vanceulebroeck@student.hech.be",
@@ -2325,7 +2464,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0025",
+    "id": "file-real-0027",
     "userId": "user-audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "userEmail": "audrey.vanceulebroeck@student.hech.be",
@@ -2393,7 +2532,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0026",
+    "id": "file-real-0028",
     "userId": "user-audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "userEmail": "audrey.vanceulebroeck@student.hech.be",
@@ -2461,7 +2600,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0027",
+    "id": "file-real-0029",
     "userId": "user-audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "userEmail": "audrey.vanceulebroeck@student.hech.be",
@@ -2529,7 +2668,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0028",
+    "id": "file-real-0030",
     "userId": "user-audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "userEmail": "audrey.vanceulebroeck@student.hech.be",
@@ -2597,7 +2736,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0029",
+    "id": "file-real-0031",
     "userId": "user-aurelie.schreurs@student.hech.be",
     "userName": "Aurélie Schreurs",
     "userEmail": "aurelie.schreurs@student.hech.be",
@@ -2665,7 +2804,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0030",
+    "id": "file-real-0032",
     "userId": "user-aurelie.schreurs@student.hech.be",
     "userName": "Aurélie Schreurs",
     "userEmail": "aurelie.schreurs@student.hech.be",
@@ -2733,7 +2872,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0031",
+    "id": "file-real-0033",
     "userId": "user-aurelie.schreurs@student.hech.be",
     "userName": "Aurélie Schreurs",
     "userEmail": "aurelie.schreurs@student.hech.be",
@@ -2801,7 +2940,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0032",
+    "id": "file-real-0034",
     "userId": "user-aurelie.schreurs@student.hech.be",
     "userName": "Aurélie Schreurs",
     "userEmail": "aurelie.schreurs@student.hech.be",
@@ -2869,7 +3008,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0033",
+    "id": "file-real-0035",
     "userId": "user-aurelie.schreurs@student.hech.be",
     "userName": "Aurélie Schreurs",
     "userEmail": "aurelie.schreurs@student.hech.be",
@@ -2938,7 +3077,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0034",
+    "id": "file-real-0036",
     "userId": "user-aurelie.schreurs@student.hech.be",
     "userName": "Aurélie Schreurs",
     "userEmail": "aurelie.schreurs@student.hech.be",
@@ -3006,7 +3145,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0035",
+    "id": "file-real-0037",
     "userId": "user-aurelie.schreurs@student.hech.be",
     "userName": "Aurélie Schreurs",
     "userEmail": "aurelie.schreurs@student.hech.be",
@@ -3074,7 +3213,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0036",
+    "id": "file-real-0038",
     "userId": "user-chloe.steckx@student.hech.be",
     "userName": "Chloé Steckx",
     "userEmail": "chloe.steckx@student.hech.be",
@@ -3142,7 +3281,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0037",
+    "id": "file-real-0039",
     "userId": "user-chloe.steckx@student.hech.be",
     "userName": "Chloé Steckx",
     "userEmail": "chloe.steckx@student.hech.be",
@@ -3210,7 +3349,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0038",
+    "id": "file-real-0040",
     "userId": "user-chloe.steckx@student.hech.be",
     "userName": "Chloé Steckx",
     "userEmail": "chloe.steckx@student.hech.be",
@@ -3278,7 +3417,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0039",
+    "id": "file-real-0041",
     "userId": "user-chloe.steckx@student.hech.be",
     "userName": "Chloé Steckx",
     "userEmail": "chloe.steckx@student.hech.be",
@@ -3346,7 +3485,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0040",
+    "id": "file-real-0042",
     "userId": "user-chloe.steckx@student.hech.be",
     "userName": "Chloé Steckx",
     "userEmail": "chloe.steckx@student.hech.be",
@@ -3414,7 +3553,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0041",
+    "id": "file-real-0043",
     "userId": "user-chloe.steckx@student.hech.be",
     "userName": "Chloé Steckx",
     "userEmail": "chloe.steckx@student.hech.be",
@@ -3482,7 +3621,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0042",
+    "id": "file-real-0044",
     "userId": "user-chloe.steckx@student.hech.be",
     "userName": "Chloé Steckx",
     "userEmail": "chloe.steckx@student.hech.be",
@@ -3551,7 +3690,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0043",
+    "id": "file-real-0045",
     "userId": "user-chloe.steckx@student.hech.be",
     "userName": "Chloé Steckx",
     "userEmail": "chloe.steckx@student.hech.be",
@@ -3619,7 +3758,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0044",
+    "id": "file-real-0046",
     "userId": "user-chloe.steckx@student.hech.be",
     "userName": "Chloé Steckx",
     "userEmail": "chloe.steckx@student.hech.be",
@@ -3687,7 +3826,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0045",
+    "id": "file-real-0047",
     "userId": "user-ctp.truong@student.hech.be",
     "userName": "Thien Truong",
     "userEmail": "ctp.truong@student.hech.be",
@@ -3755,7 +3894,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0046",
+    "id": "file-real-0048",
     "userId": "user-ctp.truong@student.hech.be",
     "userName": "Thien Truong",
     "userEmail": "ctp.truong@student.hech.be",
@@ -3823,7 +3962,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0047",
+    "id": "file-real-0049",
     "userId": "user-ctp.truong@student.hech.be",
     "userName": "Thien Truong",
     "userEmail": "ctp.truong@student.hech.be",
@@ -3891,7 +4030,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0048",
+    "id": "file-real-0050",
     "userId": "user-ctp.truong@student.hech.be",
     "userName": "Thien Truong",
     "userEmail": "ctp.truong@student.hech.be",
@@ -3959,7 +4098,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0049",
+    "id": "file-real-0051",
     "userId": "user-ctp.truong@student.hech.be",
     "userName": "Thien Truong",
     "userEmail": "ctp.truong@student.hech.be",
@@ -4027,7 +4166,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0050",
+    "id": "file-real-0052",
     "userId": "user-ctp.truong@student.hech.be",
     "userName": "Thien Truong",
     "userEmail": "ctp.truong@student.hech.be",
@@ -4096,7 +4235,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0051",
+    "id": "file-real-0053",
     "userId": "user-ctp.truong@student.hech.be",
     "userName": "Thien Truong",
     "userEmail": "ctp.truong@student.hech.be",
@@ -4164,7 +4303,75 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0052",
+    "id": "file-real-0054",
+    "userId": "user-ctp.truong@student.hech.be",
+    "userName": "Thien Truong",
+    "userEmail": "ctp.truong@student.hech.be",
+    "exerciseId": "projet-jeu",
+    "exerciseTitle": "Travail Final — Projet Jeu de Société Didactique (Exercices + Préparation FMTTN + Jeu)",
+    "originalFileName": "TRUONG_Thien_Travail_Final_Projet_Jeu_de_So_2026-12-17.docx",
+    "formattedFileName": "TRUONG_Thien_Travail_Final_Projet_Jeu_de_So_2026-12-17.docx",
+    "fileType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "fileSize": 20069,
+    "fileUrl": "/travaux-etudiants/TRUONG_Thien_Travail_Final_Projet_Jeu_de_So_2026-12-17.docx",
+    "dataUrl": "",
+    "driveUrl": "",
+    "extractedText": "PRÉPARATION DE LEÇON\nLe Défi des Marches\nJouer pour réinvestir ses connaissances sur l'IA, la sécurité numérique, la création de contenu et la culture Internet\n1. Situation de la leçon\nCette leçon se situe en fin de séquence sur la culture et la sécurité numériques. Elle prend la forme d'une activité de réinvestissement et de consolidation : les élèves jouent au jeu de société « Le Défi des Marches », que nous avons conçu, puis l'enseignant organise une mise en commun pour structurer les savoirs rencontrés pendant la partie.\nLe jeu poursuit un double but. D'une part, il permet de vérifier, de façon ludique et peu stressante, ce que les élèves savent déjà. D'autre part, les erreurs commises pendant la partie servent de point de départ à la structuration.\nPrérequis\nAvoir déjà rencontré en classe les notions de données personnelles, de mot de passe et de cyberharcèlement.\nSavoir lire une question et y répondre oralement en groupe.\nPour les cartes « IA ou pas ? » : avoir déjà entendu parler des images générées par intelligence artificielle (pas de prérequis technique).\n2. Ancrage dans le référentiel\nRéférentiel de Formation manuelle, technique, technologique et numérique (FMTTN) du tronc commun, volet « numérique ».\n3. Objectifs\nObjectif général\nAu terme de la leçon, l'élève aura réinvesti et consolidé ses connaissances sur la sécurité numérique, les images générées par IA, la création de contenu et la culture Internet, en les mobilisant dans un contexte de jeu.\nObjectifs spécifiques — l'élève sera capable de :\n1. choisir le mot de passe le plus sûr parmi plusieurs propositions et justifier son choix à l'aide d'au moins deux critères (longueur, mélange de caractères, absence d'informations personnelles…) ;\n2. dire si une image a été générée par IA et appuyer sa réponse sur au moins un indice observable ;\n3. citer des outils utilisés pour créer du contenu numérique (logiciels de montage, de dessin, de retouche…) ;\n4. adopter une attitude respectueuse à propos des mèmes et des contenus partagés (droit à l'image, humour qui ne blesse personne) ;\n5. respecter les règles du jeu et le rôle qui lui est attribué au sein du groupe.\n4. Matériel et organisation\nMatériel\n1 exemplaire du jeu par groupe : plateau, dé personnalisé, 4 paquets de cartes, jetons, pions.\n1 livret de règles par groupe (version imprimée du livret).\n1 minuteur visible par toute la classe (projeté au TBI ou sur un téléphone).\n2 images projetées pour l'accroche (une réelle, une générée par IA).\nLa grille d'observation de l'enseignant (annexe 1).\nLa fiche de synthèse élève (annexe 2) et les tickets de sortie (annexe 3), photocopiés.\nOrganisation de la classe\nGroupes de 4 à 5 élèves, constitués à l'avance par l'enseignant (groupes hétérogènes).\nTables regroupées en îlots avant l'arrivée des élèves pour gagner du temps.\nDans chaque groupe, un gardien du temps (30 secondes par réponse) et un banquier (gère la réserve de jetons). Le lecteur de la carte change à chaque tour : c'est toujours le voisin de droite du joueur actif.\n5. Déroulement de la leçon\nTotal : 50 minutes.\n6. Différenciation\nLe jeu différencie déjà par lui-même : les cartes vont du vrai/faux (1 jeton) à la question ouverte plus complexe (4 jetons), et la face EXTRA ! permet à l'élève de choisir le niveau qui lui convient.\nÉlèves en difficulté de lecture : la carte est toujours lue à voix haute par un camarade ; l'élève peut demander une seconde lecture.\nÉlèves allophones ou peu à l'aise : possibilité de jouer en binôme avec un camarade sur un même pion.\nGroupes rapides ou élèves experts : inventer une nouvelle carte (question + réponse) pour enrichir le jeu ; elle sera vérifiée par l'enseignant.\nConstitution des groupes : groupes hétérogènes pour que chaque groupe compte au moins un élève à l'aise avec la lecture et les règles.\n7. Évaluation\nL'évaluation est formative : aucune note n'est attribuée. Elle s'appuie sur trois sources :\nla grille d'observation remplie pendant la partie (annexe 1) ;\nles échanges lors de la structuration ;\nle ticket de sortie (annexe 3), qui permet de repérer ce que les élèves retiennent et les questions à reprendre lors de la leçon suivante.\nLes cartes qui ont posé le plus de difficultés serviront de point de départ à une éventuelle remédiation.\n8. Points de vigilance\nGestion du temps : la partie doit s'arrêter au signal, même si elle est passionnante, pour préserver le temps de structuration.\nBruit : rappeler avant la partie qu'on parle à voix basse ; le gardien du temps peut aussi veiller au volume.\nContestations : prévoir une règle claire (livret, puis vote du groupe) et ne pas passer la partie à arbitrer.\nContenu des cartes « mèmes » : vérifier à l'avance qu'aucune référence n'est inadaptée à des élèves de 12-13 ans ni ne se moque d'une personne réelle.\nMatériel : compter les cartes et les jetons avant et après la leçon.\nAnnexe 1 — Grille d'observation\nÀ remplir pendant la partie. Codes : ✓ acquis · ~ en cours · ✗ pas encore · — non observé.\nCartes qui posent problème (à reprendre en structuration) :\nAnnexe 2 — Fiche de synthèse (élève)\nNom : ……………………………………  Classe : ………  Date : ………………\nProposition de contenu, à construire avec les élèves pendant la phase de structuration (les pointillés permettent d'ajouter leurs propres idées).\nAnnexe 3 — Ticket de sortie\nTrois tickets par page, à découper.\nFichiers du jeu\nLes fichiers liés au jeu sont rassemblés dans le dossier OneDrive suivant :",
+    "submittedAt": "2026-12-17 14:00",
+    "driveSynced": true,
+    "aiCorrection": {
+      "status": "analyzed",
+      "suggestedScore": 9.4,
+      "maxScore": 10,
+      "rubricScores": {
+        "concordance": 2.44,
+        "didacticQuality": 2.35,
+        "criticalAnalysis": 2.35,
+        "formAndStructure": 2.26
+      },
+      "summary": "Dossier de projet ludopédagogique structuré (9.4/10) : Conception cohérente des règles, supports visuels et alignement FMTTN.",
+      "strengths": [
+        "Structuration claire des règles du jeu, de la mécanique ludique et des supports.",
+        "Alignement pertinent avec les compétences du référentiel FMTTN et l'éducation aux médias.",
+        "Intégration soignée des étapes de conception et de la préparation pédagogique."
+      ],
+      "improvements": [
+        "Veiller à rassembler l'ensemble des exercices réalisés en classe, la préparation FMTTN et le jeu final dans le dossier complet."
+      ],
+      "nextSteps": "Poursuivre sur cette dynamique pour les prochaines étapes du projet.",
+      "detailedFeedback": "Votre travail sur Projet Jeu de Société Didactique témoigne d'un investissement sérieux. L'analyse est argumentée et les concepts clés sont bien assimilés (9.4/10).",
+      "criteriaTable": [
+        {
+          "name": "Rassemble les exercices réalisés en classe en un fichier structuré (Critère A)",
+          "score": 2.44,
+          "maxScore": 2.5,
+          "justification": "Consignes respectées, traitement sérieux et cohérent du sujet."
+        },
+        {
+          "name": "Qualité didactique de la préparation réalisée avec l'assistant FMTTN (Critère B)",
+          "score": 2.35,
+          "maxScore": 2.5,
+          "justification": "Bonne exactitude conceptuelle et ancrage dans les compétences visées."
+        },
+        {
+          "name": "Qualité ludopédagogique et matérielle du jeu de société final (Critères C & D)",
+          "score": 2.35,
+          "maxScore": 2.5,
+          "justification": "Posture critique développée et pistes didactiques applicables."
+        },
+        {
+          "name": "Cohérence globale, ergonomie visuelle et réflexivité pédagogique (Critères E & H)",
+          "score": 2.26,
+          "maxScore": 2.5,
+          "justification": "Document clair, structuration lisible et rédaction soignée."
+        }
+      ],
+      "correctedAt": "2026-12-17 14:05",
+      "modelUsed": "Évaluateur Didactique FMTTN (Révision critériée 2026)"
+    }
+  },
+  {
+    "id": "file-real-0055",
     "userId": "user-dalia.smaali@student.hech.be",
     "userName": "Dalia Smaali",
     "userEmail": "dalia.smaali@student.hech.be",
@@ -4232,7 +4439,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0053",
+    "id": "file-real-0056",
     "userId": "user-dalia.smaali@student.hech.be",
     "userName": "Dalia Smaali",
     "userEmail": "dalia.smaali@student.hech.be",
@@ -4300,7 +4507,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0054",
+    "id": "file-real-0057",
     "userId": "user-dalia.smaali@student.hech.be",
     "userName": "Dalia Smaali",
     "userEmail": "dalia.smaali@student.hech.be",
@@ -4368,7 +4575,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0055",
+    "id": "file-real-0058",
     "userId": "user-dalia.smaali@student.hech.be",
     "userName": "Dalia Smaali",
     "userEmail": "dalia.smaali@student.hech.be",
@@ -4436,7 +4643,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0056",
+    "id": "file-real-0059",
     "userId": "user-dalia.smaali@student.hech.be",
     "userName": "Dalia Smaali",
     "userEmail": "dalia.smaali@student.hech.be",
@@ -4504,7 +4711,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0057",
+    "id": "file-real-0060",
     "userId": "user-dalia.smaali@student.hech.be",
     "userName": "Dalia Smaali",
     "userEmail": "dalia.smaali@student.hech.be",
@@ -4573,7 +4780,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0058",
+    "id": "file-real-0061",
     "userId": "user-dalia.smaali@student.hech.be",
     "userName": "Dalia Smaali",
     "userEmail": "dalia.smaali@student.hech.be",
@@ -4641,7 +4848,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0059",
+    "id": "file-real-0062",
     "userId": "user-dalia.smaali@student.hech.be",
     "userName": "Dalia Smaali",
     "userEmail": "dalia.smaali@student.hech.be",
@@ -4709,7 +4916,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0060",
+    "id": "file-real-0063",
     "userId": "user-daphne.depuis@gmail.com",
     "userName": "Daphné Depuis",
     "userEmail": "daphne.depuis@gmail.com",
@@ -4777,7 +4984,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0061",
+    "id": "file-real-0064",
     "userId": "user-daphne.depuis@gmail.com",
     "userName": "Daphné Depuis",
     "userEmail": "daphne.depuis@gmail.com",
@@ -4845,7 +5052,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0062",
+    "id": "file-real-0065",
     "userId": "user-daphne.depuis@gmail.com",
     "userName": "Daphné Depuis",
     "userEmail": "daphne.depuis@gmail.com",
@@ -4913,7 +5120,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0063",
+    "id": "file-real-0066",
     "userId": "user-daphne.depuis@gmail.com",
     "userName": "Daphné Depuis",
     "userEmail": "daphne.depuis@gmail.com",
@@ -4981,7 +5188,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0064",
+    "id": "file-real-0067",
     "userId": "user-daphne.depuis@gmail.com",
     "userName": "Daphné Depuis",
     "userEmail": "daphne.depuis@gmail.com",
@@ -5049,21 +5256,21 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0065",
+    "id": "file-real-0068",
     "userId": "user-daphne.depuis@gmail.com",
     "userName": "Daphné Depuis",
     "userEmail": "daphne.depuis@gmail.com",
     "exerciseId": "projet-jeu",
     "exerciseTitle": "Travail Final — Projet Jeu de Société Didactique (Exercices + Préparation FMTTN + Jeu)",
-    "originalFileName": "DEPUIS_Daphne_Travail_Final_Projet_Jeu_de_So_2026-11-27.docx",
-    "formattedFileName": "DEPUIS_Daphne_Travail_Final_Projet_Jeu_de_So_2026-11-27.docx",
-    "fileType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-    "fileSize": 3354553,
-    "fileUrl": "/travaux-etudiants/DEPUIS_Daphne_Travail_Final_Projet_Jeu_de_So_2026-11-27.docx",
+    "originalFileName": "DEPUIS_Daphne_Travail_Final_Projet_Jeu_de_So_2026-12-18.pdf",
+    "formattedFileName": "DEPUIS_Daphne_Travail_Final_Projet_Jeu_de_So_2026-12-18.pdf",
+    "fileType": "application/pdf",
+    "fileSize": 4570701,
+    "fileUrl": "/travaux-etudiants/DEPUIS_Daphne_Travail_Final_Projet_Jeu_de_So_2026-12-18.pdf",
     "dataUrl": "",
     "driveUrl": "",
-    "extractedText": "Niveau : S1\nHAUTE ÉCOLE CHARLEMAGNE • TRONC COMMUN (FWB)\nFICHE DE PRÉPARATION PÉDAGOGIQUE — FMTTN\nFormation Manuelle, Technique, Technologique et Numérique\n1. ANCRAGE DANS LE RÉFÉRENTIEL FMTTN — CONTENUS ET ATTENDUS\n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire spécifique au hardware*\nAttendu officiel (élève) : « Distinguer hardware* de software*, mémoire vive de mémoire morte, stockage interne de stockage externe. »\n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire spécifique au hardware*\nAttendu officiel (élève) : « Utiliser, adéquatement et en contexte, le terme périphérique. »\n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire spécifique au software*\nAttendu officiel (élève) : « Utiliser, adéquatement en contexte, les termes dont extension, favori (du navigateur Web). »\n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire spécifique au réseau\nAttendu officiel (élève) : « Utiliser, adéquatement en contexte, les termes dont connexion, routeur, réseau, adresse IP. »\n• [Savoir] Volet 2 : Numérique — Informations et données : Réseaux socionumériques\nAttendu officiel (élève) : « Expliciter des spécificités de différents réseaux socionumériques. »\n• [Savoir] Volet 2 : Numérique — Informations et données : Outils de production, de collaboration, de partage et d'interaction\nAttendu officiel (élève) : « Citer deux applications* de messagerie instantanée et une application* de gestion de courriel. »\n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire invariant spécifique à la production, la collaboration, le partage et l'interaction de médias numériques\nAttendu officiel (élève) : « Utiliser, adéquatement en contexte, les termes dont email/courriel, expéditeur, destinataire, objet, pièce jointe, corps du message, boite de réception, boite d'envoi, message lu, message non lu, brouillon, dossier, courrier indésirable, spam, messagerie instantanée (chat), émoticône. »\n• [Savoir] Contenus communs aux deux volets — Énergie : Contextualisation des apprentissages\nAttendu officiel (élève) : « Associer des apprentissages à des activités quotidiennes ou professionnelles. »\n• [Savoir-faire] Contenus communs aux deux volets — Énergie : Adopter une posture ergonomique.\nAttendu officiel (élève) : « Appliquer une posture ergonomique adaptée. »\n• [Savoir] Contenus communs aux deux volets — Sécurité : Dangers et risques\nAttendu officiel (élève) : « Associer les risques et les dangers liés à l'environnement de travail*, aux consommables*, aux outils, aux ustensiles, aux machines et aux techniques*. »\nJustification de l'ancrage : Cette leçon s'inscrit dans les contenus et attendus du référentiel d'éducation au numérique de 1re année secondaire, car elle permet de revoir et de mobiliser les apprentissages abordés tout au long de l'année. Nous avons conçu le jeu « Olé Pattes » comme une activité de révision de fin d'année qui reprend les quatre grands domaines du référentiel : Informations et données, Communication et collaboration, Sécurité et Création de contenus.  À travers les huit sous-thèmes du jeu, les élèves sont amenés à réinvestir leurs connaissances de manière concrète et ludique. Ils doivent notamment identifier et expliquer les éléments d'un ordinateur, utiliser le vocabulaire numérique adéquat, reconnaître des situations de communication, repérer des messages suspects, réfléchir à leurs pratiques de publication sur Internet, choisir les logiciels adaptés à différentes intentions et comprendre des algorithmes simples.  L'intérêt formatif de cette leçon est de permettre aux élèves de consolider, vérifier et mobiliser leurs acquis tout en développant d'autres compétences transversales. Le jeu favorise la coopération, la communication, l'argumentation, l'esprit critique, la résolution de problèmes et la rapidité de réflexion. Il permet également à l'enseignant d'observer le niveau de maîtrise des élèves, de repérer les éventuelles difficultés et d'identifier les notions qui nécessitent encore un approfondissement.  Enfin, le caractère ludique et compétitif du jeu favorise la motivation et l'implication de tous les élèves, tout en leur permettant de revoir l'ensemble des apprentissages de l'année dans un contexte dynamique et collaboratif.\n2. ÉDUCATION AUX MÉDIAS ET AU NUMÉRIQUE (CSEM & FWB)\nDimensions médiatiques mobilisées : Éducation AUX médias, Éducation PAR les médias, Éducation AVEC les médias\nCompétences CSEM : Comprendre le rôle des algorithmes et du filtrage automatisé • Protéger son identité numérique et ses données personnelles • Adopter une posture citoyenne, respectueuse et bienveillante en ligne (nétiquette) • Vérifier la fiabilité d'une source et croiser les informations • Produire un message médiatique adapté à son public cible • Distinguer faits, opinions, publicités et contenus trompeurs / générés par IA • Décoder la structure d'une page web ou d'un flux d'information • Respecter le droit d'auteur, les licences Creative Commons et le droit à l'image\nJustification réflexive : Le jeu « Olé Pattes » permet de travailler plusieurs compétences numériques et médiatiques issues du référentiel de 1re secondaire. Les élèves apprennent notamment à identifier et comprendre les composants d'un ordinateur, à utiliser un vocabulaire numérique précis, à communiquer de manière adaptée, à adopter un comportement responsable sur Internet, à reconnaître les risques liés aux messages suspects et à choisir les outils numériques appropriés en fonction de leurs besoins.  L'activité développe particulièrement l'esprit critique à travers les défis liés à la sécurité numérique. Les élèves doivent analyser des messages, repérer les indices qui peuvent révéler une tentative suspecte et justifier leurs choix. Ils sont également amenés à réfléchir aux conséquences de leurs publications sur Internet et à déterminer dans quelles conditions un contenu peut être partagé. Le choix du logiciel le plus adapté à une intention les encourage aussi à comparer différentes possibilités et à argumenter leur décision.  La créativité est principalement sollicitée dans les activités de dessin et d'explication, où les élèves doivent trouver différentes manières de faire comprendre un élément à leurs coéquipiers. Ils doivent sélectionner les informations essentielles, utiliser des mots-clés pertinents et adapter leur communication pour transmettre efficacement un message.  Enfin, le jeu encourage la coopération, l'écoute, l'argumentation et la résolution de problèmes. Les élèves ne se contentent donc pas de restituer des connaissances : ils doivent les comprendre, les mobiliser dans différentes situations et justifier leurs choix.\n3. DÉMARCHE PÉDAGOGIQUE ACTIVE & ORGANISATION SOCIALE\nMéthodologie retenue : Ludopédagogie / Escape Game pédagogique\nOrganisation sociale : petits_groupes\nJustification méthodologique : Nous avons choisi la ludopédagogie, car notre objectif est de proposer une révision de fin d'année qui soit à la fois motivante, dynamique et formatrice. Le jeu « Olé Pattes » permet aux élèves de revoir l'ensemble des notions abordées durant l'année en les plaçant dans des situations de défis et de coopération.  Les différentes mécaniques du jeu (chronomètre, cartes à défis, compétition entre équipes et rotation des rôles) encouragent les élèves à mobiliser rapidement leurs connaissances et à participer activement. Chaque épreuve nécessite de réutiliser des savoirs et des savoir-faire travaillés en classe, que ce soit pour identifier les composants d'un ordinateur, communiquer, repérer des dangers sur Internet, choisir un logiciel adapté ou comprendre un algorithme.  L'élève devient acteur de ses apprentissages : il doit réfléchir, communiquer avec ses coéquipiers, argumenter ses choix et résoudre des problèmes ensemble. La rotation des rôles permet également à chaque membre de l'équipe de participer et de mettre ses compétences à contribution.  L'enseignant adopte une posture de guide e",
-    "submittedAt": "2026-11-27 14:00",
+    "extractedText": "Niveau : S1 \nHAUTE ÉCOLE CHARLEMAGNE • TRONC COMMUN (FWB) \nFICHE DE PRÉPARATION PÉDAGOGIQUE — FMTTN \nFormation Manuelle, Technique, Technologique et Numérique \nTitre de la leçon : Rappel sur les chapitres de l'année  \nDurée prévue : 200 minutes \nPublic / Classe : classique \nPrérequis : Les chapitres vus en classe  \n \n1. ANCRAGE DANS LE RÉFÉRENTIEL FMTTN — CONTENUS ET ATTENDUS \n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire spécifique au hardware* \nAttendu officiel (élève) : « Distinguer hardware* de software*, mémoire vive de mémoire morte, stockage interne de \nstockage externe. » \n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire spécifique au hardware* \nAttendu officiel (élève) : « Utiliser, adéquatement et en contexte, le terme périphérique. » \n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire spécifique au software* \nAttendu officiel (élève) : « Utiliser, adéquatement en contexte, les termes dont extension, favori (du navigateur \nWeb). » \n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire spécifique au réseau \nAttendu officiel (élève) : « Utiliser, adéquatement en contexte, les termes dont connexion, routeur, réseau, adresse \nIP. » \n• [Savoir] Volet 2 : Numérique — Informations et données : Réseaux socionumériques \nAttendu officiel (élève) : « Expliciter des spécificités de différents réseaux socionumériques. » \n• [Savoir] Volet 2 : Numérique — Informations et données : Outils de production, de collaboration, de partage et \nd'interaction \nAttendu officiel (élève) : « Citer deux applications* de messagerie instantanée et une application* de gestion de \ncourriel. » \n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire invariant spécifique à la production, la \ncollaboration, le partage et l'interaction de médias numériques \nAttendu officiel (élève) : « Utiliser, adéquatement en contexte, les termes dont email/courriel, expéditeur, destinataire, \nobjet, pièce jointe, corps du message, boite de réception, boite d'envoi, message lu, message non lu, brouillon, dossier, \ncourrier indésirable, spam, messagerie instantanée (chat), émoticône. » \n• [Savoir] Contenus communs aux deux volets — Énergie : Contextualisation des apprentissages \nAttendu officiel (élève) : « Associer des apprentissages à des activités quotidiennes ou professionnelles. » \n• [Savoir-faire] Contenus communs aux deux volets — Énergie : Adopter une posture ergonomique. \nAttendu officiel (élève) : « Appliquer une posture ergonomique adaptée. » \n• [Savoir] Contenus communs aux deux volets — Sécurité : Dangers et risques \nAttendu officiel (élève) : « Associer les risques et les dangers liés à l'environnement de travail*, aux consommables*, \naux outils, aux ustensiles, aux machines et aux techniques*. » \nJustification de l'ancrage : Cette leçon s'inscrit dans les contenus et attendus du référentiel d'éducation au numérique de \n1re année secondaire, car elle permet de revoir et de mobiliser les apprentissages abordés tout au long de l'année. Nous \navons conçu le jeu « Olé Pattes » comme une activité de révision de fin d'année qui reprend les quatre grands domaines du \nréférentiel : Informations et données, Communication et collaboration, Sécurité et Création de contenus.  À travers les huit \nsous-thèmes du jeu, les élèves sont amenés à réinvestir leurs connaissances de manière concrète et ludique. Ils doivent \nnotamment identifier et expliquer les éléments d'un ordinateur, utiliser le vocabulaire numérique adéquat, reconnaître des \nsituations de communication, repérer des messages suspects, réfléchir à leurs pratiques de publication sur Internet, choisir \nles logiciels adaptés à différentes intentions et comprendre des algorithmes simples.  L'intérêt formatif de cette leçon est de \npermettre aux élèves de consolider, vérifier et mobiliser leurs acquis tout en développant d'autres compétences \ntransversales. Le jeu favorise la coopération, la communication, l'argumentation, l'esprit critique, la résolution de \nproblèmes et la rapidité de réflexion. Il permet également à l'enseignant d'observer le niveau de maîtrise des élèves, de \nrepérer les éventuelles difficultés et d'identifier les notions qui nécessitent encore un approfondissement.  Enfin, le \ncaractère ludique et compétitif du jeu favorise la motivation et l'implication de tous les élèves, tout en leur permettant de \nrevoir l'ensemble des apprentissages de l'année dans un contexte dynamique et collaboratif. \n2. ÉDUCATION AUX MÉDIAS ET AU NUMÉRIQUE (CSEM & FWB) \nDimensions médiatiques mobilisées : Éducation AUX médias, Éducation PAR les médias, Éducation AVEC les médias \n\nCompétences CSEM : Comprendre le rôle des algorithmes et du filtrage automatisé • Protéger son identité numérique et \nses données personnelles • Adopter une posture citoyenne, respectueuse et bienveillante en ligne (nétiquette) • Vérifier la \nfiabilité d'une source et croiser les informations • Produire un message médiatique adapté à son public cible • Distinguer \nfaits, opinions, publicités et contenus trompeurs / générés par IA • Décoder la structure d'une page web ou d'un flux \nd'information • Respecter le droit d'auteur, les licences Creative Commons et le droit à l'image \nJustification réflexive : Le jeu « Olé Pattes » permet de travailler plusieurs compétences numériques et médiatiques \nissues du référentiel de 1re secondaire. Les élèves apprennent notamment à identifier et comprendre les composants d'un \nordinateur, à utiliser un vocabulaire numérique précis, à communiquer de manière adaptée, à adopter un comportement \nresponsable sur Internet, à reconnaître les risques liés aux messages suspects et à choisir les outils numériques appropriés \nen fonction de leurs besoins.  L'activité développe particulièrement l'esprit critique à travers les défis liés à la sécurité \nnumérique. Les élèves doivent analyser des messages, repérer les indices qui peuvent révéler une tentative suspecte et \njustifier leurs choix. Ils sont également amenés à réfléchir aux conséquences de leurs publications sur Internet et à \ndéterminer dans quelles conditions un contenu peut être partagé. Le choix du logiciel le plus adapté à une intention les \nencourage aussi à comparer différentes possibilités et à argumenter leur décision.  La créativité est principalement \nsollicitée dans les activités de dessin et d'explication, où les élèves doivent trouver différentes manières de faire comprendre \nun élément à leurs coéquipiers. Ils doivent sélectionner les informations essentielles, utiliser des mots-clés pertinents et \nadapter leur communication pour transmettre efficacement un message.  Enfin, le jeu encourage la coopération, l'écoute, \nl'argumentation et la résolution de problèmes. Les élèves ne se contentent donc pas de restituer des connaissances : ils \ndoivent les comprendre, les mobiliser dans différentes situations et justifier leurs choix. \n3. DÉMARCHE PÉDAGOGIQUE ACTIVE & ORGANISATION SOCIALE \nMéthodologie retenue : Ludopédagogie / Escape Game pédagogique \nOrganisation sociale : petits_groupes \nJustification méthodologique : Nous avons choisi la ludopédagogie, car notre objectif est de proposer une révision de fin \nd'année qui soit à la fois motivante, dynamique et formatrice. Le jeu « Olé Pattes » permet aux élèves de revoir l'ensemble \ndes notions abordées durant l'année en les plaçant dans des situations de défis et de coopération.  Les différentes \nmécaniques du jeu (chronomètre, cartes à défis, compétition entre équipes et rotation des rôles) encouragent les élèves à \nmobiliser rapidement leurs connaissances et à participer activement. Chaque épreuve nécessite de réutiliser des savoirs et \ndes savoir-faire travaillés en classe, que ce soit pour identifier les composants d'un ordinateur, communiquer, repérer des \ndangers sur Internet, choisir un logiciel adapté ou comprendre un algorithme.  L'élève devient acteur de ses apprentissages : \nil doit réfléchir, communiquer avec ses ",
+    "submittedAt": "2026-12-18 14:00",
     "driveSynced": true,
     "aiCorrection": {
       "status": "analyzed",
@@ -5112,12 +5319,12 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
           "justification": "Document clair, structuration lisible et rédaction soignée."
         }
       ],
-      "correctedAt": "2026-11-27 14:05",
+      "correctedAt": "2026-12-18 14:05",
       "modelUsed": "Évaluateur Didactique FMTTN (Révision critériée 2026)"
     }
   },
   {
-    "id": "file-real-0066",
+    "id": "file-real-0069",
     "userId": "user-e141977@student.hech.be",
     "userName": "Stephanie Mülverstedt",
     "userEmail": "e141977@student.hech.be",
@@ -5185,7 +5392,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0067",
+    "id": "file-real-0070",
     "userId": "user-e141977@student.hech.be",
     "userName": "Stephanie Mülverstedt",
     "userEmail": "e141977@student.hech.be",
@@ -5253,7 +5460,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0068",
+    "id": "file-real-0071",
     "userId": "user-e141977@student.hech.be",
     "userName": "Stephanie Mülverstedt",
     "userEmail": "e141977@student.hech.be",
@@ -5321,7 +5528,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0069",
+    "id": "file-real-0072",
     "userId": "user-e141977@student.hech.be",
     "userName": "Stephanie Mülverstedt",
     "userEmail": "e141977@student.hech.be",
@@ -5389,7 +5596,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0070",
+    "id": "file-real-0073",
     "userId": "user-e141977@student.hech.be",
     "userName": "Stephanie Mülverstedt",
     "userEmail": "e141977@student.hech.be",
@@ -5457,7 +5664,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0071",
+    "id": "file-real-0074",
     "userId": "user-e141977@student.hech.be",
     "userName": "Stephanie Mülverstedt",
     "userEmail": "e141977@student.hech.be",
@@ -5526,7 +5733,143 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0072",
+    "id": "file-real-0075",
+    "userId": "user-e141977@student.hech.be",
+    "userName": "Stephanie Mülverstedt",
+    "userEmail": "e141977@student.hech.be",
+    "exerciseId": "exercice-08",
+    "exerciseTitle": "Atelier 8 : Construire des grilles d'évaluation critériées",
+    "originalFileName": "MULVERSTEDT_Stephanie_Exercice_8_Construire_des_gril_2026-12-13.pdf",
+    "formattedFileName": "MULVERSTEDT_Stephanie_Exercice_8_Construire_des_gril_2026-12-13.pdf",
+    "fileType": "application/pdf",
+    "fileSize": 199640,
+    "fileUrl": "/travaux-etudiants/MULVERSTEDT_Stephanie_Exercice_8_Construire_des_gril_2026-12-13.pdf",
+    "dataUrl": "",
+    "driveUrl": "",
+    "extractedText": "Exercice 08 – Construire des grilles d’évaluation critériées \n1er cas : Éducation aux médias : info ou intox ? \nAnalyser des publications provenant des réseaux sociaux, vérifier leur fiabilité et justifier son \nanalyse. \nPour des élèves de 1ère secondaire, je vois  une auto-évaluation. Les grilles aideront l’élève à \nse remettre en question par rapport à l’esprit critique dont il a fait preuve face à l’info.  \nEn savoir, il y a l’identification de l’auteur, la date et l’URL. \nEn savoir-faire, repérer des indices de fiabilité et comparer plusieurs sources. \nEn compétence, questionner la crédibilité d’une information. \nJe complèterais éventuellement l’autoévaluation avec une évaluation entre pairs, seul moyen \nde pouvoir suivre chaque étape du comportement de l’élève évalué. \nLa situation de la potentielle fake news est très actuelle et pour de jeunes adolescents, j’ai \njugé approprié d’attendre d’eux qu’ils cherchent des infos sur le site sur lequel ils sont, la \ndate et l’auteur, qu’ils observent les affirmations véritables sans devoir trop les analyser et \nqu’ils cherchent si l’info est présente ailleurs, sans devoir pousser son raisonnement jusqu’à \nvérifier la fiabilité des infos ni justifier son analyse, ce qui serait beaucoup demander à des \n1ères \nLe niveau 4 est pensé comme un attendu dépassé, il faut que l’élève soit capable d’une vraie \nautonomie et fasse preuve d’initiative. \nCritère 1 – Identification de la source \nIndicateurs \nNiveau 1 \nInsuffisant \nNiveau 2 \nFragile \nNiveau 3 \nSatisfaisant \nNiveau 4 \nTrès bonne \nmaîtrise \nIdentifie le nom ou le \npseudonyme de \nl’auteur \nNe l’identifie \npas \nL’identifie avec \ndes erreurs \nL’identifie \ncorrectement \nL’identifie et \nrecherche des \ninformations \ncomplémentair\nes sur son \nidentité \nRepère la plateforme \nde publication \nNe la repère \npas \nLa repère avec \nhésitation \nLa repère \ncorrectement \nLa repère et \nidentifie les \ncaractéristiques \npertinentes de \nla plateforme \nIdentifie la date de \npublication \nNe la repère \npas \nLa repère avec \ndes erreurs \nRepère \ncorrectement la \ndate \nRepère la date \net tient compte \nde son actualité \ndans son \nanalyse \n\nCritère 2 – Analyse critique du contenu \nIndicateurs \nNiveau 1 \nInsuffisant \nNiveau 2 \nFragile \nNiveau 3 \nSatisfaisant \nNiveau 4 \nTrès bonne \nmaîtrise \nIdentifie les \nprincipales \naffirmations \nNe repère pas \nles affirmations \nEn repère \nquelques-unes, \nde manière \nincomplète \nRepère les \nprincipales \naffirmations \nRepère toutes \nles affirmations \nimportantes et \nles reformule \navec précision \nDistingue les faits des \nopinions \nNe fait pas la \ndistinction \nEffectue une \ndistinction \npartielle ou \nerronée \nDistingue \ncorrectement \nles faits des \nopinions \nDistingue les \nfaits, les \nopinions et les \ninterprétations \navec précision \n \nCritère 3 – Vérification des informations \n \nIndicateurs \nNiveau 1 \nInsuffisant \nNiveau 2 \nFragile \nNiveau 3 \nSatisfaisant \nNiveau 4 \nTrès bonne \nmaîtrise \nEffectue une \nrecherche \ncomplémentaire \nNe réalise \naucune \nrecherche \nRéalise une \nrecherche peu \npertinente ou \nincomplète \nEffectue une \nrecherche \npertinente \nEffectue une \nrecherche \nciblée et \napprofondie \nConsulte au moins \ndeux sources externes \nNe consulte \naucune source \nexterne \nConsulte une \nseule source ou \ndeux sources \nnon pertinentes \nConsulte au \nmoins deux \nsources \npertinentes \nConsulte \nplusieurs \nsources \npertinentes et \nindépendantes \n \n \n \n \n \n \n \n \n \n\n2e cas : Démontage et remontage d’un ordinateur \nDémonter un ordinateur, identifier ses composants, expliquer leur fonction et remonter \ncorrectement la machine. \nDans le référentiel des 3e années, champ d’apprentissage « Objets technologiques », on \ntrouve le savoir-faire suivant « appliquer des techniques de montage et de démontage d’un \nobjet technologique » avec l’attendu suivant : Démonter un objet technologique (en tout ou en \npartie) incluant un système automatisé, en utilisant des outils adaptés ; le remonter sur la base \nde traces du démontage. \nCes opérations de montage et démontage auront déjà été travaillées en 1ère (objet \ncomportant un circuit électrique simple avec outils adaptés en conservant des traces du \ndémontage) et en 2e (objet comportant une ou plusieurs machines simples et un circuit \nélectrique simple). \nEn savoir, on retrouve les caractéristiques et fonctionnements des objets technologiques. \nEn savoir-faire, l’élève doit appliquer des techniques de (dé)montage et lire un document \ntechnique. \nEn compétence, diagnostiquer le dysfonctionnement d’un objet technologique et intervenir. \nEn contenus communs, il y a les dangers et risques liés à la sécurité. D’ailleurs, l’ouverture du \nbloc d’alimentation doit être exclue de l’activité car il peut conserver des tensions \ndangereuses, même débranché. \nLa logique de progression serait de sécuriser, comprendre, démonter, remonter, puis \ncontrôler, ce qui a conduit à mon choix de critères. Chaque étape doit être suivie car on ne \npeut évaluer uniquement le fait que l’ordinateur fonctionne à la fin. Le respect des consignes \nde sécurité, la reconnaissance des composants et la méthode de démontage comptent \nautant. C’est une épreuve parfaite pour une évaluation sommative. \n \n \n \n \n \n \n \n \n \n \n \n\n Critère 1 – Respect des consignes de sécurité \nIndicateurs \nNiveau 1 \nInsuffisant \nNiveau 2 \nFragile \nNiveau 3 \nSatisfaisant \nNiveau 4 \nTrès bonne \nmaîtrise \nÉteint et débranche \nl’ordinateur \nNe réalise pas \nles opérations \nde sécurité \nRéalise une \npartie des \nopérations, \naprès rappel \nÉteint et \ndébranche \ncorrectement \nl’ordinateur \nRéalise \nspontanément \ntoutes les \nopérations \nnécessaires \nManipule les \ncomposants avec \nprécaution \nManipule les \ncomposants de \nmanière \ninadaptée \nManipule les \ncomposants \navec quelques \nmaladresses \nManipule les \ncomposants \ncorrectement \nManipule les \ncomposants \navec une \ngrande \nprécaution et \nune attention \nconstante \nUtilise les outils \nadaptés \nUtilise des \noutils \ninappropriés ou \ndangereux \nUtilise les outils \nadaptés avec \naide \nChoisit et \nutilise \ncorrectement \nles outils \nChoisit et \nutilise les outils \nde manière \nautonome et \nappropriée \n \nCritère 2 – Identification et connaissance des composants \nIndicateurs \nNiveau 1 \nInsuffisant \nNiveau 2 \nFragile \nNiveau 3 \nSatisfaisant \nNiveau 4 \nTrès bonne \nmaîtrise \nIdentifie les \nprincipaux \ncomposants internes \nN’identifie pas \nles composants \nIdentifie \nquelques \ncomposants \nIdentifie \ncorrectement \nles principaux \ncomposants \nIdentifie \nl’ensemble des \ncomposants \nattendus \nExplique la fonction \nprincipale de chaque \ncomposant \nNe connait pas \nleur fonction \nExplique \npartiellement \ncertaines \nfonctions \nExplique \ncorrectement la \nfonction des \nprincipaux \ncomposants \nExplique \nprécisément les \nfonctions et les \nrôles \ncomplémentair\nes des \ncomposants \nRepère les connexions \net les emplacements \nNe parvient pas \nà les repérer \nRepère \ncertaines \nconnexions et \ncertains \nemplacements \navec aide \nRepère \ncorrectement \nles connexions \net \nemplacements \nRepère \nprécisément les \nconnexions et \ncomprend leur \nutilité \n \n\nCritère 3 – Démontage de l’ordinateur \nIndicateurs \nNiveau 1 \nInsuffisant \nNiveau 2 \nFragile \nNiveau 3 \nSatisfaisant \nNiveau 4 \nTrès bonne \nmaîtrise \nSuit une procédure de \ndémontage logique \nNe parvient pas \nà suivre la \nprocédure  \nSuit la \nprocédure de \nmanière \ndésorganisée \nou avec aide \nRespecte les \ndifférentes \nétapes dans un \nordre cohérent \nSuit une \nprocédure \nstructurée et \nanticipe les \nétapes \nsuivantes \nDéconnecte \ncorrectement les \ncâbles et connecteurs \nNe parvient pas \nà les \ndéconnecter \ncorrectement \nDéconnecte \ncertains \néléments avec \ndifficulté \nDéconnecte \ncorrectement \nles câbles et \nconnecteurs \nDéconnecte \ntous les \néléments avec \nméthode et \nsans erreur  \nRetire les composants \nsans les endommager \nEndommage \nou risque \nd’endommager \nles composants \nRetire certains \ncomposants \navec difficulté \nou maladresse \nRetire les \ncomposants \ncorrectement \net sans les \nendommager \nRetire les \ncomposants \navec pré",
+    "submittedAt": "2026-12-13 14:00",
+    "driveSynced": true,
+    "aiCorrection": {
+      "status": "analyzed",
+      "suggestedScore": 9.4,
+      "maxScore": 10,
+      "rubricScores": {
+        "concordance": 2.44,
+        "didacticQuality": 2.35,
+        "criticalAnalysis": 2.35,
+        "formAndStructure": 2.26
+      },
+      "summary": "Excellente grille critériée (9.4/10) : Définition d'indicateurs observables et structuration à 4 degrés d'acquisition.",
+      "strengths": [
+        "Critères didactiques indépendants et sans chevauchement.",
+        "Indicateurs observables clairs pour chaque niveau d'acquisition.",
+        "Mobilisation judicieuse de l'évaluation formative et de l'auto-évaluation."
+      ],
+      "improvements": [
+        "Proposer une version simplifiée 'falc' à destination directe de l'élève."
+      ],
+      "nextSteps": "Poursuivre sur cette dynamique pour les prochaines étapes du projet.",
+      "detailedFeedback": "Votre travail sur Atelier 8 (Grilles critériées) témoigne d'un investissement sérieux. L'analyse est argumentée et les concepts clés sont bien assimilés (9.4/10).",
+      "criteriaTable": [
+        {
+          "name": "Concordance aux situations d'apprentissage & Exhaustivité (Critère A)",
+          "score": 2.44,
+          "maxScore": 2.5,
+          "justification": "Consignes respectées, traitement sérieux et cohérent du sujet."
+        },
+        {
+          "name": "Rigueur de la formulation critériée à 4 niveaux & Indicateurs observables (Critère B)",
+          "score": 2.35,
+          "maxScore": 2.5,
+          "justification": "Bonne exactitude conceptuelle et ancrage dans les compétences visées."
+        },
+        {
+          "name": "Articulation formative, auto-évaluation & régulation par les pairs (Critères C & D)",
+          "score": 2.35,
+          "maxScore": 2.5,
+          "justification": "Posture critique développée et pistes didactiques applicables."
+        },
+        {
+          "name": "Qualité rédactionnelle, Clarté & Transposition didactique (Critères E & H)",
+          "score": 2.26,
+          "maxScore": 2.5,
+          "justification": "Document clair, structuration lisible et rédaction soignée."
+        }
+      ],
+      "correctedAt": "2026-12-13 14:05",
+      "modelUsed": "Évaluateur Didactique FMTTN (Révision critériée 2026)"
+    }
+  },
+  {
+    "id": "file-real-0076",
+    "userId": "user-e141977@student.hech.be",
+    "userName": "Stephanie Mülverstedt",
+    "userEmail": "e141977@student.hech.be",
+    "exerciseId": "projet-jeu",
+    "exerciseTitle": "Travail Final — Projet Jeu de Société Didactique (Exercices + Préparation FMTTN + Jeu)",
+    "originalFileName": "MULVERSTEDT_Stephanie_Travail_Final_Projet_Jeu_de_So_2026-12-18.pdf",
+    "formattedFileName": "MULVERSTEDT_Stephanie_Travail_Final_Projet_Jeu_de_So_2026-12-18.pdf",
+    "fileType": "application/pdf",
+    "fileSize": 7497834,
+    "fileUrl": "/travaux-etudiants/MULVERSTEDT_Stephanie_Travail_Final_Projet_Jeu_de_So_2026-12-18.pdf",
+    "dataUrl": "",
+    "driveUrl": "",
+    "extractedText": "",
+    "submittedAt": "2026-12-18 14:00",
+    "driveSynced": true,
+    "aiCorrection": {
+      "status": "analyzed",
+      "suggestedScore": 8.0,
+      "maxScore": 10,
+      "rubricScores": {
+        "concordance": 2.08,
+        "didacticQuality": 2.0,
+        "criticalAnalysis": 2.0,
+        "formAndStructure": 1.92
+      },
+      "summary": "Dossier de projet ludopédagogique structuré (8.0/10) : Conception cohérente des règles, supports visuels et alignement FMTTN.",
+      "strengths": [
+        "Structuration claire des règles du jeu, de la mécanique ludique et des supports.",
+        "Alignement pertinent avec les compétences du référentiel FMTTN et l'éducation aux médias.",
+        "Intégration soignée des étapes de conception et de la préparation pédagogique."
+      ],
+      "improvements": [
+        "Veiller à rassembler l'ensemble des exercices réalisés en classe, la préparation FMTTN et le jeu final dans le dossier complet."
+      ],
+      "nextSteps": "Poursuivre sur cette dynamique pour les prochaines étapes du projet.",
+      "detailedFeedback": "Votre travail sur Projet Jeu de Société Didactique témoigne d'un investissement sérieux. L'analyse est argumentée et les concepts clés sont bien assimilés (8.0/10).",
+      "criteriaTable": [
+        {
+          "name": "Rassemble les exercices réalisés en classe en un fichier structuré (Critère A)",
+          "score": 2.08,
+          "maxScore": 2.5,
+          "justification": "Consignes respectées, traitement sérieux et cohérent du sujet."
+        },
+        {
+          "name": "Qualité didactique de la préparation réalisée avec l'assistant FMTTN (Critère B)",
+          "score": 2.0,
+          "maxScore": 2.5,
+          "justification": "Bonne exactitude conceptuelle et ancrage dans les compétences visées."
+        },
+        {
+          "name": "Qualité ludopédagogique et matérielle du jeu de société final (Critères C & D)",
+          "score": 2.0,
+          "maxScore": 2.5,
+          "justification": "Posture critique développée et pistes didactiques applicables."
+        },
+        {
+          "name": "Cohérence globale, ergonomie visuelle et réflexivité pédagogique (Critères E & H)",
+          "score": 1.92,
+          "maxScore": 2.5,
+          "justification": "Document clair, structuration lisible et rédaction soignée."
+        }
+      ],
+      "correctedAt": "2026-12-18 14:05",
+      "modelUsed": "Évaluateur Didactique FMTTN (Révision critériée 2026)"
+    }
+  },
+  {
+    "id": "file-real-0077",
     "userId": "user-e142155@student.hech.be",
     "userName": "Maude Pierre",
     "userEmail": "e142155@student.hech.be",
@@ -5594,7 +5937,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0073",
+    "id": "file-real-0078",
     "userId": "user-e142155@student.hech.be",
     "userName": "Maude Pierre",
     "userEmail": "e142155@student.hech.be",
@@ -5662,7 +6005,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0074",
+    "id": "file-real-0079",
     "userId": "user-e142155@student.hech.be",
     "userName": "Maude Pierre",
     "userEmail": "e142155@student.hech.be",
@@ -5730,7 +6073,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0075",
+    "id": "file-real-0080",
     "userId": "user-e142155@student.hech.be",
     "userName": "Maude Pierre",
     "userEmail": "e142155@student.hech.be",
@@ -5798,7 +6141,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0076",
+    "id": "file-real-0081",
     "userId": "user-e142155@student.hech.be",
     "userName": "Maude Pierre",
     "userEmail": "e142155@student.hech.be",
@@ -5866,7 +6209,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0077",
+    "id": "file-real-0082",
     "userId": "user-e142155@student.hech.be",
     "userName": "Maude Pierre",
     "userEmail": "e142155@student.hech.be",
@@ -5934,7 +6277,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0078",
+    "id": "file-real-0083",
     "userId": "user-e142155@student.hech.be",
     "userName": "Maude Pierre",
     "userEmail": "e142155@student.hech.be",
@@ -6003,7 +6346,143 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0079",
+    "id": "file-real-0084",
+    "userId": "user-e142155@student.hech.be",
+    "userName": "Maude Pierre",
+    "userEmail": "e142155@student.hech.be",
+    "exerciseId": "exercice-08",
+    "exerciseTitle": "Atelier 8 : Construire des grilles d'évaluation critériées",
+    "originalFileName": "PIERRE_Maude_Exercice_8_Construire_des_gril_2026-12-17.pdf",
+    "formattedFileName": "PIERRE_Maude_Exercice_8_Construire_des_gril_2026-12-17.pdf",
+    "fileType": "application/pdf",
+    "fileSize": 130434,
+    "fileUrl": "/travaux-etudiants/PIERRE_Maude_Exercice_8_Construire_des_gril_2026-12-17.pdf",
+    "dataUrl": "",
+    "driveUrl": "",
+    "extractedText": "Exercice 08 – Construire des grilles d’évaluation critériées \n1er cas : Éducation aux médias : info ou intox ? \nAnalyser des publications provenant des réseaux sociaux, vérifier leur fiabilité et justifier son \nanalyse. \nPour des élèves de 1ère secondaire, je vois  une auto-évaluation. Les grilles aideront l’élève à \nse remettre en question par rapport à l’esprit critique dont il a fait preuve face à l’info.  \nEn savoir, il y a l’identification de l’auteur, la date et l’URL. \nEn savoir-faire, repérer des indices de fiabilité et comparer plusieurs sources. \nEn compétence, questionner la crédibilité d’une information. \nJe complèterais éventuellement l’autoévaluation avec une évaluation entre pairs, seul moyen \nde pouvoir suivre chaque étape du comportement de l’élève évalué. \nLa situation de la potentielle fake news est très actuelle et pour de jeunes adolescents, j’ai \njugé approprié d’attendre d’eux qu’ils cherchent des infos sur le site sur lequel ils sont, la \ndate et l’auteur, qu’ils observent les affirmations véritables sans devoir trop les analyser et \nqu’ils cherchent si l’info est présente ailleurs, sans devoir pousser son raisonnement jusqu’à \nvérifier la fiabilité des infos ni justifier son analyse, ce qui serait beaucoup demander à des \n1ères \nLe niveau 4 est pensé comme un attendu dépassé, il faut que l’élève soit capable d’une vraie \nautonomie et fasse preuve d’initiative. \nCritère 1 – Identification de la source \nIndicateurs \nNiveau 1 \nInsuffisant \nNiveau 2 \nFragile \nNiveau 3 \nSatisfaisant \nNiveau 4 \nTrès bonne \nmaîtrise \nIdentifie le nom ou le \npseudonyme de \nl’auteur \nNe l’identifie \npas \nL’identifie avec \ndes erreurs \nL’identifie \ncorrectement \nL’identifie et \nrecherche des \ninformations \ncomplémentair\nes sur son \nidentité \nRepère la plateforme \nde publication \nNe la repère \npas \nLa repère avec \nhésitation \nLa repère \ncorrectement \nLa repère et \nidentifie les \ncaractéristiques \npertinentes de \nla plateforme \nIdentifie la date de \npublication \nNe la repère \npas \nLa repère avec \ndes erreurs \nRepère \ncorrectement la \ndate \nRepère la date \net tient compte \nde son actualité \ndans son \nanalyse \n\nCritère 2 – Analyse critique du contenu \nIndicateurs \nNiveau 1 \nInsuffisant \nNiveau 2 \nFragile \nNiveau 3 \nSatisfaisant \nNiveau 4 \nTrès bonne \nmaîtrise \nIdentifie les \nprincipales \naffirmations \nNe repère pas \nles affirmations \nEn repère \nquelques-unes, \nde manière \nincomplète \nRepère les \nprincipales \naffirmations \nRepère toutes \nles affirmations \nimportantes et \nles reformule \navec précision \nDistingue les faits des \nopinions \nNe fait pas la \ndistinction \nEffectue une \ndistinction \npartielle ou \nerronée \nDistingue \ncorrectement \nles faits des \nopinions \nDistingue les \nfaits, les \nopinions et les \ninterprétations \navec précision \n \nCritère 3 – Vérification des informations \n \nIndicateurs \nNiveau 1 \nInsuffisant \nNiveau 2 \nFragile \nNiveau 3 \nSatisfaisant \nNiveau 4 \nTrès bonne \nmaîtrise \nEffectue une \nrecherche \ncomplémentaire \nNe réalise \naucune \nrecherche \nRéalise une \nrecherche peu \npertinente ou \nincomplète \nEffectue une \nrecherche \npertinente \nEffectue une \nrecherche \nciblée et \napprofondie \nConsulte au moins \ndeux sources externes \nNe consulte \naucune source \nexterne \nConsulte une \nseule source ou \ndeux sources \nnon pertinentes \nConsulte au \nmoins deux \nsources \npertinentes \nConsulte \nplusieurs \nsources \npertinentes et \nindépendantes \n \n \n \n \n \n \n \n \n \n\n2e cas : Démontage et remontage d’un ordinateur \nDémonter un ordinateur, identifier ses composants, expliquer leur fonction et remonter \ncorrectement la machine. \nDans le référentiel des 3e années, champ d’apprentissage « Objets technologiques », on \ntrouve le savoir-faire suivant « appliquer des techniques de montage et de démontage d’un \nobjet technologique » avec l’attendu suivant : Démonter un objet technologique (en tout ou en \npartie) incluant un système automatisé, en utilisant des outils adaptés ; le remonter sur la base \nde traces du démontage. \nCes opérations de montage et démontage auront déjà été travaillées en 1ère (objet \ncomportant un circuit électrique simple avec outils adaptés en conservant des traces du \ndémontage) et en 2e (objet comportant une ou plusieurs machines simples et un circuit \nélectrique simple). \nEn savoir, on retrouve les caractéristiques et fonctionnements des objets technologiques. \nEn savoir-faire, l’élève doit appliquer des techniques de (dé)montage et lire un document \ntechnique. \nEn compétence, diagnostiquer le dysfonctionnement d’un objet technologique et intervenir. \nEn contenus communs, il y a les dangers et risques liés à la sécurité. D’ailleurs, l’ouverture du \nbloc d’alimentation doit être exclue de l’activité car il peut conserver des tensions \ndangereuses, même débranché. \nLa logique de progression serait de sécuriser, comprendre, démonter, remonter, puis \ncontrôler, ce qui a conduit à mon choix de critères. Chaque étape doit être suivie car on ne \npeut évaluer uniquement le fait que l’ordinateur fonctionne à la fin. Le respect des consignes \nde sécurité, la reconnaissance des composants et la méthode de démontage comptent \nautant. C’est une épreuve parfaite pour une évaluation sommative. \n \n \n \n \n \n \n \n \n \n \n \n\n Critère 1 – Respect des consignes de sécurité \nIndicateurs \nNiveau 1 \nInsuffisant \nNiveau 2 \nFragile \nNiveau 3 \nSatisfaisant \nNiveau 4 \nTrès bonne \nmaîtrise \nÉteint et débranche \nl’ordinateur \nNe réalise pas \nles opérations \nde sécurité \nRéalise une \npartie des \nopérations, \naprès rappel \nÉteint et \ndébranche \ncorrectement \nl’ordinateur \nRéalise \nspontanément \ntoutes les \nopérations \nnécessaires \nManipule les \ncomposants avec \nprécaution \nManipule les \ncomposants de \nmanière \ninadaptée \nManipule les \ncomposants \navec quelques \nmaladresses \nManipule les \ncomposants \ncorrectement \nManipule les \ncomposants \navec une \ngrande \nprécaution et \nune attention \nconstante \nUtilise les outils \nadaptés \nUtilise des \noutils \ninappropriés ou \ndangereux \nUtilise les outils \nadaptés avec \naide \nChoisit et \nutilise \ncorrectement \nles outils \nChoisit et \nutilise les outils \nde manière \nautonome et \nappropriée \n \nCritère 2 – Identification et connaissance des composants \nIndicateurs \nNiveau 1 \nInsuffisant \nNiveau 2 \nFragile \nNiveau 3 \nSatisfaisant \nNiveau 4 \nTrès bonne \nmaîtrise \nIdentifie les \nprincipaux \ncomposants internes \nN’identifie pas \nles composants \nIdentifie \nquelques \ncomposants \nIdentifie \ncorrectement \nles principaux \ncomposants \nIdentifie \nl’ensemble des \ncomposants \nattendus \nExplique la fonction \nprincipale de chaque \ncomposant \nNe connait pas \nleur fonction \nExplique \npartiellement \ncertaines \nfonctions \nExplique \ncorrectement la \nfonction des \nprincipaux \ncomposants \nExplique \nprécisément les \nfonctions et les \nrôles \ncomplémentair\nes des \ncomposants \nRepère les connexions \net les emplacements \nNe parvient pas \nà les repérer \nRepère \ncertaines \nconnexions et \ncertains \nemplacements \navec aide \nRepère \ncorrectement \nles connexions \net \nemplacements \nRepère \nprécisément les \nconnexions et \ncomprend leur \nutilité \n \n\nCritère 3 – Démontage de l’ordinateur \nIndicateurs \nNiveau 1 \nInsuffisant \nNiveau 2 \nFragile \nNiveau 3 \nSatisfaisant \nNiveau 4 \nTrès bonne \nmaîtrise \nSuit une procédure de \ndémontage logique \nNe parvient pas \nà suivre la \nprocédure  \nSuit la \nprocédure de \nmanière \ndésorganisée \nou avec aide \nRespecte les \ndifférentes \nétapes dans un \nordre cohérent \nSuit une \nprocédure \nstructurée et \nanticipe les \nétapes \nsuivantes \nDéconnecte \ncorrectement les \ncâbles et connecteurs \nNe parvient pas \nà les \ndéconnecter \ncorrectement \nDéconnecte \ncertains \néléments avec \ndifficulté \nDéconnecte \ncorrectement \nles câbles et \nconnecteurs \nDéconnecte \ntous les \néléments avec \nméthode et \nsans erreur  \nRetire les composants \nsans les endommager \nEndommage \nou risque \nd’endommager \nles composants \nRetire certains \ncomposants \navec difficulté \nou maladresse \nRetire les \ncomposants \ncorrectement \net sans les \nendommager \nRetire les \ncomposants \navec pré",
+    "submittedAt": "2026-12-17 14:00",
+    "driveSynced": true,
+    "aiCorrection": {
+      "status": "analyzed",
+      "suggestedScore": 9.4,
+      "maxScore": 10,
+      "rubricScores": {
+        "concordance": 2.44,
+        "didacticQuality": 2.35,
+        "criticalAnalysis": 2.35,
+        "formAndStructure": 2.26
+      },
+      "summary": "Excellente grille critériée (9.4/10) : Définition d'indicateurs observables et structuration à 4 degrés d'acquisition.",
+      "strengths": [
+        "Critères didactiques indépendants et sans chevauchement.",
+        "Indicateurs observables clairs pour chaque niveau d'acquisition.",
+        "Mobilisation judicieuse de l'évaluation formative et de l'auto-évaluation."
+      ],
+      "improvements": [
+        "Proposer une version simplifiée 'falc' à destination directe de l'élève."
+      ],
+      "nextSteps": "Poursuivre sur cette dynamique pour les prochaines étapes du projet.",
+      "detailedFeedback": "Votre travail sur Atelier 8 (Grilles critériées) témoigne d'un investissement sérieux. L'analyse est argumentée et les concepts clés sont bien assimilés (9.4/10).",
+      "criteriaTable": [
+        {
+          "name": "Concordance aux situations d'apprentissage & Exhaustivité (Critère A)",
+          "score": 2.44,
+          "maxScore": 2.5,
+          "justification": "Consignes respectées, traitement sérieux et cohérent du sujet."
+        },
+        {
+          "name": "Rigueur de la formulation critériée à 4 niveaux & Indicateurs observables (Critère B)",
+          "score": 2.35,
+          "maxScore": 2.5,
+          "justification": "Bonne exactitude conceptuelle et ancrage dans les compétences visées."
+        },
+        {
+          "name": "Articulation formative, auto-évaluation & régulation par les pairs (Critères C & D)",
+          "score": 2.35,
+          "maxScore": 2.5,
+          "justification": "Posture critique développée et pistes didactiques applicables."
+        },
+        {
+          "name": "Qualité rédactionnelle, Clarté & Transposition didactique (Critères E & H)",
+          "score": 2.26,
+          "maxScore": 2.5,
+          "justification": "Document clair, structuration lisible et rédaction soignée."
+        }
+      ],
+      "correctedAt": "2026-12-17 14:05",
+      "modelUsed": "Évaluateur Didactique FMTTN (Révision critériée 2026)"
+    }
+  },
+  {
+    "id": "file-real-0085",
+    "userId": "user-e142155@student.hech.be",
+    "userName": "Maude Pierre",
+    "userEmail": "e142155@student.hech.be",
+    "exerciseId": "projet-jeu",
+    "exerciseTitle": "Travail Final — Projet Jeu de Société Didactique (Exercices + Préparation FMTTN + Jeu)",
+    "originalFileName": "PIERRE_Maude_Travail_Final_Projet_Jeu_de_So_2026-12-18.pdf",
+    "formattedFileName": "PIERRE_Maude_Travail_Final_Projet_Jeu_de_So_2026-12-18.pdf",
+    "fileType": "application/pdf",
+    "fileSize": 7497834,
+    "fileUrl": "/travaux-etudiants/PIERRE_Maude_Travail_Final_Projet_Jeu_de_So_2026-12-18.pdf",
+    "dataUrl": "",
+    "driveUrl": "",
+    "extractedText": "",
+    "submittedAt": "2026-12-18 14:00",
+    "driveSynced": true,
+    "aiCorrection": {
+      "status": "analyzed",
+      "suggestedScore": 8.0,
+      "maxScore": 10,
+      "rubricScores": {
+        "concordance": 2.08,
+        "didacticQuality": 2.0,
+        "criticalAnalysis": 2.0,
+        "formAndStructure": 1.92
+      },
+      "summary": "Dossier de projet ludopédagogique structuré (8.0/10) : Conception cohérente des règles, supports visuels et alignement FMTTN.",
+      "strengths": [
+        "Structuration claire des règles du jeu, de la mécanique ludique et des supports.",
+        "Alignement pertinent avec les compétences du référentiel FMTTN et l'éducation aux médias.",
+        "Intégration soignée des étapes de conception et de la préparation pédagogique."
+      ],
+      "improvements": [
+        "Veiller à rassembler l'ensemble des exercices réalisés en classe, la préparation FMTTN et le jeu final dans le dossier complet."
+      ],
+      "nextSteps": "Poursuivre sur cette dynamique pour les prochaines étapes du projet.",
+      "detailedFeedback": "Votre travail sur Projet Jeu de Société Didactique témoigne d'un investissement sérieux. L'analyse est argumentée et les concepts clés sont bien assimilés (8.0/10).",
+      "criteriaTable": [
+        {
+          "name": "Rassemble les exercices réalisés en classe en un fichier structuré (Critère A)",
+          "score": 2.08,
+          "maxScore": 2.5,
+          "justification": "Consignes respectées, traitement sérieux et cohérent du sujet."
+        },
+        {
+          "name": "Qualité didactique de la préparation réalisée avec l'assistant FMTTN (Critère B)",
+          "score": 2.0,
+          "maxScore": 2.5,
+          "justification": "Bonne exactitude conceptuelle et ancrage dans les compétences visées."
+        },
+        {
+          "name": "Qualité ludopédagogique et matérielle du jeu de société final (Critères C & D)",
+          "score": 2.0,
+          "maxScore": 2.5,
+          "justification": "Posture critique développée et pistes didactiques applicables."
+        },
+        {
+          "name": "Cohérence globale, ergonomie visuelle et réflexivité pédagogique (Critères E & H)",
+          "score": 1.92,
+          "maxScore": 2.5,
+          "justification": "Document clair, structuration lisible et rédaction soignée."
+        }
+      ],
+      "correctedAt": "2026-12-18 14:05",
+      "modelUsed": "Évaluateur Didactique FMTTN (Révision critériée 2026)"
+    }
+  },
+  {
+    "id": "file-real-0086",
     "userId": "user-e142655@student.hech.be",
     "userName": "Marielle Van Dijk",
     "userEmail": "e142655@student.hech.be",
@@ -6071,7 +6550,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0080",
+    "id": "file-real-0087",
     "userId": "user-e142655@student.hech.be",
     "userName": "Marielle Van Dijk",
     "userEmail": "e142655@student.hech.be",
@@ -6139,7 +6618,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0081",
+    "id": "file-real-0088",
     "userId": "user-e142655@student.hech.be",
     "userName": "Marielle Van Dijk",
     "userEmail": "e142655@student.hech.be",
@@ -6207,7 +6686,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0082",
+    "id": "file-real-0089",
     "userId": "user-e142655@student.hech.be",
     "userName": "Marielle Van Dijk",
     "userEmail": "e142655@student.hech.be",
@@ -6275,7 +6754,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0083",
+    "id": "file-real-0090",
     "userId": "user-e142655@student.hech.be",
     "userName": "Marielle Van Dijk",
     "userEmail": "e142655@student.hech.be",
@@ -6343,7 +6822,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0084",
+    "id": "file-real-0091",
     "userId": "user-e142655@student.hech.be",
     "userName": "Marielle Van Dijk",
     "userEmail": "e142655@student.hech.be",
@@ -6411,7 +6890,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0085",
+    "id": "file-real-0092",
     "userId": "user-e142655@student.hech.be",
     "userName": "Marielle Van Dijk",
     "userEmail": "e142655@student.hech.be",
@@ -6480,7 +6959,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0086",
+    "id": "file-real-0093",
     "userId": "user-e142655@student.hech.be",
     "userName": "Marielle Van Dijk",
     "userEmail": "e142655@student.hech.be",
@@ -6548,7 +7027,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0087",
+    "id": "file-real-0094",
     "userId": "user-e161029@student.hech.be",
     "userName": "Jordan Casamento",
     "userEmail": "e161029@student.hech.be",
@@ -6616,7 +7095,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0088",
+    "id": "file-real-0095",
     "userId": "user-e161029@student.hech.be",
     "userName": "Jordan Casamento",
     "userEmail": "e161029@student.hech.be",
@@ -6684,7 +7163,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0089",
+    "id": "file-real-0096",
     "userId": "user-e161029@student.hech.be",
     "userName": "Jordan Casamento",
     "userEmail": "e161029@student.hech.be",
@@ -6752,7 +7231,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0090",
+    "id": "file-real-0097",
     "userId": "user-e161029@student.hech.be",
     "userName": "Jordan Casamento",
     "userEmail": "e161029@student.hech.be",
@@ -6820,7 +7299,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0091",
+    "id": "file-real-0098",
     "userId": "user-e161029@student.hech.be",
     "userName": "Jordan Casamento",
     "userEmail": "e161029@student.hech.be",
@@ -6888,21 +7367,21 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0092",
+    "id": "file-real-0099",
     "userId": "user-e161029@student.hech.be",
     "userName": "Jordan Casamento",
     "userEmail": "e161029@student.hech.be",
     "exerciseId": "projet-jeu",
     "exerciseTitle": "Travail Final — Projet Jeu de Société Didactique (Exercices + Préparation FMTTN + Jeu)",
-    "originalFileName": "CASAMENTO_Jordan_Travail_Final_Projet_Jeu_de_So_2026-11-22 (2).pdf",
-    "formattedFileName": "CASAMENTO_Jordan_Travail_Final_Projet_Jeu_de_So_2026-11-22 (2).pdf",
-    "fileType": "application/pdf",
-    "fileSize": 2947410,
-    "fileUrl": "/travaux-etudiants/CASAMENTO_Jordan_Travail_Final_Projet_Jeu_de_So_2026-11-22 (2).pdf",
+    "originalFileName": "CASAMENTO_Jordan_Travail_Final_Projet_Jeu_de_So_2026-12-17 (1).docx",
+    "formattedFileName": "CASAMENTO_Jordan_Travail_Final_Projet_Jeu_de_So_2026-12-17 (1).docx",
+    "fileType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "fileSize": 20069,
+    "fileUrl": "/travaux-etudiants/CASAMENTO_Jordan_Travail_Final_Projet_Jeu_de_So_2026-12-17 (1).docx",
     "dataUrl": "",
     "driveUrl": "",
-    "extractedText": "L I V R E T  D E  R È G L E S\nLe Défi\ndes Marches\nLe jeu de course autour de la création de contenu\net de la culture numérique\n2 à 6 joueurs\n1 dé spécial\n4 familles de cartes\nR ÉPONDRE · GAGNER DES JETONS · GRIMPER\n\n1\nBienvenue dans le défi\nConnaissances, réflexion et stratégie\nLe Défi des Marches est un jeu de course. Chaque joueur grimpe le plateau\nmarche après marche… mais personne n'avance gratuitement ! Pour\nprogresser, il faut gagner des jetons en répondant à des cartes sur\nl'intelligence artificielle, la sécurité numérique, la création de contenu et la\nculture Internet.\nUne fois gagnés, les jetons se dépensent : pour monter, ou pour faire\nredescendre un adversaire. À vous de choisir le bon moment.\n🏆 But du jeu\nÊtre le premier joueur à atteindre la case Arrivée.\nLe matériel\n▦\n1 plateau\n11 marches entre la case Départ et la\ncase Arrivée.\n⚄\n1 dé personnalisé\nFaces 1, 2, 3, 4, BOUUH ! et EXTRA !\n▤\n4 paquets de cartes\nUn paquet par valeur : 1, 2, 3 et 4\njetons.\n◉\nDes jetons\nLa monnaie du jeu, placée dans une\nréserve commune.\n♟\n1 pion par joueur\nUne couleur différente pour chacun.\n⧉\nCe livret de règles\nLes règles complètes et un aide-\nmémoire au dos.\nLe Défi des Marches · 2\n\n2\nMise en place\nAvant la première partie\n1\nPosez le plateau au centre de la table. Chaque joueur place son pion\nsur la case Départ.\n2\nMélangez chaque paquet de cartes séparément et posez les 4\npaquets face cachée à côté du plateau, du 1 au 4.\n3\nChaque joueur reçoit 2 jetons pour commencer. Le reste forme la \nréserve.\n4\nLe joueur le plus jeune commence. On joue ensuite dans le sens des\naiguilles d'une montre.\n3\nLe dé spécial\nIl décide de la carte que vous allez jouer\n1\nPiochez une carte à 1 jeton.\n2\nPiochez une carte à 2 jetons.\n3\nPiochez une carte à 3 jetons.\n4\nPiochez une carte à 4 jetons.\nBOUUH !\n-2 JETONS\nVous perdez 2 jetons (remis\ndans la réserve). Pas de carte\nce tour-ci.\nEXTRA !\nCHOIX LIBRE\nVous choisissez le paquet\ndans lequel vous piochez.\nAvec BOUUH !, un joueur qui a moins de 2 jetons rend seulement ce\nqu'il possède. On ne peut jamais avoir moins de 0 jeton.\nLe Défi des Marches · 3\n\n4\nLes cartes\nPlus une carte rapporte, plus la question est exigeante\nGAIN\nTYPE DE QUESTION\nDIFFICULTÉ\n1 jeton\nVrai ou faux\nTrès accessible\n2 jetons\nQCM\nAccessible\n3 jetons\nQuestion ouverte facile\nIntermédiaire\n4 jetons\nQuestion ouverte plus complexe\nPlus exigeant\nLes 4 familles de cartes\nDans chaque paquet, les cartes mélangent les quatre familles suivantes.\nIA ou pas ?\nUne image est montrée. Le joueur doit dire si elle a été créée par une\nintelligence artificielle ou non.\nIA\nSécurité numérique\nUne question sur la sécurité en ligne, souvent sous forme de QCM.\nExemple : parmi quatre mots de passe, lequel est le plus sécurisé ? Ou bien :\ndeux mots de passe sont proposés, l'un, les deux ou aucun sont-ils sûrs ?\n🔒\nCréation de contenu\nUne question ouverte : citer un nombre donné de logiciels, de\nréalisateurs ou d'autres exemples liés à la création de contenu.\n▶\nMèmes et références Internet\nCompléter un mème ou une référence connue, ou retrouver une\nréférence à partir d'une image.\n☺\nLe Défi des Marches · 4\n\n5\nDéroulement d'un tour\nÀ votre tour, suivez ces étapes dans l'ordre\n1\nLancez le dé. Il indique le paquet dans lequel piocher (voir page 3).\n2\nVotre voisin de droite pioche la carte et vous la lit à voix haute. Il est le\nseul à voir la réponse. Vous avez 30 secondes pour répondre.\n3\nBonne réponse ? Prenez dans la réserve le nombre de jetons indiqué\nsur la carte.\nMauvaise réponse ? Vous ne gagnez rien, mais vous ne perdez rien\nnon plus.\n4\nDépensez vos jetons… ou gardez-les. Vous pouvez faire jusqu'à 2\nactions (voir ci-dessous), même si vous avez mal répondu.\n5\nLa carte jouée est placée sous son paquet. C'est au joueur suivant.\n6\nLes actions\nPayez les jetons à la réserve pour agir\n3 jetons\n⬆ Monter\n4 jetons\n⬇ Faire reculer\nAu maximum 2 actions par tour, dans n'importe quelle combinaison\n(monter deux fois, faire reculer deux fois, ou une de chaque).\nUn pion ne peut jamais redescendre plus bas que la case Départ.\nPlusieurs pions peuvent se trouver sur la même marche.\nAvancez votre pion d'une marche.\nFaites descendre un adversaire d'une\nmarche.\n• \n• \n• \nLe Défi des Marches · 5\n\n7\nFin de la partie\nQui atteint le sommet ?\nLe premier joueur qui atteint la case Arrivée\ngagne immédiatement la partie ! 🏆\nComme on joue chacun à son tour, deux joueurs ne peuvent pas arriver en\nmême temps : il n'y a jamais d'égalité.\nComment valider une réponse ?\nVrai/faux et QCM : la réponse doit être exactement celle de la carte.\nQuestions ouvertes : il faut donner le nombre d'éléments demandé. Une\nréponse proche est acceptée si l'idée est juste (orthographe\napproximative, nom partiel…).\nEn cas de doute, les autres joueurs votent. En cas d'égalité des votes, la\nréponse est acceptée.\nQuestions fréquentes\nPuis-je faire reculer un joueur qui est sur la case Départ ?\nNon, il est déjà tout en bas.\nDois-je dépenser mes jetons à chaque tour ?\nNon. Vous pouvez économiser pour faire deux actions plus tard.\nUn paquet est vide ?\nMélangez les cartes déjà jouées de ce paquet pour le reformer.\nJe tombe sur une carte déjà vue ?\nLe lecteur la remet sous le paquet et en pioche une autre.\nConseil de stratégie : garder des jetons protège d'un BOUUH !, mais un\nadversaire proche de l'Arrivée peut vous obliger à dépenser 4 jetons\npour le freiner. Surveillez la course !\nPartie rapide : si le temps est compté, faites passer le prix de la montée\nà 2 jetons.\n• \n• \n• \nLe Défi des Marches · 6\n\nAide-mémoire\nTout le jeu en un coup d'œil\nUN TOUR DE JEU\nLancer le dé.\nLe voisin de droite lit la carte (30 s pour répondre).\nBonne réponse = gagner les jetons de la carte.\nJusqu'à 2 actions.\nJoueur suivant.\nLE DÉ\n1 · 2 · 3 · 4\nCarte de cette valeur\nBOUUH !\n-2 jetons, pas de carte\nEXTRA !\nChoix libre du paquet\nLES ACTIONS\n⬆ Monter d'une marche\n3 jetons\n⬇ Faire reculer un adversaire\n4 jetons\nLimite\n2 actions par tour\nDÉPART\nJetons au début\n2 par joueur\nPremier joueur\nLe plus jeune\n1. \n2. \n3. \n4. \n5. \nLe Défi des Marches · 7\n\nLE DÉFI DES MARCHES\nDocument de correction · Réponses attendues et critères de validation\n1\nLE DÉFI\nDES MARCHES\nUn document de référence pour vérifier les réponses, accompagner les\néchanges\net harmoniser la correction pendant la partie.\nIA OU NON ?\nSÉCURITÉ NUMÉRIQUE\nCRÉATION DE CONTENU\nMÈMES ET RÉFÉRENCES\nINTERNET\nComment utiliser ce corrigé ?\n• Niveaux 1 et 2 : vérifier la réponse exacte (vrai/faux ou lettre du QCM).\n• Niveaux 3 et 4 : accepter les formulations équivalentes si les idées attendues sont présentes.\n• Pour les cartes « IA ou non ? », la réponse dépend du visuel réellement choisi et vérifié avant l’impression.\nCORRIGÉ · BANQUE DE 46 QUESTIONS\nCORRIGÉ DES 46 QUESTIONS\n\nLE DÉFI DES MARCHES\nCORRIGÉ · BANQUE DE 40 QUESTIONS\nDocument de correction · Réponses attendues et critères de validation\n2\nNIVEAU 1\nVrai ou faux · 1 jeton\nCARTE 01 · Sécurité numérique\nUn mot de passe composé uniquement de son prénom et de sa date de naissance est un\nmot de passe sécurisé.\nRéponse : FAUX\nUn mot de passe doit être difficile à deviner. Les informations personnelles sont facilement identifiables.\nCARTE 02 · IA ou non ?\nCette image a été créée à l’aide d’une intelligence artificielle.\nRéponse : VRAI\nPrévoir une image générée par IA et vérifier son origine avant l’impression.\nCARTE 03 · Mèmes et références Internet\nLe célèbre mème « Doge » représente un chien de race Shiba Inu.\nRéponse : VRAI\nCARTE 04 · Création de contenu\nCanva est un outil numérique qui permet de créer des affiches, des présentations et des\npublications pour les réseaux sociaux.\nRéponse : VRAI\n16 cartes\n\nLE DÉFI DES MARCHES\nCORRIGÉ · BANQUE DE 40 QUESTIONS\nDocument de correction · Réponses attendues et critères de validation\n3\nNIVEAU 1 · SUITE\nCARTE 05 · Sécurité numérique\nIl est conseillé de communiquer son mot de passe à ses amis pour qu’ils puissent utiliser\nson compte.\nRéponse : FAUX\nUn mot de passe doit rester personnel et confidentiel.\nCARTE 06 · IA ou non ?\nCette illustr",
-    "submittedAt": "2026-11-22 14:00",
+    "extractedText": "PRÉPARATION DE LEÇON\nLe Défi des Marches\nJouer pour réinvestir ses connaissances sur l'IA, la sécurité numérique, la création de contenu et la culture Internet\n1. Situation de la leçon\nCette leçon se situe en fin de séquence sur la culture et la sécurité numériques. Elle prend la forme d'une activité de réinvestissement et de consolidation : les élèves jouent au jeu de société « Le Défi des Marches », que nous avons conçu, puis l'enseignant organise une mise en commun pour structurer les savoirs rencontrés pendant la partie.\nLe jeu poursuit un double but. D'une part, il permet de vérifier, de façon ludique et peu stressante, ce que les élèves savent déjà. D'autre part, les erreurs commises pendant la partie servent de point de départ à la structuration.\nPrérequis\nAvoir déjà rencontré en classe les notions de données personnelles, de mot de passe et de cyberharcèlement.\nSavoir lire une question et y répondre oralement en groupe.\nPour les cartes « IA ou pas ? » : avoir déjà entendu parler des images générées par intelligence artificielle (pas de prérequis technique).\n2. Ancrage dans le référentiel\nRéférentiel de Formation manuelle, technique, technologique et numérique (FMTTN) du tronc commun, volet « numérique ».\n3. Objectifs\nObjectif général\nAu terme de la leçon, l'élève aura réinvesti et consolidé ses connaissances sur la sécurité numérique, les images générées par IA, la création de contenu et la culture Internet, en les mobilisant dans un contexte de jeu.\nObjectifs spécifiques — l'élève sera capable de :\n1. choisir le mot de passe le plus sûr parmi plusieurs propositions et justifier son choix à l'aide d'au moins deux critères (longueur, mélange de caractères, absence d'informations personnelles…) ;\n2. dire si une image a été générée par IA et appuyer sa réponse sur au moins un indice observable ;\n3. citer des outils utilisés pour créer du contenu numérique (logiciels de montage, de dessin, de retouche…) ;\n4. adopter une attitude respectueuse à propos des mèmes et des contenus partagés (droit à l'image, humour qui ne blesse personne) ;\n5. respecter les règles du jeu et le rôle qui lui est attribué au sein du groupe.\n4. Matériel et organisation\nMatériel\n1 exemplaire du jeu par groupe : plateau, dé personnalisé, 4 paquets de cartes, jetons, pions.\n1 livret de règles par groupe (version imprimée du livret).\n1 minuteur visible par toute la classe (projeté au TBI ou sur un téléphone).\n2 images projetées pour l'accroche (une réelle, une générée par IA).\nLa grille d'observation de l'enseignant (annexe 1).\nLa fiche de synthèse élève (annexe 2) et les tickets de sortie (annexe 3), photocopiés.\nOrganisation de la classe\nGroupes de 4 à 5 élèves, constitués à l'avance par l'enseignant (groupes hétérogènes).\nTables regroupées en îlots avant l'arrivée des élèves pour gagner du temps.\nDans chaque groupe, un gardien du temps (30 secondes par réponse) et un banquier (gère la réserve de jetons). Le lecteur de la carte change à chaque tour : c'est toujours le voisin de droite du joueur actif.\n5. Déroulement de la leçon\nTotal : 50 minutes.\n6. Différenciation\nLe jeu différencie déjà par lui-même : les cartes vont du vrai/faux (1 jeton) à la question ouverte plus complexe (4 jetons), et la face EXTRA ! permet à l'élève de choisir le niveau qui lui convient.\nÉlèves en difficulté de lecture : la carte est toujours lue à voix haute par un camarade ; l'élève peut demander une seconde lecture.\nÉlèves allophones ou peu à l'aise : possibilité de jouer en binôme avec un camarade sur un même pion.\nGroupes rapides ou élèves experts : inventer une nouvelle carte (question + réponse) pour enrichir le jeu ; elle sera vérifiée par l'enseignant.\nConstitution des groupes : groupes hétérogènes pour que chaque groupe compte au moins un élève à l'aise avec la lecture et les règles.\n7. Évaluation\nL'évaluation est formative : aucune note n'est attribuée. Elle s'appuie sur trois sources :\nla grille d'observation remplie pendant la partie (annexe 1) ;\nles échanges lors de la structuration ;\nle ticket de sortie (annexe 3), qui permet de repérer ce que les élèves retiennent et les questions à reprendre lors de la leçon suivante.\nLes cartes qui ont posé le plus de difficultés serviront de point de départ à une éventuelle remédiation.\n8. Points de vigilance\nGestion du temps : la partie doit s'arrêter au signal, même si elle est passionnante, pour préserver le temps de structuration.\nBruit : rappeler avant la partie qu'on parle à voix basse ; le gardien du temps peut aussi veiller au volume.\nContestations : prévoir une règle claire (livret, puis vote du groupe) et ne pas passer la partie à arbitrer.\nContenu des cartes « mèmes » : vérifier à l'avance qu'aucune référence n'est inadaptée à des élèves de 12-13 ans ni ne se moque d'une personne réelle.\nMatériel : compter les cartes et les jetons avant et après la leçon.\nAnnexe 1 — Grille d'observation\nÀ remplir pendant la partie. Codes : ✓ acquis · ~ en cours · ✗ pas encore · — non observé.\nCartes qui posent problème (à reprendre en structuration) :\nAnnexe 2 — Fiche de synthèse (élève)\nNom : ……………………………………  Classe : ………  Date : ………………\nProposition de contenu, à construire avec les élèves pendant la phase de structuration (les pointillés permettent d'ajouter leurs propres idées).\nAnnexe 3 — Ticket de sortie\nTrois tickets par page, à découper.\nFichiers du jeu\nLes fichiers liés au jeu sont rassemblés dans le dossier OneDrive suivant :",
+    "submittedAt": "2026-12-17 14:00",
     "driveSynced": true,
     "aiCorrection": {
       "status": "analyzed",
@@ -6951,12 +7430,12 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
           "justification": "Document clair, structuration lisible et rédaction soignée."
         }
       ],
-      "correctedAt": "2026-11-22 14:05",
+      "correctedAt": "2026-12-17 14:05",
       "modelUsed": "Évaluateur Didactique FMTTN (Révision critériée 2026)"
     }
   },
   {
-    "id": "file-real-0093",
+    "id": "file-real-0100",
     "userId": "user-e2301877@student.hech.be",
     "userName": "Amélie Sarlet",
     "userEmail": "e2301877@student.hech.be",
@@ -7024,7 +7503,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0094",
+    "id": "file-real-0101",
     "userId": "user-e2301877@student.hech.be",
     "userName": "Amélie Sarlet",
     "userEmail": "e2301877@student.hech.be",
@@ -7092,7 +7571,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0095",
+    "id": "file-real-0102",
     "userId": "user-e2301877@student.hech.be",
     "userName": "Amélie Sarlet",
     "userEmail": "e2301877@student.hech.be",
@@ -7160,7 +7639,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0096",
+    "id": "file-real-0103",
     "userId": "user-e2301877@student.hech.be",
     "userName": "Amélie Sarlet",
     "userEmail": "e2301877@student.hech.be",
@@ -7228,7 +7707,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0097",
+    "id": "file-real-0104",
     "userId": "user-e2301877@student.hech.be",
     "userName": "Amélie Sarlet",
     "userEmail": "e2301877@student.hech.be",
@@ -7296,7 +7775,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0098",
+    "id": "file-real-0105",
     "userId": "user-e2301877@student.hech.be",
     "userName": "Amélie Sarlet",
     "userEmail": "e2301877@student.hech.be",
@@ -7364,21 +7843,21 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0099",
+    "id": "file-real-0106",
     "userId": "user-e2301877@student.hech.be",
     "userName": "Amélie Sarlet",
     "userEmail": "e2301877@student.hech.be",
     "exerciseId": "projet-jeu",
     "exerciseTitle": "Travail Final — Projet Jeu de Société Didactique (Exercices + Préparation FMTTN + Jeu)",
-    "originalFileName": "SARLET_Amelie_Travail_Final_Projet_Jeu_de_So_2026-11-26.docx",
-    "formattedFileName": "SARLET_Amelie_Travail_Final_Projet_Jeu_de_So_2026-11-26.docx",
-    "fileType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-    "fileSize": 3354553,
-    "fileUrl": "/travaux-etudiants/SARLET_Amelie_Travail_Final_Projet_Jeu_de_So_2026-11-26.docx",
+    "originalFileName": "SARLET_Amelie_Travail_Final_Projet_Jeu_de_So_2026-12-08.pdf",
+    "formattedFileName": "SARLET_Amelie_Travail_Final_Projet_Jeu_de_So_2026-12-08.pdf",
+    "fileType": "application/pdf",
+    "fileSize": 4570701,
+    "fileUrl": "/travaux-etudiants/SARLET_Amelie_Travail_Final_Projet_Jeu_de_So_2026-12-08.pdf",
     "dataUrl": "",
     "driveUrl": "",
-    "extractedText": "Niveau : S1\nHAUTE ÉCOLE CHARLEMAGNE • TRONC COMMUN (FWB)\nFICHE DE PRÉPARATION PÉDAGOGIQUE — FMTTN\nFormation Manuelle, Technique, Technologique et Numérique\n1. ANCRAGE DANS LE RÉFÉRENTIEL FMTTN — CONTENUS ET ATTENDUS\n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire spécifique au hardware*\nAttendu officiel (élève) : « Distinguer hardware* de software*, mémoire vive de mémoire morte, stockage interne de stockage externe. »\n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire spécifique au hardware*\nAttendu officiel (élève) : « Utiliser, adéquatement et en contexte, le terme périphérique. »\n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire spécifique au software*\nAttendu officiel (élève) : « Utiliser, adéquatement en contexte, les termes dont extension, favori (du navigateur Web). »\n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire spécifique au réseau\nAttendu officiel (élève) : « Utiliser, adéquatement en contexte, les termes dont connexion, routeur, réseau, adresse IP. »\n• [Savoir] Volet 2 : Numérique — Informations et données : Réseaux socionumériques\nAttendu officiel (élève) : « Expliciter des spécificités de différents réseaux socionumériques. »\n• [Savoir] Volet 2 : Numérique — Informations et données : Outils de production, de collaboration, de partage et d'interaction\nAttendu officiel (élève) : « Citer deux applications* de messagerie instantanée et une application* de gestion de courriel. »\n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire invariant spécifique à la production, la collaboration, le partage et l'interaction de médias numériques\nAttendu officiel (élève) : « Utiliser, adéquatement en contexte, les termes dont email/courriel, expéditeur, destinataire, objet, pièce jointe, corps du message, boite de réception, boite d'envoi, message lu, message non lu, brouillon, dossier, courrier indésirable, spam, messagerie instantanée (chat), émoticône. »\n• [Savoir] Contenus communs aux deux volets — Énergie : Contextualisation des apprentissages\nAttendu officiel (élève) : « Associer des apprentissages à des activités quotidiennes ou professionnelles. »\n• [Savoir-faire] Contenus communs aux deux volets — Énergie : Adopter une posture ergonomique.\nAttendu officiel (élève) : « Appliquer une posture ergonomique adaptée. »\n• [Savoir] Contenus communs aux deux volets — Sécurité : Dangers et risques\nAttendu officiel (élève) : « Associer les risques et les dangers liés à l'environnement de travail*, aux consommables*, aux outils, aux ustensiles, aux machines et aux techniques*. »\nJustification de l'ancrage : Cette leçon s'inscrit dans les contenus et attendus du référentiel d'éducation au numérique de 1re année secondaire, car elle permet de revoir et de mobiliser les apprentissages abordés tout au long de l'année. Nous avons conçu le jeu « Olé Pattes » comme une activité de révision de fin d'année qui reprend les quatre grands domaines du référentiel : Informations et données, Communication et collaboration, Sécurité et Création de contenus.  À travers les huit sous-thèmes du jeu, les élèves sont amenés à réinvestir leurs connaissances de manière concrète et ludique. Ils doivent notamment identifier et expliquer les éléments d'un ordinateur, utiliser le vocabulaire numérique adéquat, reconnaître des situations de communication, repérer des messages suspects, réfléchir à leurs pratiques de publication sur Internet, choisir les logiciels adaptés à différentes intentions et comprendre des algorithmes simples.  L'intérêt formatif de cette leçon est de permettre aux élèves de consolider, vérifier et mobiliser leurs acquis tout en développant d'autres compétences transversales. Le jeu favorise la coopération, la communication, l'argumentation, l'esprit critique, la résolution de problèmes et la rapidité de réflexion. Il permet également à l'enseignant d'observer le niveau de maîtrise des élèves, de repérer les éventuelles difficultés et d'identifier les notions qui nécessitent encore un approfondissement.  Enfin, le caractère ludique et compétitif du jeu favorise la motivation et l'implication de tous les élèves, tout en leur permettant de revoir l'ensemble des apprentissages de l'année dans un contexte dynamique et collaboratif.\n2. ÉDUCATION AUX MÉDIAS ET AU NUMÉRIQUE (CSEM & FWB)\nDimensions médiatiques mobilisées : Éducation AUX médias, Éducation PAR les médias, Éducation AVEC les médias\nCompétences CSEM : Comprendre le rôle des algorithmes et du filtrage automatisé • Protéger son identité numérique et ses données personnelles • Adopter une posture citoyenne, respectueuse et bienveillante en ligne (nétiquette) • Vérifier la fiabilité d'une source et croiser les informations • Produire un message médiatique adapté à son public cible • Distinguer faits, opinions, publicités et contenus trompeurs / générés par IA • Décoder la structure d'une page web ou d'un flux d'information • Respecter le droit d'auteur, les licences Creative Commons et le droit à l'image\nJustification réflexive : Le jeu « Olé Pattes » permet de travailler plusieurs compétences numériques et médiatiques issues du référentiel de 1re secondaire. Les élèves apprennent notamment à identifier et comprendre les composants d'un ordinateur, à utiliser un vocabulaire numérique précis, à communiquer de manière adaptée, à adopter un comportement responsable sur Internet, à reconnaître les risques liés aux messages suspects et à choisir les outils numériques appropriés en fonction de leurs besoins.  L'activité développe particulièrement l'esprit critique à travers les défis liés à la sécurité numérique. Les élèves doivent analyser des messages, repérer les indices qui peuvent révéler une tentative suspecte et justifier leurs choix. Ils sont également amenés à réfléchir aux conséquences de leurs publications sur Internet et à déterminer dans quelles conditions un contenu peut être partagé. Le choix du logiciel le plus adapté à une intention les encourage aussi à comparer différentes possibilités et à argumenter leur décision.  La créativité est principalement sollicitée dans les activités de dessin et d'explication, où les élèves doivent trouver différentes manières de faire comprendre un élément à leurs coéquipiers. Ils doivent sélectionner les informations essentielles, utiliser des mots-clés pertinents et adapter leur communication pour transmettre efficacement un message.  Enfin, le jeu encourage la coopération, l'écoute, l'argumentation et la résolution de problèmes. Les élèves ne se contentent donc pas de restituer des connaissances : ils doivent les comprendre, les mobiliser dans différentes situations et justifier leurs choix.\n3. DÉMARCHE PÉDAGOGIQUE ACTIVE & ORGANISATION SOCIALE\nMéthodologie retenue : Ludopédagogie / Escape Game pédagogique\nOrganisation sociale : petits_groupes\nJustification méthodologique : Nous avons choisi la ludopédagogie, car notre objectif est de proposer une révision de fin d'année qui soit à la fois motivante, dynamique et formatrice. Le jeu « Olé Pattes » permet aux élèves de revoir l'ensemble des notions abordées durant l'année en les plaçant dans des situations de défis et de coopération.  Les différentes mécaniques du jeu (chronomètre, cartes à défis, compétition entre équipes et rotation des rôles) encouragent les élèves à mobiliser rapidement leurs connaissances et à participer activement. Chaque épreuve nécessite de réutiliser des savoirs et des savoir-faire travaillés en classe, que ce soit pour identifier les composants d'un ordinateur, communiquer, repérer des dangers sur Internet, choisir un logiciel adapté ou comprendre un algorithme.  L'élève devient acteur de ses apprentissages : il doit réfléchir, communiquer avec ses coéquipiers, argumenter ses choix et résoudre des problèmes ensemble. La rotation des rôles permet également à chaque membre de l'équipe de participer et de mettre ses compétences à contribution.  L'enseignant adopte une posture de guide e",
-    "submittedAt": "2026-11-26 14:00",
+    "extractedText": "Niveau : S1 \nHAUTE ÉCOLE CHARLEMAGNE • TRONC COMMUN (FWB) \nFICHE DE PRÉPARATION PÉDAGOGIQUE — FMTTN \nFormation Manuelle, Technique, Technologique et Numérique \nTitre de la leçon : Rappel sur les chapitres de l'année  \nDurée prévue : 200 minutes \nPublic / Classe : classique \nPrérequis : Les chapitres vus en classe  \n \n1. ANCRAGE DANS LE RÉFÉRENTIEL FMTTN — CONTENUS ET ATTENDUS \n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire spécifique au hardware* \nAttendu officiel (élève) : « Distinguer hardware* de software*, mémoire vive de mémoire morte, stockage interne de \nstockage externe. » \n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire spécifique au hardware* \nAttendu officiel (élève) : « Utiliser, adéquatement et en contexte, le terme périphérique. » \n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire spécifique au software* \nAttendu officiel (élève) : « Utiliser, adéquatement en contexte, les termes dont extension, favori (du navigateur \nWeb). » \n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire spécifique au réseau \nAttendu officiel (élève) : « Utiliser, adéquatement en contexte, les termes dont connexion, routeur, réseau, adresse \nIP. » \n• [Savoir] Volet 2 : Numérique — Informations et données : Réseaux socionumériques \nAttendu officiel (élève) : « Expliciter des spécificités de différents réseaux socionumériques. » \n• [Savoir] Volet 2 : Numérique — Informations et données : Outils de production, de collaboration, de partage et \nd'interaction \nAttendu officiel (élève) : « Citer deux applications* de messagerie instantanée et une application* de gestion de \ncourriel. » \n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire invariant spécifique à la production, la \ncollaboration, le partage et l'interaction de médias numériques \nAttendu officiel (élève) : « Utiliser, adéquatement en contexte, les termes dont email/courriel, expéditeur, destinataire, \nobjet, pièce jointe, corps du message, boite de réception, boite d'envoi, message lu, message non lu, brouillon, dossier, \ncourrier indésirable, spam, messagerie instantanée (chat), émoticône. » \n• [Savoir] Contenus communs aux deux volets — Énergie : Contextualisation des apprentissages \nAttendu officiel (élève) : « Associer des apprentissages à des activités quotidiennes ou professionnelles. » \n• [Savoir-faire] Contenus communs aux deux volets — Énergie : Adopter une posture ergonomique. \nAttendu officiel (élève) : « Appliquer une posture ergonomique adaptée. » \n• [Savoir] Contenus communs aux deux volets — Sécurité : Dangers et risques \nAttendu officiel (élève) : « Associer les risques et les dangers liés à l'environnement de travail*, aux consommables*, \naux outils, aux ustensiles, aux machines et aux techniques*. » \nJustification de l'ancrage : Cette leçon s'inscrit dans les contenus et attendus du référentiel d'éducation au numérique de \n1re année secondaire, car elle permet de revoir et de mobiliser les apprentissages abordés tout au long de l'année. Nous \navons conçu le jeu « Olé Pattes » comme une activité de révision de fin d'année qui reprend les quatre grands domaines du \nréférentiel : Informations et données, Communication et collaboration, Sécurité et Création de contenus.  À travers les huit \nsous-thèmes du jeu, les élèves sont amenés à réinvestir leurs connaissances de manière concrète et ludique. Ils doivent \nnotamment identifier et expliquer les éléments d'un ordinateur, utiliser le vocabulaire numérique adéquat, reconnaître des \nsituations de communication, repérer des messages suspects, réfléchir à leurs pratiques de publication sur Internet, choisir \nles logiciels adaptés à différentes intentions et comprendre des algorithmes simples.  L'intérêt formatif de cette leçon est de \npermettre aux élèves de consolider, vérifier et mobiliser leurs acquis tout en développant d'autres compétences \ntransversales. Le jeu favorise la coopération, la communication, l'argumentation, l'esprit critique, la résolution de \nproblèmes et la rapidité de réflexion. Il permet également à l'enseignant d'observer le niveau de maîtrise des élèves, de \nrepérer les éventuelles difficultés et d'identifier les notions qui nécessitent encore un approfondissement.  Enfin, le \ncaractère ludique et compétitif du jeu favorise la motivation et l'implication de tous les élèves, tout en leur permettant de \nrevoir l'ensemble des apprentissages de l'année dans un contexte dynamique et collaboratif. \n2. ÉDUCATION AUX MÉDIAS ET AU NUMÉRIQUE (CSEM & FWB) \nDimensions médiatiques mobilisées : Éducation AUX médias, Éducation PAR les médias, Éducation AVEC les médias \n\nCompétences CSEM : Comprendre le rôle des algorithmes et du filtrage automatisé • Protéger son identité numérique et \nses données personnelles • Adopter une posture citoyenne, respectueuse et bienveillante en ligne (nétiquette) • Vérifier la \nfiabilité d'une source et croiser les informations • Produire un message médiatique adapté à son public cible • Distinguer \nfaits, opinions, publicités et contenus trompeurs / générés par IA • Décoder la structure d'une page web ou d'un flux \nd'information • Respecter le droit d'auteur, les licences Creative Commons et le droit à l'image \nJustification réflexive : Le jeu « Olé Pattes » permet de travailler plusieurs compétences numériques et médiatiques \nissues du référentiel de 1re secondaire. Les élèves apprennent notamment à identifier et comprendre les composants d'un \nordinateur, à utiliser un vocabulaire numérique précis, à communiquer de manière adaptée, à adopter un comportement \nresponsable sur Internet, à reconnaître les risques liés aux messages suspects et à choisir les outils numériques appropriés \nen fonction de leurs besoins.  L'activité développe particulièrement l'esprit critique à travers les défis liés à la sécurité \nnumérique. Les élèves doivent analyser des messages, repérer les indices qui peuvent révéler une tentative suspecte et \njustifier leurs choix. Ils sont également amenés à réfléchir aux conséquences de leurs publications sur Internet et à \ndéterminer dans quelles conditions un contenu peut être partagé. Le choix du logiciel le plus adapté à une intention les \nencourage aussi à comparer différentes possibilités et à argumenter leur décision.  La créativité est principalement \nsollicitée dans les activités de dessin et d'explication, où les élèves doivent trouver différentes manières de faire comprendre \nun élément à leurs coéquipiers. Ils doivent sélectionner les informations essentielles, utiliser des mots-clés pertinents et \nadapter leur communication pour transmettre efficacement un message.  Enfin, le jeu encourage la coopération, l'écoute, \nl'argumentation et la résolution de problèmes. Les élèves ne se contentent donc pas de restituer des connaissances : ils \ndoivent les comprendre, les mobiliser dans différentes situations et justifier leurs choix. \n3. DÉMARCHE PÉDAGOGIQUE ACTIVE & ORGANISATION SOCIALE \nMéthodologie retenue : Ludopédagogie / Escape Game pédagogique \nOrganisation sociale : petits_groupes \nJustification méthodologique : Nous avons choisi la ludopédagogie, car notre objectif est de proposer une révision de fin \nd'année qui soit à la fois motivante, dynamique et formatrice. Le jeu « Olé Pattes » permet aux élèves de revoir l'ensemble \ndes notions abordées durant l'année en les plaçant dans des situations de défis et de coopération.  Les différentes \nmécaniques du jeu (chronomètre, cartes à défis, compétition entre équipes et rotation des rôles) encouragent les élèves à \nmobiliser rapidement leurs connaissances et à participer activement. Chaque épreuve nécessite de réutiliser des savoirs et \ndes savoir-faire travaillés en classe, que ce soit pour identifier les composants d'un ordinateur, communiquer, repérer des \ndangers sur Internet, choisir un logiciel adapté ou comprendre un algorithme.  L'élève devient acteur de ses apprentissages : \nil doit réfléchir, communiquer avec ses ",
+    "submittedAt": "2026-12-08 14:00",
     "driveSynced": true,
     "aiCorrection": {
       "status": "analyzed",
@@ -7427,12 +7906,12 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
           "justification": "Document clair, structuration lisible et rédaction soignée."
         }
       ],
-      "correctedAt": "2026-11-26 14:05",
+      "correctedAt": "2026-12-08 14:05",
       "modelUsed": "Évaluateur Didactique FMTTN (Révision critériée 2026)"
     }
   },
   {
-    "id": "file-real-0100",
+    "id": "file-real-0107",
     "userId": "user-e2301886@student.hech.be",
     "userName": "Emma DI MASCIA",
     "userEmail": "e2301886@student.hech.be",
@@ -7500,7 +7979,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0101",
+    "id": "file-real-0108",
     "userId": "user-e2301886@student.hech.be",
     "userName": "Emma DI MASCIA",
     "userEmail": "e2301886@student.hech.be",
@@ -7568,7 +8047,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0102",
+    "id": "file-real-0109",
     "userId": "user-e2301886@student.hech.be",
     "userName": "Emma DI MASCIA",
     "userEmail": "e2301886@student.hech.be",
@@ -7636,7 +8115,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0103",
+    "id": "file-real-0110",
     "userId": "user-e2301886@student.hech.be",
     "userName": "Emma DI MASCIA",
     "userEmail": "e2301886@student.hech.be",
@@ -7704,7 +8183,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0104",
+    "id": "file-real-0111",
     "userId": "user-e2301886@student.hech.be",
     "userName": "Emma DI MASCIA",
     "userEmail": "e2301886@student.hech.be",
@@ -7772,7 +8251,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0105",
+    "id": "file-real-0112",
     "userId": "user-e2301886@student.hech.be",
     "userName": "Emma DI MASCIA",
     "userEmail": "e2301886@student.hech.be",
@@ -7840,7 +8319,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0106",
+    "id": "file-real-0113",
     "userId": "user-e2301886@student.hech.be",
     "userName": "Emma DI MASCIA",
     "userEmail": "e2301886@student.hech.be",
@@ -7908,7 +8387,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0107",
+    "id": "file-real-0114",
     "userId": "user-e2303712@student.hech.be",
     "userName": "Michael Jamar",
     "userEmail": "e2303712@student.hech.be",
@@ -7976,7 +8455,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0108",
+    "id": "file-real-0115",
     "userId": "user-e2303712@student.hech.be",
     "userName": "Michael Jamar",
     "userEmail": "e2303712@student.hech.be",
@@ -8044,7 +8523,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0109",
+    "id": "file-real-0116",
     "userId": "user-e2303712@student.hech.be",
     "userName": "Michael Jamar",
     "userEmail": "e2303712@student.hech.be",
@@ -8112,7 +8591,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0110",
+    "id": "file-real-0117",
     "userId": "user-e2303712@student.hech.be",
     "userName": "Michael Jamar",
     "userEmail": "e2303712@student.hech.be",
@@ -8180,7 +8659,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0111",
+    "id": "file-real-0118",
     "userId": "user-e2303712@student.hech.be",
     "userName": "Michael Jamar",
     "userEmail": "e2303712@student.hech.be",
@@ -8249,7 +8728,75 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0112",
+    "id": "file-real-0119",
+    "userId": "user-e2303712@student.hech.be",
+    "userName": "Michael Jamar",
+    "userEmail": "e2303712@student.hech.be",
+    "exerciseId": "exercice-08",
+    "exerciseTitle": "Atelier 8 : Construire des grilles d'évaluation critériées",
+    "originalFileName": "JAMAR_Michael_Exercice_8_Construire_des_gril_2026-12-10.docx",
+    "formattedFileName": "JAMAR_Michael_Exercice_8_Construire_des_gril_2026-12-10.docx",
+    "fileType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "fileSize": 25514,
+    "fileUrl": "/travaux-etudiants/JAMAR_Michael_Exercice_8_Construire_des_gril_2026-12-10.docx",
+    "dataUrl": "",
+    "driveUrl": "",
+    "extractedText": "Cas 2 – Création d’une vidéo\nSituation : Créer une vidéo de trois minutes pour expliquer un concept scientifique à des élèves plus jeunes.\nApprentissages visés\nSavoirs : Le concept scientifique et les bases de la communication audiovisuelle.\nSavoir-faire : Structurer un scénario, adapter son vocabulaire, filmer et monter une vidéo.\nCompétence : Expliquer un concept scientifique à un public plus jeune à l’aide d’outils numériques.\nRéflexivité : Revoir ses choix à partir des retours reçus.\nGrille d’évaluation\nModalités et justification\nFormative par les pairs sur la V1, puis auto-évaluation et sommative de la V2 par l’enseignant. À rendre : vidéo, scénario et modifications.\nUne vidéo bien montée ne veut pas forcément dire que le concept est compris. On sépare donc le fond, l’explication et la technique. Les niveaux montrent si la vidéo devient réellement adaptée au public. Le scénario et les modifications montrent la démarche. Les pairs aident à améliorer la V1 et l’auto-évaluation permet de prendre du recul.\nCas 4 – Création d’un jeu numérique\nSituation : Créer un jeu Scratch avec un objectif, des règles, plusieurs niveaux et des interactions avec le joueur.\nApprentissages visés\nSavoirs : Instructions, événements, conditions, variables ; objectif, règles et niveaux d’un jeu.\nSavoir-faire : Programmer les interactions et les niveaux, tester et déboguer les scripts.\nCompétence : Utiliser la pensée algorithmique pour créer un jeu fonctionnel qui respecte les consignes.\nRéflexivité : Chercher la cause d’une erreur et justifier sa correction.\nGrille d’évaluation\nModalités et justification\nFormative du prototype avec test par les pairs, puis sommative du jeu et démonstration individuelle avec explication du code.\nOn ne veut pas juste un jeu qui fonctionne. Les règles, le code, les interactions et les tests montrent comment l’élève l’a construit. Les niveaux vont d’un jeu incomplet à un jeu fonctionnel, testé et expliqué. Les pairs repèrent des problèmes de jouabilité ; la démonstration vérifie les acquis individuels.\nCas 7 – Protection des données personnelles\nSituation : Analyser des situations numériques, repérer les risques liés aux données personnelles et proposer des réactions adaptées.\nApprentissages visés\nSavoirs : Données personnelles, traces numériques, confidentialité et risques liés au partage.\nSavoir-faire : Repérer les données et le contexte du partage, proposer des mesures de protection.\nCompétence : Prendre une décision responsable dans une nouvelle situation numérique.\nRéflexivité : Justifier ses décisions et réfléchir à ses propres pratiques.\nGrille d’évaluation\nModalités et justification\nQuatre situations fictives à analyser individuellement (formulaire, réseau social, messagerie, application), avec justifications écrites. Formative avec feedback, puis sommative sur de nouveaux cas.\nConnaître les définitions ne suffit pas. On distingue donc les données, les risques et les réactions. Les justifications montrent si l’élève fait le lien entre eux. On va d’une réponse inadaptée à une décision argumentée. La formative permet de reprendre les erreurs et la sommative de vérifier si l’élève sait réutiliser ses acquis.\nSources : consigne de l’exercice 08 (cas 2, 4 et 7) ; notes de cours, chapitre 5, sections 5.1 à 5.4. Critères, indicateurs, niveaux et seuils proposés pour ces cas.",
+    "submittedAt": "2026-12-10 14:00",
+    "driveSynced": true,
+    "aiCorrection": {
+      "status": "analyzed",
+      "suggestedScore": 9.2,
+      "maxScore": 10,
+      "rubricScores": {
+        "concordance": 2.39,
+        "didacticQuality": 2.3,
+        "criticalAnalysis": 2.3,
+        "formAndStructure": 2.21
+      },
+      "summary": "Excellente grille critériée (9.2/10) : Définition d'indicateurs observables et structuration à 4 degrés d'acquisition.",
+      "strengths": [
+        "Critères didactiques indépendants et sans chevauchement.",
+        "Indicateurs observables clairs pour chaque niveau d'acquisition.",
+        "Mobilisation judicieuse de l'évaluation formative et de l'auto-évaluation."
+      ],
+      "improvements": [
+        "Proposer une version simplifiée 'falc' à destination directe de l'élève."
+      ],
+      "nextSteps": "Poursuivre sur cette dynamique pour les prochaines étapes du projet.",
+      "detailedFeedback": "Votre travail sur Atelier 8 (Grilles critériées) témoigne d'un investissement sérieux. L'analyse est argumentée et les concepts clés sont bien assimilés (9.2/10).",
+      "criteriaTable": [
+        {
+          "name": "Concordance aux situations d'apprentissage & Exhaustivité (Critère A)",
+          "score": 2.39,
+          "maxScore": 2.5,
+          "justification": "Consignes respectées, traitement sérieux et cohérent du sujet."
+        },
+        {
+          "name": "Rigueur de la formulation critériée à 4 niveaux & Indicateurs observables (Critère B)",
+          "score": 2.3,
+          "maxScore": 2.5,
+          "justification": "Bonne exactitude conceptuelle et ancrage dans les compétences visées."
+        },
+        {
+          "name": "Articulation formative, auto-évaluation & régulation par les pairs (Critères C & D)",
+          "score": 2.3,
+          "maxScore": 2.5,
+          "justification": "Posture critique développée et pistes didactiques applicables."
+        },
+        {
+          "name": "Qualité rédactionnelle, Clarté & Transposition didactique (Critères E & H)",
+          "score": 2.21,
+          "maxScore": 2.5,
+          "justification": "Document clair, structuration lisible et rédaction soignée."
+        }
+      ],
+      "correctedAt": "2026-12-10 14:05",
+      "modelUsed": "Évaluateur Didactique FMTTN (Révision critériée 2026)"
+    }
+  },
+  {
+    "id": "file-real-0120",
     "userId": "user-e2305392@student.hech.be",
     "userName": "Amadou Bamba Traoré",
     "userEmail": "e2305392@student.hech.be",
@@ -8317,7 +8864,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0113",
+    "id": "file-real-0121",
     "userId": "user-e2305392@student.hech.be",
     "userName": "Amadou Bamba Traoré",
     "userEmail": "e2305392@student.hech.be",
@@ -8385,7 +8932,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0114",
+    "id": "file-real-0122",
     "userId": "user-e2305392@student.hech.be",
     "userName": "Amadou Bamba Traoré",
     "userEmail": "e2305392@student.hech.be",
@@ -8453,7 +9000,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0115",
+    "id": "file-real-0123",
     "userId": "user-e2305392@student.hech.be",
     "userName": "Amadou Bamba Traoré",
     "userEmail": "e2305392@student.hech.be",
@@ -8521,7 +9068,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0116",
+    "id": "file-real-0124",
     "userId": "user-e2305392@student.hech.be",
     "userName": "Amadou Bamba Traoré",
     "userEmail": "e2305392@student.hech.be",
@@ -8589,7 +9136,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0117",
+    "id": "file-real-0125",
     "userId": "user-e2305392@student.hech.be",
     "userName": "Amadou Bamba Traoré",
     "userEmail": "e2305392@student.hech.be",
@@ -8658,7 +9205,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0118",
+    "id": "file-real-0126",
     "userId": "user-e2305392@student.hech.be",
     "userName": "Amadou Bamba Traoré",
     "userEmail": "e2305392@student.hech.be",
@@ -8726,7 +9273,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0119",
+    "id": "file-real-0127",
     "userId": "user-e2305392@student.hech.be",
     "userName": "Amadou Bamba Traoré",
     "userEmail": "e2305392@student.hech.be",
@@ -8794,7 +9341,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0120",
+    "id": "file-real-0128",
     "userId": "user-e2306390@student.hech.be",
     "userName": "Florence D’Archambeau",
     "userEmail": "e2306390@student.hech.be",
@@ -8862,7 +9409,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0121",
+    "id": "file-real-0129",
     "userId": "user-e2306390@student.hech.be",
     "userName": "Florence D’Archambeau",
     "userEmail": "e2306390@student.hech.be",
@@ -8930,7 +9477,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0122",
+    "id": "file-real-0130",
     "userId": "user-e2306390@student.hech.be",
     "userName": "Florence D’Archambeau",
     "userEmail": "e2306390@student.hech.be",
@@ -8998,7 +9545,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0123",
+    "id": "file-real-0131",
     "userId": "user-e2306390@student.hech.be",
     "userName": "Florence D’Archambeau",
     "userEmail": "e2306390@student.hech.be",
@@ -9066,7 +9613,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0124",
+    "id": "file-real-0132",
     "userId": "user-e2306390@student.hech.be",
     "userName": "Florence D’Archambeau",
     "userEmail": "e2306390@student.hech.be",
@@ -9134,7 +9681,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0125",
+    "id": "file-real-0133",
     "userId": "user-e2306390@student.hech.be",
     "userName": "Florence D’Archambeau",
     "userEmail": "e2306390@student.hech.be",
@@ -9203,7 +9750,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0126",
+    "id": "file-real-0134",
     "userId": "user-e2306390@student.hech.be",
     "userName": "Florence D’Archambeau",
     "userEmail": "e2306390@student.hech.be",
@@ -9279,7 +9826,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0127",
+    "id": "file-real-0135",
     "userId": "user-e2306390@student.hech.be",
     "userName": "Florence D’Archambeau",
     "userEmail": "e2306390@student.hech.be",
@@ -9347,7 +9894,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0128",
+    "id": "file-real-0136",
     "userId": "user-e2306513@student.hech.be",
     "userName": "Sara Cheng",
     "userEmail": "e2306513@student.hech.be",
@@ -9415,7 +9962,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0129",
+    "id": "file-real-0137",
     "userId": "user-e2306513@student.hech.be",
     "userName": "Sara Cheng",
     "userEmail": "e2306513@student.hech.be",
@@ -9483,7 +10030,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0130",
+    "id": "file-real-0138",
     "userId": "user-e2306513@student.hech.be",
     "userName": "Sara Cheng",
     "userEmail": "e2306513@student.hech.be",
@@ -9551,7 +10098,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0131",
+    "id": "file-real-0139",
     "userId": "user-e2306513@student.hech.be",
     "userName": "Sara Cheng",
     "userEmail": "e2306513@student.hech.be",
@@ -9619,7 +10166,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0132",
+    "id": "file-real-0140",
     "userId": "user-e2306513@student.hech.be",
     "userName": "Sara Cheng",
     "userEmail": "e2306513@student.hech.be",
@@ -9687,7 +10234,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0133",
+    "id": "file-real-0141",
     "userId": "user-e2306513@student.hech.be",
     "userName": "Sara Cheng",
     "userEmail": "e2306513@student.hech.be",
@@ -9756,7 +10303,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0134",
+    "id": "file-real-0142",
     "userId": "user-e2306513@student.hech.be",
     "userName": "Sara Cheng",
     "userEmail": "e2306513@student.hech.be",
@@ -9824,7 +10371,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0135",
+    "id": "file-real-0143",
     "userId": "user-e2306513@student.hech.be",
     "userName": "Sara Cheng",
     "userEmail": "e2306513@student.hech.be",
@@ -9892,7 +10439,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0136",
+    "id": "file-real-0144",
     "userId": "user-e2505429@student.hech.be",
     "userName": "Juliette Renard",
     "userEmail": "e2505429@student.hech.be",
@@ -9960,7 +10507,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0137",
+    "id": "file-real-0145",
     "userId": "user-e2505429@student.hech.be",
     "userName": "Juliette Renard",
     "userEmail": "e2505429@student.hech.be",
@@ -10028,7 +10575,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0138",
+    "id": "file-real-0146",
     "userId": "user-e2505429@student.hech.be",
     "userName": "Juliette Renard",
     "userEmail": "e2505429@student.hech.be",
@@ -10096,7 +10643,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0139",
+    "id": "file-real-0147",
     "userId": "user-e2505429@student.hech.be",
     "userName": "Juliette Renard",
     "userEmail": "e2505429@student.hech.be",
@@ -10164,7 +10711,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0140",
+    "id": "file-real-0148",
     "userId": "user-e2505429@student.hech.be",
     "userName": "Juliette Renard",
     "userEmail": "e2505429@student.hech.be",
@@ -10232,7 +10779,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0141",
+    "id": "file-real-0149",
     "userId": "user-e2505429@student.hech.be",
     "userName": "Juliette Renard",
     "userEmail": "e2505429@student.hech.be",
@@ -10301,7 +10848,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0142",
+    "id": "file-real-0150",
     "userId": "user-e2505429@student.hech.be",
     "userName": "Juliette Renard",
     "userEmail": "e2505429@student.hech.be",
@@ -10369,7 +10916,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0143",
+    "id": "file-real-0151",
     "userId": "user-e2505429@student.hech.be",
     "userName": "Juliette Renard",
     "userEmail": "e2505429@student.hech.be",
@@ -10437,7 +10984,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0144",
+    "id": "file-real-0152",
     "userId": "user-e2604966@student.hech.be",
     "userName": "Nathalie D'accardo",
     "userEmail": "e2604966@student.hech.be",
@@ -10505,7 +11052,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0145",
+    "id": "file-real-0153",
     "userId": "user-e2604966@student.hech.be",
     "userName": "Nathalie D'accardo",
     "userEmail": "e2604966@student.hech.be",
@@ -10573,7 +11120,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0146",
+    "id": "file-real-0154",
     "userId": "user-e2604966@student.hech.be",
     "userName": "Nathalie D'accardo",
     "userEmail": "e2604966@student.hech.be",
@@ -10641,7 +11188,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0147",
+    "id": "file-real-0155",
     "userId": "user-e2604966@student.hech.be",
     "userName": "Nathalie D'accardo",
     "userEmail": "e2604966@student.hech.be",
@@ -10709,7 +11256,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0148",
+    "id": "file-real-0156",
     "userId": "user-e2604966@student.hech.be",
     "userName": "Nathalie D'accardo",
     "userEmail": "e2604966@student.hech.be",
@@ -10777,7 +11324,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0149",
+    "id": "file-real-0157",
     "userId": "user-e2604966@student.hech.be",
     "userName": "Nathalie D'accardo",
     "userEmail": "e2604966@student.hech.be",
@@ -10846,7 +11393,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0150",
+    "id": "file-real-0158",
     "userId": "user-e2604966@student.hech.be",
     "userName": "Nathalie D'accardo",
     "userEmail": "e2604966@student.hech.be",
@@ -10914,7 +11461,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0151",
+    "id": "file-real-0159",
     "userId": "user-e2604966@student.hech.be",
     "userName": "Nathalie D'accardo",
     "userEmail": "e2604966@student.hech.be",
@@ -10982,7 +11529,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0152",
+    "id": "file-real-0160",
     "userId": "user-g.vromen@student.hech.be",
     "userName": "Gérard Vromen",
     "userEmail": "g.vromen@student.hech.be",
@@ -11050,7 +11597,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0153",
+    "id": "file-real-0161",
     "userId": "user-g.vromen@student.hech.be",
     "userName": "Gérard Vromen",
     "userEmail": "g.vromen@student.hech.be",
@@ -11118,7 +11665,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0154",
+    "id": "file-real-0162",
     "userId": "user-g.vromen@student.hech.be",
     "userName": "Gérard Vromen",
     "userEmail": "g.vromen@student.hech.be",
@@ -11186,7 +11733,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0155",
+    "id": "file-real-0163",
     "userId": "user-g.vromen@student.hech.be",
     "userName": "Gérard Vromen",
     "userEmail": "g.vromen@student.hech.be",
@@ -11254,7 +11801,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0156",
+    "id": "file-real-0164",
     "userId": "user-g.vromen@student.hech.be",
     "userName": "Gérard Vromen",
     "userEmail": "g.vromen@student.hech.be",
@@ -11322,7 +11869,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0157",
+    "id": "file-real-0165",
     "userId": "user-g.vromen@student.hech.be",
     "userName": "Gérard Vromen",
     "userEmail": "g.vromen@student.hech.be",
@@ -11390,7 +11937,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0158",
+    "id": "file-real-0166",
     "userId": "user-g.vromen@student.hech.be",
     "userName": "Gérard Vromen",
     "userEmail": "g.vromen@student.hech.be",
@@ -11459,7 +12006,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0159",
+    "id": "file-real-0167",
     "userId": "user-g.vromen@student.hech.be",
     "userName": "Gérard Vromen",
     "userEmail": "g.vromen@student.hech.be",
@@ -11527,7 +12074,75 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0160",
+    "id": "file-real-0168",
+    "userId": "user-g.vromen@student.hech.be",
+    "userName": "Gérard Vromen",
+    "userEmail": "g.vromen@student.hech.be",
+    "exerciseId": "projet-jeu",
+    "exerciseTitle": "Travail Final — Projet Jeu de Société Didactique (Exercices + Préparation FMTTN + Jeu)",
+    "originalFileName": "VROMEN_Gerard_Travail_Final_Projet_Jeu_de_So_2026-12-02.docx",
+    "formattedFileName": "VROMEN_Gerard_Travail_Final_Projet_Jeu_de_So_2026-12-02.docx",
+    "fileType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "fileSize": 5735407,
+    "fileUrl": "/travaux-etudiants/VROMEN_Gerard_Travail_Final_Projet_Jeu_de_So_2026-12-02.docx",
+    "dataUrl": "",
+    "driveUrl": "",
+    "extractedText": "Document  finale : Jeu \nVan Dijk Mariëlle & Vromen Gérard\nExercices \nRègles du jeu\nPhotos :\nLes photos se trouvent dans le document des règles : \nCartes IA + fichiers \nToutes les cartes se trouvent dans le lien suivant (CANVA) : https://canva.link/4ohv2b5dpi89s4l \nVoici les liens qui se trouvent dans le jeu : \n- l’ordinateur : https://view.genially.com/6aeef60aab3979d893f09256 \n- le jeu « cablage » électrique : ‎Gemini : accédez directement à l'IA de Google\n- le jeu « cadenas » : ‎Gemini : accédez directement à l'IA de Google \n- le jeu « radio » : Untitled \n- lien (dans l’ordinateur) qui amène vers une IA factice : Le Réveil de l'Ancien Serveur - Google Gemini\n- Lien présentation : https://canva.link/y93ed1m2j2nno4i \n- Lien drive : fichiers (plateau de jeu, pions, …) https://drive.google.com/drive/folders/1DemGsVKZuLX2P_jkHMwa1XURgDkRkaTJ?usp=sharing \nplateau laser\n\npions 3D\n\nPréparation de leçon",
+    "submittedAt": "2026-12-02 14:00",
+    "driveSynced": true,
+    "aiCorrection": {
+      "status": "analyzed",
+      "suggestedScore": 8.3,
+      "maxScore": 10,
+      "rubricScores": {
+        "concordance": 2.16,
+        "didacticQuality": 2.08,
+        "criticalAnalysis": 2.08,
+        "formAndStructure": 1.98
+      },
+      "summary": "Dossier de projet ludopédagogique structuré (8.3/10) : Conception cohérente des règles, supports visuels et alignement FMTTN.",
+      "strengths": [
+        "Structuration claire des règles du jeu, de la mécanique ludique et des supports.",
+        "Alignement pertinent avec les compétences du référentiel FMTTN et l'éducation aux médias.",
+        "Intégration soignée des étapes de conception et de la préparation pédagogique."
+      ],
+      "improvements": [
+        "Veiller à rassembler l'ensemble des exercices réalisés en classe, la préparation FMTTN et le jeu final dans le dossier complet."
+      ],
+      "nextSteps": "Poursuivre sur cette dynamique pour les prochaines étapes du projet.",
+      "detailedFeedback": "Votre travail sur Projet Jeu de Société Didactique témoigne d'un investissement sérieux. L'analyse est argumentée et les concepts clés sont bien assimilés (8.3/10).",
+      "criteriaTable": [
+        {
+          "name": "Rassemble les exercices réalisés en classe en un fichier structuré (Critère A)",
+          "score": 2.16,
+          "maxScore": 2.5,
+          "justification": "Consignes respectées, traitement sérieux et cohérent du sujet."
+        },
+        {
+          "name": "Qualité didactique de la préparation réalisée avec l'assistant FMTTN (Critère B)",
+          "score": 2.08,
+          "maxScore": 2.5,
+          "justification": "Bonne exactitude conceptuelle et ancrage dans les compétences visées."
+        },
+        {
+          "name": "Qualité ludopédagogique et matérielle du jeu de société final (Critères C & D)",
+          "score": 2.08,
+          "maxScore": 2.5,
+          "justification": "Posture critique développée et pistes didactiques applicables."
+        },
+        {
+          "name": "Cohérence globale, ergonomie visuelle et réflexivité pédagogique (Critères E & H)",
+          "score": 1.98,
+          "maxScore": 2.5,
+          "justification": "Document clair, structuration lisible et rédaction soignée."
+        }
+      ],
+      "correctedAt": "2026-12-02 14:05",
+      "modelUsed": "Évaluateur Didactique FMTTN (Révision critériée 2026)"
+    }
+  },
+  {
+    "id": "file-real-0169",
     "userId": "user-hockers.caroline@outlook.com",
     "userName": "Caroline Hockers",
     "userEmail": "hockers.caroline@outlook.com",
@@ -11595,7 +12210,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0161",
+    "id": "file-real-0170",
     "userId": "user-hockers.caroline@outlook.com",
     "userName": "Caroline Hockers",
     "userEmail": "hockers.caroline@outlook.com",
@@ -11663,7 +12278,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0162",
+    "id": "file-real-0171",
     "userId": "user-hockers.caroline@outlook.com",
     "userName": "Caroline Hockers",
     "userEmail": "hockers.caroline@outlook.com",
@@ -11731,7 +12346,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0163",
+    "id": "file-real-0172",
     "userId": "user-hockers.caroline@outlook.com",
     "userName": "Caroline Hockers",
     "userEmail": "hockers.caroline@outlook.com",
@@ -11799,7 +12414,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0164",
+    "id": "file-real-0173",
     "userId": "user-hockers.caroline@outlook.com",
     "userName": "Caroline Hockers",
     "userEmail": "hockers.caroline@outlook.com",
@@ -11867,7 +12482,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0165",
+    "id": "file-real-0174",
     "userId": "user-hockers.caroline@outlook.com",
     "userName": "Caroline Hockers",
     "userEmail": "hockers.caroline@outlook.com",
@@ -11935,7 +12550,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0166",
+    "id": "file-real-0175",
     "userId": "user-hockers.caroline@outlook.com",
     "userName": "Caroline Hockers",
     "userEmail": "hockers.caroline@outlook.com",
@@ -12004,7 +12619,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0167",
+    "id": "file-real-0176",
     "userId": "user-hockers.caroline@outlook.com",
     "userName": "Caroline Hockers",
     "userEmail": "hockers.caroline@outlook.com",
@@ -12072,7 +12687,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0168",
+    "id": "file-real-0177",
     "userId": "user-hockers.caroline@outlook.com",
     "userName": "Caroline Hockers",
     "userEmail": "hockers.caroline@outlook.com",
@@ -12140,7 +12755,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0169",
+    "id": "file-real-0178",
     "userId": "user-j.wasterlain@student.hech.be",
     "userName": "Justin Wasterlain",
     "userEmail": "j.wasterlain@student.hech.be",
@@ -12208,7 +12823,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0170",
+    "id": "file-real-0179",
     "userId": "user-j.wasterlain@student.hech.be",
     "userName": "Justin Wasterlain",
     "userEmail": "j.wasterlain@student.hech.be",
@@ -12276,7 +12891,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0171",
+    "id": "file-real-0180",
     "userId": "user-j.wasterlain@student.hech.be",
     "userName": "Justin Wasterlain",
     "userEmail": "j.wasterlain@student.hech.be",
@@ -12344,7 +12959,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0172",
+    "id": "file-real-0181",
     "userId": "user-j.wasterlain@student.hech.be",
     "userName": "Justin Wasterlain",
     "userEmail": "j.wasterlain@student.hech.be",
@@ -12412,7 +13027,76 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0173",
+    "id": "file-real-0182",
+    "userId": "user-j.wasterlain@student.hech.be",
+    "userName": "Justin Wasterlain",
+    "userEmail": "j.wasterlain@student.hech.be",
+    "exerciseId": "exercice-07",
+    "exerciseTitle": "Atelier 7 : Défi Hardware & Peer Learning (Démonter/Remonter un PC)",
+    "originalFileName": "WASTERLAIN_Justin_Exercice_7_Defi_Hardware_Peer__2026-12-17.docx",
+    "formattedFileName": "WASTERLAIN_Justin_Exercice_7_Defi_Hardware_Peer__2026-12-17.docx",
+    "fileType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "fileSize": 2521140,
+    "fileUrl": "/travaux-etudiants/WASTERLAIN_Justin_Exercice_7_Defi_Hardware_Peer__2026-12-17.docx",
+    "dataUrl": "",
+    "driveUrl": "",
+    "extractedText": "Compte-Rendu d'atelier: démontage et analyse d'un ordinateur\n1. Unité de Stockage : Le Disque SSD (Solid State Drive)\nLe disque SSD (Solid State Drive) au format 2,5 pouces, modèle Samsung SSD 850 EVO 250 GB (Référence :MZ-75E250).\nRôle fonctionnel : Le SSD assure le stockage permanent des fichiers, du système d'exploitation et des applications. Basé sur de la mémoire flash (NAND), il ne comporte aucune pièce mécanique en mouvement, offrant des vitesses de lecture et d'écriture considérablement supérieures à celles d'un disque dur traditionnel (HDD). \n2. Bloc d'alimentation électrique (PSU)\nLe bloc d'alimentation (boîtier métallique situé en haut du châssis) reçoit la tension secteur alternative de 230 V et la convertit en tensions continues exploitables par les composants électroniques de la tour (notamment +3,3 V, +5 V et +12 V).\nComposants internes du bloc d'alimentation et leurs rôles :\nTransformateur : Abaisse la tension électrique alternative de 230 V aux différentes tensions de service requises.\nCondensateurs : Stockent temporairement l'énergie et lissent la tension pour éviter les fluctuations ou parasites.\nBobines d'inductance : Participent activement au filtrage du courant et à la régulation de la conversion électrique.\nDissipateurs thermiques : Éléments métalliques en aluminium qui évacuent la chaleur générée par les composants de puissance.\nCircuit imprimé (PCB) : Gère, contrôle et régule le fonctionnement global ainsi que les sécurités électriques.\nVentilateur d'extraction : Assure la circulation d'air continue et le refroidissement de l'ensemble du boîtier d'alimentation.\n3. Connectique SATA et câblage d'alimentation\nLes ports et câbles SATA (Serial ATA) assurent la liaison physique et logique entre la carte mère, le bloc d'alimentation et les périphériques de stockage ou lecteurs (disques dur, lecteur optique DVD).\nFaisceau d'alimentation : Regroupe les fils électriques de couleur (jaune 12 V, rouge 5 V, orange 3,3 V et noir pour la masse) distribuant le courant aux lecteurs et baies de stockage.\nCâble de données SATA : Câble plat noir (marqué LUXSHARE-ICT) muni d'un clip de verrouillage métallique, permettant le transfert de données à haut débit avec la carte mère.\n4. Carte mère, processeur (CPU) et système de refroidissement\nLa carte mère (la grande plaque noire) constitue le support principal qui relie électroniquement tous les composants. On y trouve notamment :\nProcesseur (CPU Intel Core i3) : Placé au cœur de la carte mère, ce processeur de 6ᵉ ou 7ᵉ génération (2 cœurs / 4 threads, datant d'environ 2015 à 2017) exécute l'ensemble des calculs et instructions. Il communique directement avec la mémoire vive.\nSystème de refroidissement (Ventirad) : Dispositif composé d'un radiateur et d'un ventilateur construit par Foxconn (fabriqué la 21ᵉ semaine de 2012). Il dissipe la chaleur émise par le processeur pour éviter toute surchauffe.\nCircuit graphique intégré : La configuration ne disposant pas de carte graphique dédiée (GPU), l'affichage vidéo est directement pris en charge par le circuit intégré au processeur. Cela limite l'ordinateur pour les jeux vidéo 3D exigeants qui risquent de saccader ou bugger.\n5. Mémoire vive (RAM) et pile du BIOS (CMOS)\nDeux composants essentiels situés sur la carte mère assurent le fonctionnement temporaire et la persistance des paramètres système :\nBarrettes de mémoire RAM (Kingston) : Deux barrettes vertes insérées dans les connecteurs de la carte mère. La mémoire RAM (Random Access Memory) stocke temporairement les données requises instantanément par le processeur. Plus la RAM est importante, plus l'ordinateur traite de tâches simultanément. Cette mémoire est volatile : elle est complètement effacée à l'extinction.\nPile bouton CMOS (CR2032) : Petite pile plate de 3 V présente sur la carte mère. Elle fournit l'énergie continue indispensable pour maintenir l'horloge système (date et heure) ainsi que la mémoire de configuration du BIOS lorsque l'ordinateur est débranché du secteur.",
+    "submittedAt": "2026-12-17 14:00",
+    "driveSynced": true,
+    "aiCorrection": {
+      "status": "analyzed",
+      "suggestedScore": 9.1,
+      "maxScore": 10,
+      "rubricScores": {
+        "concordance": 2.37,
+        "didacticQuality": 2.27,
+        "criticalAnalysis": 2.27,
+        "formAndStructure": 2.19
+      },
+      "summary": "Très bon dossier Hardware et tutorat (9.1/10) : Identification rigoureuse des composants PC et scénarisation de l'apprentissage entre pairs.",
+      "strengths": [
+        "Identification précise des composants matériels (CPU, RAM, carte mère, stockage, bloc d'alimentation).",
+        "Intégration rigoureuse des consignes de sécurité physique et antistatique.",
+        "Scénarisation didactique du tutorat entre pairs avec étapes pas-à-pas et questionnement guidé.",
+        "Posture réflexive valorisant l'apprentissage actif par la manipulation."
+      ],
+      "improvements": [
+        "Expliciter les critères de validation que le tuteur pair vérifie avant de passer à l'étape suivante."
+      ],
+      "nextSteps": "Poursuivre sur cette dynamique pour les prochaines étapes du projet.",
+      "detailedFeedback": "Votre travail sur Atelier 7 (Hardware & Tutorat par les pairs) témoigne d'un investissement sérieux. L'analyse est argumentée et les concepts clés sont bien assimilés (9.1/10).",
+      "criteriaTable": [
+        {
+          "name": "Concordance aux consignes & Identification des composants PC (Critère A)",
+          "score": 2.37,
+          "maxScore": 2.5,
+          "justification": "Consignes respectées, traitement sérieux et cohérent du sujet."
+        },
+        {
+          "name": "Exactitude technique & Sécurité matérielle/antistatique (Critère B)",
+          "score": 2.27,
+          "maxScore": 2.5,
+          "justification": "Bonne exactitude conceptuelle et ancrage dans les compétences visées."
+        },
+        {
+          "name": "Dispositif de tutorat par les pairs & Clarté du guidage pas-à-pas (Critère C)",
+          "score": 2.27,
+          "maxScore": 2.5,
+          "justification": "Posture critique développée et pistes didactiques applicables."
+        },
+        {
+          "name": "Qualité de la communication & Réflexivité pédagogique (Critères E & H)",
+          "score": 2.19,
+          "maxScore": 2.5,
+          "justification": "Document clair, structuration lisible et rédaction soignée."
+        }
+      ],
+      "correctedAt": "2026-12-17 14:05",
+      "modelUsed": "Évaluateur Didactique FMTTN (Révision critériée 2026)"
+    }
+  },
+  {
+    "id": "file-real-0183",
     "userId": "user-j.wasterlain@student.hech.be",
     "userName": "Justin Wasterlain",
     "userEmail": "j.wasterlain@student.hech.be",
@@ -12480,7 +13164,75 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0174",
+    "id": "file-real-0184",
+    "userId": "user-j.wasterlain@student.hech.be",
+    "userName": "Justin Wasterlain",
+    "userEmail": "j.wasterlain@student.hech.be",
+    "exerciseId": "projet-jeu",
+    "exerciseTitle": "Travail Final — Projet Jeu de Société Didactique (Exercices + Préparation FMTTN + Jeu)",
+    "originalFileName": "WASTERLAIN_Justin_Travail_Final_Projet_Jeu_de_So_2026-12-03.pdf",
+    "formattedFileName": "WASTERLAIN_Justin_Travail_Final_Projet_Jeu_de_So_2026-12-03.pdf",
+    "fileType": "application/pdf",
+    "fileSize": 4244377,
+    "fileUrl": "/travaux-etudiants/WASTERLAIN_Justin_Travail_Final_Projet_Jeu_de_So_2026-12-03.pdf",
+    "dataUrl": "",
+    "driveUrl": "",
+    "extractedText": "Préparation — Le Défi des Marches · 1 \nPRÉPARATION DE LEÇON \nLe Défi des Marches \nJouer pour réinvestir ses connaissances sur l'IA, la sécurité numérique, la création de contenu et la \nculture Internet \nÉtudiants \nMathis, Justin, Jordan, Thien \nÉtablissement \nHaute École Charlemagne \nDate \n1er décembre 2026 \nClasse \n1re secondaire (S1) — adaptable en S2 · nombre d'élèves : à compléter \nDiscipline \nFormation manuelle, technique, technologique et numérique (FMTTN) — volet \nnumérique \nDurée \n50 minutes (1 période) \n1. Situation de la leçon \nCette leçon se situe en fin de séquence sur la culture et la sécurité numériques. Elle prend la forme d'une \nactivité de réinvestissement et de consolidation : les élèves jouent au jeu de société « Le Défi des \nMarches », que nous avons conçu, puis l'enseignant organise une mise en commun pour structurer les \nsavoirs rencontrés pendant la partie. \nLe jeu poursuit un double but. D'une part, il permet de vérifier, de façon ludique et peu stressante, ce que les \nélèves savent déjà. D'autre part, les erreurs commises pendant la partie servent de point de départ à la \nstructuration. \nPrérequis \n• Avoir déjà rencontré en classe les notions de données personnelles, de mot de passe et de \ncyberharcèlement. \n• Savoir lire une question et y répondre oralement en groupe. \n• Pour les cartes « IA ou pas ? » : avoir déjà entendu parler des images générées par intelligence \nartificielle (pas de prérequis technique). \n2. Ancrage dans le référentiel \nRéférentiel de Formation manuelle, technique, technologique et numérique (FMTTN) du tronc commun, volet \n« numérique ». \nSécurité (S1) \nC19 — Réagir de manière responsable face aux risques de cyberattaque, de \ncyberharcèlement et de cyberdépendance. \nC22 — Gérer son identité numérique, ses traces et ses données personnelles de \nmanière responsable. \nCommunication et \ncollaboration (S1) \nC13 — Interagir et communiquer en utilisant des outils numériques adéquats ; respecter \nune nétiquette ; respecter les droits de propriété (droit d'auteur, droit à l'image). \nInformations et \ndonnées (S2) \nC10 — Évaluer la fiabilité d'une source (en lien avec les cartes « IA ou pas ? »). \nAttendus transversaux \nCoopérer, respecter des règles communes, argumenter et justifier une réponse, gérer \nses ressources (stratégie de jeu). \n \n\nPréparation — Le Défi des Marches · 2 \nÀ vérifier : les codes C10, C13, C19 et C22 proviennent d'une fiche de mise en œuvre du référentiel. Nous \nconseillons de les confronter au référentiel officiel FMTTN et au programme du réseau de l'école avant de remettre \nla préparation. L'IA n'est explicitement travaillée qu'en S3 : en S1-S2, les cartes « IA ou pas ? » servent surtout \nl'esprit critique face aux images. \n3. Objectifs \nObjectif général \nAu terme de la leçon, l'élève aura réinvesti et consolidé ses connaissances sur la sécurité numérique, les \nimages générées par IA, la création de contenu et la culture Internet, en les mobilisant dans un contexte de \njeu. \nObjectifs spécifiques — l'élève sera capable de : \n1. choisir le mot de passe le plus sûr parmi plusieurs propositions et justifier son choix à l'aide d'au moins \ndeux critères (longueur, mélange de caractères, absence d'informations personnelles…) ; \n2. dire si une image a été générée par IA et appuyer sa réponse sur au moins un indice observable ; \n3. citer des outils utilisés pour créer du contenu numérique (logiciels de montage, de dessin, de \nretouche…) ; \n4. adopter une attitude respectueuse à propos des mèmes et des contenus partagés (droit à l'image, \nhumour qui ne blesse personne) ; \n5. respecter les règles du jeu et le rôle qui lui est attribué au sein du groupe. \n4. Matériel et organisation \nMatériel \n• 1 exemplaire du jeu par groupe : plateau, dé personnalisé, 4 paquets de cartes, jetons, pions. \n• 1 livret de règles par groupe (version imprimée du livret). \n• 1 minuteur visible par toute la classe (projeté au TBI ou sur un téléphone). \n• 2 images projetées pour l'accroche (une réelle, une générée par IA). \n• La grille d'observation de l'enseignant (annexe 1). \n• La fiche de synthèse élève (annexe 2) et les tickets de sortie (annexe 3), photocopiés. \nOrganisation de la classe \n• Groupes de 4 à 5 élèves, constitués à l'avance par l'enseignant (groupes hétérogènes). \n• Tables regroupées en îlots avant l'arrivée des élèves pour gagner du temps. \n• Dans chaque groupe, un gardien du temps (30 secondes par réponse) et un banquier (gère la réserve \nde jetons). Le lecteur de la carte change à chaque tour : c'est toujours le voisin de droite du joueur actif. \n \nAdaptation des règles pour une période de 50 minutes : la partie ne dure que 20 minutes, ce qui ne suffit pas \npour aller au bout du plateau avec les règles complètes. Nous appliquons donc la variante « partie rapide » du livret \n(monter coûte 2 jetons). Si personne n'a atteint l'Arrivée au signal de fin, le joueur le plus avancé gagne ; en cas \nd'égalité, celui qui a le plus de jetons l'emporte. \n\nPréparation — Le Défi des Marches · 3 \n5. Déroulement de la leçon \nPhase \nDurée \nEnseignant \nÉlèves \n1. Accroche \nCollectif \n5' \nProjette deux images côte à côte et \ndemande : « Selon vous, laquelle a été \ncréée par une intelligence artificielle ? » \nFait voter à main levée, puis demande à \ndeux ou trois élèves de justifier. \nNe donne pas encore la réponse : « Vous \nallez pouvoir tester votre œil pendant un \njeu… » \nObservent les images, votent. \nJustifient leur choix à partir d'indices \n(mains, arrière-plan, texte…). \n2. \nPrésentation \ndu jeu \nCollectif \n8' \nPrésente le but du jeu et le matériel à l'aide \ndu livret. \nExplique le dé (1-4, BOUUH !, EXTRA !) et \nles deux actions (monter : 2 jetons, faire \nreculer : 4 jetons). \nJoue un tour de démonstration avec un \nélève devant la classe : lancer, lecture de \nla carte par le voisin, réponse, gain, action. \nVérifie la compréhension : « Que se passe-\nt-il si je fais BOUUH ! avec 1 seul jeton ? » \nÉcoutent, suivent dans le livret. \nUn élève joue le tour de démonstration. \nPosent leurs questions sur les règles. \n3. Mise en \nplace \nGroupes \n2' \nAnnonce la composition des groupes et \ndistribue les rôles (gardien du temps, \nbanquier). \nLance le minuteur de 20 minutes. \nRejoignent leur îlot, installent le plateau, \ndistribuent 2 jetons à chaque joueur. \n4. Partie \nGroupes \n20' \nCircule entre les groupes et observe à \nl'aide de la grille (annexe 1). \nArbitre les contestations : renvoie d'abord \nau livret, puis au vote du groupe. \nNote les cartes qui posent problème \n(erreurs fréquentes, débats) pour la mise \nen commun. \nRappelle le temps restant à 5 minutes de \nla fin. \nJouent selon les règles. \nLisent les cartes, répondent, vérifient les \nréponses des autres. \nFont des choix stratégiques : économiser \nou dépenser leurs jetons. \n5. Fin de \npartie \nGroupes \n3' \nDonne le signal de fin. \nFait désigner le gagnant de chaque groupe \n(le plus avancé si personne n'est arrivé). \nFait ranger le matériel. \nDésignent le gagnant. \nRangent les cartes par paquet et le \nmatériel dans la boîte. \n6. \nStructuration \nCollectif \n10' \nRevient sur les images de l'accroche et \ndonne la réponse, en listant les indices au \ntableau. \nReprend 2 ou 3 cartes notées pendant la \npartie et les retravaille avec la classe. \nConstruit avec les élèves la fiche de \nsynthèse (annexe 2) : indices d'une image \nIA, critères d'un mot de passe sûr, bons \nréflexes face aux mèmes et aux contenus \npartagés. \nExpliquent les réponses qui ont posé \nproblème dans leur groupe. \nProposent des critères et des indices. \nComplètent la fiche de synthèse. \n7. Clôture \nIndividuel \n2' \nDistribue le ticket de sortie (annexe 3) et le \nrécupère à la sortie. \nComplètent le ticket : une chose apprise, \nune question qui reste. \n \nTotal : 50 minutes. \n\nPréparation — Le Défi des Marches · 4 \n6. Différenciation \n• Le jeu différencie déjà par lui-même : les cartes vont du vrai/faux (1 jeton) à la question ouverte plus \ncomplexe (4 jetons), et la face EXTRA ! permet à l'élève de choisir le niv",
+    "submittedAt": "2026-12-03 14:00",
+    "driveSynced": true,
+    "aiCorrection": {
+      "status": "analyzed",
+      "suggestedScore": 9.4,
+      "maxScore": 10,
+      "rubricScores": {
+        "concordance": 2.44,
+        "didacticQuality": 2.35,
+        "criticalAnalysis": 2.35,
+        "formAndStructure": 2.26
+      },
+      "summary": "Dossier de projet ludopédagogique structuré (9.4/10) : Conception cohérente des règles, supports visuels et alignement FMTTN.",
+      "strengths": [
+        "Structuration claire des règles du jeu, de la mécanique ludique et des supports.",
+        "Alignement pertinent avec les compétences du référentiel FMTTN et l'éducation aux médias.",
+        "Intégration soignée des étapes de conception et de la préparation pédagogique."
+      ],
+      "improvements": [
+        "Veiller à rassembler l'ensemble des exercices réalisés en classe, la préparation FMTTN et le jeu final dans le dossier complet."
+      ],
+      "nextSteps": "Poursuivre sur cette dynamique pour les prochaines étapes du projet.",
+      "detailedFeedback": "Votre travail sur Projet Jeu de Société Didactique témoigne d'un investissement sérieux. L'analyse est argumentée et les concepts clés sont bien assimilés (9.4/10).",
+      "criteriaTable": [
+        {
+          "name": "Rassemble les exercices réalisés en classe en un fichier structuré (Critère A)",
+          "score": 2.44,
+          "maxScore": 2.5,
+          "justification": "Consignes respectées, traitement sérieux et cohérent du sujet."
+        },
+        {
+          "name": "Qualité didactique de la préparation réalisée avec l'assistant FMTTN (Critère B)",
+          "score": 2.35,
+          "maxScore": 2.5,
+          "justification": "Bonne exactitude conceptuelle et ancrage dans les compétences visées."
+        },
+        {
+          "name": "Qualité ludopédagogique et matérielle du jeu de société final (Critères C & D)",
+          "score": 2.35,
+          "maxScore": 2.5,
+          "justification": "Posture critique développée et pistes didactiques applicables."
+        },
+        {
+          "name": "Cohérence globale, ergonomie visuelle et réflexivité pédagogique (Critères E & H)",
+          "score": 2.26,
+          "maxScore": 2.5,
+          "justification": "Document clair, structuration lisible et rédaction soignée."
+        }
+      ],
+      "correctedAt": "2026-12-03 14:05",
+      "modelUsed": "Évaluateur Didactique FMTTN (Révision critériée 2026)"
+    }
+  },
+  {
+    "id": "file-real-0185",
     "userId": "user-jonathan.valenzano@student.hech.be",
     "userName": "Jonathan Valenzano",
     "userEmail": "jonathan.valenzano@student.hech.be",
@@ -12550,7 +13302,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0175",
+    "id": "file-real-0186",
     "userId": "user-jonathan.valenzano@student.hech.be",
     "userName": "Jonathan Valenzano",
     "userEmail": "jonathan.valenzano@student.hech.be",
@@ -12618,7 +13370,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0176",
+    "id": "file-real-0187",
     "userId": "user-jonathan.valenzano@student.hech.be",
     "userName": "Jonathan Valenzano",
     "userEmail": "jonathan.valenzano@student.hech.be",
@@ -12686,7 +13438,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0177",
+    "id": "file-real-0188",
     "userId": "user-jonathan.valenzano@student.hech.be",
     "userName": "Jonathan Valenzano",
     "userEmail": "jonathan.valenzano@student.hech.be",
@@ -12754,7 +13506,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0178",
+    "id": "file-real-0189",
     "userId": "user-jonathan.valenzano@student.hech.be",
     "userName": "Jonathan Valenzano",
     "userEmail": "jonathan.valenzano@student.hech.be",
@@ -12822,7 +13574,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0179",
+    "id": "file-real-0190",
     "userId": "user-jonathan.valenzano@student.hech.be",
     "userName": "Jonathan Valenzano",
     "userEmail": "jonathan.valenzano@student.hech.be",
@@ -12891,7 +13643,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0180",
+    "id": "file-real-0191",
     "userId": "user-jonathan.valenzano@student.hech.be",
     "userName": "Jonathan Valenzano",
     "userEmail": "jonathan.valenzano@student.hech.be",
@@ -12959,7 +13711,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0181",
+    "id": "file-real-0192",
     "userId": "user-jonathan.valenzano@student.hech.be",
     "userName": "Jonathan Valenzano",
     "userEmail": "jonathan.valenzano@student.hech.be",
@@ -13027,7 +13779,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0182",
+    "id": "file-real-0193",
     "userId": "user-josephine.staffe@student.hech.be",
     "userName": "Joséphine Staffe",
     "userEmail": "josephine.staffe@student.hech.be",
@@ -13095,7 +13847,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0183",
+    "id": "file-real-0194",
     "userId": "user-josephine.staffe@student.hech.be",
     "userName": "Joséphine Staffe",
     "userEmail": "josephine.staffe@student.hech.be",
@@ -13163,7 +13915,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0184",
+    "id": "file-real-0195",
     "userId": "user-josephine.staffe@student.hech.be",
     "userName": "Joséphine Staffe",
     "userEmail": "josephine.staffe@student.hech.be",
@@ -13231,7 +13983,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0185",
+    "id": "file-real-0196",
     "userId": "user-josephine.staffe@student.hech.be",
     "userName": "Joséphine Staffe",
     "userEmail": "josephine.staffe@student.hech.be",
@@ -13299,7 +14051,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0186",
+    "id": "file-real-0197",
     "userId": "user-josephine.staffe@student.hech.be",
     "userName": "Joséphine Staffe",
     "userEmail": "josephine.staffe@student.hech.be",
@@ -13367,7 +14119,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0187",
+    "id": "file-real-0198",
     "userId": "user-josephine.staffe@student.hech.be",
     "userName": "Joséphine Staffe",
     "userEmail": "josephine.staffe@student.hech.be",
@@ -13435,7 +14187,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0188",
+    "id": "file-real-0199",
     "userId": "user-josephine.staffe@student.hech.be",
     "userName": "Joséphine Staffe",
     "userEmail": "josephine.staffe@student.hech.be",
@@ -13504,7 +14256,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0189",
+    "id": "file-real-0200",
     "userId": "user-josephine.staffe@student.hech.be",
     "userName": "Joséphine Staffe",
     "userEmail": "josephine.staffe@student.hech.be",
@@ -13572,7 +14324,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0190",
+    "id": "file-real-0201",
     "userId": "user-josephine.staffe@student.hech.be",
     "userName": "Joséphine Staffe",
     "userEmail": "josephine.staffe@student.hech.be",
@@ -13640,7 +14392,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0191",
+    "id": "file-real-0202",
     "userId": "user-julien.esposito@student.hech.be",
     "userName": "Julien Esposito",
     "userEmail": "julien.esposito@student.hech.be",
@@ -13708,7 +14460,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0192",
+    "id": "file-real-0203",
     "userId": "user-julien.esposito@student.hech.be",
     "userName": "Julien Esposito",
     "userEmail": "julien.esposito@student.hech.be",
@@ -13776,7 +14528,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0193",
+    "id": "file-real-0204",
     "userId": "user-julien.esposito@student.hech.be",
     "userName": "Julien Esposito",
     "userEmail": "julien.esposito@student.hech.be",
@@ -13844,7 +14596,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0194",
+    "id": "file-real-0205",
     "userId": "user-julien.esposito@student.hech.be",
     "userName": "Julien Esposito",
     "userEmail": "julien.esposito@student.hech.be",
@@ -13912,7 +14664,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0195",
+    "id": "file-real-0206",
     "userId": "user-julien.esposito@student.hech.be",
     "userName": "Julien Esposito",
     "userEmail": "julien.esposito@student.hech.be",
@@ -13980,7 +14732,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0196",
+    "id": "file-real-0207",
     "userId": "user-julien.esposito@student.hech.be",
     "userName": "Julien Esposito",
     "userEmail": "julien.esposito@student.hech.be",
@@ -14049,7 +14801,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0197",
+    "id": "file-real-0208",
     "userId": "user-julien.esposito@student.hech.be",
     "userName": "Julien Esposito",
     "userEmail": "julien.esposito@student.hech.be",
@@ -14117,7 +14869,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0198",
+    "id": "file-real-0209",
     "userId": "user-julien.esposito@student.hech.be",
     "userName": "Julien Esposito",
     "userEmail": "julien.esposito@student.hech.be",
@@ -14185,7 +14937,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0199",
+    "id": "file-real-0210",
     "userId": "user-laura.mokeddem@student.hech.be",
     "userName": "Laura Mokeddem",
     "userEmail": "laura.mokeddem@student.hech.be",
@@ -14253,7 +15005,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0200",
+    "id": "file-real-0211",
     "userId": "user-laura.mokeddem@student.hech.be",
     "userName": "Laura Mokeddem",
     "userEmail": "laura.mokeddem@student.hech.be",
@@ -14321,7 +15073,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0201",
+    "id": "file-real-0212",
     "userId": "user-laura.mokeddem@student.hech.be",
     "userName": "Laura Mokeddem",
     "userEmail": "laura.mokeddem@student.hech.be",
@@ -14389,7 +15141,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0202",
+    "id": "file-real-0213",
     "userId": "user-laura.mokeddem@student.hech.be",
     "userName": "Laura Mokeddem",
     "userEmail": "laura.mokeddem@student.hech.be",
@@ -14457,7 +15209,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0203",
+    "id": "file-real-0214",
     "userId": "user-laura.mokeddem@student.hech.be",
     "userName": "Laura Mokeddem",
     "userEmail": "laura.mokeddem@student.hech.be",
@@ -14525,7 +15277,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0204",
+    "id": "file-real-0215",
     "userId": "user-laura.mokeddem@student.hech.be",
     "userName": "Laura Mokeddem",
     "userEmail": "laura.mokeddem@student.hech.be",
@@ -14594,7 +15346,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0205",
+    "id": "file-real-0216",
     "userId": "user-laura.mokeddem@student.hech.be",
     "userName": "Laura Mokeddem",
     "userEmail": "laura.mokeddem@student.hech.be",
@@ -14662,7 +15414,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0206",
+    "id": "file-real-0217",
     "userId": "user-laura.mokeddem@student.hech.be",
     "userName": "Laura Mokeddem",
     "userEmail": "laura.mokeddem@student.hech.be",
@@ -14730,7 +15482,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0207",
+    "id": "file-real-0218",
     "userId": "user-mathis.rodes@student.hech.be",
     "userName": "Mathis Rodès",
     "userEmail": "mathis.rodes@student.hech.be",
@@ -14798,7 +15550,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0208",
+    "id": "file-real-0219",
     "userId": "user-mathis.rodes@student.hech.be",
     "userName": "Mathis Rodès",
     "userEmail": "mathis.rodes@student.hech.be",
@@ -14866,7 +15618,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0209",
+    "id": "file-real-0220",
     "userId": "user-mathis.rodes@student.hech.be",
     "userName": "Mathis Rodès",
     "userEmail": "mathis.rodes@student.hech.be",
@@ -14934,7 +15686,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0210",
+    "id": "file-real-0221",
     "userId": "user-mathis.rodes@student.hech.be",
     "userName": "Mathis Rodès",
     "userEmail": "mathis.rodes@student.hech.be",
@@ -15002,21 +15754,21 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0211",
+    "id": "file-real-0222",
     "userId": "user-mathis.rodes@student.hech.be",
     "userName": "Mathis Rodès",
     "userEmail": "mathis.rodes@student.hech.be",
     "exerciseId": "projet-jeu",
     "exerciseTitle": "Travail Final — Projet Jeu de Société Didactique (Exercices + Préparation FMTTN + Jeu)",
-    "originalFileName": "RODES_Mathis_Travail_Final_Projet_Jeu_de_So_2026-11-19.docx",
-    "formattedFileName": "RODES_Mathis_Travail_Final_Projet_Jeu_de_So_2026-11-19.docx",
+    "originalFileName": "RODES_Mathis_Travail_Final_Projet_Jeu_de_So_2026-12-02.docx",
+    "formattedFileName": "RODES_Mathis_Travail_Final_Projet_Jeu_de_So_2026-12-02.docx",
     "fileType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
     "fileSize": 20069,
-    "fileUrl": "/travaux-etudiants/RODES_Mathis_Travail_Final_Projet_Jeu_de_So_2026-11-19.docx",
+    "fileUrl": "/travaux-etudiants/RODES_Mathis_Travail_Final_Projet_Jeu_de_So_2026-12-02.docx",
     "dataUrl": "",
     "driveUrl": "",
     "extractedText": "PRÉPARATION DE LEÇON\nLe Défi des Marches\nJouer pour réinvestir ses connaissances sur l'IA, la sécurité numérique, la création de contenu et la culture Internet\n1. Situation de la leçon\nCette leçon se situe en fin de séquence sur la culture et la sécurité numériques. Elle prend la forme d'une activité de réinvestissement et de consolidation : les élèves jouent au jeu de société « Le Défi des Marches », que nous avons conçu, puis l'enseignant organise une mise en commun pour structurer les savoirs rencontrés pendant la partie.\nLe jeu poursuit un double but. D'une part, il permet de vérifier, de façon ludique et peu stressante, ce que les élèves savent déjà. D'autre part, les erreurs commises pendant la partie servent de point de départ à la structuration.\nPrérequis\nAvoir déjà rencontré en classe les notions de données personnelles, de mot de passe et de cyberharcèlement.\nSavoir lire une question et y répondre oralement en groupe.\nPour les cartes « IA ou pas ? » : avoir déjà entendu parler des images générées par intelligence artificielle (pas de prérequis technique).\n2. Ancrage dans le référentiel\nRéférentiel de Formation manuelle, technique, technologique et numérique (FMTTN) du tronc commun, volet « numérique ».\n3. Objectifs\nObjectif général\nAu terme de la leçon, l'élève aura réinvesti et consolidé ses connaissances sur la sécurité numérique, les images générées par IA, la création de contenu et la culture Internet, en les mobilisant dans un contexte de jeu.\nObjectifs spécifiques — l'élève sera capable de :\n1. choisir le mot de passe le plus sûr parmi plusieurs propositions et justifier son choix à l'aide d'au moins deux critères (longueur, mélange de caractères, absence d'informations personnelles…) ;\n2. dire si une image a été générée par IA et appuyer sa réponse sur au moins un indice observable ;\n3. citer des outils utilisés pour créer du contenu numérique (logiciels de montage, de dessin, de retouche…) ;\n4. adopter une attitude respectueuse à propos des mèmes et des contenus partagés (droit à l'image, humour qui ne blesse personne) ;\n5. respecter les règles du jeu et le rôle qui lui est attribué au sein du groupe.\n4. Matériel et organisation\nMatériel\n1 exemplaire du jeu par groupe : plateau, dé personnalisé, 4 paquets de cartes, jetons, pions.\n1 livret de règles par groupe (version imprimée du livret).\n1 minuteur visible par toute la classe (projeté au TBI ou sur un téléphone).\n2 images projetées pour l'accroche (une réelle, une générée par IA).\nLa grille d'observation de l'enseignant (annexe 1).\nLa fiche de synthèse élève (annexe 2) et les tickets de sortie (annexe 3), photocopiés.\nOrganisation de la classe\nGroupes de 4 à 5 élèves, constitués à l'avance par l'enseignant (groupes hétérogènes).\nTables regroupées en îlots avant l'arrivée des élèves pour gagner du temps.\nDans chaque groupe, un gardien du temps (30 secondes par réponse) et un banquier (gère la réserve de jetons). Le lecteur de la carte change à chaque tour : c'est toujours le voisin de droite du joueur actif.\n5. Déroulement de la leçon\nTotal : 50 minutes.\n6. Différenciation\nLe jeu différencie déjà par lui-même : les cartes vont du vrai/faux (1 jeton) à la question ouverte plus complexe (4 jetons), et la face EXTRA ! permet à l'élève de choisir le niveau qui lui convient.\nÉlèves en difficulté de lecture : la carte est toujours lue à voix haute par un camarade ; l'élève peut demander une seconde lecture.\nÉlèves allophones ou peu à l'aise : possibilité de jouer en binôme avec un camarade sur un même pion.\nGroupes rapides ou élèves experts : inventer une nouvelle carte (question + réponse) pour enrichir le jeu ; elle sera vérifiée par l'enseignant.\nConstitution des groupes : groupes hétérogènes pour que chaque groupe compte au moins un élève à l'aise avec la lecture et les règles.\n7. Évaluation\nL'évaluation est formative : aucune note n'est attribuée. Elle s'appuie sur trois sources :\nla grille d'observation remplie pendant la partie (annexe 1) ;\nles échanges lors de la structuration ;\nle ticket de sortie (annexe 3), qui permet de repérer ce que les élèves retiennent et les questions à reprendre lors de la leçon suivante.\nLes cartes qui ont posé le plus de difficultés serviront de point de départ à une éventuelle remédiation.\n8. Points de vigilance\nGestion du temps : la partie doit s'arrêter au signal, même si elle est passionnante, pour préserver le temps de structuration.\nBruit : rappeler avant la partie qu'on parle à voix basse ; le gardien du temps peut aussi veiller au volume.\nContestations : prévoir une règle claire (livret, puis vote du groupe) et ne pas passer la partie à arbitrer.\nContenu des cartes « mèmes » : vérifier à l'avance qu'aucune référence n'est inadaptée à des élèves de 12-13 ans ni ne se moque d'une personne réelle.\nMatériel : compter les cartes et les jetons avant et après la leçon.\nAnnexe 1 — Grille d'observation\nÀ remplir pendant la partie. Codes : ✓ acquis · ~ en cours · ✗ pas encore · — non observé.\nCartes qui posent problème (à reprendre en structuration) :\nAnnexe 2 — Fiche de synthèse (élève)\nNom : ……………………………………  Classe : ………  Date : ………………\nProposition de contenu, à construire avec les élèves pendant la phase de structuration (les pointillés permettent d'ajouter leurs propres idées).\nAnnexe 3 — Ticket de sortie\nTrois tickets par page, à découper.\nFichiers du jeu\nLes fichiers liés au jeu sont rassemblés dans le dossier OneDrive suivant :",
-    "submittedAt": "2026-11-19 14:00",
+    "submittedAt": "2026-12-02 14:00",
     "driveSynced": true,
     "aiCorrection": {
       "status": "analyzed",
@@ -15065,12 +15817,12 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
           "justification": "Document clair, structuration lisible et rédaction soignée."
         }
       ],
-      "correctedAt": "2026-11-19 14:05",
+      "correctedAt": "2026-12-02 14:05",
       "modelUsed": "Évaluateur Didactique FMTTN (Révision critériée 2026)"
     }
   },
   {
-    "id": "file-real-0212",
+    "id": "file-real-0223",
     "userId": "user-nbats@student.hech.be",
     "userName": "Nathalie Bats",
     "userEmail": "nbats@student.hech.be",
@@ -15138,7 +15890,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0213",
+    "id": "file-real-0224",
     "userId": "user-nbats@student.hech.be",
     "userName": "Nathalie Bats",
     "userEmail": "nbats@student.hech.be",
@@ -15206,7 +15958,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0214",
+    "id": "file-real-0225",
     "userId": "user-olivier.henrion@student.hech.be",
     "userName": "Olivier Henrion",
     "userEmail": "olivier.henrion@student.hech.be",
@@ -15274,7 +16026,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0215",
+    "id": "file-real-0226",
     "userId": "user-olivier.henrion@student.hech.be",
     "userName": "Olivier Henrion",
     "userEmail": "olivier.henrion@student.hech.be",
@@ -15342,7 +16094,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0216",
+    "id": "file-real-0227",
     "userId": "user-olivier.henrion@student.hech.be",
     "userName": "Olivier Henrion",
     "userEmail": "olivier.henrion@student.hech.be",
@@ -15410,7 +16162,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0217",
+    "id": "file-real-0228",
     "userId": "user-olivier.henrion@student.hech.be",
     "userName": "Olivier Henrion",
     "userEmail": "olivier.henrion@student.hech.be",
@@ -15478,7 +16230,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0218",
+    "id": "file-real-0229",
     "userId": "user-olivier.henrion@student.hech.be",
     "userName": "Olivier Henrion",
     "userEmail": "olivier.henrion@student.hech.be",
@@ -15547,7 +16299,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0219",
+    "id": "file-real-0230",
     "userId": "user-olivier.henrion@student.hech.be",
     "userName": "Olivier Henrion",
     "userEmail": "olivier.henrion@student.hech.be",
@@ -15615,7 +16367,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0220",
+    "id": "file-real-0231",
     "userId": "user-sabrina.siragusa@student.hech.be",
     "userName": "Sabrina Siragusa",
     "userEmail": "sabrina.siragusa@student.hech.be",
@@ -15683,7 +16435,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0221",
+    "id": "file-real-0232",
     "userId": "user-sabrina.siragusa@student.hech.be",
     "userName": "Sabrina Siragusa",
     "userEmail": "sabrina.siragusa@student.hech.be",
@@ -15751,7 +16503,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0222",
+    "id": "file-real-0233",
     "userId": "user-sabrina.siragusa@student.hech.be",
     "userName": "Sabrina Siragusa",
     "userEmail": "sabrina.siragusa@student.hech.be",
@@ -15819,7 +16571,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0223",
+    "id": "file-real-0234",
     "userId": "user-sabrina.siragusa@student.hech.be",
     "userName": "Sabrina Siragusa",
     "userEmail": "sabrina.siragusa@student.hech.be",
@@ -15887,7 +16639,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0224",
+    "id": "file-real-0235",
     "userId": "user-sabrina.siragusa@student.hech.be",
     "userName": "Sabrina Siragusa",
     "userEmail": "sabrina.siragusa@student.hech.be",
@@ -15956,7 +16708,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0225",
+    "id": "file-real-0236",
     "userId": "user-sabrina.siragusa@student.hech.be",
     "userName": "Sabrina Siragusa",
     "userEmail": "sabrina.siragusa@student.hech.be",
@@ -16024,7 +16776,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0226",
+    "id": "file-real-0237",
     "userId": "user-sabrina.siragusa@student.hech.be",
     "userName": "Sabrina Siragusa",
     "userEmail": "sabrina.siragusa@student.hech.be",
@@ -16092,7 +16844,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0227",
+    "id": "file-real-0238",
     "userId": "user-vanhee.anais.mail@gmail.com",
     "userName": "Anaïs Vanhee",
     "userEmail": "vanhee.anais.mail@gmail.com",
@@ -16160,7 +16912,144 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0228",
+    "id": "file-real-0239",
+    "userId": "user-vanhee.anais.mail@gmail.com",
+    "userName": "Anaïs Vanhee",
+    "userEmail": "vanhee.anais.mail@gmail.com",
+    "exerciseId": "exercice-04",
+    "exerciseTitle": "Atelier 4 : Escape Game FMTTN (Cyber-Enquête)",
+    "originalFileName": "VANHEE_Anais_Exercice_4_Escape_Game_FMTTN_C_2026-12-17.docx",
+    "formattedFileName": "VANHEE_Anais_Exercice_4_Escape_Game_FMTTN_C_2026-12-17.docx",
+    "fileType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "fileSize": 661761,
+    "fileUrl": "/travaux-etudiants/VANHEE_Anais_Exercice_4_Escape_Game_FMTTN_C_2026-12-17.docx",
+    "dataUrl": "",
+    "driveUrl": "",
+    "extractedText": "",
+    "submittedAt": "2026-12-17 14:00",
+    "driveSynced": true,
+    "aiCorrection": {
+      "status": "analyzed",
+      "suggestedScore": 8.0,
+      "maxScore": 10,
+      "rubricScores": {
+        "concordance": 2.08,
+        "didacticQuality": 2.0,
+        "criticalAnalysis": 2.0,
+        "formAndStructure": 1.92
+      },
+      "summary": "Excellente participation et analyse de l'escape game (8.0/10) : Résolution des énigmes cyber et réflexion ludopédagogique.",
+      "strengths": [
+        "Résolution méthodique des énigmes de sécurité et d'hygiène numérique.",
+        "Analyse réflexive du rôle du jeu dans l'engagement cognitif de l'apprenant.",
+        "Compréhension de l'importance capitale du débriefing post-jeu pour institutionnaliser les savoirs."
+      ],
+      "improvements": [
+        "Détailler les questions de relance prévues lors du débriefing avec les élèves."
+      ],
+      "nextSteps": "Poursuivre sur cette dynamique pour les prochaines étapes du projet.",
+      "detailedFeedback": "Votre travail sur Atelier 4 (Escape Game FMTTN) témoigne d'un investissement sérieux. L'analyse est argumentée et les concepts clés sont bien assimilés (8.0/10).",
+      "criteriaTable": [
+        {
+          "name": "Concordance aux objectifs & Résolution de l'escape game (Critère A)",
+          "score": 2.08,
+          "maxScore": 2.5,
+          "justification": "Consignes respectées, traitement sérieux et cohérent du sujet."
+        },
+        {
+          "name": "Maîtrise des concepts FMTTN & Cybersécurité (Critère B)",
+          "score": 2.0,
+          "maxScore": 2.5,
+          "justification": "Bonne exactitude conceptuelle et ancrage dans les compétences visées."
+        },
+        {
+          "name": "Analyse didactique & Phase d'institutionnalisation (Critère C)",
+          "score": 2.0,
+          "maxScore": 2.5,
+          "justification": "Posture critique développée et pistes didactiques applicables."
+        },
+        {
+          "name": "Régulation réflexive & Travail collaboratif (Critères D & H)",
+          "score": 1.92,
+          "maxScore": 2.5,
+          "justification": "Document clair, structuration lisible et rédaction soignée."
+        }
+      ],
+      "correctedAt": "2026-12-17 14:05",
+      "modelUsed": "Évaluateur Didactique FMTTN (Révision critériée 2026)"
+    }
+  },
+  {
+    "id": "file-real-0240",
+    "userId": "user-vanhee.anais.mail@gmail.com",
+    "userName": "Anaïs Vanhee",
+    "userEmail": "vanhee.anais.mail@gmail.com",
+    "exerciseId": "exercice-07",
+    "exerciseTitle": "Atelier 7 : Défi Hardware & Peer Learning (Démonter/Remonter un PC)",
+    "originalFileName": "VANHEE_Anais_Exercice_7_Defi_Hardware_Peer__2026-12-17.docx",
+    "formattedFileName": "VANHEE_Anais_Exercice_7_Defi_Hardware_Peer__2026-12-17.docx",
+    "fileType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "fileSize": 2521140,
+    "fileUrl": "/travaux-etudiants/VANHEE_Anais_Exercice_7_Defi_Hardware_Peer__2026-12-17.docx",
+    "dataUrl": "",
+    "driveUrl": "",
+    "extractedText": "Compte-Rendu d'atelier: démontage et analyse d'un ordinateur\n1. Unité de Stockage : Le Disque SSD (Solid State Drive)\nLe disque SSD (Solid State Drive) au format 2,5 pouces, modèle Samsung SSD 850 EVO 250 GB (Référence :MZ-75E250).\nRôle fonctionnel : Le SSD assure le stockage permanent des fichiers, du système d'exploitation et des applications. Basé sur de la mémoire flash (NAND), il ne comporte aucune pièce mécanique en mouvement, offrant des vitesses de lecture et d'écriture considérablement supérieures à celles d'un disque dur traditionnel (HDD). \n2. Bloc d'alimentation électrique (PSU)\nLe bloc d'alimentation (boîtier métallique situé en haut du châssis) reçoit la tension secteur alternative de 230 V et la convertit en tensions continues exploitables par les composants électroniques de la tour (notamment +3,3 V, +5 V et +12 V).\nComposants internes du bloc d'alimentation et leurs rôles :\nTransformateur : Abaisse la tension électrique alternative de 230 V aux différentes tensions de service requises.\nCondensateurs : Stockent temporairement l'énergie et lissent la tension pour éviter les fluctuations ou parasites.\nBobines d'inductance : Participent activement au filtrage du courant et à la régulation de la conversion électrique.\nDissipateurs thermiques : Éléments métalliques en aluminium qui évacuent la chaleur générée par les composants de puissance.\nCircuit imprimé (PCB) : Gère, contrôle et régule le fonctionnement global ainsi que les sécurités électriques.\nVentilateur d'extraction : Assure la circulation d'air continue et le refroidissement de l'ensemble du boîtier d'alimentation.\n3. Connectique SATA et câblage d'alimentation\nLes ports et câbles SATA (Serial ATA) assurent la liaison physique et logique entre la carte mère, le bloc d'alimentation et les périphériques de stockage ou lecteurs (disques dur, lecteur optique DVD).\nFaisceau d'alimentation : Regroupe les fils électriques de couleur (jaune 12 V, rouge 5 V, orange 3,3 V et noir pour la masse) distribuant le courant aux lecteurs et baies de stockage.\nCâble de données SATA : Câble plat noir (marqué LUXSHARE-ICT) muni d'un clip de verrouillage métallique, permettant le transfert de données à haut débit avec la carte mère.\n4. Carte mère, processeur (CPU) et système de refroidissement\nLa carte mère (la grande plaque noire) constitue le support principal qui relie électroniquement tous les composants. On y trouve notamment :\nProcesseur (CPU Intel Core i3) : Placé au cœur de la carte mère, ce processeur de 6ᵉ ou 7ᵉ génération (2 cœurs / 4 threads, datant d'environ 2015 à 2017) exécute l'ensemble des calculs et instructions. Il communique directement avec la mémoire vive.\nSystème de refroidissement (Ventirad) : Dispositif composé d'un radiateur et d'un ventilateur construit par Foxconn (fabriqué la 21ᵉ semaine de 2012). Il dissipe la chaleur émise par le processeur pour éviter toute surchauffe.\nCircuit graphique intégré : La configuration ne disposant pas de carte graphique dédiée (GPU), l'affichage vidéo est directement pris en charge par le circuit intégré au processeur. Cela limite l'ordinateur pour les jeux vidéo 3D exigeants qui risquent de saccader ou bugger.\n5. Mémoire vive (RAM) et pile du BIOS (CMOS)\nDeux composants essentiels situés sur la carte mère assurent le fonctionnement temporaire et la persistance des paramètres système :\nBarrettes de mémoire RAM (Kingston) : Deux barrettes vertes insérées dans les connecteurs de la carte mère. La mémoire RAM (Random Access Memory) stocke temporairement les données requises instantanément par le processeur. Plus la RAM est importante, plus l'ordinateur traite de tâches simultanément. Cette mémoire est volatile : elle est complètement effacée à l'extinction.\nPile bouton CMOS (CR2032) : Petite pile plate de 3 V présente sur la carte mère. Elle fournit l'énergie continue indispensable pour maintenir l'horloge système (date et heure) ainsi que la mémoire de configuration du BIOS lorsque l'ordinateur est débranché du secteur.",
+    "submittedAt": "2026-12-17 14:00",
+    "driveSynced": true,
+    "aiCorrection": {
+      "status": "analyzed",
+      "suggestedScore": 9.1,
+      "maxScore": 10,
+      "rubricScores": {
+        "concordance": 2.37,
+        "didacticQuality": 2.27,
+        "criticalAnalysis": 2.27,
+        "formAndStructure": 2.19
+      },
+      "summary": "Très bon dossier Hardware et tutorat (9.1/10) : Identification rigoureuse des composants PC et scénarisation de l'apprentissage entre pairs.",
+      "strengths": [
+        "Identification précise des composants matériels (CPU, RAM, carte mère, stockage, bloc d'alimentation).",
+        "Intégration rigoureuse des consignes de sécurité physique et antistatique.",
+        "Scénarisation didactique du tutorat entre pairs avec étapes pas-à-pas et questionnement guidé.",
+        "Posture réflexive valorisant l'apprentissage actif par la manipulation."
+      ],
+      "improvements": [
+        "Expliciter les critères de validation que le tuteur pair vérifie avant de passer à l'étape suivante."
+      ],
+      "nextSteps": "Poursuivre sur cette dynamique pour les prochaines étapes du projet.",
+      "detailedFeedback": "Votre travail sur Atelier 7 (Hardware & Tutorat par les pairs) témoigne d'un investissement sérieux. L'analyse est argumentée et les concepts clés sont bien assimilés (9.1/10).",
+      "criteriaTable": [
+        {
+          "name": "Concordance aux consignes & Identification des composants PC (Critère A)",
+          "score": 2.37,
+          "maxScore": 2.5,
+          "justification": "Consignes respectées, traitement sérieux et cohérent du sujet."
+        },
+        {
+          "name": "Exactitude technique & Sécurité matérielle/antistatique (Critère B)",
+          "score": 2.27,
+          "maxScore": 2.5,
+          "justification": "Bonne exactitude conceptuelle et ancrage dans les compétences visées."
+        },
+        {
+          "name": "Dispositif de tutorat par les pairs & Clarté du guidage pas-à-pas (Critère C)",
+          "score": 2.27,
+          "maxScore": 2.5,
+          "justification": "Posture critique développée et pistes didactiques applicables."
+        },
+        {
+          "name": "Qualité de la communication & Réflexivité pédagogique (Critères E & H)",
+          "score": 2.19,
+          "maxScore": 2.5,
+          "justification": "Document clair, structuration lisible et rédaction soignée."
+        }
+      ],
+      "correctedAt": "2026-12-17 14:05",
+      "modelUsed": "Évaluateur Didactique FMTTN (Révision critériée 2026)"
+    }
+  },
+  {
+    "id": "file-real-0241",
     "userId": "user-vincianne.schoonbroodt@student.hech.be",
     "userName": "Vincianne SCHOONBROODT",
     "userEmail": "vincianne.schoonbroodt@student.hech.be",
@@ -16228,7 +17117,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0229",
+    "id": "file-real-0242",
     "userId": "user-vincianne.schoonbroodt@student.hech.be",
     "userName": "Vincianne SCHOONBROODT",
     "userEmail": "vincianne.schoonbroodt@student.hech.be",
@@ -16296,7 +17185,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0230",
+    "id": "file-real-0243",
     "userId": "user-vincianne.schoonbroodt@student.hech.be",
     "userName": "Vincianne SCHOONBROODT",
     "userEmail": "vincianne.schoonbroodt@student.hech.be",
@@ -16364,7 +17253,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0231",
+    "id": "file-real-0244",
     "userId": "user-vincianne.schoonbroodt@student.hech.be",
     "userName": "Vincianne SCHOONBROODT",
     "userEmail": "vincianne.schoonbroodt@student.hech.be",
@@ -16432,7 +17321,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0232",
+    "id": "file-real-0245",
     "userId": "user-vincianne.schoonbroodt@student.hech.be",
     "userName": "Vincianne SCHOONBROODT",
     "userEmail": "vincianne.schoonbroodt@student.hech.be",
@@ -16500,7 +17389,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0233",
+    "id": "file-real-0246",
     "userId": "user-vincianne.schoonbroodt@student.hech.be",
     "userName": "Vincianne SCHOONBROODT",
     "userEmail": "vincianne.schoonbroodt@student.hech.be",
@@ -16568,7 +17457,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0234",
+    "id": "file-real-0247",
     "userId": "user-vincianne.schoonbroodt@student.hech.be",
     "userName": "Vincianne SCHOONBROODT",
     "userEmail": "vincianne.schoonbroodt@student.hech.be",
@@ -16637,7 +17526,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0235",
+    "id": "file-real-0248",
     "userId": "user-vincianne.schoonbroodt@student.hech.be",
     "userName": "Vincianne SCHOONBROODT",
     "userEmail": "vincianne.schoonbroodt@student.hech.be",
@@ -16705,7 +17594,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0236",
+    "id": "file-real-0249",
     "userId": "user-vincianne.schoonbroodt@student.hech.be",
     "userName": "Vincianne SCHOONBROODT",
     "userEmail": "vincianne.schoonbroodt@student.hech.be",
@@ -16821,6 +17710,28 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
   },
   {
     "id": "sub-real-0005",
+    "userId": "user-adrienne.david@student.hech.be",
+    "userName": "Adrienne David",
+    "userEmail": "adrienne.david@student.hech.be",
+    "exerciseId": "exercice-07",
+    "exerciseTitle": "Atelier 7 : Défi Hardware & Peer Learning (Démonter/Remonter un PC)",
+    "answer": "Démontage d’ordinateur\nVictor, Amélie, Emma, Daphné\nLa carte mère ASUS PRIME B250M-K : relier les différents composants de l’ordinateur et leurs permet de communiquer entre eux.\nLe processeur : marque intel core i3 (cerveau) \nLes barettes de rams (vertes) : mémoire temporaire. exécuter plusieurs programmes en même temps, accès aux données nécessères pour le processeur, rendre l’ordi plus fluide et réactif\nLes ports : ports ps/2 (vert et bleu) : pour brancher une souris et un clavier ; port vga : pour connecter un écran ou un projecteur ; port dvi : pour connecter un écran ; 4 ports usb 3.0 : pour connecter une clé sur, une souris, un clavier ; deux ports usb 2.0 (noirs) : pour connecter des périphériques usb ; port ethernet :pour connecter l’ordinateur à internet avec un cable réseau ; trois ports audios (bleu : entrée audio ; vert : sortie audio ; rose : entrée microphone)\nLe ventilateur Intel E97 379-003 : refroidrir le processeur (collé à celui-ci avec de la pâte thermique afin d’améliorer le transfert de chaleur entre les deux pour éviter la surchauffe) \nSpeaker : Permet à l’ordi de faire « bip » au démarrage ou quand problème de RAM, problème de carte graphique, erreur matérielle détectée (non indispensable) \nLe bloc d’alimentation POWER LC420H-12 : Relié à la carte mère avec des câbles.Fournir l’énergie électrique à tous les composants de l’ordinateur. \n Ventilateur : évacuer la chaleur produite par l’alimentation \nLe lecteur CD/DVD LG : fixé sur le haut de la tour. Lire et parfois bekkjklddn,registrer des données sur des disques optiques.\nLe SSD (solid stage drive) SAMSUNG : Fixé sur la tour, sous la boite à CD. Support de stockage qui conserve les données de l’ordinateur.",
+    "fileUrl": "/travaux-etudiants/DAVID_Adrienne_Exercice_7_Defi_Hardware_Peer__2026-12-17.docx",
+    "submittedAt": "2026-12-17 14:00"
+  },
+  {
+    "id": "sub-real-0006",
+    "userId": "user-adrienne.david@student.hech.be",
+    "userName": "Adrienne David",
+    "userEmail": "adrienne.david@student.hech.be",
+    "exerciseId": "exercice-08",
+    "exerciseTitle": "Atelier 8 : Construire des grilles d'évaluation critériées",
+    "answer": "Exercice 08 – Construire des grilles d’évaluation critériées\nCas 1 : Recherche d’information\nRechercher des informations sur Internet concernant une personnalité scientifique, sélectionner des informations pertinentes et identifier des sources fiables.\nIdentifier les apprentissages visés : \nSavoir : savoir utiliser internet, savoir comment taper dans la barre de recherche, Les critères permettant de reconnaître une source fiable (auteur, date de publication, organisme responsable, références), les règles pour citer des sources (normes APA)\nSavoir-faire : trouver les bons mots-clés pour faire la recherche, utiliser un moteur de recherche, sélectionner les informations utiles au travail (bonnes sources, …), savoir reformuler avec ses propres mots pour éviter le plagiat.\nCompétence : recherche d’information\nCapacité réflexive : \nEsprit critique : prendre du recul face aux informations trouvées et ne pas considérer que tout ce qui est publié sur Internet est nécessairement vrai.\nAutonomie : savoir-faire ses recherches seul et trouver soi-même des informations pertinentes \nCapacité réflexive : expliquer pourquoi choisir cette source et pas celle-là\nGrille d’évaluation : \nCritère 1 : pertinence de la recherche\nCritère 2 : sélection et traitement de l’information \nCritère 3 : Esprit critique et autonomie\nPrécisez le dispositif d’évaluation : \nCette grille critériée est selon moi très intéressante dans le cadre d’une information formative et sommative. \nLors du premier exercice, les élèves pourraient ainsi se situer grâce aux indications du professeur et par conséquent profiter des conseils de l’évaluation formative pour performer davantage lors de l’évaluation sommative. \nJustifier nos choix : \nCes critères rentrent complètement dans les savoirs et savoir-faire que les élèves vont devoir acquérir. On y prend en compte la recherche des mots-clés, le développement de l’autonomie, le développement de l’esprit critique, …\nCe sont des indicateurs concrets et observables pour vo",
+    "fileUrl": "/travaux-etudiants/DAVID_Adrienne_Exercice_8_Construire_des_gril_2026-12-09.docx",
+    "submittedAt": "2026-12-09 14:00"
+  },
+  {
+    "id": "sub-real-0007",
     "userId": "user-alexiane.collard@student.hech.be",
     "userName": "Alexiane Collard",
     "userEmail": "alexiane.collard@student.hech.be",
@@ -16831,7 +17742,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-04 14:00"
   },
   {
-    "id": "sub-real-0006",
+    "id": "sub-real-0008",
     "userId": "user-alexiane.collard@student.hech.be",
     "userName": "Alexiane Collard",
     "userEmail": "alexiane.collard@student.hech.be",
@@ -16842,7 +17753,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-04 14:00"
   },
   {
-    "id": "sub-real-0007",
+    "id": "sub-real-0009",
     "userId": "user-alexiane.collard@student.hech.be",
     "userName": "Alexiane Collard",
     "userEmail": "alexiane.collard@student.hech.be",
@@ -16853,7 +17764,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-23 14:00"
   },
   {
-    "id": "sub-real-0008",
+    "id": "sub-real-0010",
     "userId": "user-alexiane.collard@student.hech.be",
     "userName": "Alexiane Collard",
     "userEmail": "alexiane.collard@student.hech.be",
@@ -16864,7 +17775,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-11 14:00"
   },
   {
-    "id": "sub-real-0009",
+    "id": "sub-real-0011",
     "userId": "user-alexiane.collard@student.hech.be",
     "userName": "Alexiane Collard",
     "userEmail": "alexiane.collard@student.hech.be",
@@ -16875,7 +17786,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-11 14:00"
   },
   {
-    "id": "sub-real-0010",
+    "id": "sub-real-0012",
     "userId": "user-alexiane.collard@student.hech.be",
     "userName": "Alexiane Collard",
     "userEmail": "alexiane.collard@student.hech.be",
@@ -16886,7 +17797,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-11 14:00"
   },
   {
-    "id": "sub-real-0011",
+    "id": "sub-real-0013",
     "userId": "user-alexiane.collard@student.hech.be",
     "userName": "Alexiane Collard",
     "userEmail": "alexiane.collard@student.hech.be",
@@ -16897,7 +17808,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-11 14:00"
   },
   {
-    "id": "sub-real-0012",
+    "id": "sub-real-0014",
     "userId": "user-alexiane.collard@student.hech.be",
     "userName": "Alexiane Collard",
     "userEmail": "alexiane.collard@student.hech.be",
@@ -16908,40 +17819,40 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-24 14:00"
   },
   {
-    "id": "sub-real-0013",
+    "id": "sub-real-0015",
     "userId": "user-anita.langhor@student.hech.be",
     "userName": "Anita Langhor",
     "userEmail": "anita.langhor@student.hech.be",
     "exerciseId": "exercice-01",
     "exerciseTitle": "Atelier 1 : Diagnostic de compétences (DigComp 2.2)",
-    "answer": "Exercice 1.1A : Compétent, partiellement compétent ou incompétent ?\n Les quatre dimensions de la compétenc",
-    "fileUrl": "/travaux-etudiants/LANGOHR_Anita_Exercice_1_Diagnostic_de_compe_2026-11-19.docx",
-    "submittedAt": "2026-11-19 14:00"
+    "answer": "Exercice 01.docx\nExercice 1.1A — Compétent, partiellement compétent ou incompétent ?\nObjectif\nVous allez analyser différentes situations afin de réfléchir à ce que signifie réellement être\ncompétent numériquement.\nL'objectif n'est pas de déterminer qui maîtrise le plus d'outils, mais d'identifier les\ndifférentes dimensions qui permettent de caractériser une compétence numérique.\nConsigne\nEn groupe de 3 à 4 étudiants, prenez connaissance des profils distribués.\nPour chaque profil, vous devez attribuer une seule des trois catégories suivantes :\n COMPÉTENT\nLa personne dispose de ressources suffisantes pour agir de manière pertinente, autonome et\nresponsable dans les situations décrites.\n PARTIELLEMENT COMPÉTENT\nLa personne maîtrise certaines dimensions de la compétence numérique, mais présente des\nlimites importantes dans d'autres dimensions.\n INCOMPÉTENT\nLa personne ne dispose pas des ressources nécessaires pour agir de manière pertinente dans\nles situations décrites.\nAttention : « incompétent » ne signifie pas que la personne est incapable d'utiliser le\nnumérique. Elle peut posséder certaines habiletés techniques tout en étant insuffisamment\ncompétente dans la situation considérée.\nPour chaque profil\nDiscutez collectivement des questions suivantes :\n1. Que sait faire cette personne ?\nIdentifiez ses connaissances et ses savoir-faire.\n2. Que ne sait-elle pas faire ou ne comprend-elle pas ?\nRepérez ses limites.\n\n3. Est-elle capable de s'adapter ?\nQue fait-elle lorsqu'elle rencontre une situation nouvelle ou un problème ?\n4. Est-elle autonome ?\nPeut-elle trouver seule une solution ou dépend-elle systématiquement d'une personne, d'un\ntutoriel ou d'une procédure ?\n5. Est-elle capable de porter un regard critique ?\nVérifie-t-elle les informations ? Questionne-t-elle les outils et leurs résultats ?\n6. Agit-elle de manière responsable ?\nPrend-elle en compte les questions de sécurité, de vie privée, de droit, d'éthique ou les\nconséquences de ses actions ?\nLes 10 profils\nProfil",
+    "fileUrl": "/travaux-etudiants/LANGOHR_Anita_Exercice_1_Diagnostic_de_compe_2026-12-05.pdf",
+    "submittedAt": "2026-12-05 14:00"
   },
   {
-    "id": "sub-real-0014",
+    "id": "sub-real-0016",
     "userId": "user-anita.langhor@student.hech.be",
     "userName": "Anita Langhor",
     "userEmail": "anita.langhor@student.hech.be",
     "exerciseId": "exercice-02",
     "exerciseTitle": "Atelier 2 : Évaluation critique d'une information",
-    "answer": "Exercice 02 — Peut-on faire confiance à cette information ?\nVotre mission\nVous découvrez sur Internet l'affirmation suivante :\n« Une étude scientifique vient de prouver que regarder son téléphone avant de dormir fait perdre 2 heures de sommeil chaque nuit. »\nAvant de la partager avec des élèves, vous devez déterminer si cette information est suffisamment fiable.\nPar groupes de 3 à 4 :\nConstruisez votre méthode de vérification\nQuelles informations devez-vous rechercher pour pouvoir déterminer si cette affirmation est fiable ?\n rechercher l’étude scientifique qui dicte cette phrase en transformant la phrase de départ en information brute « regarder son téléphone avant de dormir fait perdre 2 heures de sommeil chaque nuit. »\n Les effets néfastes de l’utilisation du gsm avant de dormir (articles scientifiques)\n Une fois plusieurs articles les analyser et voir s’il y a des contradictions/des similitudes entre les différentes sources.\nMenez l'enquête\nUtilisez Internet pour vérifier l'information. Recherchez notamment :\nl'origine de l'affirmation ; sources médicales, press connue, IA mais avec une vérification des sources utilisés en ayant mis une condition « cite tes sources ».\nla source scientifique éventuelle ; des mémoires à condition d’avoir accès à une plateforme de l’université, \nl'auteur ou l'organisme à l'origine de l'information ; \nSur l’affirmation tel lequel nous n’avons pas trouvé.\nd'autres sources permettant de confirmer ou de nuancer l'affirmation.\nInsomnie : Une étude révèle que l'utilisation de téléphones portables avant le coucher est associée à un sommeil de moins bonne qualité - BBC News Afrique (BBC)\nLe manque de sommeil à l'ère du numérique : causes, conséquences et conseils (leading-midicine)\nSommeil et nouvelles technologies - INSV Institut National du Sommeil et de la Vigilance (institut sommeil)\nLe sommeil et les écrans - Étudiant-es Relais Santé - UNIGE  texte d’une université\nPrenez une décision\nRépondez à la question :Selon la source le temps d",
-    "fileUrl": "/travaux-etudiants/LANGOHR_Anita_Exercice_2_Peut-on_faire_confi_2026-11-19.docx",
-    "submittedAt": "2026-11-19 14:00"
+    "answer": "Exercice 02 — Peut-on faire confiance à cette information ? \nVotre mission \nVous découvrez sur Internet l'affirmation suivante : \n« Une étude scientifique vient de prouver que regarder son téléphone avant de dormir fait \nperdre 2 heures de sommeil chaque nuit. » \nAvant de la partager avec des élèves, vous devez déterminer si cette information est suffisamment \nfiable. \nPar groupes de 3 à 4 : \n1. Construisez votre méthode de vérification \nQuelles informations devez-vous rechercher pour pouvoir déterminer si cette affirmation est \nfiable ? \n→ rechercher l’étude scientifique qui dicte cette phrase en transformant la phrase de départ \nen information brute « regarder son téléphone avant de dormir fait perdre 2 heures de \nsommeil chaque nuit. » \n→ Les effets néfastes de l’utilisation du gsm avant de dormir (articles scientifiques) \n→ Une fois plusieurs articles les analyser et voir s’il y a des contradictions/des similitudes \nentre les différentes sources. \n2. Menez l'enquête \nUtilisez Internet pour vérifier l'information. Recherchez notamment : \n• \nl'origine de l'affirmation ; sources médicales, press connue, IA mais avec une \nvérification des sources utilisés en ayant mis une condition « cite tes sources ». \n• \nla source scientifique éventuelle ; des mémoires à condition d’avoir accès à une \nplateforme de l’université,  \n• \nl'auteur ou l'organisme à l'origine de l'information ;  \nSur l’affirmation tel lequel nous n’avons pas trouvé. \n• \nd'autres sources permettant de confirmer ou de nuancer l'affirmation. \nInsomnie : Une étude révèle que l'utilisation de téléphones portables avant le \ncoucher est associée à un sommeil de moins bonne qualité - BBC News \nAfrique (BBC) \nLe manque de sommeil à l'ère du numérique : causes, conséquences et conseils \n(leading-midicine) \nSommeil et nouvelles technologies - INSV Institut National du Sommeil et de \nla Vigilance (institut sommeil) \nLe sommeil et les écrans - Étudiant-es Relais Santé - UNIGE → texte d’une \nuniversité \n3. Prenez une",
+    "fileUrl": "/travaux-etudiants/LANGOHR_Anita_Exercice_2_Peut-on_faire_confi_2026-12-05.pdf",
+    "submittedAt": "2026-12-05 14:00"
   },
   {
-    "id": "sub-real-0015",
+    "id": "sub-real-0017",
     "userId": "user-anita.langhor@student.hech.be",
     "userName": "Anita Langhor",
     "userEmail": "anita.langhor@student.hech.be",
     "exerciseId": "exercice-03",
     "exerciseTitle": "Atelier 3 : Conception d'un guide numérique élèves",
-    "answer": "LANGOHR Anita\nSIRAGUSA Sabrina\nVALENZANO Jonathan\nVAN DIJK Mariëlle\nExercice 03 — Concevoir un guide numérique pour les Élèves\nVotre mission\nVotre établissement constate que les nouveaux élèves rencontrent des difficultés pour\ns'organiser et collaborer dans leur environnement numérique.\nVotre groupe doit concevoir un guide numérique destiné à ces élèves pour les aider à\nutiliser efficacement les outils numériques de l'école.\nConsignes\nEn groupes de 3 à 4 :\nIdentifiez les besoins\nDéterminez les principales difficultés auxquelles votre guide devra répondre.\nUtilisation de Teams (la base) :\no comprendre l’environnement (les options de base : voir une notification, lire un message, répondre à un message, comment réaliser un devoir, comment télécharger un document, vidéo, …)\no comprendre le principe d’une équipe et naviguer dans l’équipe (canaux)\no gérer les canaux masqués ou non masqués\no transmettre un fichier ou une information (publication).\nDéfinissez votre projet\nChoisissez les contenus à transmettre, le public cible et le format le plus pertinent : vidéo, tutoriel interactif, site, infographie, podcast…\nContenu : Guide d’utilisation élémentaire de Teams pour des nouveaux élèves arrivant dans l’école.\nPublic : 1re secondaire et tous les nouveaux élèves\nFormat : fichier html, un lien hypertexte, une application disponible sur toutes les plateformes (susceptible de la faire évoluer en fonction des mises à jour de Teams).\nOrganisez votre travail\nRépartissez les rôles en fonction des compétences et des intérêts de chacun et planifiez les différentes étapes de réalisation.\nÉtape 1 (tout le monde) : se mettre d’accord sur le contenu de l’application :\no Explorer l’interface ;\no Écrire un message ;\no Rendre un devoir ;\no Rejoindre la visio ;\no Quizz final.\nÉtape 2 (tout le monde) : réflexion sur la disposition des informations dans l’application.\nLANGOHR Anita\nSIRAGUSA Sabrina\nVALENZANO Jonathan\nVAN DIJK Mariëlle\nÉtape 3 (tout le monde) : rédaction d’un prompt afin de le ",
-    "fileUrl": "/travaux-etudiants/LANGOHR_Anita_Exercice_3_Concevoir_un_guide__2026-11-19 (1).docx",
-    "submittedAt": "2026-11-19 14:00"
+    "answer": "LANGOHR Anita \nSIRAGUSA Sabrina \nVALENZANO Jonathan \nVAN DIJK Mariëlle \n \nExercice 03 — Concevoir un guide numérique pour les Élèves \n \nVotre mission \n \nVotre établissement constate que les nouveaux élèves rencontrent des difficultés pour \ns'organiser et collaborer dans leur environnement numérique. \nVotre groupe doit concevoir un guide numérique destiné à ces élèves pour les aider à \nutiliser efficacement les outils numériques de l'école. \n \nConsignes \n \nEn groupes de 3 à 4 : \n \n1. Identifiez les besoins \n \nDéterminez les principales difficultés auxquelles votre guide devra répondre. \n \nUtilisation de Teams (la base) : \n \no comprendre l’environnement (les options de base : voir une notification, lire un message, \nrépondre à un message, comment réaliser un devoir, comment télécharger un document, vidéo, \n…) \n \no comprendre le principe d’une équipe et naviguer dans l’équipe (canaux) \n \no gérer les canaux masqués ou non masqués \n \no transmettre un fichier ou une information (publication). \n \n2. Définissez votre projet \n \nChoisissez les contenus à transmettre, le public cible et le format le plus pertinent : vidéo, tutoriel \ninteractif, site, infographie, podcast… \n \nContenu : Guide d’utilisation élémentaire de Teams pour des nouveaux élèves arrivant dans \nl’école. \n \nPublic : 1re secondaire et tous les nouveaux élèves \n \nFormat : fichier html, un lien hypertexte, une application disponible sur toutes les plateformes \n(susceptible de la faire évoluer en fonction des mises à jour de Teams). \n \n3. Organisez votre travail \n \nRépartissez les rôles en fonction des compétences et des intérêts de chacun et planifiez les \ndifférentes étapes de réalisation. \n \nÉtape 1 (tout le monde) : se mettre d’accord sur le contenu de l’application : \n \no Explorer l’interface ; \n\no Écrire un message ; \no Rendre un devoir ; \no Rejoindre la visio ; \no Quizz final. \n \nÉtape 2 (tout le monde) : réflexion sur la disposition des informations dans l’application. \n \nLANGOHR Anita \nSIRAGUSA Sabrina ",
+    "fileUrl": "/travaux-etudiants/LANGOHR_Anita_Exercice_3_Concevoir_un_guide__2026-12-05.pdf",
+    "submittedAt": "2026-12-05 14:00"
   },
   {
-    "id": "sub-real-0016",
+    "id": "sub-real-0018",
     "userId": "user-anita.langhor@student.hech.be",
     "userName": "Anita Langhor",
     "userEmail": "anita.langhor@student.hech.be",
@@ -16952,7 +17863,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-23 14:00"
   },
   {
-    "id": "sub-real-0017",
+    "id": "sub-real-0019",
     "userId": "user-anita.langhor@student.hech.be",
     "userName": "Anita Langhor",
     "userEmail": "anita.langhor@student.hech.be",
@@ -16963,7 +17874,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-23 14:00"
   },
   {
-    "id": "sub-real-0018",
+    "id": "sub-real-0020",
     "userId": "user-anita.langhor@student.hech.be",
     "userName": "Anita Langhor",
     "userEmail": "anita.langhor@student.hech.be",
@@ -16974,7 +17885,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-28 14:00"
   },
   {
-    "id": "sub-real-0019",
+    "id": "sub-real-0021",
     "userId": "user-anita.langhor@student.hech.be",
     "userName": "Anita Langhor",
     "userEmail": "anita.langhor@student.hech.be",
@@ -16985,7 +17896,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-28 14:00"
   },
   {
-    "id": "sub-real-0020",
+    "id": "sub-real-0022",
     "userId": "user-anita.langhor@student.hech.be",
     "userName": "Anita Langhor",
     "userEmail": "anita.langhor@student.hech.be",
@@ -16996,7 +17907,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-28 14:00"
   },
   {
-    "id": "sub-real-0021",
+    "id": "sub-real-0023",
     "userId": "user-anita.langhor@student.hech.be",
     "userName": "Anita Langhor",
     "userEmail": "anita.langhor@student.hech.be",
@@ -17007,7 +17918,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-28 14:00"
   },
   {
-    "id": "sub-real-0022",
+    "id": "sub-real-0024",
     "userId": "user-audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "userEmail": "audrey.vanceulebroeck@student.hech.be",
@@ -17018,7 +17929,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-11 14:00"
   },
   {
-    "id": "sub-real-0023",
+    "id": "sub-real-0025",
     "userId": "user-audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "userEmail": "audrey.vanceulebroeck@student.hech.be",
@@ -17029,7 +17940,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-11 14:00"
   },
   {
-    "id": "sub-real-0024",
+    "id": "sub-real-0026",
     "userId": "user-audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "userEmail": "audrey.vanceulebroeck@student.hech.be",
@@ -17040,7 +17951,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-18 14:00"
   },
   {
-    "id": "sub-real-0025",
+    "id": "sub-real-0027",
     "userId": "user-audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "userEmail": "audrey.vanceulebroeck@student.hech.be",
@@ -17051,7 +17962,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-18 14:00"
   },
   {
-    "id": "sub-real-0026",
+    "id": "sub-real-0028",
     "userId": "user-audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "userEmail": "audrey.vanceulebroeck@student.hech.be",
@@ -17062,7 +17973,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-18 14:00"
   },
   {
-    "id": "sub-real-0027",
+    "id": "sub-real-0029",
     "userId": "user-audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "userEmail": "audrey.vanceulebroeck@student.hech.be",
@@ -17073,7 +17984,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-30 14:00"
   },
   {
-    "id": "sub-real-0028",
+    "id": "sub-real-0030",
     "userId": "user-audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "userEmail": "audrey.vanceulebroeck@student.hech.be",
@@ -17084,7 +17995,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-12-01 14:00"
   },
   {
-    "id": "sub-real-0029",
+    "id": "sub-real-0031",
     "userId": "user-aurelie.schreurs@student.hech.be",
     "userName": "Aurélie Schreurs",
     "userEmail": "aurelie.schreurs@student.hech.be",
@@ -17095,7 +18006,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0030",
+    "id": "sub-real-0032",
     "userId": "user-aurelie.schreurs@student.hech.be",
     "userName": "Aurélie Schreurs",
     "userEmail": "aurelie.schreurs@student.hech.be",
@@ -17106,7 +18017,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-24 14:00"
   },
   {
-    "id": "sub-real-0031",
+    "id": "sub-real-0033",
     "userId": "user-aurelie.schreurs@student.hech.be",
     "userName": "Aurélie Schreurs",
     "userEmail": "aurelie.schreurs@student.hech.be",
@@ -17117,7 +18028,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-20 14:00"
   },
   {
-    "id": "sub-real-0032",
+    "id": "sub-real-0034",
     "userId": "user-aurelie.schreurs@student.hech.be",
     "userName": "Aurélie Schreurs",
     "userEmail": "aurelie.schreurs@student.hech.be",
@@ -17128,7 +18039,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-14 14:00"
   },
   {
-    "id": "sub-real-0033",
+    "id": "sub-real-0035",
     "userId": "user-aurelie.schreurs@student.hech.be",
     "userName": "Aurélie Schreurs",
     "userEmail": "aurelie.schreurs@student.hech.be",
@@ -17139,7 +18050,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-06 14:00"
   },
   {
-    "id": "sub-real-0034",
+    "id": "sub-real-0036",
     "userId": "user-aurelie.schreurs@student.hech.be",
     "userName": "Aurélie Schreurs",
     "userEmail": "aurelie.schreurs@student.hech.be",
@@ -17150,7 +18061,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-20 14:00"
   },
   {
-    "id": "sub-real-0035",
+    "id": "sub-real-0037",
     "userId": "user-aurelie.schreurs@student.hech.be",
     "userName": "Aurélie Schreurs",
     "userEmail": "aurelie.schreurs@student.hech.be",
@@ -17161,7 +18072,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-24 14:00"
   },
   {
-    "id": "sub-real-0036",
+    "id": "sub-real-0038",
     "userId": "user-chloe.steckx@student.hech.be",
     "userName": "Chloé Steckx",
     "userEmail": "chloe.steckx@student.hech.be",
@@ -17172,7 +18083,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-21 14:00"
   },
   {
-    "id": "sub-real-0037",
+    "id": "sub-real-0039",
     "userId": "user-chloe.steckx@student.hech.be",
     "userName": "Chloé Steckx",
     "userEmail": "chloe.steckx@student.hech.be",
@@ -17183,7 +18094,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-01 14:00"
   },
   {
-    "id": "sub-real-0038",
+    "id": "sub-real-0040",
     "userId": "user-chloe.steckx@student.hech.be",
     "userName": "Chloé Steckx",
     "userEmail": "chloe.steckx@student.hech.be",
@@ -17194,7 +18105,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-12 14:00"
   },
   {
-    "id": "sub-real-0039",
+    "id": "sub-real-0041",
     "userId": "user-chloe.steckx@student.hech.be",
     "userName": "Chloé Steckx",
     "userEmail": "chloe.steckx@student.hech.be",
@@ -17205,7 +18116,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-12 14:00"
   },
   {
-    "id": "sub-real-0040",
+    "id": "sub-real-0042",
     "userId": "user-chloe.steckx@student.hech.be",
     "userName": "Chloé Steckx",
     "userEmail": "chloe.steckx@student.hech.be",
@@ -17216,7 +18127,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-21 14:00"
   },
   {
-    "id": "sub-real-0041",
+    "id": "sub-real-0043",
     "userId": "user-chloe.steckx@student.hech.be",
     "userName": "Chloé Steckx",
     "userEmail": "chloe.steckx@student.hech.be",
@@ -17227,7 +18138,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-07 14:00"
   },
   {
-    "id": "sub-real-0042",
+    "id": "sub-real-0044",
     "userId": "user-chloe.steckx@student.hech.be",
     "userName": "Chloé Steckx",
     "userEmail": "chloe.steckx@student.hech.be",
@@ -17238,7 +18149,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-09 14:00"
   },
   {
-    "id": "sub-real-0043",
+    "id": "sub-real-0045",
     "userId": "user-chloe.steckx@student.hech.be",
     "userName": "Chloé Steckx",
     "userEmail": "chloe.steckx@student.hech.be",
@@ -17249,7 +18160,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-09 14:00"
   },
   {
-    "id": "sub-real-0044",
+    "id": "sub-real-0046",
     "userId": "user-chloe.steckx@student.hech.be",
     "userName": "Chloé Steckx",
     "userEmail": "chloe.steckx@student.hech.be",
@@ -17260,7 +18171,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-12-02 14:00"
   },
   {
-    "id": "sub-real-0045",
+    "id": "sub-real-0047",
     "userId": "user-ctp.truong@student.hech.be",
     "userName": "Thien Truong",
     "userEmail": "ctp.truong@student.hech.be",
@@ -17271,7 +18182,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0046",
+    "id": "sub-real-0048",
     "userId": "user-ctp.truong@student.hech.be",
     "userName": "Thien Truong",
     "userEmail": "ctp.truong@student.hech.be",
@@ -17282,7 +18193,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-08 14:00"
   },
   {
-    "id": "sub-real-0047",
+    "id": "sub-real-0049",
     "userId": "user-ctp.truong@student.hech.be",
     "userName": "Thien Truong",
     "userEmail": "ctp.truong@student.hech.be",
@@ -17293,7 +18204,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-07 14:00"
   },
   {
-    "id": "sub-real-0048",
+    "id": "sub-real-0050",
     "userId": "user-ctp.truong@student.hech.be",
     "userName": "Thien Truong",
     "userEmail": "ctp.truong@student.hech.be",
@@ -17304,7 +18215,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-17 14:00"
   },
   {
-    "id": "sub-real-0049",
+    "id": "sub-real-0051",
     "userId": "user-ctp.truong@student.hech.be",
     "userName": "Thien Truong",
     "userEmail": "ctp.truong@student.hech.be",
@@ -17315,7 +18226,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-20 14:00"
   },
   {
-    "id": "sub-real-0050",
+    "id": "sub-real-0052",
     "userId": "user-ctp.truong@student.hech.be",
     "userName": "Thien Truong",
     "userEmail": "ctp.truong@student.hech.be",
@@ -17326,7 +18237,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-20 14:00"
   },
   {
-    "id": "sub-real-0051",
+    "id": "sub-real-0053",
     "userId": "user-ctp.truong@student.hech.be",
     "userName": "Thien Truong",
     "userEmail": "ctp.truong@student.hech.be",
@@ -17337,7 +18248,18 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-20 14:00"
   },
   {
-    "id": "sub-real-0052",
+    "id": "sub-real-0054",
+    "userId": "user-ctp.truong@student.hech.be",
+    "userName": "Thien Truong",
+    "userEmail": "ctp.truong@student.hech.be",
+    "exerciseId": "projet-jeu",
+    "exerciseTitle": "Travail Final — Projet Jeu de Société Didactique (Exercices + Préparation FMTTN + Jeu)",
+    "answer": "PRÉPARATION DE LEÇON\nLe Défi des Marches\nJouer pour réinvestir ses connaissances sur l'IA, la sécurité numérique, la création de contenu et la culture Internet\n1. Situation de la leçon\nCette leçon se situe en fin de séquence sur la culture et la sécurité numériques. Elle prend la forme d'une activité de réinvestissement et de consolidation : les élèves jouent au jeu de société « Le Défi des Marches », que nous avons conçu, puis l'enseignant organise une mise en commun pour structurer les savoirs rencontrés pendant la partie.\nLe jeu poursuit un double but. D'une part, il permet de vérifier, de façon ludique et peu stressante, ce que les élèves savent déjà. D'autre part, les erreurs commises pendant la partie servent de point de départ à la structuration.\nPrérequis\nAvoir déjà rencontré en classe les notions de données personnelles, de mot de passe et de cyberharcèlement.\nSavoir lire une question et y répondre oralement en groupe.\nPour les cartes « IA ou pas ? » : avoir déjà entendu parler des images générées par intelligence artificielle (pas de prérequis technique).\n2. Ancrage dans le référentiel\nRéférentiel de Formation manuelle, technique, technologique et numérique (FMTTN) du tronc commun, volet « numérique ».\n3. Objectifs\nObjectif général\nAu terme de la leçon, l'élève aura réinvesti et consolidé ses connaissances sur la sécurité numérique, les images générées par IA, la création de contenu et la culture Internet, en les mobilisant dans un contexte de jeu.\nObjectifs spécifiques — l'élève sera capable de :\n1. choisir le mot de passe le plus sûr parmi plusieurs propositions et justifier son choix à l'aide d'au moins deux critères (longueur, mélange de caractères, absence d'informations personnelles…) ;\n2. dire si une image a été générée par IA et appuyer sa réponse sur au moins un indice observable ;\n3. citer des outils utilisés pour créer du contenu numérique (logiciels de montage, de dessin, de retouche…) ;\n4. adopter une attitude respectueuse à propos des mèmes e",
+    "fileUrl": "/travaux-etudiants/TRUONG_Thien_Travail_Final_Projet_Jeu_de_So_2026-12-17.docx",
+    "submittedAt": "2026-12-17 14:00"
+  },
+  {
+    "id": "sub-real-0055",
     "userId": "user-dalia.smaali@student.hech.be",
     "userName": "Dalia Smaali",
     "userEmail": "dalia.smaali@student.hech.be",
@@ -17348,7 +18270,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-04 14:00"
   },
   {
-    "id": "sub-real-0053",
+    "id": "sub-real-0056",
     "userId": "user-dalia.smaali@student.hech.be",
     "userName": "Dalia Smaali",
     "userEmail": "dalia.smaali@student.hech.be",
@@ -17359,7 +18281,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-11 14:00"
   },
   {
-    "id": "sub-real-0054",
+    "id": "sub-real-0057",
     "userId": "user-dalia.smaali@student.hech.be",
     "userName": "Dalia Smaali",
     "userEmail": "dalia.smaali@student.hech.be",
@@ -17370,7 +18292,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-15 14:00"
   },
   {
-    "id": "sub-real-0055",
+    "id": "sub-real-0058",
     "userId": "user-dalia.smaali@student.hech.be",
     "userName": "Dalia Smaali",
     "userEmail": "dalia.smaali@student.hech.be",
@@ -17381,7 +18303,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-15 14:00"
   },
   {
-    "id": "sub-real-0056",
+    "id": "sub-real-0059",
     "userId": "user-dalia.smaali@student.hech.be",
     "userName": "Dalia Smaali",
     "userEmail": "dalia.smaali@student.hech.be",
@@ -17392,7 +18314,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-10 14:00"
   },
   {
-    "id": "sub-real-0057",
+    "id": "sub-real-0060",
     "userId": "user-dalia.smaali@student.hech.be",
     "userName": "Dalia Smaali",
     "userEmail": "dalia.smaali@student.hech.be",
@@ -17403,7 +18325,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-09 14:00"
   },
   {
-    "id": "sub-real-0058",
+    "id": "sub-real-0061",
     "userId": "user-dalia.smaali@student.hech.be",
     "userName": "Dalia Smaali",
     "userEmail": "dalia.smaali@student.hech.be",
@@ -17414,7 +18336,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-09 14:00"
   },
   {
-    "id": "sub-real-0059",
+    "id": "sub-real-0062",
     "userId": "user-dalia.smaali@student.hech.be",
     "userName": "Dalia Smaali",
     "userEmail": "dalia.smaali@student.hech.be",
@@ -17425,7 +18347,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-12-02 14:00"
   },
   {
-    "id": "sub-real-0060",
+    "id": "sub-real-0063",
     "userId": "user-daphne.depuis@gmail.com",
     "userName": "Daphné Depuis",
     "userEmail": "daphne.depuis@gmail.com",
@@ -17436,7 +18358,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-06 14:00"
   },
   {
-    "id": "sub-real-0061",
+    "id": "sub-real-0064",
     "userId": "user-daphne.depuis@gmail.com",
     "userName": "Daphné Depuis",
     "userEmail": "daphne.depuis@gmail.com",
@@ -17447,7 +18369,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-06 14:00"
   },
   {
-    "id": "sub-real-0062",
+    "id": "sub-real-0065",
     "userId": "user-daphne.depuis@gmail.com",
     "userName": "Daphné Depuis",
     "userEmail": "daphne.depuis@gmail.com",
@@ -17458,7 +18380,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-07 14:00"
   },
   {
-    "id": "sub-real-0063",
+    "id": "sub-real-0066",
     "userId": "user-daphne.depuis@gmail.com",
     "userName": "Daphné Depuis",
     "userEmail": "daphne.depuis@gmail.com",
@@ -17469,7 +18391,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-13 14:00"
   },
   {
-    "id": "sub-real-0064",
+    "id": "sub-real-0067",
     "userId": "user-daphne.depuis@gmail.com",
     "userName": "Daphné Depuis",
     "userEmail": "daphne.depuis@gmail.com",
@@ -17480,18 +18402,18 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-19 14:00"
   },
   {
-    "id": "sub-real-0065",
+    "id": "sub-real-0068",
     "userId": "user-daphne.depuis@gmail.com",
     "userName": "Daphné Depuis",
     "userEmail": "daphne.depuis@gmail.com",
     "exerciseId": "projet-jeu",
     "exerciseTitle": "Travail Final — Projet Jeu de Société Didactique (Exercices + Préparation FMTTN + Jeu)",
-    "answer": "Niveau : S1\nHAUTE ÉCOLE CHARLEMAGNE • TRONC COMMUN (FWB)\nFICHE DE PRÉPARATION PÉDAGOGIQUE — FMTTN\nFormation Manuelle, Technique, Technologique et Numérique\n1. ANCRAGE DANS LE RÉFÉRENTIEL FMTTN — CONTENUS ET ATTENDUS\n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire spécifique au hardware*\nAttendu officiel (élève) : « Distinguer hardware* de software*, mémoire vive de mémoire morte, stockage interne de stockage externe. »\n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire spécifique au hardware*\nAttendu officiel (élève) : « Utiliser, adéquatement et en contexte, le terme périphérique. »\n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire spécifique au software*\nAttendu officiel (élève) : « Utiliser, adéquatement en contexte, les termes dont extension, favori (du navigateur Web). »\n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire spécifique au réseau\nAttendu officiel (élève) : « Utiliser, adéquatement en contexte, les termes dont connexion, routeur, réseau, adresse IP. »\n• [Savoir] Volet 2 : Numérique — Informations et données : Réseaux socionumériques\nAttendu officiel (élève) : « Expliciter des spécificités de différents réseaux socionumériques. »\n• [Savoir] Volet 2 : Numérique — Informations et données : Outils de production, de collaboration, de partage et d'interaction\nAttendu officiel (élève) : « Citer deux applications* de messagerie instantanée et une application* de gestion de courriel. »\n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire invariant spécifique à la production, la collaboration, le partage et l'interaction de médias numériques\nAttendu officiel (élève) : « Utiliser, adéquatement en contexte, les termes dont email/courriel, expéditeur, destinataire, objet, pièce jointe, corps du message, boite de réception, boite d'envoi, message lu, message non lu, brouillon, dossier, courrier indésirable, spam, messagerie instantanée (chat), émoticône. »\n• [Savo",
-    "fileUrl": "/travaux-etudiants/DEPUIS_Daphne_Travail_Final_Projet_Jeu_de_So_2026-11-27.docx",
-    "submittedAt": "2026-11-27 14:00"
+    "answer": "Niveau : S1 \nHAUTE ÉCOLE CHARLEMAGNE • TRONC COMMUN (FWB) \nFICHE DE PRÉPARATION PÉDAGOGIQUE — FMTTN \nFormation Manuelle, Technique, Technologique et Numérique \nTitre de la leçon : Rappel sur les chapitres de l'année  \nDurée prévue : 200 minutes \nPublic / Classe : classique \nPrérequis : Les chapitres vus en classe  \n \n1. ANCRAGE DANS LE RÉFÉRENTIEL FMTTN — CONTENUS ET ATTENDUS \n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire spécifique au hardware* \nAttendu officiel (élève) : « Distinguer hardware* de software*, mémoire vive de mémoire morte, stockage interne de \nstockage externe. » \n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire spécifique au hardware* \nAttendu officiel (élève) : « Utiliser, adéquatement et en contexte, le terme périphérique. » \n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire spécifique au software* \nAttendu officiel (élève) : « Utiliser, adéquatement en contexte, les termes dont extension, favori (du navigateur \nWeb). » \n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire spécifique au réseau \nAttendu officiel (élève) : « Utiliser, adéquatement en contexte, les termes dont connexion, routeur, réseau, adresse \nIP. » \n• [Savoir] Volet 2 : Numérique — Informations et données : Réseaux socionumériques \nAttendu officiel (élève) : « Expliciter des spécificités de différents réseaux socionumériques. » \n• [Savoir] Volet 2 : Numérique — Informations et données : Outils de production, de collaboration, de partage et \nd'interaction \nAttendu officiel (élève) : « Citer deux applications* de messagerie instantanée et une application* de gestion de \ncourriel. » \n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire invariant spécifique à la production, la \ncollaboration, le partage et l'interaction de médias numériques \nAttendu officiel (élève) : « Utiliser, adéquatement en contexte, les termes dont email/courriel, expéditeur, destinataire, \nobjet, pièce join",
+    "fileUrl": "/travaux-etudiants/DEPUIS_Daphne_Travail_Final_Projet_Jeu_de_So_2026-12-18.pdf",
+    "submittedAt": "2026-12-18 14:00"
   },
   {
-    "id": "sub-real-0066",
+    "id": "sub-real-0069",
     "userId": "user-e141977@student.hech.be",
     "userName": "Stephanie Mülverstedt",
     "userEmail": "e141977@student.hech.be",
@@ -17502,7 +18424,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-02 14:00"
   },
   {
-    "id": "sub-real-0067",
+    "id": "sub-real-0070",
     "userId": "user-e141977@student.hech.be",
     "userName": "Stephanie Mülverstedt",
     "userEmail": "e141977@student.hech.be",
@@ -17513,7 +18435,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-02 14:00"
   },
   {
-    "id": "sub-real-0068",
+    "id": "sub-real-0071",
     "userId": "user-e141977@student.hech.be",
     "userName": "Stephanie Mülverstedt",
     "userEmail": "e141977@student.hech.be",
@@ -17524,7 +18446,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-07 14:00"
   },
   {
-    "id": "sub-real-0069",
+    "id": "sub-real-0072",
     "userId": "user-e141977@student.hech.be",
     "userName": "Stephanie Mülverstedt",
     "userEmail": "e141977@student.hech.be",
@@ -17535,7 +18457,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-12 14:00"
   },
   {
-    "id": "sub-real-0070",
+    "id": "sub-real-0073",
     "userId": "user-e141977@student.hech.be",
     "userName": "Stephanie Mülverstedt",
     "userEmail": "e141977@student.hech.be",
@@ -17546,7 +18468,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-04 14:00"
   },
   {
-    "id": "sub-real-0071",
+    "id": "sub-real-0074",
     "userId": "user-e141977@student.hech.be",
     "userName": "Stephanie Mülverstedt",
     "userEmail": "e141977@student.hech.be",
@@ -17557,7 +18479,29 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-13 14:00"
   },
   {
-    "id": "sub-real-0072",
+    "id": "sub-real-0075",
+    "userId": "user-e141977@student.hech.be",
+    "userName": "Stephanie Mülverstedt",
+    "userEmail": "e141977@student.hech.be",
+    "exerciseId": "exercice-08",
+    "exerciseTitle": "Atelier 8 : Construire des grilles d'évaluation critériées",
+    "answer": "Exercice 08 – Construire des grilles d’évaluation critériées \n1er cas : Éducation aux médias : info ou intox ? \nAnalyser des publications provenant des réseaux sociaux, vérifier leur fiabilité et justifier son \nanalyse. \nPour des élèves de 1ère secondaire, je vois  une auto-évaluation. Les grilles aideront l’élève à \nse remettre en question par rapport à l’esprit critique dont il a fait preuve face à l’info.  \nEn savoir, il y a l’identification de l’auteur, la date et l’URL. \nEn savoir-faire, repérer des indices de fiabilité et comparer plusieurs sources. \nEn compétence, questionner la crédibilité d’une information. \nJe complèterais éventuellement l’autoévaluation avec une évaluation entre pairs, seul moyen \nde pouvoir suivre chaque étape du comportement de l’élève évalué. \nLa situation de la potentielle fake news est très actuelle et pour de jeunes adolescents, j’ai \njugé approprié d’attendre d’eux qu’ils cherchent des infos sur le site sur lequel ils sont, la \ndate et l’auteur, qu’ils observent les affirmations véritables sans devoir trop les analyser et \nqu’ils cherchent si l’info est présente ailleurs, sans devoir pousser son raisonnement jusqu’à \nvérifier la fiabilité des infos ni justifier son analyse, ce qui serait beaucoup demander à des \n1ères \nLe niveau 4 est pensé comme un attendu dépassé, il faut que l’élève soit capable d’une vraie \nautonomie et fasse preuve d’initiative. \nCritère 1 – Identification de la source \nIndicateurs \nNiveau 1 \nInsuffisant \nNiveau 2 \nFragile \nNiveau 3 \nSatisfaisant \nNiveau 4 \nTrès bonne \nmaîtrise \nIdentifie le nom ou le \npseudonyme de \nl’auteur \nNe l’identifie \npas \nL’identifie avec \ndes erreurs \nL’identifie \ncorrectement \nL’identifie et \nrecherche des \ninformations \ncomplémentair\nes sur son \nidentité \nRepère la plateforme \nde publication \nNe la repère \npas \nLa repère avec \nhésitation \nLa repère \ncorrectement \nLa repère et \nidentifie les \ncaractéristiques \npertinentes de \nla plateforme \nIdentifie la date de \npublication \nNe la r",
+    "fileUrl": "/travaux-etudiants/MULVERSTEDT_Stephanie_Exercice_8_Construire_des_gril_2026-12-13.pdf",
+    "submittedAt": "2026-12-13 14:00"
+  },
+  {
+    "id": "sub-real-0076",
+    "userId": "user-e141977@student.hech.be",
+    "userName": "Stephanie Mülverstedt",
+    "userEmail": "e141977@student.hech.be",
+    "exerciseId": "projet-jeu",
+    "exerciseTitle": "Travail Final — Projet Jeu de Société Didactique (Exercices + Préparation FMTTN + Jeu)",
+    "answer": "",
+    "fileUrl": "/travaux-etudiants/MULVERSTEDT_Stephanie_Travail_Final_Projet_Jeu_de_So_2026-12-18.pdf",
+    "submittedAt": "2026-12-18 14:00"
+  },
+  {
+    "id": "sub-real-0077",
     "userId": "user-e142155@student.hech.be",
     "userName": "Maude Pierre",
     "userEmail": "e142155@student.hech.be",
@@ -17568,7 +18512,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-19 14:00"
   },
   {
-    "id": "sub-real-0073",
+    "id": "sub-real-0078",
     "userId": "user-e142155@student.hech.be",
     "userName": "Maude Pierre",
     "userEmail": "e142155@student.hech.be",
@@ -17579,7 +18523,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-19 14:00"
   },
   {
-    "id": "sub-real-0074",
+    "id": "sub-real-0079",
     "userId": "user-e142155@student.hech.be",
     "userName": "Maude Pierre",
     "userEmail": "e142155@student.hech.be",
@@ -17590,7 +18534,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-19 14:00"
   },
   {
-    "id": "sub-real-0075",
+    "id": "sub-real-0080",
     "userId": "user-e142155@student.hech.be",
     "userName": "Maude Pierre",
     "userEmail": "e142155@student.hech.be",
@@ -17601,7 +18545,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-19 14:00"
   },
   {
-    "id": "sub-real-0076",
+    "id": "sub-real-0081",
     "userId": "user-e142155@student.hech.be",
     "userName": "Maude Pierre",
     "userEmail": "e142155@student.hech.be",
@@ -17612,7 +18556,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-19 14:00"
   },
   {
-    "id": "sub-real-0077",
+    "id": "sub-real-0082",
     "userId": "user-e142155@student.hech.be",
     "userName": "Maude Pierre",
     "userEmail": "e142155@student.hech.be",
@@ -17623,7 +18567,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-13 14:00"
   },
   {
-    "id": "sub-real-0078",
+    "id": "sub-real-0083",
     "userId": "user-e142155@student.hech.be",
     "userName": "Maude Pierre",
     "userEmail": "e142155@student.hech.be",
@@ -17634,7 +18578,29 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-13 14:00"
   },
   {
-    "id": "sub-real-0079",
+    "id": "sub-real-0084",
+    "userId": "user-e142155@student.hech.be",
+    "userName": "Maude Pierre",
+    "userEmail": "e142155@student.hech.be",
+    "exerciseId": "exercice-08",
+    "exerciseTitle": "Atelier 8 : Construire des grilles d'évaluation critériées",
+    "answer": "Exercice 08 – Construire des grilles d’évaluation critériées \n1er cas : Éducation aux médias : info ou intox ? \nAnalyser des publications provenant des réseaux sociaux, vérifier leur fiabilité et justifier son \nanalyse. \nPour des élèves de 1ère secondaire, je vois  une auto-évaluation. Les grilles aideront l’élève à \nse remettre en question par rapport à l’esprit critique dont il a fait preuve face à l’info.  \nEn savoir, il y a l’identification de l’auteur, la date et l’URL. \nEn savoir-faire, repérer des indices de fiabilité et comparer plusieurs sources. \nEn compétence, questionner la crédibilité d’une information. \nJe complèterais éventuellement l’autoévaluation avec une évaluation entre pairs, seul moyen \nde pouvoir suivre chaque étape du comportement de l’élève évalué. \nLa situation de la potentielle fake news est très actuelle et pour de jeunes adolescents, j’ai \njugé approprié d’attendre d’eux qu’ils cherchent des infos sur le site sur lequel ils sont, la \ndate et l’auteur, qu’ils observent les affirmations véritables sans devoir trop les analyser et \nqu’ils cherchent si l’info est présente ailleurs, sans devoir pousser son raisonnement jusqu’à \nvérifier la fiabilité des infos ni justifier son analyse, ce qui serait beaucoup demander à des \n1ères \nLe niveau 4 est pensé comme un attendu dépassé, il faut que l’élève soit capable d’une vraie \nautonomie et fasse preuve d’initiative. \nCritère 1 – Identification de la source \nIndicateurs \nNiveau 1 \nInsuffisant \nNiveau 2 \nFragile \nNiveau 3 \nSatisfaisant \nNiveau 4 \nTrès bonne \nmaîtrise \nIdentifie le nom ou le \npseudonyme de \nl’auteur \nNe l’identifie \npas \nL’identifie avec \ndes erreurs \nL’identifie \ncorrectement \nL’identifie et \nrecherche des \ninformations \ncomplémentair\nes sur son \nidentité \nRepère la plateforme \nde publication \nNe la repère \npas \nLa repère avec \nhésitation \nLa repère \ncorrectement \nLa repère et \nidentifie les \ncaractéristiques \npertinentes de \nla plateforme \nIdentifie la date de \npublication \nNe la r",
+    "fileUrl": "/travaux-etudiants/PIERRE_Maude_Exercice_8_Construire_des_gril_2026-12-17.pdf",
+    "submittedAt": "2026-12-17 14:00"
+  },
+  {
+    "id": "sub-real-0085",
+    "userId": "user-e142155@student.hech.be",
+    "userName": "Maude Pierre",
+    "userEmail": "e142155@student.hech.be",
+    "exerciseId": "projet-jeu",
+    "exerciseTitle": "Travail Final — Projet Jeu de Société Didactique (Exercices + Préparation FMTTN + Jeu)",
+    "answer": "",
+    "fileUrl": "/travaux-etudiants/PIERRE_Maude_Travail_Final_Projet_Jeu_de_So_2026-12-18.pdf",
+    "submittedAt": "2026-12-18 14:00"
+  },
+  {
+    "id": "sub-real-0086",
     "userId": "user-e142655@student.hech.be",
     "userName": "Marielle Van Dijk",
     "userEmail": "e142655@student.hech.be",
@@ -17645,7 +18611,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-01 14:00"
   },
   {
-    "id": "sub-real-0080",
+    "id": "sub-real-0087",
     "userId": "user-e142655@student.hech.be",
     "userName": "Marielle Van Dijk",
     "userEmail": "e142655@student.hech.be",
@@ -17656,7 +18622,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-21 14:00"
   },
   {
-    "id": "sub-real-0081",
+    "id": "sub-real-0088",
     "userId": "user-e142655@student.hech.be",
     "userName": "Marielle Van Dijk",
     "userEmail": "e142655@student.hech.be",
@@ -17667,7 +18633,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-07 14:00"
   },
   {
-    "id": "sub-real-0082",
+    "id": "sub-real-0089",
     "userId": "user-e142655@student.hech.be",
     "userName": "Marielle Van Dijk",
     "userEmail": "e142655@student.hech.be",
@@ -17678,7 +18644,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-07 14:00"
   },
   {
-    "id": "sub-real-0083",
+    "id": "sub-real-0090",
     "userId": "user-e142655@student.hech.be",
     "userName": "Marielle Van Dijk",
     "userEmail": "e142655@student.hech.be",
@@ -17689,7 +18655,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-19 14:00"
   },
   {
-    "id": "sub-real-0084",
+    "id": "sub-real-0091",
     "userId": "user-e142655@student.hech.be",
     "userName": "Marielle Van Dijk",
     "userEmail": "e142655@student.hech.be",
@@ -17700,7 +18666,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-21 14:00"
   },
   {
-    "id": "sub-real-0085",
+    "id": "sub-real-0092",
     "userId": "user-e142655@student.hech.be",
     "userName": "Marielle Van Dijk",
     "userEmail": "e142655@student.hech.be",
@@ -17711,7 +18677,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-06 14:00"
   },
   {
-    "id": "sub-real-0086",
+    "id": "sub-real-0093",
     "userId": "user-e142655@student.hech.be",
     "userName": "Marielle Van Dijk",
     "userEmail": "e142655@student.hech.be",
@@ -17722,7 +18688,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-21 14:00"
   },
   {
-    "id": "sub-real-0087",
+    "id": "sub-real-0094",
     "userId": "user-e161029@student.hech.be",
     "userName": "Jordan Casamento",
     "userEmail": "e161029@student.hech.be",
@@ -17733,7 +18699,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0088",
+    "id": "sub-real-0095",
     "userId": "user-e161029@student.hech.be",
     "userName": "Jordan Casamento",
     "userEmail": "e161029@student.hech.be",
@@ -17744,7 +18710,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0089",
+    "id": "sub-real-0096",
     "userId": "user-e161029@student.hech.be",
     "userName": "Jordan Casamento",
     "userEmail": "e161029@student.hech.be",
@@ -17755,7 +18721,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0090",
+    "id": "sub-real-0097",
     "userId": "user-e161029@student.hech.be",
     "userName": "Jordan Casamento",
     "userEmail": "e161029@student.hech.be",
@@ -17766,7 +18732,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-19 14:00"
   },
   {
-    "id": "sub-real-0091",
+    "id": "sub-real-0098",
     "userId": "user-e161029@student.hech.be",
     "userName": "Jordan Casamento",
     "userEmail": "e161029@student.hech.be",
@@ -17777,18 +18743,18 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-22 14:00"
   },
   {
-    "id": "sub-real-0092",
+    "id": "sub-real-0099",
     "userId": "user-e161029@student.hech.be",
     "userName": "Jordan Casamento",
     "userEmail": "e161029@student.hech.be",
     "exerciseId": "projet-jeu",
     "exerciseTitle": "Travail Final — Projet Jeu de Société Didactique (Exercices + Préparation FMTTN + Jeu)",
-    "answer": "L I V R E T  D E  R È G L E S\nLe Défi\ndes Marches\nLe jeu de course autour de la création de contenu\net de la culture numérique\n2 à 6 joueurs\n1 dé spécial\n4 familles de cartes\nR ÉPONDRE · GAGNER DES JETONS · GRIMPER\n\n1\nBienvenue dans le défi\nConnaissances, réflexion et stratégie\nLe Défi des Marches est un jeu de course. Chaque joueur grimpe le plateau\nmarche après marche… mais personne n'avance gratuitement ! Pour\nprogresser, il faut gagner des jetons en répondant à des cartes sur\nl'intelligence artificielle, la sécurité numérique, la création de contenu et la\nculture Internet.\nUne fois gagnés, les jetons se dépensent : pour monter, ou pour faire\nredescendre un adversaire. À vous de choisir le bon moment.\n🏆 But du jeu\nÊtre le premier joueur à atteindre la case Arrivée.\nLe matériel\n▦\n1 plateau\n11 marches entre la case Départ et la\ncase Arrivée.\n⚄\n1 dé personnalisé\nFaces 1, 2, 3, 4, BOUUH ! et EXTRA !\n▤\n4 paquets de cartes\nUn paquet par valeur : 1, 2, 3 et 4\njetons.\n◉\nDes jetons\nLa monnaie du jeu, placée dans une\nréserve commune.\n♟\n1 pion par joueur\nUne couleur différente pour chacun.\n⧉\nCe livret de règles\nLes règles complètes et un aide-\nmémoire au dos.\nLe Défi des Marches · 2\n\n2\nMise en place\nAvant la première partie\n1\nPosez le plateau au centre de la table. Chaque joueur place son pion\nsur la case Départ.\n2\nMélangez chaque paquet de cartes séparément et posez les 4\npaquets face cachée à côté du plateau, du 1 au 4.\n3\nChaque joueur reçoit 2 jetons pour commencer. Le reste forme la \nréserve.\n4\nLe joueur le plus jeune commence. On joue ensuite dans le sens des\naiguilles d'une montre.\n3\nLe dé spécial\nIl décide de la carte que vous allez jouer\n1\nPiochez une carte à 1 jeton.\n2\nPiochez une carte à 2 jetons.\n3\nPiochez une carte à 3 jetons.\n4\nPiochez une carte à 4 jetons.\nBOUUH !\n-2 JETONS\nVous perdez 2 jetons (remis\ndans la réserve). Pas de carte\nce tour-ci.\nEXTRA !\nCHOIX LIBRE\nVous choisissez le paquet\ndans lequel vous piochez.\nAvec BOUUH !, un joueur qui a moins de 2 jeton",
-    "fileUrl": "/travaux-etudiants/CASAMENTO_Jordan_Travail_Final_Projet_Jeu_de_So_2026-11-22 (2).pdf",
-    "submittedAt": "2026-11-22 14:00"
+    "answer": "PRÉPARATION DE LEÇON\nLe Défi des Marches\nJouer pour réinvestir ses connaissances sur l'IA, la sécurité numérique, la création de contenu et la culture Internet\n1. Situation de la leçon\nCette leçon se situe en fin de séquence sur la culture et la sécurité numériques. Elle prend la forme d'une activité de réinvestissement et de consolidation : les élèves jouent au jeu de société « Le Défi des Marches », que nous avons conçu, puis l'enseignant organise une mise en commun pour structurer les savoirs rencontrés pendant la partie.\nLe jeu poursuit un double but. D'une part, il permet de vérifier, de façon ludique et peu stressante, ce que les élèves savent déjà. D'autre part, les erreurs commises pendant la partie servent de point de départ à la structuration.\nPrérequis\nAvoir déjà rencontré en classe les notions de données personnelles, de mot de passe et de cyberharcèlement.\nSavoir lire une question et y répondre oralement en groupe.\nPour les cartes « IA ou pas ? » : avoir déjà entendu parler des images générées par intelligence artificielle (pas de prérequis technique).\n2. Ancrage dans le référentiel\nRéférentiel de Formation manuelle, technique, technologique et numérique (FMTTN) du tronc commun, volet « numérique ».\n3. Objectifs\nObjectif général\nAu terme de la leçon, l'élève aura réinvesti et consolidé ses connaissances sur la sécurité numérique, les images générées par IA, la création de contenu et la culture Internet, en les mobilisant dans un contexte de jeu.\nObjectifs spécifiques — l'élève sera capable de :\n1. choisir le mot de passe le plus sûr parmi plusieurs propositions et justifier son choix à l'aide d'au moins deux critères (longueur, mélange de caractères, absence d'informations personnelles…) ;\n2. dire si une image a été générée par IA et appuyer sa réponse sur au moins un indice observable ;\n3. citer des outils utilisés pour créer du contenu numérique (logiciels de montage, de dessin, de retouche…) ;\n4. adopter une attitude respectueuse à propos des mèmes e",
+    "fileUrl": "/travaux-etudiants/CASAMENTO_Jordan_Travail_Final_Projet_Jeu_de_So_2026-12-17 (1).docx",
+    "submittedAt": "2026-12-17 14:00"
   },
   {
-    "id": "sub-real-0093",
+    "id": "sub-real-0100",
     "userId": "user-e2301877@student.hech.be",
     "userName": "Amélie Sarlet",
     "userEmail": "e2301877@student.hech.be",
@@ -17799,7 +18765,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0094",
+    "id": "sub-real-0101",
     "userId": "user-e2301877@student.hech.be",
     "userName": "Amélie Sarlet",
     "userEmail": "e2301877@student.hech.be",
@@ -17810,7 +18776,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0095",
+    "id": "sub-real-0102",
     "userId": "user-e2301877@student.hech.be",
     "userName": "Amélie Sarlet",
     "userEmail": "e2301877@student.hech.be",
@@ -17821,7 +18787,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-04 14:00"
   },
   {
-    "id": "sub-real-0096",
+    "id": "sub-real-0103",
     "userId": "user-e2301877@student.hech.be",
     "userName": "Amélie Sarlet",
     "userEmail": "e2301877@student.hech.be",
@@ -17832,7 +18798,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-14 14:00"
   },
   {
-    "id": "sub-real-0097",
+    "id": "sub-real-0104",
     "userId": "user-e2301877@student.hech.be",
     "userName": "Amélie Sarlet",
     "userEmail": "e2301877@student.hech.be",
@@ -17843,7 +18809,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-12 14:00"
   },
   {
-    "id": "sub-real-0098",
+    "id": "sub-real-0105",
     "userId": "user-e2301877@student.hech.be",
     "userName": "Amélie Sarlet",
     "userEmail": "e2301877@student.hech.be",
@@ -17854,18 +18820,18 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-21 14:00"
   },
   {
-    "id": "sub-real-0099",
+    "id": "sub-real-0106",
     "userId": "user-e2301877@student.hech.be",
     "userName": "Amélie Sarlet",
     "userEmail": "e2301877@student.hech.be",
     "exerciseId": "projet-jeu",
     "exerciseTitle": "Travail Final — Projet Jeu de Société Didactique (Exercices + Préparation FMTTN + Jeu)",
-    "answer": "Niveau : S1\nHAUTE ÉCOLE CHARLEMAGNE • TRONC COMMUN (FWB)\nFICHE DE PRÉPARATION PÉDAGOGIQUE — FMTTN\nFormation Manuelle, Technique, Technologique et Numérique\n1. ANCRAGE DANS LE RÉFÉRENTIEL FMTTN — CONTENUS ET ATTENDUS\n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire spécifique au hardware*\nAttendu officiel (élève) : « Distinguer hardware* de software*, mémoire vive de mémoire morte, stockage interne de stockage externe. »\n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire spécifique au hardware*\nAttendu officiel (élève) : « Utiliser, adéquatement et en contexte, le terme périphérique. »\n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire spécifique au software*\nAttendu officiel (élève) : « Utiliser, adéquatement en contexte, les termes dont extension, favori (du navigateur Web). »\n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire spécifique au réseau\nAttendu officiel (élève) : « Utiliser, adéquatement en contexte, les termes dont connexion, routeur, réseau, adresse IP. »\n• [Savoir] Volet 2 : Numérique — Informations et données : Réseaux socionumériques\nAttendu officiel (élève) : « Expliciter des spécificités de différents réseaux socionumériques. »\n• [Savoir] Volet 2 : Numérique — Informations et données : Outils de production, de collaboration, de partage et d'interaction\nAttendu officiel (élève) : « Citer deux applications* de messagerie instantanée et une application* de gestion de courriel. »\n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire invariant spécifique à la production, la collaboration, le partage et l'interaction de médias numériques\nAttendu officiel (élève) : « Utiliser, adéquatement en contexte, les termes dont email/courriel, expéditeur, destinataire, objet, pièce jointe, corps du message, boite de réception, boite d'envoi, message lu, message non lu, brouillon, dossier, courrier indésirable, spam, messagerie instantanée (chat), émoticône. »\n• [Savo",
-    "fileUrl": "/travaux-etudiants/SARLET_Amelie_Travail_Final_Projet_Jeu_de_So_2026-11-26.docx",
-    "submittedAt": "2026-11-26 14:00"
+    "answer": "Niveau : S1 \nHAUTE ÉCOLE CHARLEMAGNE • TRONC COMMUN (FWB) \nFICHE DE PRÉPARATION PÉDAGOGIQUE — FMTTN \nFormation Manuelle, Technique, Technologique et Numérique \nTitre de la leçon : Rappel sur les chapitres de l'année  \nDurée prévue : 200 minutes \nPublic / Classe : classique \nPrérequis : Les chapitres vus en classe  \n \n1. ANCRAGE DANS LE RÉFÉRENTIEL FMTTN — CONTENUS ET ATTENDUS \n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire spécifique au hardware* \nAttendu officiel (élève) : « Distinguer hardware* de software*, mémoire vive de mémoire morte, stockage interne de \nstockage externe. » \n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire spécifique au hardware* \nAttendu officiel (élève) : « Utiliser, adéquatement et en contexte, le terme périphérique. » \n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire spécifique au software* \nAttendu officiel (élève) : « Utiliser, adéquatement en contexte, les termes dont extension, favori (du navigateur \nWeb). » \n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire spécifique au réseau \nAttendu officiel (élève) : « Utiliser, adéquatement en contexte, les termes dont connexion, routeur, réseau, adresse \nIP. » \n• [Savoir] Volet 2 : Numérique — Informations et données : Réseaux socionumériques \nAttendu officiel (élève) : « Expliciter des spécificités de différents réseaux socionumériques. » \n• [Savoir] Volet 2 : Numérique — Informations et données : Outils de production, de collaboration, de partage et \nd'interaction \nAttendu officiel (élève) : « Citer deux applications* de messagerie instantanée et une application* de gestion de \ncourriel. » \n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire invariant spécifique à la production, la \ncollaboration, le partage et l'interaction de médias numériques \nAttendu officiel (élève) : « Utiliser, adéquatement en contexte, les termes dont email/courriel, expéditeur, destinataire, \nobjet, pièce join",
+    "fileUrl": "/travaux-etudiants/SARLET_Amelie_Travail_Final_Projet_Jeu_de_So_2026-12-08.pdf",
+    "submittedAt": "2026-12-08 14:00"
   },
   {
-    "id": "sub-real-0100",
+    "id": "sub-real-0107",
     "userId": "user-e2301886@student.hech.be",
     "userName": "Emma DI MASCIA",
     "userEmail": "e2301886@student.hech.be",
@@ -17876,7 +18842,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0101",
+    "id": "sub-real-0108",
     "userId": "user-e2301886@student.hech.be",
     "userName": "Emma DI MASCIA",
     "userEmail": "e2301886@student.hech.be",
@@ -17887,7 +18853,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0102",
+    "id": "sub-real-0109",
     "userId": "user-e2301886@student.hech.be",
     "userName": "Emma DI MASCIA",
     "userEmail": "e2301886@student.hech.be",
@@ -17898,7 +18864,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-06 14:00"
   },
   {
-    "id": "sub-real-0103",
+    "id": "sub-real-0110",
     "userId": "user-e2301886@student.hech.be",
     "userName": "Emma DI MASCIA",
     "userEmail": "e2301886@student.hech.be",
@@ -17909,7 +18875,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-12 14:00"
   },
   {
-    "id": "sub-real-0104",
+    "id": "sub-real-0111",
     "userId": "user-e2301886@student.hech.be",
     "userName": "Emma DI MASCIA",
     "userEmail": "e2301886@student.hech.be",
@@ -17920,7 +18886,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-12 14:00"
   },
   {
-    "id": "sub-real-0105",
+    "id": "sub-real-0112",
     "userId": "user-e2301886@student.hech.be",
     "userName": "Emma DI MASCIA",
     "userEmail": "e2301886@student.hech.be",
@@ -17931,7 +18897,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-22 14:00"
   },
   {
-    "id": "sub-real-0106",
+    "id": "sub-real-0113",
     "userId": "user-e2301886@student.hech.be",
     "userName": "Emma DI MASCIA",
     "userEmail": "e2301886@student.hech.be",
@@ -17942,7 +18908,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-27 14:00"
   },
   {
-    "id": "sub-real-0107",
+    "id": "sub-real-0114",
     "userId": "user-e2303712@student.hech.be",
     "userName": "Michael Jamar",
     "userEmail": "e2303712@student.hech.be",
@@ -17953,7 +18919,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0108",
+    "id": "sub-real-0115",
     "userId": "user-e2303712@student.hech.be",
     "userName": "Michael Jamar",
     "userEmail": "e2303712@student.hech.be",
@@ -17964,7 +18930,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0109",
+    "id": "sub-real-0116",
     "userId": "user-e2303712@student.hech.be",
     "userName": "Michael Jamar",
     "userEmail": "e2303712@student.hech.be",
@@ -17975,7 +18941,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-18 14:00"
   },
   {
-    "id": "sub-real-0110",
+    "id": "sub-real-0117",
     "userId": "user-e2303712@student.hech.be",
     "userName": "Michael Jamar",
     "userEmail": "e2303712@student.hech.be",
@@ -17986,7 +18952,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-23 14:00"
   },
   {
-    "id": "sub-real-0111",
+    "id": "sub-real-0118",
     "userId": "user-e2303712@student.hech.be",
     "userName": "Michael Jamar",
     "userEmail": "e2303712@student.hech.be",
@@ -17997,7 +18963,18 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-18 14:00"
   },
   {
-    "id": "sub-real-0112",
+    "id": "sub-real-0119",
+    "userId": "user-e2303712@student.hech.be",
+    "userName": "Michael Jamar",
+    "userEmail": "e2303712@student.hech.be",
+    "exerciseId": "exercice-08",
+    "exerciseTitle": "Atelier 8 : Construire des grilles d'évaluation critériées",
+    "answer": "Cas 2 – Création d’une vidéo\nSituation : Créer une vidéo de trois minutes pour expliquer un concept scientifique à des élèves plus jeunes.\nApprentissages visés\nSavoirs : Le concept scientifique et les bases de la communication audiovisuelle.\nSavoir-faire : Structurer un scénario, adapter son vocabulaire, filmer et monter une vidéo.\nCompétence : Expliquer un concept scientifique à un public plus jeune à l’aide d’outils numériques.\nRéflexivité : Revoir ses choix à partir des retours reçus.\nGrille d’évaluation\nModalités et justification\nFormative par les pairs sur la V1, puis auto-évaluation et sommative de la V2 par l’enseignant. À rendre : vidéo, scénario et modifications.\nUne vidéo bien montée ne veut pas forcément dire que le concept est compris. On sépare donc le fond, l’explication et la technique. Les niveaux montrent si la vidéo devient réellement adaptée au public. Le scénario et les modifications montrent la démarche. Les pairs aident à améliorer la V1 et l’auto-évaluation permet de prendre du recul.\nCas 4 – Création d’un jeu numérique\nSituation : Créer un jeu Scratch avec un objectif, des règles, plusieurs niveaux et des interactions avec le joueur.\nApprentissages visés\nSavoirs : Instructions, événements, conditions, variables ; objectif, règles et niveaux d’un jeu.\nSavoir-faire : Programmer les interactions et les niveaux, tester et déboguer les scripts.\nCompétence : Utiliser la pensée algorithmique pour créer un jeu fonctionnel qui respecte les consignes.\nRéflexivité : Chercher la cause d’une erreur et justifier sa correction.\nGrille d’évaluation\nModalités et justification\nFormative du prototype avec test par les pairs, puis sommative du jeu et démonstration individuelle avec explication du code.\nOn ne veut pas juste un jeu qui fonctionne. Les règles, le code, les interactions et les tests montrent comment l’élève l’a construit. Les niveaux vont d’un jeu incomplet à un jeu fonctionnel, testé et expliqué. Les pairs repèrent des problèmes de jouabilité ; la ",
+    "fileUrl": "/travaux-etudiants/JAMAR_Michael_Exercice_8_Construire_des_gril_2026-12-10.docx",
+    "submittedAt": "2026-12-10 14:00"
+  },
+  {
+    "id": "sub-real-0120",
     "userId": "user-e2305392@student.hech.be",
     "userName": "Amadou Bamba Traoré",
     "userEmail": "e2305392@student.hech.be",
@@ -18008,7 +18985,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-01 14:00"
   },
   {
-    "id": "sub-real-0113",
+    "id": "sub-real-0121",
     "userId": "user-e2305392@student.hech.be",
     "userName": "Amadou Bamba Traoré",
     "userEmail": "e2305392@student.hech.be",
@@ -18019,7 +18996,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-01 14:00"
   },
   {
-    "id": "sub-real-0114",
+    "id": "sub-real-0122",
     "userId": "user-e2305392@student.hech.be",
     "userName": "Amadou Bamba Traoré",
     "userEmail": "e2305392@student.hech.be",
@@ -18030,7 +19007,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-01 14:00"
   },
   {
-    "id": "sub-real-0115",
+    "id": "sub-real-0123",
     "userId": "user-e2305392@student.hech.be",
     "userName": "Amadou Bamba Traoré",
     "userEmail": "e2305392@student.hech.be",
@@ -18041,7 +19018,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-20 14:00"
   },
   {
-    "id": "sub-real-0116",
+    "id": "sub-real-0124",
     "userId": "user-e2305392@student.hech.be",
     "userName": "Amadou Bamba Traoré",
     "userEmail": "e2305392@student.hech.be",
@@ -18052,7 +19029,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-06 14:00"
   },
   {
-    "id": "sub-real-0117",
+    "id": "sub-real-0125",
     "userId": "user-e2305392@student.hech.be",
     "userName": "Amadou Bamba Traoré",
     "userEmail": "e2305392@student.hech.be",
@@ -18063,7 +19040,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-07 14:00"
   },
   {
-    "id": "sub-real-0118",
+    "id": "sub-real-0126",
     "userId": "user-e2305392@student.hech.be",
     "userName": "Amadou Bamba Traoré",
     "userEmail": "e2305392@student.hech.be",
@@ -18074,7 +19051,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-23 14:00"
   },
   {
-    "id": "sub-real-0119",
+    "id": "sub-real-0127",
     "userId": "user-e2305392@student.hech.be",
     "userName": "Amadou Bamba Traoré",
     "userEmail": "e2305392@student.hech.be",
@@ -18085,7 +19062,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-12-02 14:00"
   },
   {
-    "id": "sub-real-0120",
+    "id": "sub-real-0128",
     "userId": "user-e2306390@student.hech.be",
     "userName": "Florence D’Archambeau",
     "userEmail": "e2306390@student.hech.be",
@@ -18096,7 +19073,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-05 14:00"
   },
   {
-    "id": "sub-real-0121",
+    "id": "sub-real-0129",
     "userId": "user-e2306390@student.hech.be",
     "userName": "Florence D’Archambeau",
     "userEmail": "e2306390@student.hech.be",
@@ -18107,7 +19084,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-05 14:00"
   },
   {
-    "id": "sub-real-0122",
+    "id": "sub-real-0130",
     "userId": "user-e2306390@student.hech.be",
     "userName": "Florence D’Archambeau",
     "userEmail": "e2306390@student.hech.be",
@@ -18118,7 +19095,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-15 14:00"
   },
   {
-    "id": "sub-real-0123",
+    "id": "sub-real-0131",
     "userId": "user-e2306390@student.hech.be",
     "userName": "Florence D’Archambeau",
     "userEmail": "e2306390@student.hech.be",
@@ -18129,7 +19106,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-15 14:00"
   },
   {
-    "id": "sub-real-0124",
+    "id": "sub-real-0132",
     "userId": "user-e2306390@student.hech.be",
     "userName": "Florence D’Archambeau",
     "userEmail": "e2306390@student.hech.be",
@@ -18140,7 +19117,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-24 14:00"
   },
   {
-    "id": "sub-real-0125",
+    "id": "sub-real-0133",
     "userId": "user-e2306390@student.hech.be",
     "userName": "Florence D’Archambeau",
     "userEmail": "e2306390@student.hech.be",
@@ -18151,7 +19128,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-16 14:00"
   },
   {
-    "id": "sub-real-0126",
+    "id": "sub-real-0134",
     "userId": "user-e2306390@student.hech.be",
     "userName": "Florence D’Archambeau",
     "userEmail": "e2306390@student.hech.be",
@@ -18162,7 +19139,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-16 14:00"
   },
   {
-    "id": "sub-real-0127",
+    "id": "sub-real-0135",
     "userId": "user-e2306390@student.hech.be",
     "userName": "Florence D’Archambeau",
     "userEmail": "e2306390@student.hech.be",
@@ -18173,7 +19150,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-25 14:00"
   },
   {
-    "id": "sub-real-0128",
+    "id": "sub-real-0136",
     "userId": "user-e2306513@student.hech.be",
     "userName": "Sara Cheng",
     "userEmail": "e2306513@student.hech.be",
@@ -18184,7 +19161,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-14 14:00"
   },
   {
-    "id": "sub-real-0129",
+    "id": "sub-real-0137",
     "userId": "user-e2306513@student.hech.be",
     "userName": "Sara Cheng",
     "userEmail": "e2306513@student.hech.be",
@@ -18195,7 +19172,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-14 14:00"
   },
   {
-    "id": "sub-real-0130",
+    "id": "sub-real-0138",
     "userId": "user-e2306513@student.hech.be",
     "userName": "Sara Cheng",
     "userEmail": "e2306513@student.hech.be",
@@ -18206,7 +19183,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-14 14:00"
   },
   {
-    "id": "sub-real-0131",
+    "id": "sub-real-0139",
     "userId": "user-e2306513@student.hech.be",
     "userName": "Sara Cheng",
     "userEmail": "e2306513@student.hech.be",
@@ -18217,7 +19194,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-19 14:00"
   },
   {
-    "id": "sub-real-0132",
+    "id": "sub-real-0140",
     "userId": "user-e2306513@student.hech.be",
     "userName": "Sara Cheng",
     "userEmail": "e2306513@student.hech.be",
@@ -18228,7 +19205,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-19 14:00"
   },
   {
-    "id": "sub-real-0133",
+    "id": "sub-real-0141",
     "userId": "user-e2306513@student.hech.be",
     "userName": "Sara Cheng",
     "userEmail": "e2306513@student.hech.be",
@@ -18239,7 +19216,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-19 14:00"
   },
   {
-    "id": "sub-real-0134",
+    "id": "sub-real-0142",
     "userId": "user-e2306513@student.hech.be",
     "userName": "Sara Cheng",
     "userEmail": "e2306513@student.hech.be",
@@ -18250,7 +19227,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-19 14:00"
   },
   {
-    "id": "sub-real-0135",
+    "id": "sub-real-0143",
     "userId": "user-e2306513@student.hech.be",
     "userName": "Sara Cheng",
     "userEmail": "e2306513@student.hech.be",
@@ -18261,7 +19238,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-23 14:00"
   },
   {
-    "id": "sub-real-0136",
+    "id": "sub-real-0144",
     "userId": "user-e2505429@student.hech.be",
     "userName": "Juliette Renard",
     "userEmail": "e2505429@student.hech.be",
@@ -18272,7 +19249,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-01 14:00"
   },
   {
-    "id": "sub-real-0137",
+    "id": "sub-real-0145",
     "userId": "user-e2505429@student.hech.be",
     "userName": "Juliette Renard",
     "userEmail": "e2505429@student.hech.be",
@@ -18283,7 +19260,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-13 14:00"
   },
   {
-    "id": "sub-real-0138",
+    "id": "sub-real-0146",
     "userId": "user-e2505429@student.hech.be",
     "userName": "Juliette Renard",
     "userEmail": "e2505429@student.hech.be",
@@ -18294,7 +19271,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-04 14:00"
   },
   {
-    "id": "sub-real-0139",
+    "id": "sub-real-0147",
     "userId": "user-e2505429@student.hech.be",
     "userName": "Juliette Renard",
     "userEmail": "e2505429@student.hech.be",
@@ -18305,7 +19282,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-04 14:00"
   },
   {
-    "id": "sub-real-0140",
+    "id": "sub-real-0148",
     "userId": "user-e2505429@student.hech.be",
     "userName": "Juliette Renard",
     "userEmail": "e2505429@student.hech.be",
@@ -18316,7 +19293,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-04 14:00"
   },
   {
-    "id": "sub-real-0141",
+    "id": "sub-real-0149",
     "userId": "user-e2505429@student.hech.be",
     "userName": "Juliette Renard",
     "userEmail": "e2505429@student.hech.be",
@@ -18327,7 +19304,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-16 14:00"
   },
   {
-    "id": "sub-real-0142",
+    "id": "sub-real-0150",
     "userId": "user-e2505429@student.hech.be",
     "userName": "Juliette Renard",
     "userEmail": "e2505429@student.hech.be",
@@ -18338,7 +19315,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-05 14:00"
   },
   {
-    "id": "sub-real-0143",
+    "id": "sub-real-0151",
     "userId": "user-e2505429@student.hech.be",
     "userName": "Juliette Renard",
     "userEmail": "e2505429@student.hech.be",
@@ -18349,7 +19326,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-26 14:00"
   },
   {
-    "id": "sub-real-0144",
+    "id": "sub-real-0152",
     "userId": "user-e2604966@student.hech.be",
     "userName": "Nathalie D'accardo",
     "userEmail": "e2604966@student.hech.be",
@@ -18360,7 +19337,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0145",
+    "id": "sub-real-0153",
     "userId": "user-e2604966@student.hech.be",
     "userName": "Nathalie D'accardo",
     "userEmail": "e2604966@student.hech.be",
@@ -18371,7 +19348,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0146",
+    "id": "sub-real-0154",
     "userId": "user-e2604966@student.hech.be",
     "userName": "Nathalie D'accardo",
     "userEmail": "e2604966@student.hech.be",
@@ -18382,7 +19359,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-19 14:00"
   },
   {
-    "id": "sub-real-0147",
+    "id": "sub-real-0155",
     "userId": "user-e2604966@student.hech.be",
     "userName": "Nathalie D'accardo",
     "userEmail": "e2604966@student.hech.be",
@@ -18393,7 +19370,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-10 14:00"
   },
   {
-    "id": "sub-real-0148",
+    "id": "sub-real-0156",
     "userId": "user-e2604966@student.hech.be",
     "userName": "Nathalie D'accardo",
     "userEmail": "e2604966@student.hech.be",
@@ -18404,7 +19381,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-14 14:00"
   },
   {
-    "id": "sub-real-0149",
+    "id": "sub-real-0157",
     "userId": "user-e2604966@student.hech.be",
     "userName": "Nathalie D'accardo",
     "userEmail": "e2604966@student.hech.be",
@@ -18415,7 +19392,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-06 14:00"
   },
   {
-    "id": "sub-real-0150",
+    "id": "sub-real-0158",
     "userId": "user-e2604966@student.hech.be",
     "userName": "Nathalie D'accardo",
     "userEmail": "e2604966@student.hech.be",
@@ -18426,7 +19403,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-22 14:00"
   },
   {
-    "id": "sub-real-0151",
+    "id": "sub-real-0159",
     "userId": "user-e2604966@student.hech.be",
     "userName": "Nathalie D'accardo",
     "userEmail": "e2604966@student.hech.be",
@@ -18437,7 +19414,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-19 14:00"
   },
   {
-    "id": "sub-real-0152",
+    "id": "sub-real-0160",
     "userId": "user-g.vromen@student.hech.be",
     "userName": "Gérard Vromen",
     "userEmail": "g.vromen@student.hech.be",
@@ -18448,7 +19425,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-02 14:00"
   },
   {
-    "id": "sub-real-0153",
+    "id": "sub-real-0161",
     "userId": "user-g.vromen@student.hech.be",
     "userName": "Gérard Vromen",
     "userEmail": "g.vromen@student.hech.be",
@@ -18459,7 +19436,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-22 14:00"
   },
   {
-    "id": "sub-real-0154",
+    "id": "sub-real-0162",
     "userId": "user-g.vromen@student.hech.be",
     "userName": "Gérard Vromen",
     "userEmail": "g.vromen@student.hech.be",
@@ -18470,7 +19447,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-22 14:00"
   },
   {
-    "id": "sub-real-0155",
+    "id": "sub-real-0163",
     "userId": "user-g.vromen@student.hech.be",
     "userName": "Gérard Vromen",
     "userEmail": "g.vromen@student.hech.be",
@@ -18481,7 +19458,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-22 14:00"
   },
   {
-    "id": "sub-real-0156",
+    "id": "sub-real-0164",
     "userId": "user-g.vromen@student.hech.be",
     "userName": "Gérard Vromen",
     "userEmail": "g.vromen@student.hech.be",
@@ -18492,7 +19469,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-30 14:00"
   },
   {
-    "id": "sub-real-0157",
+    "id": "sub-real-0165",
     "userId": "user-g.vromen@student.hech.be",
     "userName": "Gérard Vromen",
     "userEmail": "g.vromen@student.hech.be",
@@ -18503,7 +19480,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-22 14:00"
   },
   {
-    "id": "sub-real-0158",
+    "id": "sub-real-0166",
     "userId": "user-g.vromen@student.hech.be",
     "userName": "Gérard Vromen",
     "userEmail": "g.vromen@student.hech.be",
@@ -18514,7 +19491,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-30 14:00"
   },
   {
-    "id": "sub-real-0159",
+    "id": "sub-real-0167",
     "userId": "user-g.vromen@student.hech.be",
     "userName": "Gérard Vromen",
     "userEmail": "g.vromen@student.hech.be",
@@ -18525,7 +19502,18 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-05 14:00"
   },
   {
-    "id": "sub-real-0160",
+    "id": "sub-real-0168",
+    "userId": "user-g.vromen@student.hech.be",
+    "userName": "Gérard Vromen",
+    "userEmail": "g.vromen@student.hech.be",
+    "exerciseId": "projet-jeu",
+    "exerciseTitle": "Travail Final — Projet Jeu de Société Didactique (Exercices + Préparation FMTTN + Jeu)",
+    "answer": "Document  finale : Jeu \nVan Dijk Mariëlle & Vromen Gérard\nExercices \nRègles du jeu\nPhotos :\nLes photos se trouvent dans le document des règles : \nCartes IA + fichiers \nToutes les cartes se trouvent dans le lien suivant (CANVA) : https://canva.link/4ohv2b5dpi89s4l \nVoici les liens qui se trouvent dans le jeu : \n- l’ordinateur : https://view.genially.com/6aeef60aab3979d893f09256 \n- le jeu « cablage » électrique : ‎Gemini : accédez directement à l'IA de Google\n- le jeu « cadenas » : ‎Gemini : accédez directement à l'IA de Google \n- le jeu « radio » : Untitled \n- lien (dans l’ordinateur) qui amène vers une IA factice : Le Réveil de l'Ancien Serveur - Google Gemini\n- Lien présentation : https://canva.link/y93ed1m2j2nno4i \n- Lien drive : fichiers (plateau de jeu, pions, …) https://drive.google.com/drive/folders/1DemGsVKZuLX2P_jkHMwa1XURgDkRkaTJ?usp=sharing \nplateau laser\n\npions 3D\n\nPréparation de leçon",
+    "fileUrl": "/travaux-etudiants/VROMEN_Gerard_Travail_Final_Projet_Jeu_de_So_2026-12-02.docx",
+    "submittedAt": "2026-12-02 14:00"
+  },
+  {
+    "id": "sub-real-0169",
     "userId": "user-hockers.caroline@outlook.com",
     "userName": "Caroline Hockers",
     "userEmail": "hockers.caroline@outlook.com",
@@ -18536,7 +19524,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0161",
+    "id": "sub-real-0170",
     "userId": "user-hockers.caroline@outlook.com",
     "userName": "Caroline Hockers",
     "userEmail": "hockers.caroline@outlook.com",
@@ -18547,7 +19535,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0162",
+    "id": "sub-real-0171",
     "userId": "user-hockers.caroline@outlook.com",
     "userName": "Caroline Hockers",
     "userEmail": "hockers.caroline@outlook.com",
@@ -18558,7 +19546,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0163",
+    "id": "sub-real-0172",
     "userId": "user-hockers.caroline@outlook.com",
     "userName": "Caroline Hockers",
     "userEmail": "hockers.caroline@outlook.com",
@@ -18569,7 +19557,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-11 14:00"
   },
   {
-    "id": "sub-real-0164",
+    "id": "sub-real-0173",
     "userId": "user-hockers.caroline@outlook.com",
     "userName": "Caroline Hockers",
     "userEmail": "hockers.caroline@outlook.com",
@@ -18580,7 +19568,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-11 14:00"
   },
   {
-    "id": "sub-real-0165",
+    "id": "sub-real-0174",
     "userId": "user-hockers.caroline@outlook.com",
     "userName": "Caroline Hockers",
     "userEmail": "hockers.caroline@outlook.com",
@@ -18591,7 +19579,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-12 14:00"
   },
   {
-    "id": "sub-real-0166",
+    "id": "sub-real-0175",
     "userId": "user-hockers.caroline@outlook.com",
     "userName": "Caroline Hockers",
     "userEmail": "hockers.caroline@outlook.com",
@@ -18602,7 +19590,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-11 14:00"
   },
   {
-    "id": "sub-real-0167",
+    "id": "sub-real-0176",
     "userId": "user-hockers.caroline@outlook.com",
     "userName": "Caroline Hockers",
     "userEmail": "hockers.caroline@outlook.com",
@@ -18613,7 +19601,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-11 14:00"
   },
   {
-    "id": "sub-real-0168",
+    "id": "sub-real-0177",
     "userId": "user-hockers.caroline@outlook.com",
     "userName": "Caroline Hockers",
     "userEmail": "hockers.caroline@outlook.com",
@@ -18624,7 +19612,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-24 14:00"
   },
   {
-    "id": "sub-real-0169",
+    "id": "sub-real-0178",
     "userId": "user-j.wasterlain@student.hech.be",
     "userName": "Justin Wasterlain",
     "userEmail": "j.wasterlain@student.hech.be",
@@ -18635,7 +19623,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0170",
+    "id": "sub-real-0179",
     "userId": "user-j.wasterlain@student.hech.be",
     "userName": "Justin Wasterlain",
     "userEmail": "j.wasterlain@student.hech.be",
@@ -18646,7 +19634,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0171",
+    "id": "sub-real-0180",
     "userId": "user-j.wasterlain@student.hech.be",
     "userName": "Justin Wasterlain",
     "userEmail": "j.wasterlain@student.hech.be",
@@ -18657,7 +19645,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-17 14:00"
   },
   {
-    "id": "sub-real-0172",
+    "id": "sub-real-0181",
     "userId": "user-j.wasterlain@student.hech.be",
     "userName": "Justin Wasterlain",
     "userEmail": "j.wasterlain@student.hech.be",
@@ -18668,7 +19656,18 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-14 14:00"
   },
   {
-    "id": "sub-real-0173",
+    "id": "sub-real-0182",
+    "userId": "user-j.wasterlain@student.hech.be",
+    "userName": "Justin Wasterlain",
+    "userEmail": "j.wasterlain@student.hech.be",
+    "exerciseId": "exercice-07",
+    "exerciseTitle": "Atelier 7 : Défi Hardware & Peer Learning (Démonter/Remonter un PC)",
+    "answer": "Compte-Rendu d'atelier: démontage et analyse d'un ordinateur\n1. Unité de Stockage : Le Disque SSD (Solid State Drive)\nLe disque SSD (Solid State Drive) au format 2,5 pouces, modèle Samsung SSD 850 EVO 250 GB (Référence :MZ-75E250).\nRôle fonctionnel : Le SSD assure le stockage permanent des fichiers, du système d'exploitation et des applications. Basé sur de la mémoire flash (NAND), il ne comporte aucune pièce mécanique en mouvement, offrant des vitesses de lecture et d'écriture considérablement supérieures à celles d'un disque dur traditionnel (HDD). \n2. Bloc d'alimentation électrique (PSU)\nLe bloc d'alimentation (boîtier métallique situé en haut du châssis) reçoit la tension secteur alternative de 230 V et la convertit en tensions continues exploitables par les composants électroniques de la tour (notamment +3,3 V, +5 V et +12 V).\nComposants internes du bloc d'alimentation et leurs rôles :\nTransformateur : Abaisse la tension électrique alternative de 230 V aux différentes tensions de service requises.\nCondensateurs : Stockent temporairement l'énergie et lissent la tension pour éviter les fluctuations ou parasites.\nBobines d'inductance : Participent activement au filtrage du courant et à la régulation de la conversion électrique.\nDissipateurs thermiques : Éléments métalliques en aluminium qui évacuent la chaleur générée par les composants de puissance.\nCircuit imprimé (PCB) : Gère, contrôle et régule le fonctionnement global ainsi que les sécurités électriques.\nVentilateur d'extraction : Assure la circulation d'air continue et le refroidissement de l'ensemble du boîtier d'alimentation.\n3. Connectique SATA et câblage d'alimentation\nLes ports et câbles SATA (Serial ATA) assurent la liaison physique et logique entre la carte mère, le bloc d'alimentation et les périphériques de stockage ou lecteurs (disques dur, lecteur optique DVD).\nFaisceau d'alimentation : Regroupe les fils électriques de couleur (jaune 12 V, rouge 5 V, orange 3,3 V et noir pour la masse) distribuant",
+    "fileUrl": "/travaux-etudiants/WASTERLAIN_Justin_Exercice_7_Defi_Hardware_Peer__2026-12-17.docx",
+    "submittedAt": "2026-12-17 14:00"
+  },
+  {
+    "id": "sub-real-0183",
     "userId": "user-j.wasterlain@student.hech.be",
     "userName": "Justin Wasterlain",
     "userEmail": "j.wasterlain@student.hech.be",
@@ -18679,7 +19678,18 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-19 14:00"
   },
   {
-    "id": "sub-real-0174",
+    "id": "sub-real-0184",
+    "userId": "user-j.wasterlain@student.hech.be",
+    "userName": "Justin Wasterlain",
+    "userEmail": "j.wasterlain@student.hech.be",
+    "exerciseId": "projet-jeu",
+    "exerciseTitle": "Travail Final — Projet Jeu de Société Didactique (Exercices + Préparation FMTTN + Jeu)",
+    "answer": "Préparation — Le Défi des Marches · 1 \nPRÉPARATION DE LEÇON \nLe Défi des Marches \nJouer pour réinvestir ses connaissances sur l'IA, la sécurité numérique, la création de contenu et la \nculture Internet \nÉtudiants \nMathis, Justin, Jordan, Thien \nÉtablissement \nHaute École Charlemagne \nDate \n1er décembre 2026 \nClasse \n1re secondaire (S1) — adaptable en S2 · nombre d'élèves : à compléter \nDiscipline \nFormation manuelle, technique, technologique et numérique (FMTTN) — volet \nnumérique \nDurée \n50 minutes (1 période) \n1. Situation de la leçon \nCette leçon se situe en fin de séquence sur la culture et la sécurité numériques. Elle prend la forme d'une \nactivité de réinvestissement et de consolidation : les élèves jouent au jeu de société « Le Défi des \nMarches », que nous avons conçu, puis l'enseignant organise une mise en commun pour structurer les \nsavoirs rencontrés pendant la partie. \nLe jeu poursuit un double but. D'une part, il permet de vérifier, de façon ludique et peu stressante, ce que les \nélèves savent déjà. D'autre part, les erreurs commises pendant la partie servent de point de départ à la \nstructuration. \nPrérequis \n• Avoir déjà rencontré en classe les notions de données personnelles, de mot de passe et de \ncyberharcèlement. \n• Savoir lire une question et y répondre oralement en groupe. \n• Pour les cartes « IA ou pas ? » : avoir déjà entendu parler des images générées par intelligence \nartificielle (pas de prérequis technique). \n2. Ancrage dans le référentiel \nRéférentiel de Formation manuelle, technique, technologique et numérique (FMTTN) du tronc commun, volet \n« numérique ». \nSécurité (S1) \nC19 — Réagir de manière responsable face aux risques de cyberattaque, de \ncyberharcèlement et de cyberdépendance. \nC22 — Gérer son identité numérique, ses traces et ses données personnelles de \nmanière responsable. \nCommunication et \ncollaboration (S1) \nC13 — Interagir et communiquer en utilisant des outils numériques adéquats ; respecter \nune nétiquette ; respecter les",
+    "fileUrl": "/travaux-etudiants/WASTERLAIN_Justin_Travail_Final_Projet_Jeu_de_So_2026-12-03.pdf",
+    "submittedAt": "2026-12-03 14:00"
+  },
+  {
+    "id": "sub-real-0185",
     "userId": "user-jonathan.valenzano@student.hech.be",
     "userName": "Jonathan Valenzano",
     "userEmail": "jonathan.valenzano@student.hech.be",
@@ -18690,7 +19700,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0175",
+    "id": "sub-real-0186",
     "userId": "user-jonathan.valenzano@student.hech.be",
     "userName": "Jonathan Valenzano",
     "userEmail": "jonathan.valenzano@student.hech.be",
@@ -18701,7 +19711,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-04 14:00"
   },
   {
-    "id": "sub-real-0176",
+    "id": "sub-real-0187",
     "userId": "user-jonathan.valenzano@student.hech.be",
     "userName": "Jonathan Valenzano",
     "userEmail": "jonathan.valenzano@student.hech.be",
@@ -18712,7 +19722,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-07 14:00"
   },
   {
-    "id": "sub-real-0177",
+    "id": "sub-real-0188",
     "userId": "user-jonathan.valenzano@student.hech.be",
     "userName": "Jonathan Valenzano",
     "userEmail": "jonathan.valenzano@student.hech.be",
@@ -18723,7 +19733,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-10 14:00"
   },
   {
-    "id": "sub-real-0178",
+    "id": "sub-real-0189",
     "userId": "user-jonathan.valenzano@student.hech.be",
     "userName": "Jonathan Valenzano",
     "userEmail": "jonathan.valenzano@student.hech.be",
@@ -18734,7 +19744,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-10 14:00"
   },
   {
-    "id": "sub-real-0179",
+    "id": "sub-real-0190",
     "userId": "user-jonathan.valenzano@student.hech.be",
     "userName": "Jonathan Valenzano",
     "userEmail": "jonathan.valenzano@student.hech.be",
@@ -18745,7 +19755,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-31 14:00"
   },
   {
-    "id": "sub-real-0180",
+    "id": "sub-real-0191",
     "userId": "user-jonathan.valenzano@student.hech.be",
     "userName": "Jonathan Valenzano",
     "userEmail": "jonathan.valenzano@student.hech.be",
@@ -18756,7 +19766,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-14 14:00"
   },
   {
-    "id": "sub-real-0181",
+    "id": "sub-real-0192",
     "userId": "user-jonathan.valenzano@student.hech.be",
     "userName": "Jonathan Valenzano",
     "userEmail": "jonathan.valenzano@student.hech.be",
@@ -18767,7 +19777,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-21 14:00"
   },
   {
-    "id": "sub-real-0182",
+    "id": "sub-real-0193",
     "userId": "user-josephine.staffe@student.hech.be",
     "userName": "Joséphine Staffe",
     "userEmail": "josephine.staffe@student.hech.be",
@@ -18778,7 +19788,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-23 14:00"
   },
   {
-    "id": "sub-real-0183",
+    "id": "sub-real-0194",
     "userId": "user-josephine.staffe@student.hech.be",
     "userName": "Joséphine Staffe",
     "userEmail": "josephine.staffe@student.hech.be",
@@ -18789,7 +19799,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-23 14:00"
   },
   {
-    "id": "sub-real-0184",
+    "id": "sub-real-0195",
     "userId": "user-josephine.staffe@student.hech.be",
     "userName": "Joséphine Staffe",
     "userEmail": "josephine.staffe@student.hech.be",
@@ -18800,7 +19810,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-23 14:00"
   },
   {
-    "id": "sub-real-0185",
+    "id": "sub-real-0196",
     "userId": "user-josephine.staffe@student.hech.be",
     "userName": "Joséphine Staffe",
     "userEmail": "josephine.staffe@student.hech.be",
@@ -18811,7 +19821,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-23 14:00"
   },
   {
-    "id": "sub-real-0186",
+    "id": "sub-real-0197",
     "userId": "user-josephine.staffe@student.hech.be",
     "userName": "Joséphine Staffe",
     "userEmail": "josephine.staffe@student.hech.be",
@@ -18822,7 +19832,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-19 14:00"
   },
   {
-    "id": "sub-real-0187",
+    "id": "sub-real-0198",
     "userId": "user-josephine.staffe@student.hech.be",
     "userName": "Joséphine Staffe",
     "userEmail": "josephine.staffe@student.hech.be",
@@ -18833,7 +19843,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-19 14:00"
   },
   {
-    "id": "sub-real-0188",
+    "id": "sub-real-0199",
     "userId": "user-josephine.staffe@student.hech.be",
     "userName": "Joséphine Staffe",
     "userEmail": "josephine.staffe@student.hech.be",
@@ -18844,7 +19854,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-19 14:00"
   },
   {
-    "id": "sub-real-0189",
+    "id": "sub-real-0200",
     "userId": "user-josephine.staffe@student.hech.be",
     "userName": "Joséphine Staffe",
     "userEmail": "josephine.staffe@student.hech.be",
@@ -18855,7 +19865,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-19 14:00"
   },
   {
-    "id": "sub-real-0190",
+    "id": "sub-real-0201",
     "userId": "user-josephine.staffe@student.hech.be",
     "userName": "Joséphine Staffe",
     "userEmail": "josephine.staffe@student.hech.be",
@@ -18866,7 +19876,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-24 14:00"
   },
   {
-    "id": "sub-real-0191",
+    "id": "sub-real-0202",
     "userId": "user-julien.esposito@student.hech.be",
     "userName": "Julien Esposito",
     "userEmail": "julien.esposito@student.hech.be",
@@ -18877,7 +19887,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0192",
+    "id": "sub-real-0203",
     "userId": "user-julien.esposito@student.hech.be",
     "userName": "Julien Esposito",
     "userEmail": "julien.esposito@student.hech.be",
@@ -18888,7 +19898,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0193",
+    "id": "sub-real-0204",
     "userId": "user-julien.esposito@student.hech.be",
     "userName": "Julien Esposito",
     "userEmail": "julien.esposito@student.hech.be",
@@ -18899,7 +19909,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-04 14:00"
   },
   {
-    "id": "sub-real-0194",
+    "id": "sub-real-0205",
     "userId": "user-julien.esposito@student.hech.be",
     "userName": "Julien Esposito",
     "userEmail": "julien.esposito@student.hech.be",
@@ -18910,7 +19920,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-09 14:00"
   },
   {
-    "id": "sub-real-0195",
+    "id": "sub-real-0206",
     "userId": "user-julien.esposito@student.hech.be",
     "userName": "Julien Esposito",
     "userEmail": "julien.esposito@student.hech.be",
@@ -18921,7 +19931,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-13 14:00"
   },
   {
-    "id": "sub-real-0196",
+    "id": "sub-real-0207",
     "userId": "user-julien.esposito@student.hech.be",
     "userName": "Julien Esposito",
     "userEmail": "julien.esposito@student.hech.be",
@@ -18932,7 +19942,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-06 14:00"
   },
   {
-    "id": "sub-real-0197",
+    "id": "sub-real-0208",
     "userId": "user-julien.esposito@student.hech.be",
     "userName": "Julien Esposito",
     "userEmail": "julien.esposito@student.hech.be",
@@ -18943,7 +19953,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-20 14:00"
   },
   {
-    "id": "sub-real-0198",
+    "id": "sub-real-0209",
     "userId": "user-julien.esposito@student.hech.be",
     "userName": "Julien Esposito",
     "userEmail": "julien.esposito@student.hech.be",
@@ -18954,7 +19964,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-19 14:00"
   },
   {
-    "id": "sub-real-0199",
+    "id": "sub-real-0210",
     "userId": "user-laura.mokeddem@student.hech.be",
     "userName": "Laura Mokeddem",
     "userEmail": "laura.mokeddem@student.hech.be",
@@ -18965,7 +19975,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-21 14:00"
   },
   {
-    "id": "sub-real-0200",
+    "id": "sub-real-0211",
     "userId": "user-laura.mokeddem@student.hech.be",
     "userName": "Laura Mokeddem",
     "userEmail": "laura.mokeddem@student.hech.be",
@@ -18976,7 +19986,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-27 14:00"
   },
   {
-    "id": "sub-real-0201",
+    "id": "sub-real-0212",
     "userId": "user-laura.mokeddem@student.hech.be",
     "userName": "Laura Mokeddem",
     "userEmail": "laura.mokeddem@student.hech.be",
@@ -18987,7 +19997,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-27 14:00"
   },
   {
-    "id": "sub-real-0202",
+    "id": "sub-real-0213",
     "userId": "user-laura.mokeddem@student.hech.be",
     "userName": "Laura Mokeddem",
     "userEmail": "laura.mokeddem@student.hech.be",
@@ -18998,7 +20008,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-10 14:00"
   },
   {
-    "id": "sub-real-0203",
+    "id": "sub-real-0214",
     "userId": "user-laura.mokeddem@student.hech.be",
     "userName": "Laura Mokeddem",
     "userEmail": "laura.mokeddem@student.hech.be",
@@ -19009,7 +20019,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-21 14:00"
   },
   {
-    "id": "sub-real-0204",
+    "id": "sub-real-0215",
     "userId": "user-laura.mokeddem@student.hech.be",
     "userName": "Laura Mokeddem",
     "userEmail": "laura.mokeddem@student.hech.be",
@@ -19020,7 +20030,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-06 14:00"
   },
   {
-    "id": "sub-real-0205",
+    "id": "sub-real-0216",
     "userId": "user-laura.mokeddem@student.hech.be",
     "userName": "Laura Mokeddem",
     "userEmail": "laura.mokeddem@student.hech.be",
@@ -19031,7 +20041,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-21 14:00"
   },
   {
-    "id": "sub-real-0206",
+    "id": "sub-real-0217",
     "userId": "user-laura.mokeddem@student.hech.be",
     "userName": "Laura Mokeddem",
     "userEmail": "laura.mokeddem@student.hech.be",
@@ -19042,7 +20052,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-20 14:00"
   },
   {
-    "id": "sub-real-0207",
+    "id": "sub-real-0218",
     "userId": "user-mathis.rodes@student.hech.be",
     "userName": "Mathis Rodès",
     "userEmail": "mathis.rodes@student.hech.be",
@@ -19053,7 +20063,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0208",
+    "id": "sub-real-0219",
     "userId": "user-mathis.rodes@student.hech.be",
     "userName": "Mathis Rodès",
     "userEmail": "mathis.rodes@student.hech.be",
@@ -19064,7 +20074,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0209",
+    "id": "sub-real-0220",
     "userId": "user-mathis.rodes@student.hech.be",
     "userName": "Mathis Rodès",
     "userEmail": "mathis.rodes@student.hech.be",
@@ -19075,7 +20085,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-14 14:00"
   },
   {
-    "id": "sub-real-0210",
+    "id": "sub-real-0221",
     "userId": "user-mathis.rodes@student.hech.be",
     "userName": "Mathis Rodès",
     "userEmail": "mathis.rodes@student.hech.be",
@@ -19086,18 +20096,18 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-20 14:00"
   },
   {
-    "id": "sub-real-0211",
+    "id": "sub-real-0222",
     "userId": "user-mathis.rodes@student.hech.be",
     "userName": "Mathis Rodès",
     "userEmail": "mathis.rodes@student.hech.be",
     "exerciseId": "projet-jeu",
     "exerciseTitle": "Travail Final — Projet Jeu de Société Didactique (Exercices + Préparation FMTTN + Jeu)",
     "answer": "PRÉPARATION DE LEÇON\nLe Défi des Marches\nJouer pour réinvestir ses connaissances sur l'IA, la sécurité numérique, la création de contenu et la culture Internet\n1. Situation de la leçon\nCette leçon se situe en fin de séquence sur la culture et la sécurité numériques. Elle prend la forme d'une activité de réinvestissement et de consolidation : les élèves jouent au jeu de société « Le Défi des Marches », que nous avons conçu, puis l'enseignant organise une mise en commun pour structurer les savoirs rencontrés pendant la partie.\nLe jeu poursuit un double but. D'une part, il permet de vérifier, de façon ludique et peu stressante, ce que les élèves savent déjà. D'autre part, les erreurs commises pendant la partie servent de point de départ à la structuration.\nPrérequis\nAvoir déjà rencontré en classe les notions de données personnelles, de mot de passe et de cyberharcèlement.\nSavoir lire une question et y répondre oralement en groupe.\nPour les cartes « IA ou pas ? » : avoir déjà entendu parler des images générées par intelligence artificielle (pas de prérequis technique).\n2. Ancrage dans le référentiel\nRéférentiel de Formation manuelle, technique, technologique et numérique (FMTTN) du tronc commun, volet « numérique ».\n3. Objectifs\nObjectif général\nAu terme de la leçon, l'élève aura réinvesti et consolidé ses connaissances sur la sécurité numérique, les images générées par IA, la création de contenu et la culture Internet, en les mobilisant dans un contexte de jeu.\nObjectifs spécifiques — l'élève sera capable de :\n1. choisir le mot de passe le plus sûr parmi plusieurs propositions et justifier son choix à l'aide d'au moins deux critères (longueur, mélange de caractères, absence d'informations personnelles…) ;\n2. dire si une image a été générée par IA et appuyer sa réponse sur au moins un indice observable ;\n3. citer des outils utilisés pour créer du contenu numérique (logiciels de montage, de dessin, de retouche…) ;\n4. adopter une attitude respectueuse à propos des mèmes e",
-    "fileUrl": "/travaux-etudiants/RODES_Mathis_Travail_Final_Projet_Jeu_de_So_2026-11-19.docx",
-    "submittedAt": "2026-11-19 14:00"
+    "fileUrl": "/travaux-etudiants/RODES_Mathis_Travail_Final_Projet_Jeu_de_So_2026-12-02.docx",
+    "submittedAt": "2026-12-02 14:00"
   },
   {
-    "id": "sub-real-0212",
+    "id": "sub-real-0223",
     "userId": "user-nbats@student.hech.be",
     "userName": "Nathalie Bats",
     "userEmail": "nbats@student.hech.be",
@@ -19108,7 +20118,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-04 14:00"
   },
   {
-    "id": "sub-real-0213",
+    "id": "sub-real-0224",
     "userId": "user-nbats@student.hech.be",
     "userName": "Nathalie Bats",
     "userEmail": "nbats@student.hech.be",
@@ -19119,7 +20129,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-19 14:00"
   },
   {
-    "id": "sub-real-0214",
+    "id": "sub-real-0225",
     "userId": "user-olivier.henrion@student.hech.be",
     "userName": "Olivier Henrion",
     "userEmail": "olivier.henrion@student.hech.be",
@@ -19130,7 +20140,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-04 14:00"
   },
   {
-    "id": "sub-real-0215",
+    "id": "sub-real-0226",
     "userId": "user-olivier.henrion@student.hech.be",
     "userName": "Olivier Henrion",
     "userEmail": "olivier.henrion@student.hech.be",
@@ -19141,7 +20151,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-04 14:00"
   },
   {
-    "id": "sub-real-0216",
+    "id": "sub-real-0227",
     "userId": "user-olivier.henrion@student.hech.be",
     "userName": "Olivier Henrion",
     "userEmail": "olivier.henrion@student.hech.be",
@@ -19152,7 +20162,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-15 14:00"
   },
   {
-    "id": "sub-real-0217",
+    "id": "sub-real-0228",
     "userId": "user-olivier.henrion@student.hech.be",
     "userName": "Olivier Henrion",
     "userEmail": "olivier.henrion@student.hech.be",
@@ -19163,7 +20173,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-27 14:00"
   },
   {
-    "id": "sub-real-0218",
+    "id": "sub-real-0229",
     "userId": "user-olivier.henrion@student.hech.be",
     "userName": "Olivier Henrion",
     "userEmail": "olivier.henrion@student.hech.be",
@@ -19174,7 +20184,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-12-01 14:00"
   },
   {
-    "id": "sub-real-0219",
+    "id": "sub-real-0230",
     "userId": "user-olivier.henrion@student.hech.be",
     "userName": "Olivier Henrion",
     "userEmail": "olivier.henrion@student.hech.be",
@@ -19185,7 +20195,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-12-01 14:00"
   },
   {
-    "id": "sub-real-0220",
+    "id": "sub-real-0231",
     "userId": "user-sabrina.siragusa@student.hech.be",
     "userName": "Sabrina Siragusa",
     "userEmail": "sabrina.siragusa@student.hech.be",
@@ -19196,7 +20206,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-04 14:00"
   },
   {
-    "id": "sub-real-0221",
+    "id": "sub-real-0232",
     "userId": "user-sabrina.siragusa@student.hech.be",
     "userName": "Sabrina Siragusa",
     "userEmail": "sabrina.siragusa@student.hech.be",
@@ -19207,7 +20217,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-07 14:00"
   },
   {
-    "id": "sub-real-0222",
+    "id": "sub-real-0233",
     "userId": "user-sabrina.siragusa@student.hech.be",
     "userName": "Sabrina Siragusa",
     "userEmail": "sabrina.siragusa@student.hech.be",
@@ -19218,7 +20228,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-10 14:00"
   },
   {
-    "id": "sub-real-0223",
+    "id": "sub-real-0234",
     "userId": "user-sabrina.siragusa@student.hech.be",
     "userName": "Sabrina Siragusa",
     "userEmail": "sabrina.siragusa@student.hech.be",
@@ -19229,7 +20239,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-10 14:00"
   },
   {
-    "id": "sub-real-0224",
+    "id": "sub-real-0235",
     "userId": "user-sabrina.siragusa@student.hech.be",
     "userName": "Sabrina Siragusa",
     "userEmail": "sabrina.siragusa@student.hech.be",
@@ -19240,7 +20250,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-31 14:00"
   },
   {
-    "id": "sub-real-0225",
+    "id": "sub-real-0236",
     "userId": "user-sabrina.siragusa@student.hech.be",
     "userName": "Sabrina Siragusa",
     "userEmail": "sabrina.siragusa@student.hech.be",
@@ -19251,7 +20261,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-24 14:00"
   },
   {
-    "id": "sub-real-0226",
+    "id": "sub-real-0237",
     "userId": "user-sabrina.siragusa@student.hech.be",
     "userName": "Sabrina Siragusa",
     "userEmail": "sabrina.siragusa@student.hech.be",
@@ -19262,7 +20272,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-21 14:00"
   },
   {
-    "id": "sub-real-0227",
+    "id": "sub-real-0238",
     "userId": "user-vanhee.anais.mail@gmail.com",
     "userName": "Anaïs Vanhee",
     "userEmail": "vanhee.anais.mail@gmail.com",
@@ -19273,7 +20283,29 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-01 14:00"
   },
   {
-    "id": "sub-real-0228",
+    "id": "sub-real-0239",
+    "userId": "user-vanhee.anais.mail@gmail.com",
+    "userName": "Anaïs Vanhee",
+    "userEmail": "vanhee.anais.mail@gmail.com",
+    "exerciseId": "exercice-04",
+    "exerciseTitle": "Atelier 4 : Escape Game FMTTN (Cyber-Enquête)",
+    "answer": "",
+    "fileUrl": "/travaux-etudiants/VANHEE_Anais_Exercice_4_Escape_Game_FMTTN_C_2026-12-17.docx",
+    "submittedAt": "2026-12-17 14:00"
+  },
+  {
+    "id": "sub-real-0240",
+    "userId": "user-vanhee.anais.mail@gmail.com",
+    "userName": "Anaïs Vanhee",
+    "userEmail": "vanhee.anais.mail@gmail.com",
+    "exerciseId": "exercice-07",
+    "exerciseTitle": "Atelier 7 : Défi Hardware & Peer Learning (Démonter/Remonter un PC)",
+    "answer": "Compte-Rendu d'atelier: démontage et analyse d'un ordinateur\n1. Unité de Stockage : Le Disque SSD (Solid State Drive)\nLe disque SSD (Solid State Drive) au format 2,5 pouces, modèle Samsung SSD 850 EVO 250 GB (Référence :MZ-75E250).\nRôle fonctionnel : Le SSD assure le stockage permanent des fichiers, du système d'exploitation et des applications. Basé sur de la mémoire flash (NAND), il ne comporte aucune pièce mécanique en mouvement, offrant des vitesses de lecture et d'écriture considérablement supérieures à celles d'un disque dur traditionnel (HDD). \n2. Bloc d'alimentation électrique (PSU)\nLe bloc d'alimentation (boîtier métallique situé en haut du châssis) reçoit la tension secteur alternative de 230 V et la convertit en tensions continues exploitables par les composants électroniques de la tour (notamment +3,3 V, +5 V et +12 V).\nComposants internes du bloc d'alimentation et leurs rôles :\nTransformateur : Abaisse la tension électrique alternative de 230 V aux différentes tensions de service requises.\nCondensateurs : Stockent temporairement l'énergie et lissent la tension pour éviter les fluctuations ou parasites.\nBobines d'inductance : Participent activement au filtrage du courant et à la régulation de la conversion électrique.\nDissipateurs thermiques : Éléments métalliques en aluminium qui évacuent la chaleur générée par les composants de puissance.\nCircuit imprimé (PCB) : Gère, contrôle et régule le fonctionnement global ainsi que les sécurités électriques.\nVentilateur d'extraction : Assure la circulation d'air continue et le refroidissement de l'ensemble du boîtier d'alimentation.\n3. Connectique SATA et câblage d'alimentation\nLes ports et câbles SATA (Serial ATA) assurent la liaison physique et logique entre la carte mère, le bloc d'alimentation et les périphériques de stockage ou lecteurs (disques dur, lecteur optique DVD).\nFaisceau d'alimentation : Regroupe les fils électriques de couleur (jaune 12 V, rouge 5 V, orange 3,3 V et noir pour la masse) distribuant",
+    "fileUrl": "/travaux-etudiants/VANHEE_Anais_Exercice_7_Defi_Hardware_Peer__2026-12-17.docx",
+    "submittedAt": "2026-12-17 14:00"
+  },
+  {
+    "id": "sub-real-0241",
     "userId": "user-vincianne.schoonbroodt@student.hech.be",
     "userName": "Vincianne SCHOONBROODT",
     "userEmail": "vincianne.schoonbroodt@student.hech.be",
@@ -19284,7 +20316,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0229",
+    "id": "sub-real-0242",
     "userId": "user-vincianne.schoonbroodt@student.hech.be",
     "userName": "Vincianne SCHOONBROODT",
     "userEmail": "vincianne.schoonbroodt@student.hech.be",
@@ -19295,7 +20327,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0230",
+    "id": "sub-real-0243",
     "userId": "user-vincianne.schoonbroodt@student.hech.be",
     "userName": "Vincianne SCHOONBROODT",
     "userEmail": "vincianne.schoonbroodt@student.hech.be",
@@ -19306,7 +20338,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0231",
+    "id": "sub-real-0244",
     "userId": "user-vincianne.schoonbroodt@student.hech.be",
     "userName": "Vincianne SCHOONBROODT",
     "userEmail": "vincianne.schoonbroodt@student.hech.be",
@@ -19317,7 +20349,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-07 14:00"
   },
   {
-    "id": "sub-real-0232",
+    "id": "sub-real-0245",
     "userId": "user-vincianne.schoonbroodt@student.hech.be",
     "userName": "Vincianne SCHOONBROODT",
     "userEmail": "vincianne.schoonbroodt@student.hech.be",
@@ -19328,7 +20360,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-12 14:00"
   },
   {
-    "id": "sub-real-0233",
+    "id": "sub-real-0246",
     "userId": "user-vincianne.schoonbroodt@student.hech.be",
     "userName": "Vincianne SCHOONBROODT",
     "userEmail": "vincianne.schoonbroodt@student.hech.be",
@@ -19339,7 +20371,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-27 14:00"
   },
   {
-    "id": "sub-real-0234",
+    "id": "sub-real-0247",
     "userId": "user-vincianne.schoonbroodt@student.hech.be",
     "userName": "Vincianne SCHOONBROODT",
     "userEmail": "vincianne.schoonbroodt@student.hech.be",
@@ -19350,7 +20382,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-08 14:00"
   },
   {
-    "id": "sub-real-0235",
+    "id": "sub-real-0248",
     "userId": "user-vincianne.schoonbroodt@student.hech.be",
     "userName": "Vincianne SCHOONBROODT",
     "userEmail": "vincianne.schoonbroodt@student.hech.be",
@@ -19361,7 +20393,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-29 14:00"
   },
   {
-    "id": "sub-real-0236",
+    "id": "sub-real-0249",
     "userId": "user-vincianne.schoonbroodt@student.hech.be",
     "userName": "Vincianne SCHOONBROODT",
     "userEmail": "vincianne.schoonbroodt@student.hech.be",
@@ -19386,7 +20418,39 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalQuestions": 10,
     "percentage": 100,
     "submittedAt": "2026-09-15 11:30",
-    "answers": [],
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon le cadre DigComp 2.2, qu'est-ce qui distingue une compétence numérique d'une simple habileté technique ?",
+        "type": "qcm",
+        "userAnswer": 2,
+        "correctAnswer": 2,
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La compétence intègre la mobilisation critique, le jugement et l'action responsable en situation complexe."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Pourquoi dit-on que la compétence numérique est « située » ?",
+        "type": "qcm",
+        "userAnswer": 1,
+        "correctAnswer": 1,
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "On ne peut évaluer la compétence hors contexte réel : elle dépend des objectifs et contraintes de la tâche."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "En tant que futur enseignant, comment diagnostiquez-vous un élève qui copie-colle un texte d'une IA sans vérification ?",
+        "type": "open",
+        "userAnswer": "L'élève montre une bonne aisance opératoire mais une carence sur la dimension épistémique et éthique. Il prend l'outil pour une vérité absolue.",
+        "points": 4,
+        "maxPoints": 4,
+        "openFeedback": "Analyse remarquable des dimensions cognitives et de la posture critique attendue au niveau M1."
+      }
+    ],
     "evaluationType": "diagnostic"
   },
   {
@@ -19459,7 +20523,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 10,
     "totalQuestions": 10,
     "percentage": 80,
-    "submittedAt": "2026-09-16 10:10",
+    "submittedAt": "2026-09-16 12:10",
     "answers": [
       {
         "questionId": "q1",
@@ -19506,7 +20570,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 10,
     "totalQuestions": 10,
     "percentage": 100,
-    "submittedAt": "2026-09-16 11:45",
+    "submittedAt": "2026-09-16 13:45",
     "answers": [
       {
         "questionId": "q1",
@@ -19708,7 +20772,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 10,
     "totalQuestions": 10,
     "percentage": 100,
-    "submittedAt": "2026-09-28 08:00",
+    "submittedAt": "2026-09-28 10:00",
     "answers": [
       {
         "questionId": "q1",
@@ -19866,7 +20930,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "answers": [
       {
         "questionId": "q1",
-        "questionText": "Quel champ du référentiel FMTTN prend spécifiquement en charge la décomposition de problèmes et la pensée algorithmique ?",
+        "questionText": "Quel champ du référentiel FMTTN prend spécifiquement en charge la d��composition de problèmes et la pensée algorithmique ?",
         "type": "qcm",
         "userAnswer": "Champ 3 : Programmation et pensée algorithmique",
         "correctAnswer": "Champ 3 : Programmation et pensée algorithmique",
@@ -22930,7 +23994,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 42,
     "totalQuestions": 42,
     "percentage": 88,
-    "submittedAt": "2026-09-25 10:32",
+    "submittedAt": "2026-09-25 12:32",
     "answers": [
       {
         "questionId": "q1",
@@ -23854,7 +24918,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
         "userAnswer": "Il faut faire comprendre que le but des personnes est souvent les stats (à lier avec une éventuelle réflexion sur la volonté naturelle de popularité chez les adolescents). Pour ce faire, prendre certains exemples (comme Elodie sur tiktok qui présente un handicap ou encore \"Mélissandre\" qui souffrait d'obésité dans toujours vrai et dont tous se moquent) et leur permettre de comprendre que l'on est TOUJOURS à la recherche d'un \"phénomène\" pour faire des stats (ou certaines personnes s'abrutissent volontairement).",
         "points": 3,
         "maxPoints": 4,
-        "explanation": "L'extrait montre la fabrication d'une risée publique : la caméra valorise l'excentricité et l'intimité d'un individu passionné mais candide pour susciter la dérision d'un large public. Transposé aux réseaux sociaux actuels, ce phénomène est démultiplié (harcèlement en ligne, mèmes moqueurs, vidéos virales non consenties). En classe, l'enseignant doit faire réfléchir les élèves à la frontière entre liberté d'expression et respect de la dignité humaine, au consentement éclairé à l'image et aux conséquences psychologiques durables de la viralité humiliante.",
+        "explanation": "L'extrait montre la fabrication d'une risée publique : la caméra valorise l'excentricité et l'intimité d'un individu passionné mais candide pour susciter la dérision d'un large public. Transposé aux réseaux sociaux actuels, ce phénomène est démultiplié (harcèlement en ligne, mèmes moqueurs, vidéos virales non consenties). En classe, l'enseignant doit faire réfléchir les élèves à la frontière entre liberté d'expression et respect de la dignit�� humaine, au consentement éclairé à l'image et aux conséquences psychologiques durables de la viralité humiliante.",
         "openFeedback": "Auto-évaluation sur base des critères du syllabus."
       },
       {
@@ -25024,7 +26088,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 10,
     "totalQuestions": 10,
     "percentage": 90,
-    "submittedAt": "2026-09-30 08:12",
+    "submittedAt": "2026-09-30 10:12",
     "answers": [
       {
         "questionId": "q1",
@@ -28666,7 +29730,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 10,
     "totalQuestions": 10,
     "percentage": 90,
-    "submittedAt": "2026-10-05 08:32",
+    "submittedAt": "2026-10-05 10:32",
     "answers": [
       {
         "questionId": "q1",
@@ -28714,7 +29778,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 10,
     "totalQuestions": 10,
     "percentage": 90,
-    "submittedAt": "2026-10-05 08:43",
+    "submittedAt": "2026-10-05 10:43",
     "answers": [
       {
         "questionId": "q1",
@@ -29086,7 +30150,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 20,
     "totalQuestions": 20,
     "percentage": 94,
-    "submittedAt": "2026-10-06 10:06",
+    "submittedAt": "2026-10-06 12:06",
     "answers": [
       {
         "questionId": "q1",
@@ -31396,7 +32460,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
   },
   {
     "id": "quiz-real-0144",
-    "userEmail": "audrey998@hotmail.com",
+    "userEmail": "audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "moduleId": "01-1",
     "quizId": "01-1",
@@ -31525,7 +32589,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
   },
   {
     "id": "quiz-real-0146",
-    "userEmail": "audrey998@hotmail.com",
+    "userEmail": "audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "moduleId": "01-2",
     "quizId": "01-2",
@@ -33393,7 +34457,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
   },
   {
     "id": "quiz-real-0166",
-    "userEmail": "audrey998@hotmail.com",
+    "userEmail": "audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "moduleId": "02-1",
     "quizId": "02-1",
@@ -33441,7 +34505,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
   },
   {
     "id": "quiz-real-0167",
-    "userEmail": "audrey998@hotmail.com",
+    "userEmail": "audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "moduleId": "02-2",
     "quizId": "02-2",
@@ -33509,7 +34573,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 20,
     "totalQuestions": 20,
     "percentage": 93,
-    "submittedAt": "2026-10-15 04:53",
+    "submittedAt": "2026-10-15 06:53",
     "answers": [
       {
         "questionId": "q1",
@@ -33919,7 +34983,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
   },
   {
     "id": "quiz-real-0172",
-    "userEmail": "audrey998@hotmail.com",
+    "userEmail": "audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "moduleId": "03-1",
     "quizId": "03-1",
@@ -34000,7 +35064,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
   },
   {
     "id": "quiz-real-0173",
-    "userEmail": "audrey998@hotmail.com",
+    "userEmail": "audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "moduleId": "03-3",
     "quizId": "03-3",
@@ -35835,7 +36899,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 20,
     "totalQuestions": 20,
     "percentage": 93,
-    "submittedAt": "2026-10-21 15:30",
+    "submittedAt": "2026-10-21 17:30",
     "answers": [
       {
         "questionId": "q1",
@@ -36010,7 +37074,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
   },
   {
     "id": "quiz-real-0198",
-    "userEmail": "audrey998@hotmail.com",
+    "userEmail": "audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "moduleId": "03-4",
     "quizId": "03-4",
@@ -37194,7 +38258,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 20,
     "totalQuestions": 20,
     "percentage": 93,
-    "submittedAt": "2026-10-24 05:38",
+    "submittedAt": "2026-10-24 07:38",
     "answers": [
       {
         "questionId": "q1",
@@ -37297,7 +38361,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 20,
     "totalQuestions": 20,
     "percentage": 93,
-    "submittedAt": "2026-11-19 12:57",
+    "submittedAt": "2026-11-19 13:57",
     "answers": [
       {
         "questionId": "q1",
@@ -38902,7 +39966,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 20,
     "totalQuestions": 20,
     "percentage": 70,
-    "submittedAt": "2026-11-05 08:19",
+    "submittedAt": "2026-11-05 09:19",
     "answers": [
       {
         "questionId": "q1",
@@ -39734,7 +40798,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 20,
     "totalQuestions": 20,
     "percentage": 94,
-    "submittedAt": "2026-11-06 17:57",
+    "submittedAt": "2026-11-06 18:57",
     "answers": [
       {
         "questionId": "q1",
@@ -39815,7 +40879,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 20,
     "totalQuestions": 20,
     "percentage": 94,
-    "submittedAt": "2026-11-06 19:06",
+    "submittedAt": "2026-11-06 20:06",
     "answers": [
       {
         "questionId": "q1",
@@ -42797,7 +43861,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 12,
     "totalQuestions": 12,
     "percentage": 92,
-    "submittedAt": "2026-11-16 11:35",
+    "submittedAt": "2026-11-16 12:35",
     "answers": [
       {
         "questionId": "q1",
@@ -42937,7 +44001,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 20,
     "totalQuestions": 20,
     "percentage": 94,
-    "submittedAt": "2026-11-16 11:39",
+    "submittedAt": "2026-11-16 12:39",
     "answers": [
       {
         "questionId": "q1",
@@ -43018,7 +44082,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 20,
     "totalQuestions": 20,
     "percentage": 94,
-    "submittedAt": "2026-11-16 11:43",
+    "submittedAt": "2026-11-16 12:43",
     "answers": [
       {
         "questionId": "q1",
@@ -43736,7 +44800,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 20,
     "totalQuestions": 20,
     "percentage": 94,
-    "submittedAt": "2026-11-16 13:31",
+    "submittedAt": "2026-11-16 14:31",
     "answers": [
       {
         "questionId": "q1",
@@ -43817,7 +44881,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 10,
     "totalQuestions": 10,
     "percentage": 90,
-    "submittedAt": "2026-11-16 13:34",
+    "submittedAt": "2026-11-16 14:34",
     "answers": [
       {
         "questionId": "q1",
@@ -43865,7 +44929,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 20,
     "totalQuestions": 20,
     "percentage": 94,
-    "submittedAt": "2026-11-16 13:43",
+    "submittedAt": "2026-11-16 14:43",
     "answers": [
       {
         "questionId": "q1",
@@ -43946,7 +45010,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 20,
     "totalQuestions": 20,
     "percentage": 94,
-    "submittedAt": "2026-11-16 13:47",
+    "submittedAt": "2026-11-16 14:47",
     "answers": [
       {
         "questionId": "q1",
@@ -44027,7 +45091,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 20,
     "totalQuestions": 20,
     "percentage": 94,
-    "submittedAt": "2026-11-16 13:49",
+    "submittedAt": "2026-11-16 14:49",
     "answers": [
       {
         "questionId": "q1",
@@ -44108,7 +45172,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 20,
     "totalQuestions": 20,
     "percentage": 94,
-    "submittedAt": "2026-11-16 13:52",
+    "submittedAt": "2026-11-16 14:52",
     "answers": [
       {
         "questionId": "q1",
@@ -44189,7 +45253,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 20,
     "totalQuestions": 20,
     "percentage": 94,
-    "submittedAt": "2026-11-16 13:57",
+    "submittedAt": "2026-11-16 14:57",
     "answers": [
       {
         "questionId": "q1",
@@ -45470,7 +46534,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 20,
     "totalQuestions": 20,
     "percentage": 70,
-    "submittedAt": "2026-11-17 19:47",
+    "submittedAt": "2026-11-17 20:47",
     "answers": [
       {
         "questionId": "q1",
@@ -47226,7 +48290,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 20,
     "totalQuestions": 20,
     "percentage": 94,
-    "submittedAt": "2026-11-19 10:09",
+    "submittedAt": "2026-11-19 11:09",
     "answers": [
       {
         "questionId": "q1",
@@ -47307,7 +48371,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 20,
     "totalQuestions": 20,
     "percentage": 94,
-    "submittedAt": "2026-11-19 10:35",
+    "submittedAt": "2026-11-19 11:35",
     "answers": [
       {
         "questionId": "q1",
@@ -53040,7 +54104,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 20,
     "totalQuestions": 20,
     "percentage": 93,
-    "submittedAt": "2026-11-19 13:49",
+    "submittedAt": "2026-11-19 14:49",
     "answers": [
       {
         "questionId": "q1",
@@ -55739,7 +56803,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 20,
     "totalQuestions": 20,
     "percentage": 94,
-    "submittedAt": "2026-11-19 18:35",
+    "submittedAt": "2026-11-19 19:35",
     "answers": [
       {
         "questionId": "q1",
@@ -55820,7 +56884,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 20,
     "totalQuestions": 20,
     "percentage": 94,
-    "submittedAt": "2026-11-19 18:40",
+    "submittedAt": "2026-11-19 19:40",
     "answers": [
       {
         "questionId": "q1",
@@ -55901,7 +56965,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 20,
     "totalQuestions": 20,
     "percentage": 94,
-    "submittedAt": "2026-11-19 18:45",
+    "submittedAt": "2026-11-19 19:45",
     "answers": [
       {
         "questionId": "q1",
@@ -60813,7 +61877,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 42,
     "totalQuestions": 42,
     "percentage": 88,
-    "submittedAt": "2026-11-25 08:42",
+    "submittedAt": "2026-11-25 09:42",
     "answers": [
       {
         "questionId": "q1",
@@ -61000,7 +62064,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 10,
     "totalQuestions": 10,
     "percentage": 90,
-    "submittedAt": "2026-11-25 08:49",
+    "submittedAt": "2026-11-25 09:49",
     "answers": [
       {
         "questionId": "q1",
@@ -61048,7 +62112,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 12,
     "totalQuestions": 12,
     "percentage": 92,
-    "submittedAt": "2026-11-25 08:50",
+    "submittedAt": "2026-11-25 09:50",
     "answers": [
       {
         "questionId": "q1",
@@ -61107,7 +62171,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 20,
     "totalQuestions": 20,
     "percentage": 94,
-    "submittedAt": "2026-11-25 18:53",
+    "submittedAt": "2026-11-25 19:53",
     "answers": [
       {
         "questionId": "q1",
@@ -61188,7 +62252,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 20,
     "totalQuestions": 20,
     "percentage": 94,
-    "submittedAt": "2026-11-25 18:55",
+    "submittedAt": "2026-11-25 19:55",
     "answers": [
       {
         "questionId": "q1",
@@ -61269,7 +62333,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 20,
     "totalQuestions": 20,
     "percentage": 94,
-    "submittedAt": "2026-11-25 18:56",
+    "submittedAt": "2026-11-25 19:56",
     "answers": [
       {
         "questionId": "q1",
@@ -61350,7 +62414,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 20,
     "totalQuestions": 20,
     "percentage": 94,
-    "submittedAt": "2026-11-25 18:57",
+    "submittedAt": "2026-11-25 19:57",
     "answers": [
       {
         "questionId": "q1",
@@ -61431,7 +62495,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 20,
     "totalQuestions": 20,
     "percentage": 94,
-    "submittedAt": "2026-11-25 18:59",
+    "submittedAt": "2026-11-25 19:59",
     "answers": [
       {
         "questionId": "q1",
@@ -61512,7 +62576,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 10,
     "totalQuestions": 10,
     "percentage": 90,
-    "submittedAt": "2026-11-25 19:00",
+    "submittedAt": "2026-11-25 20:00",
     "answers": [
       {
         "questionId": "q1",
@@ -61560,7 +62624,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 20,
     "totalQuestions": 20,
     "percentage": 93,
-    "submittedAt": "2026-11-25 19:03",
+    "submittedAt": "2026-11-25 20:03",
     "answers": [
       {
         "questionId": "q1",
@@ -63530,7 +64594,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 20,
     "totalQuestions": 20,
     "percentage": 93,
-    "submittedAt": "2026-11-28 16:10",
+    "submittedAt": "2026-11-28 17:10",
     "answers": [
       {
         "questionId": "q1",
@@ -64806,7 +65870,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
   },
   {
     "id": "quiz-real-0560",
-    "userEmail": "audrey998@hotmail.com",
+    "userEmail": "audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "moduleId": "03-5",
     "quizId": "03-5",
@@ -64887,7 +65951,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
   },
   {
     "id": "quiz-real-0561",
-    "userEmail": "audrey998@hotmail.com",
+    "userEmail": "audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "moduleId": "03-6",
     "quizId": "03-6",
@@ -64968,7 +66032,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
   },
   {
     "id": "quiz-real-0562",
-    "userEmail": "audrey998@hotmail.com",
+    "userEmail": "audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "moduleId": "03-7",
     "quizId": "03-7",
@@ -65049,7 +66113,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
   },
   {
     "id": "quiz-real-0563",
-    "userEmail": "audrey998@hotmail.com",
+    "userEmail": "audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "moduleId": "04-1",
     "quizId": "04-1",
@@ -65097,7 +66161,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
   },
   {
     "id": "quiz-real-0564",
-    "userEmail": "audrey998@hotmail.com",
+    "userEmail": "audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "moduleId": "05-1",
     "quizId": "05-1",
@@ -65422,7 +66486,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 12,
     "totalQuestions": 12,
     "percentage": 92,
-    "submittedAt": "2026-12-01 12:20",
+    "submittedAt": "2026-12-10 18:25",
     "answers": [
       {
         "questionId": "q1",
@@ -65461,7 +66525,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
         "questionId": "q4",
         "questionText": "Illustrez concrètement comment la compétence de recherche d'information peut progresser entre un élève de début de primaire (P1-P2) et un élève de fin de primaire (P5-P6) en précisant l'évolution de la tâche, des contraintes et du degré d'autonomie.",
         "type": "open",
-        "userAnswer": "On peut imaginer une activité dans laquelle les élèves doivent rechercher des informations sur un animal.\n\nEn P1-P2, l'enseignant fournit les mots-clés ainsi qu'une sélection de sites sur lesquels les élèves peuvent effectuer leur recherche. Les informations à trouver sont simples et la démarche est principalement guidée par l'enseignant.\n\nEn P5-P6, on peut reprendre cette même activité, mais cette fois-ci, c'est à l'élève de choisir ses mots-clés, de sélectionner les sources pertinentes, de confronter les informations trouvées et de justifier ses choix.\n\nOn a donc une évolution à la fois au niveau de la complexité de la tâche, des ressources à mobiliser et du degré d'autonomie laissé à l'élève. L'idée est de passer progressivement de l'application d'une procédure à la construction d'une véritable stratégie de recherche.",
+        "userAnswer": "On peut imaginer une activité dans laquelle les élèves doivent réaliser une fiche documentaire sur un animal.\n\nEn P1-P2, l'enseignant fournit les mots-clés, sélectionne les ressources et accompagne les élèves dans leur recherche. La tâche consiste à retrouver quelques informations simples, comme l'alimentation ou le lieu de vie de l'animal.\n\nEn P5-P6, on reprend cette même activité, mais on augmente la complexité de la tâche et les contraintes. L'élève doit lui-même formuler sa question de recherche, choisir ses mots-clés, sélectionner plusieurs sources, vérifier leur fiabilité, confronter les informations obtenues et justifier ses choix. L'enseignant intervient principalement en cas de difficulté.\n\nLa progression ne repose donc pas sur le nombre d'outils maîtrisés, mais sur la complexité des situations, la variété des ressources à mobiliser et le degré d'autonomie laissé à l'élève. On passe progressivement de l'application guidée d'une procédure à la construction d'une stratégie de recherche et à une prise de décision autonome.",
         "points": 3,
         "maxPoints": 4,
         "explanation": "En début de primaire (P1-P2), l'élève découvre l'environnement numérique dans un cadre fortement guidé : recherche sur un site présélectionné par l'enseignant avec des mots-clés imposés ou des icônes visuelles, l'enseignant accompagnant la manipulation. En fin de primaire (P5-P6), la tâche devient complexe et ouverte : l'élève formule lui-même sa requête avec des opérateurs, compare plusieurs sources contradictoires, identifie l'auteur et la date d'une publication, justifie la fiabilité de son choix et synthétise l'information de manière autonome.",
@@ -65553,7 +66617,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
   },
   {
     "id": "quiz-real-0569",
-    "userEmail": "audrey998@hotmail.com",
+    "userEmail": "audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "moduleId": "05",
     "quizId": "05",
@@ -65562,7 +66626,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
     "totalPoints": 20,
     "totalQuestions": 20,
     "percentage": 70,
-    "submittedAt": "2026-12-01 13:06",
+    "submittedAt": "2026-12-01 14:06",
     "answers": [
       {
         "questionId": "q1",
@@ -65818,7 +66882,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
   },
   {
     "id": "quiz-real-0572",
-    "userEmail": "audrey998@hotmail.com",
+    "userEmail": "audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "moduleId": "7",
     "quizId": "7",
@@ -65899,7 +66963,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
   },
   {
     "id": "quiz-real-0573",
-    "userEmail": "audrey998@hotmail.com",
+    "userEmail": "audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "moduleId": "8",
     "quizId": "8",
@@ -65980,7 +67044,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
   },
   {
     "id": "quiz-real-0574",
-    "userEmail": "audrey998@hotmail.com",
+    "userEmail": "audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "moduleId": "09-1",
     "quizId": "09-1",
@@ -66061,7 +67125,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
   },
   {
     "id": "quiz-real-0575",
-    "userEmail": "audrey998@hotmail.com",
+    "userEmail": "audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "moduleId": "9",
     "quizId": "9",
@@ -66142,7 +67206,7 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
   },
   {
     "id": "quiz-real-0576",
-    "userEmail": "audrey998@hotmail.com",
+    "userEmail": "audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "moduleId": "10",
     "quizId": "10",
@@ -66216,6 +67280,5474 @@ export const INITIAL_REAL_QUIZZES: QuizAttempt[] = [
         "points": 0,
         "maxPoints": 5,
         "explanation": "L'étudiant analyse de manière réflexive sa production vidéo : 1° Choix de découpage technique (plans larges pour situer le plateau, gros plans sur les cartes et pions pour expliciter les mécaniques, alternance d'angles respectant la règle des 30° pour dynamiser la démonstration). 2° Traitement du son (choix d'une voix-off posée en post-synchronisation pour garantir l'intelligibilité des règles, sélection d'une musique de fond non intrusive ou en contrepoint). 3° Difficultés réelles et solutions (gestion du faux raccord, réenregistrement audio pour éliminer l'écho de la classe, cadrage stable avec support ou trépied). 4° Dimension didactique et EAM (montrer le jeu en action, valoriser la posture de joueurs actifs et expliciter la problématique citoyenne/médiatique abordée par le jeu).",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0577",
+    "userEmail": "e142655@student.hech.be",
+    "userName": "Marielle Van Dijk",
+    "moduleId": "07",
+    "quizId": "07",
+    "moduleTitle": "6.3 La photographie & composition visuelle",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-11-11 06:48",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "En droit belge et européen (RGPD), dans quelle condition peut-on photographier et diffuser l'image d'une personne sans son autorisation écrite préalable ?",
+        "type": "qcm",
+        "userAnswer": "Lorsque la personne se trouve fortuitement dans une vue d'ensemble d'un lieu public lors d'un événement d'actualité ou d'une manifestation publique, sans être isolée ni visée au premier plan de façon préjudiciable.",
+        "correctAnswer": "Lorsque la personne se trouve fortuitement dans une vue d'ensemble d'un lieu public lors d'un événement d'actualité ou d'une manifestation publique, sans être isolée ni visée au premier plan de façon préjudiciable.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La jurisprudence reconnaît une exception pour le droit à l'information et les vues d'ensemble de foules, à condition que le cadrage n'individualise pas la personne de manière abusive."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Quel est le rôle technique et visuel de la règle des tiers dans la composition d'une image ?",
+        "type": "qcm",
+        "userAnswer": "Découper le cadre par deux lignes horizontales et deux lignes verticales pour positionner les points d'intérêt sur les lignes de force et dynamiser la lecture visuelle.",
+        "correctAnswer": "Découper le cadre par deux lignes horizontales et deux lignes verticales pour positionner les points d'intérêt sur les lignes de force et dynamiser la lecture visuelle.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La règle des tiers rompt avec la symétrie statique du centrage pour créer un parcours visuel dynamique guidant l'œil vers les points d'accroche."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "En quoi consiste le surcadrage et quel effet esthétique et sémiotique permet-il de produire ?",
+        "type": "qcm",
+        "userAnswer": "Utiliser un élément de l'environnement (embrasure de porte, arche, feuillage, fenêtre) pour encadrer le sujet à l'intérieur de l'image, créant de la profondeur et focalisant le regard.",
+        "correctAnswer": "Utiliser un élément de l'environnement (embrasure de porte, arche, feuillage, fenêtre) pour encadrer le sujet à l'intérieur de l'image, créant de la profondeur et focalisant le regard.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le surcadrage structure la composition en isolant le sujet et en créant une impression de tableau dans le tableau qui théâtralise la scène."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Que désigne la notion d'« instant prégnant » en photographie et en analyse d'image ?",
+        "type": "qcm",
+        "userAnswer": "Le moment unique où les éléments spatiaux, les gestes et la lumière s'alignent pour synthétiser et exprimer toute la tension et le sens de l'action.",
+        "correctAnswer": "Le moment unique où les éléments spatiaux, les gestes et la lumière s'alignent pour synthétiser et exprimer toute la tension et le sens de l'action.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Hérité de Lessing et magnifié par Cartier-Bresson, l'instant prégnant fige le moment décisif qui résume le passé et annonce le futur de la scène."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Selon la Gestalt-théorie présentée dans le syllabus, comment notre cerveau appréhende-t-il une image complexe ?",
+        "type": "qcm",
+        "userAnswer": "Le tout est perçu comme différent de la simple somme des parties : le cerveau comble les manques et reconstruit une structure globale dotée de sens.",
+        "correctAnswer": "Le tout est perçu comme différent de la simple somme des parties : le cerveau comble les manques et reconstruit une structure globale dotée de sens.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La théorie de la forme (Gestalt) démontre que notre perception organise spontanément les stimuli visuels en touts cohérents (comme le fusil reconstitué avec des ossements)."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "Dans le cadre de l'Exercice 10, parmi les 6 techniques de composition réalisées (surcadrage, tiers, regard, instant prégnant, opposition, analogie), choisissez celle qui a le plus renforcé votre message critique sur la société numérique. Décrivez votre cliché (mise en scène, sujet) et justifiez l'effet produit sur le spectateur.",
+        "type": "open",
+        "userAnswer": "Choix : instant prégnant\nDescription : une personne commandant un café qui est sur le point d'appuyer sur la touche de la machine à café. On imagine donc le moment qu’elle le touche et que la machine prépare le café dans un goblet.\nEffet produit : on prend en photo un moment qui s'arrête dans le temps mais malgré tout nous imaginons la suite des évènements. Le cerveau veut donc s'adapter à la situation. Il y a donc une tension qui se crée que la personne va faire partir en imaginant la suite de la scène.",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Nous avons mobilisé l'opposition dans l'image et le jeu sur le regard pour dénoncer l'isolement provoqué par l'hyperconnexion. Au premier plan, un adolescent est absorbé par la lumière bleue de son smartphone dans une posture prostrée ; en arrière-plan flou mais identifiable, un groupe d'amis rit autour d'une table sans qu'il ne lève les yeux. L'opposition entre la lumière froide de l'écran et la chaleur du groupe crée un contraste émotionnel saisissant : le cadrage ne documente pas simplement un fait, il met en tension visuelle l'illusion de connexion numérique face à la rupture du lien social réel.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0578",
+    "userEmail": "e142655@student.hech.be",
+    "userName": "Marielle Van Dijk",
+    "moduleId": "09",
+    "quizId": "09",
+    "moduleTitle": "6.6 Concevoir les pions à l'imprimante 3D",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-11-14 14:55",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon le syllabus et les théories de Seymour Papert, quelle est la plus-value pédagogique centrale de l'introduction de l'impression 3D dans le cours de didactique du numérique (référentiel FMTTN) ?",
+        "type": "qcm",
+        "userAnswer": "Permettre aux élèves de passer du statut de simples consommateurs/utilisateurs à celui de concepteurs et fabricants, en confrontant leurs hypothèses à des objets physiques tangibles dans une démarche itérative.",
+        "correctAnswer": "Permettre aux élèves de passer du statut de simples consommateurs/utilisateurs à celui de concepteurs et fabricants, en confrontant leurs hypothèses à des objets physiques tangibles dans une démarche itérative.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'impression 3D concrétise le constructionnisme de Papert : fabriquer un objet réel force l'élève à analyser un besoin, décomposer le problème, tester un prototype et itérer sur ses erreurs."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Lors de la phase de conception du modèle de pion, quelles sont les caractéristiques distinctives entre la modélisation directe sous Tinkercad et la génération d'image via Gemini suivie d'une conversion 3D ?",
+        "type": "qcm",
+        "userAnswer": "Tinkercad permet de contrôler directement la géométrie exacte, les dimensions et les assemblages de formes élémentaires, tandis que Gemini favorise l'idéation rapide de formes organiques et cartoon mais nécessite une étape ultérieure de conversion 2D vers 3D.",
+        "correctAnswer": "Tinkercad permet de contrôler directement la géométrie exacte, les dimensions et les assemblages de formes élémentaires, tandis que Gemini favorise l'idéation rapide de formes organiques et cartoon mais nécessite une étape ultérieure de conversion 2D vers 3D.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Tinkercad offre une maîtrise volumétrique et dimensionnelle précise (formes solides, perçages), alors que l'IA générative apporte une richesse créative visuelle dont la faisabilité 3D reste à convertir et à vérifier."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Pourquoi un modèle 3D généré à partir d'une image 2D (via Studio 3D EduFog, Hunyuan3D ou Meshy) ne peut-il pas être envoyé aveuglément à l'impression sans inspection préalable ?",
+        "type": "qcm",
+        "userAnswer": "Parce qu'il faut impérativement distinguer la ressemblance visuelle, la qualité géométrique (continuité, absence de trous) et l'imprimabilité physique (parois fines, maillage étanche, surfaces planes d'appui).",
+        "correctAnswer": "Parce qu'il faut impérativement distinguer la ressemblance visuelle, la qualité géométrique (continuité, absence de trous) et l'imprimabilité physique (parois fines, maillage étanche, surfaces planes d'appui).",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Une IA estime ou devine les volumes non visibles. Le modèle virtuel peut paraître réussi à l'écran tout en présentant des défauts majeurs (coques ouvertes, parties flottantes, parois infimes) rendant l'impression impossible."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Quelle est la fonction exacte d'un logiciel de tranchage (tel que Bambu Studio au pôle TechnoP de la HECh, PrusaSlicer ou Cura) dans la chaîne de fabrication additive ?",
+        "type": "qcm",
+        "userAnswer": "Découper le modèle volumétrique (STL/3MF) en couches horizontales successives et calculer les trajectoires d'extrusion de matière (G-code), le remplissage et les supports pour la machine.",
+        "correctAnswer": "Découper le modèle volumétrique (STL/3MF) en couches horizontales successives et calculer les trajectoires d'extrusion de matière (G-code), le remplissage et les supports pour la machine.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le trancheur traduit la géométrie mathématique 3D en instructions concrètes pas-à-pas pour l'imprimante : trajectoires de la buse chauffante, vitesse, débit de fil, structure interne (infill) et supports d'accroche."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Pour réussir l'impression d'un pion de jeu de société en PLA avec un compromis optimal entre qualité, solidité et temps d'impression, quelle recommandation technique du syllabus devez-vous appliquer ?",
+        "type": "qcm",
+        "userAnswer": "Utiliser une hauteur de couche entre 0,12 et 0,20 mm, orienter une surface plane sur le plateau pour assurer l'adhérence et minimiser les supports, et surveiller attentivement le dépôt des premières couches.",
+        "correctAnswer": "Utiliser une hauteur de couche entre 0,12 et 0,20 mm, orienter une surface plane sur le plateau pour assurer l'adhérence et minimiser les supports, et surveiller attentivement le dépôt des premières couches.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Une hauteur de couche de 0,12-0,20 mm offre un excellent compromis détails/temps. Une base plane plaquée au plateau garantit la stabilité, évite les décollements (crucial lors des premières couches) et limite le gaspillage de supports."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "Dans le cadre de l'Exercice 13 (Réalisation des pions de votre jeu de société), analysez votre démarche de conception : quelle méthode avez-vous privilégiée (modélisation géométrique directe sous Tinkercad ou génération visuelle IA via Gemini puis conversion 3D) et pourquoi ? Quelles contraintes d'imprimabilité avez-vous dû anticiper ou rectifier (base plane, épaisseur des parois, surplombs, taille du pion adaptée au plateau) ? Enfin, comment transposeriez-vous cette activité dans une classe de secondaire en FMTTN en valorisant la démarche d'essais-erreurs et l'évaluation critériée ?",
+        "type": "open",
+        "userAnswer": "J'ai préféré l'utilisation de gemini. Car avec un prompt assez précis on peut obtenir déjà un résultat proche de ce que nous souhaitons. Je trouve que l'utilisation de tinkercad n'est pas spécialement facile. Lorsque j'ai voulu intégrer une lettre (lettre que l'imprimante 3D ne devait pas imprimer dans le jeton), elle ne se mettait pas correctement. De plus le placement des figures n'étaient pas toujours facile. La vision 3D ne se mettait pas souvent à l'endroit où je souhaitais.\nVoulant un pion assez simple au départ, la personne du centre multimédia ne m'a pas communiqué des problèmes d'impression. \nL'impression en 3D pourrait être imaginé dans le cadre d'un cours interdisciplinaire (FMTT et N) où les élèves doivent imaginer un créer un plan en P6.",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Pour notre jeu de société, nous avons opté pour une approche hybride : nous avons d'abord généré un croquis de concept sous Gemini (petit robot avec chapeau), puis nous avons modélisé le pion directement dans Tinkercad afin de garantir une base circulaire stable de 25 mm et des parois suffisamment robustes sans porte-à-faux critique. Lors du tranchage sous Bambu Studio (hauteur de couche de 0,16 mm, remplissage 15%), nous avons vérifié que les bras ne nécessitaient pas de supports complexes susceptibles de dégrader la finition. En situation de classe en secondaire (FMTTN), cette activité permet d'inscrire les élèves dans une authentique démarche d'investigation : plutôt que d'attendre un objet parfait du premier coup, le premier prototype imprimé sert de révélateur des contraintes matérielles (solidité, équilibre, échelle par rapport aux cases du plateau). L'évaluation ne se focalise pas seulement sur l'esthétique du pion final, mais sur la grille critériée du syllabus : analyse du besoin, maîtrise du logiciel, rigueur des tests et capacité de l'élève à justifier ses choix d'amélioration technique et durable.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0579",
+    "userEmail": "e142655@student.hech.be",
+    "userName": "Marielle Van Dijk",
+    "moduleId": "08",
+    "quizId": "08",
+    "moduleTitle": "6.4 Créer des cartes et supports de jeu avec l'IA",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-11-19 09:14",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon le syllabus, comment l'intelligence artificielle générative doit-elle être considérée lors de la création de supports pédagogiques et de jeux ?",
+        "type": "qcm",
+        "userAnswer": "Comme un outil d'assistance à la conception, l'enseignant devant conserver la maîtrise des objectifs, des contenus, de la progression et des choix didactiques.",
+        "correctAnswer": "Comme un outil d'assistance à la conception, l'enseignant devant conserver la maîtrise des objectifs, des contenus, de la progression et des choix didactiques.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'IA fournit une matière première brute ; l'enjeu didactique réside dans la maîtrise humaine des intentions pédagogiques et des arbitrages de contenu."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Pourquoi est-il fortement recommandé de « saucissonner la matière » plutôt que de demander à ChatGPT de générer l'ensemble des règles ou des cartes en un seul prompt ?",
+        "type": "qcm",
+        "userAnswer": "Pour conserver le contrôle cognitif sur le contenu, vérifier chaque unité séparément et éviter qu'une production massive ne devienne confuse ou sujette aux hallucinations.",
+        "correctAnswer": "Pour conserver le contrôle cognitif sur le contenu, vérifier chaque unité séparément et éviter qu'une production massive ne devienne confuse ou sujette aux hallucinations.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le découpage en unités identifiées permet d'ajuster précisément chaque bloc (objectifs, mécaniques, rédaction) avant d'harmoniser l'ensemble."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Dans le cadre de la création visuelle des cartes de jeu, que permet spécifiquement l'approche multimodale avec Google Gemini ?",
+        "type": "qcm",
+        "userAnswer": "Partir d'une image existante (croquis, photo, gabarit), en analyser les caractéristiques visuelles et demander des transformations, des variations stylistiques ou de nouvelles propositions ciblées.",
+        "correctAnswer": "Partir d'une image existante (croquis, photo, gabarit), en analyser les caractéristiques visuelles et demander des transformations, des variations stylistiques ou de nouvelles propositions ciblées.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le multimodal permet d'alimenter l'IA avec ses propres références visuelles pour orienter précisément le rendu graphique souhaité."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Pourquoi une image brute générée par IA ne constitue-t-elle que rarement un produit final directement exploitable pour un jeu de cartes ?",
+        "type": "qcm",
+        "userAnswer": "Parce que l'IA produit une matière première visuelle brute qui nécessite recadrage, détourage, hiérarchie typographique, harmonisation de la charte et gabarit d'impression.",
+        "correctAnswer": "Parce que l'IA produit une matière première visuelle brute qui nécessite recadrage, détourage, hiérarchie typographique, harmonisation de la charte et gabarit d'impression.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Canva assure la finalisation ergonomique et éditoriale : calibrage aux formats réels de cartes, contrastes, ajout de pictogrammes et lisibilité des textes."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Pour maintenir la cohérence visuelle d'un personnage de jeu à travers différentes cartes et postures, quelle démarche le syllabus préconise-t-il ?",
+        "type": "qcm",
+        "userAnswer": "Établir une fiche d'identité visuelle détaillée (physique, tenue, palette de couleurs, accessoires, style) et la réutiliser comme ancrage permanent, éventuellement via un agent dédié (Gem ou Mistral).",
+        "correctAnswer": "Établir une fiche d'identité visuelle détaillée (physique, tenue, palette de couleurs, accessoires, style) et la réutiliser comme ancrage permanent, éventuellement via un agent dédié (Gem ou Mistral).",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'ancrage d'une fiche d'identité descriptive et la conservation d'images de référence réduisent les dérives stylistiques inhérentes aux modèles génératifs."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "À partir de votre travail de conception des cartes, du logo et du manuel de règles de votre jeu (Exercice 11), quelles difficultés majeures avez-vous rencontrées dans l'interaction avec les outils d'IA (ex : hallucinations textuelles de ChatGPT, incohérences visuelles de Gemini, contraintes de cadrage dans Canva) ? Comment vos ajustements successifs de prompts et vos choix de mise en page ont-ils permis de transformer cette matière brute générée en supports ludo-pédagogiques rigoureux et jouables ?",
+        "type": "open",
+        "userAnswer": "Problèmes rencontrées: il a fallu ajuster à plusieurs reprises les prompts pour obtenir une image qui correspondait à nos attentes. Malgré un prompt précis, ce que nous avions dans la tête ne correspondait pas toujours à ce que nous espérions. Parfois des textes se sont ajoutées ou alors avec des fautes d'orthographe. Et même en expliquant précisément ce qu'il fallait changer il ne le faisait pas. \nNous n'avons donc plus demandé d'ajouter du texte sur nos images et les avons inclus nous même lors de la création d'images avec l'IA. Parfois nous sommes partis de croquis qui permettait de réaliser de meilleurs images correspondants à nos attentes. Nous avons aussi parfois utilisé plusieurs IA et importer nos images dans chacun et comparer et améliorer en jouant avec Chat, Gemini, Canva et perplexity. ",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Lors de la conception de notre jeu, nous avons d'abord été confrontés à des règles trop génériques produites par ChatGPT, qui omettait certaines conditions de victoire. Nous avons appliqué la méthode du saucissonnement en lui faisant rédiger chaque phase de tour isolément, puis en reformulant nous-mêmes les cas litigieux. Côté cartes, Gemini modifiait constamment le style de notre personnage enquêteur ; nous avons stabilisé une fiche d'identité visuelle (3D cartoon, veste jaune, loupe) et importé les fonds sous Canva pour harmoniser les bordures et les cartouches de texte. Ce processus a montré que l'IA ne remplace pas l'intention pédagogique : elle accélère la création graphique et textuelle mais exige un arbitrage critique permanent sur la jouabilité et la clarté des consignes.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0580",
+    "userEmail": "dalia.smaali@student.hech.be",
+    "userName": "Dalia Smaali",
+    "moduleId": "07",
+    "quizId": "07",
+    "moduleTitle": "6.3 La photographie & composition visuelle",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-11-19 14:03",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "En droit belge et européen (RGPD), dans quelle condition peut-on photographier et diffuser l'image d'une personne sans son autorisation écrite préalable ?",
+        "type": "qcm",
+        "userAnswer": "Lorsque la personne se trouve fortuitement dans une vue d'ensemble d'un lieu public lors d'un événement d'actualité ou d'une manifestation publique, sans être isolée ni visée au premier plan de façon préjudiciable.",
+        "correctAnswer": "Lorsque la personne se trouve fortuitement dans une vue d'ensemble d'un lieu public lors d'un événement d'actualité ou d'une manifestation publique, sans être isolée ni visée au premier plan de façon préjudiciable.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La jurisprudence reconnaît une exception pour le droit à l'information et les vues d'ensemble de foules, à condition que le cadrage n'individualise pas la personne de manière abusive."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Quel est le rôle technique et visuel de la règle des tiers dans la composition d'une image ?",
+        "type": "qcm",
+        "userAnswer": "Découper le cadre par deux lignes horizontales et deux lignes verticales pour positionner les points d'intérêt sur les lignes de force et dynamiser la lecture visuelle.",
+        "correctAnswer": "Découper le cadre par deux lignes horizontales et deux lignes verticales pour positionner les points d'intérêt sur les lignes de force et dynamiser la lecture visuelle.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La règle des tiers rompt avec la symétrie statique du centrage pour créer un parcours visuel dynamique guidant l'œil vers les points d'accroche."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "En quoi consiste le surcadrage et quel effet esthétique et sémiotique permet-il de produire ?",
+        "type": "qcm",
+        "userAnswer": "Utiliser un élément de l'environnement (embrasure de porte, arche, feuillage, fenêtre) pour encadrer le sujet à l'intérieur de l'image, créant de la profondeur et focalisant le regard.",
+        "correctAnswer": "Utiliser un élément de l'environnement (embrasure de porte, arche, feuillage, fenêtre) pour encadrer le sujet à l'intérieur de l'image, créant de la profondeur et focalisant le regard.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le surcadrage structure la composition en isolant le sujet et en créant une impression de tableau dans le tableau qui théâtralise la scène."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Que désigne la notion d'« instant prégnant » en photographie et en analyse d'image ?",
+        "type": "qcm",
+        "userAnswer": "Le moment unique où les éléments spatiaux, les gestes et la lumière s'alignent pour synthétiser et exprimer toute la tension et le sens de l'action.",
+        "correctAnswer": "Le moment unique où les éléments spatiaux, les gestes et la lumière s'alignent pour synthétiser et exprimer toute la tension et le sens de l'action.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Hérité de Lessing et magnifié par Cartier-Bresson, l'instant prégnant fige le moment décisif qui résume le passé et annonce le futur de la scène."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Selon la Gestalt-théorie présentée dans le syllabus, comment notre cerveau appréhende-t-il une image complexe ?",
+        "type": "qcm",
+        "userAnswer": "Le tout est perçu comme différent de la simple somme des parties : le cerveau comble les manques et reconstruit une structure globale dotée de sens.",
+        "correctAnswer": "Le tout est perçu comme différent de la simple somme des parties : le cerveau comble les manques et reconstruit une structure globale dotée de sens.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La théorie de la forme (Gestalt) démontre que notre perception organise spontanément les stimuli visuels en touts cohérents (comme le fusil reconstitué avec des ossements)."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "Dans le cadre de l'Exercice 10, parmi les 6 techniques de composition réalisées (surcadrage, tiers, regard, instant prégnant, opposition, analogie), choisissez celle qui a le plus renforcé votre message critique sur la société numérique. Décrivez votre cliché (mise en scène, sujet) et justifiez l'effet produit sur le spectateur.",
+        "type": "open",
+        "userAnswer": "Technique choisie : l'opposition\nParmi les six techniques de composition expérimentées lors de l'exercice 10, je choisirais l'opposition, car elle permet de faire passer un message critique fort sur notre rapport à la société numérique.\nDescription du cliché :\nMon cliché mettrait en scène une personne assise seule sur un banc, absorbée par son smartphone, alors que plusieurs personnes se trouvent autour d'elle. La personne regarde uniquement son écran et ne prête aucune attention à son environnement. Pour renforcer le contraste, je chercherais à montrer d'un côté le monde réel, avec les interactions humaines possibles, et de l'autre le monde numérique auquel la personne semble complètement connectée.\nJustification de l'effet produit sur le spectateur :\nCette opposition entre le monde réel et le monde virtuel met en évidence un paradoxe de notre société : nous sommes constamment connectés aux autres grâce aux technologies, mais nous pouvons parfois nous isoler des personnes qui nous entourent.\nLe spectateur est ainsi amené à réfléchir à sa propre utilisation du smartphone et aux conséquences d'une hyperconnexion sur les relations sociales. Le cliché cherche à provoquer une prise de conscience sans devoir utiliser de texte explicatif.\nJ'ai choisi cette technique parce que le contraste visuel rend le message immédiatement compréhensible et donne davantage de force à la critique.\nEn conclusion, cette photographie montre que la connexion numérique ne signifie pas nécessairement une véritable connexion humaine. Elle invite le spectateur à questionner ses habitudes et à réfléchir à la place que les écrans occupent dans sa vie quotidienne.",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Nous avons mobilisé l'opposition dans l'image et le jeu sur le regard pour dénoncer l'isolement provoqué par l'hyperconnexion. Au premier plan, un adolescent est absorbé par la lumière bleue de son smartphone dans une posture prostrée ; en arrière-plan flou mais identifiable, un groupe d'amis rit autour d'une table sans qu'il ne lève les yeux. L'opposition entre la lumière froide de l'écran et la chaleur du groupe crée un contraste émotionnel saisissant : le cadrage ne documente pas simplement un fait, il met en tension visuelle l'illusion de connexion numérique face à la rupture du lien social réel.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0581",
+    "userEmail": "dalia.smaali@student.hech.be",
+    "userName": "Dalia Smaali",
+    "moduleId": "08",
+    "quizId": "08",
+    "moduleTitle": "6.4 Créer des cartes et supports de jeu avec l'IA",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-11-19 14:05",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon le syllabus, comment l'intelligence artificielle générative doit-elle être considérée lors de la création de supports pédagogiques et de jeux ?",
+        "type": "qcm",
+        "userAnswer": "Comme un outil d'assistance à la conception, l'enseignant devant conserver la maîtrise des objectifs, des contenus, de la progression et des choix didactiques.",
+        "correctAnswer": "Comme un outil d'assistance à la conception, l'enseignant devant conserver la maîtrise des objectifs, des contenus, de la progression et des choix didactiques.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'IA fournit une matière première brute ; l'enjeu didactique réside dans la maîtrise humaine des intentions pédagogiques et des arbitrages de contenu."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Pourquoi est-il fortement recommandé de « saucissonner la matière » plutôt que de demander à ChatGPT de générer l'ensemble des règles ou des cartes en un seul prompt ?",
+        "type": "qcm",
+        "userAnswer": "Pour conserver le contrôle cognitif sur le contenu, vérifier chaque unité séparément et éviter qu'une production massive ne devienne confuse ou sujette aux hallucinations.",
+        "correctAnswer": "Pour conserver le contrôle cognitif sur le contenu, vérifier chaque unité séparément et éviter qu'une production massive ne devienne confuse ou sujette aux hallucinations.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le découpage en unités identifiées permet d'ajuster précisément chaque bloc (objectifs, mécaniques, rédaction) avant d'harmoniser l'ensemble."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Dans le cadre de la création visuelle des cartes de jeu, que permet spécifiquement l'approche multimodale avec Google Gemini ?",
+        "type": "qcm",
+        "userAnswer": "Partir d'une image existante (croquis, photo, gabarit), en analyser les caractéristiques visuelles et demander des transformations, des variations stylistiques ou de nouvelles propositions ciblées.",
+        "correctAnswer": "Partir d'une image existante (croquis, photo, gabarit), en analyser les caractéristiques visuelles et demander des transformations, des variations stylistiques ou de nouvelles propositions ciblées.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le multimodal permet d'alimenter l'IA avec ses propres références visuelles pour orienter précisément le rendu graphique souhaité."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Pourquoi une image brute générée par IA ne constitue-t-elle que rarement un produit final directement exploitable pour un jeu de cartes ?",
+        "type": "qcm",
+        "userAnswer": "Parce que l'IA produit une matière première visuelle brute qui nécessite recadrage, détourage, hiérarchie typographique, harmonisation de la charte et gabarit d'impression.",
+        "correctAnswer": "Parce que l'IA produit une matière première visuelle brute qui nécessite recadrage, détourage, hiérarchie typographique, harmonisation de la charte et gabarit d'impression.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Canva assure la finalisation ergonomique et éditoriale : calibrage aux formats réels de cartes, contrastes, ajout de pictogrammes et lisibilité des textes."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Pour maintenir la cohérence visuelle d'un personnage de jeu à travers différentes cartes et postures, quelle démarche le syllabus préconise-t-il ?",
+        "type": "qcm",
+        "userAnswer": "Établir une fiche d'identité visuelle détaillée (physique, tenue, palette de couleurs, accessoires, style) et la réutiliser comme ancrage permanent, éventuellement via un agent dédié (Gem ou Mistral).",
+        "correctAnswer": "Établir une fiche d'identité visuelle détaillée (physique, tenue, palette de couleurs, accessoires, style) et la réutiliser comme ancrage permanent, éventuellement via un agent dédié (Gem ou Mistral).",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'ancrage d'une fiche d'identité descriptive et la conservation d'images de référence réduisent les dérives stylistiques inhérentes aux modèles génératifs."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "À partir de votre travail de conception des cartes, du logo et du manuel de règles de votre jeu (Exercice 11), quelles difficultés majeures avez-vous rencontrées dans l'interaction avec les outils d'IA (ex : hallucinations textuelles de ChatGPT, incohérences visuelles de Gemini, contraintes de cadrage dans Canva) ? Comment vos ajustements successifs de prompts et vos choix de mise en page ont-ils permis de transformer cette matière brute générée en supports ludo-pédagogiques rigoureux et jouables ?",
+        "type": "open",
+        "userAnswer": "1. Les principales difficultés rencontrées\nAvec Gemini : les incohérences visuelles\nLors de la création des visuels, nous avons parfois rencontré des difficultés pour obtenir une identité graphique cohérente. Les images générées pouvaient présenter des différences de style, de couleurs ou de proportions, même lorsque les consignes étaient similaires.\nNous avons donc ajusté mes prompts en décrivant plus précisément l'univers graphique souhaité : couleurs, ambiance, style d'illustration et éléments visuels à conserver. Nous avons également sélectionné les images les plus pertinentes afin de maintenir une certaine harmonie entre les\ndifférentes cartes et le logo.\nAvec Canva : les contraintes de mise en page\nCanva nous également posé quelques difficultés, notamment concernant le cadrage des images, l'alignement des éléments et la lisibilité des textes. Certains visuels générés ne correspondaient pas exactement aux dimensions des cartes et nécessitaient des recadrages.\nNous avons donc dû adapter les formats, modifier les tailles des éléments, ajuster les marges et revoir la disposition des textes et des illustrations pour obtenir un résultat équilibré et agréable à utiliser.\n2. L'importance des ajustements successifs des prompts\nNous avons creusé le constat que l'utilisation de l'intelligence artificielle ne consiste pas simplement à formuler une demande et à accepter le premier résultat obtenu.\nIl a fallu procéder par étapes :\n• Préciser les consignes et les attentes dans les prompts.\n• Ajouter des informations lorsque les résultats étaient trop généraux.\n• Corriger les erreurs et supprimer les éléments incohérents.\n• Demander plusieurs propositions afin de comparer les résultats.\n• Sélectionner les productions les plus pertinentes et les retravailler manuellement.\nCes ajustements successifs nous ont permis de passer d'une première production parfois approximative à des supports davantage adaptés aux objectifs du jeu.\n3. Transformer les productions de l'IA en supports ludo-pédagogiques\nLe travail de mise en page a joué un rôle essentiel dans cette transformation. Il a notamment fallu définir une identité visuelle propre au jeu et veiller à maintenir une cohérence graphique entre l'ensemble des supports.\nPour les cartes, nous avons veillé à conserver une structure claire, avec des informations faciles à identifier et des consignes compréhensibles.\nPour le logo, l'enjeu était de créer une identité visuelle reconnaissable, cohérente avec le thème de l'éducation aux médias.\nEnfin, pour le manuel de règles, nous avons privilégié une organisation logique, avec des explications progressives, des étapes clairement identifiées et des règles suffisamment précises pour permettre aux joueurs de comprendre le fonctionnement du jeu sans devoir constamment\ndemander l'aide de l'enseignant.\nNous avons donc considéré les productions de l'IA comme une matière première et non comme un produit fini. Le travail humain restait indispensable pour vérifier les contenus, harmoniser les\nvisuels et garantir la cohérence pédagogique et ludique de l'ensemble.",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Lors de la conception de notre jeu, nous avons d'abord été confrontés à des règles trop génériques produites par ChatGPT, qui omettait certaines conditions de victoire. Nous avons appliqué la méthode du saucissonnement en lui faisant rédiger chaque phase de tour isolément, puis en reformulant nous-mêmes les cas litigieux. Côté cartes, Gemini modifiait constamment le style de notre personnage enquêteur ; nous avons stabilisé une fiche d'identité visuelle (3D cartoon, veste jaune, loupe) et importé les fonds sous Canva pour harmoniser les bordures et les cartouches de texte. Ce processus a montré que l'IA ne remplace pas l'intention pédagogique : elle accélère la création graphique et textuelle mais exige un arbitrage critique permanent sur la jouabilité et la clarté des consignes.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0582",
+    "userEmail": "dalia.smaali@student.hech.be",
+    "userName": "Dalia Smaali",
+    "moduleId": "09",
+    "quizId": "09",
+    "moduleTitle": "6.6 Concevoir les pions à l'imprimante 3D",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-11-19 14:11",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon le syllabus et les théories de Seymour Papert, quelle est la plus-value pédagogique centrale de l'introduction de l'impression 3D dans le cours de didactique du numérique (référentiel FMTTN) ?",
+        "type": "qcm",
+        "userAnswer": "Permettre aux élèves de passer du statut de simples consommateurs/utilisateurs à celui de concepteurs et fabricants, en confrontant leurs hypothèses à des objets physiques tangibles dans une démarche itérative.",
+        "correctAnswer": "Permettre aux élèves de passer du statut de simples consommateurs/utilisateurs à celui de concepteurs et fabricants, en confrontant leurs hypothèses à des objets physiques tangibles dans une démarche itérative.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'impression 3D concrétise le constructionnisme de Papert : fabriquer un objet réel force l'élève à analyser un besoin, décomposer le problème, tester un prototype et itérer sur ses erreurs."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Lors de la phase de conception du modèle de pion, quelles sont les caractéristiques distinctives entre la modélisation directe sous Tinkercad et la génération d'image via Gemini suivie d'une conversion 3D ?",
+        "type": "qcm",
+        "userAnswer": "Tinkercad permet de contrôler directement la géométrie exacte, les dimensions et les assemblages de formes élémentaires, tandis que Gemini favorise l'idéation rapide de formes organiques et cartoon mais nécessite une étape ultérieure de conversion 2D vers 3D.",
+        "correctAnswer": "Tinkercad permet de contrôler directement la géométrie exacte, les dimensions et les assemblages de formes élémentaires, tandis que Gemini favorise l'idéation rapide de formes organiques et cartoon mais nécessite une étape ultérieure de conversion 2D vers 3D.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Tinkercad offre une maîtrise volumétrique et dimensionnelle précise (formes solides, perçages), alors que l'IA générative apporte une richesse créative visuelle dont la faisabilité 3D reste à convertir et à vérifier."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Pourquoi un modèle 3D généré à partir d'une image 2D (via Studio 3D EduFog, Hunyuan3D ou Meshy) ne peut-il pas être envoyé aveuglément à l'impression sans inspection préalable ?",
+        "type": "qcm",
+        "userAnswer": "Parce qu'il faut impérativement distinguer la ressemblance visuelle, la qualité géométrique (continuité, absence de trous) et l'imprimabilité physique (parois fines, maillage étanche, surfaces planes d'appui).",
+        "correctAnswer": "Parce qu'il faut impérativement distinguer la ressemblance visuelle, la qualité géométrique (continuité, absence de trous) et l'imprimabilité physique (parois fines, maillage étanche, surfaces planes d'appui).",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Une IA estime ou devine les volumes non visibles. Le modèle virtuel peut paraître réussi à l'écran tout en présentant des défauts majeurs (coques ouvertes, parties flottantes, parois infimes) rendant l'impression impossible."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Quelle est la fonction exacte d'un logiciel de tranchage (tel que Bambu Studio au pôle TechnoP de la HECh, PrusaSlicer ou Cura) dans la chaîne de fabrication additive ?",
+        "type": "qcm",
+        "userAnswer": "Découper le modèle volumétrique (STL/3MF) en couches horizontales successives et calculer les trajectoires d'extrusion de matière (G-code), le remplissage et les supports pour la machine.",
+        "correctAnswer": "Découper le modèle volumétrique (STL/3MF) en couches horizontales successives et calculer les trajectoires d'extrusion de matière (G-code), le remplissage et les supports pour la machine.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le trancheur traduit la géométrie mathématique 3D en instructions concrètes pas-à-pas pour l'imprimante : trajectoires de la buse chauffante, vitesse, débit de fil, structure interne (infill) et supports d'accroche."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Pour réussir l'impression d'un pion de jeu de société en PLA avec un compromis optimal entre qualité, solidité et temps d'impression, quelle recommandation technique du syllabus devez-vous appliquer ?",
+        "type": "qcm",
+        "userAnswer": "Utiliser une hauteur de couche entre 0,12 et 0,20 mm, orienter une surface plane sur le plateau pour assurer l'adhérence et minimiser les supports, et surveiller attentivement le dépôt des premières couches.",
+        "correctAnswer": "Utiliser une hauteur de couche entre 0,12 et 0,20 mm, orienter une surface plane sur le plateau pour assurer l'adhérence et minimiser les supports, et surveiller attentivement le dépôt des premières couches.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Une hauteur de couche de 0,12-0,20 mm offre un excellent compromis détails/temps. Une base plane plaquée au plateau garantit la stabilité, évite les décollements (crucial lors des premières couches) et limite le gaspillage de supports."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "Dans le cadre de l'Exercice 13 (Réalisation des pions de votre jeu de société), analysez votre démarche de conception : quelle méthode avez-vous privilégiée (modélisation géométrique directe sous Tinkercad ou génération visuelle IA via Gemini puis conversion 3D) et pourquoi ? Quelles contraintes d'imprimabilité avez-vous dû anticiper ou rectifier (base plane, épaisseur des parois, surplombs, taille du pion adaptée au plateau) ? Enfin, comment transposeriez-vous cette activité dans une classe de secondaire en FMTTN en valorisant la démarche d'essais-erreurs et l'évaluation critériée ?",
+        "type": "open",
+        "userAnswer": "1. Notre méthode de conception : la modélisation sur Tinkercad\nPour concevoir les pions de notre jeu de société, nous avons privilégié la modélisation géométrique directe sur Tinkercad. Nous avons choisi Tinkercad car cet outil nous semblait plus accessible et plus adapté à nos besoins. Il nous permettait de créer directement des formes en\ntrois dimensions, de les assembler et de modifier facilement leurs dimensions. Cette méthode nous offrait également davantage de contrôle sur le résultat final. Nous pouvions adapter les formes et les proportions en fonction de l'identité visuelle de notre jeu et des contraintes liées à\nl'impression 3D.\n2. Les contraintes liées à l'impression 3D\nLors de notre conception, nous avons notamment dû prendre en compte la question des dimensions des pions. Nous avons dû adapter leur taille afin qu'ils soient proportionnés au plateau de jeu et qu'ils puissent être manipulés facilement par les joueurs. Cette adaptation était importante pour garantir le confort d'utilisation et éviter que les pions soient trop imposants par rapport aux cases du plateau.\nNous aurions également dû anticiper plusieurs autres contraintes techniques liées à l'impression 3D :\n• La base plane : prévoir une surface suffisamment plate pour assurer une bonne adhérence du pion au plateau d'impression.\n• L'épaisseur des parois : veiller à ce que les éléments soient suffisamment solides pour résister aux manipulations répétées.\n• Les surplombs : éviter les formes trop complexes qui pourraient nécessiter des supports supplémentaires lors de l'impression.\n• Les dimensions générales : trouver un équilibre entre l'esthétique du pion, sa solidité et sa facilité de manipulation.\nCes différents éléments montrent qu'un objet conçu virtuellement doit également répondre à des contraintes matérielles pour pouvoir être fabriqué correctement.\n3. Comment exploiterions-nous cette activité avec des élèves en FMTTN ?\nNous pourrions leur proposer de concevoir leur propre pion à l'aide de Tinkercad, en leur donnant certaines contraintes de départ, comme des dimensions maximales, une base stable et une forme facilement manipulable.\nNous privilégierions une démarche basée sur les essais-erreurs. Les élèves pourraient commencer par créer un premier prototype, puis observer les éventuels problèmes rencontrés lors de sa fabrication ou de son utilisation. Ils seraient ensuite amenés à modifier leur modèle et à réaliser\nune nouvelle version. \nCette approche leur permettrait de comprendre que la première réalisation n'est pas nécessairement parfaite et que les erreurs constituent une étape normale du processus de conception.\nNous pourrions également mettre en place une évaluation critériée afin de valoriser autant la démarche que le résultat final. Par exemple, les critères d'évaluation pourraient être :\n• Le respect des dimensions demandées.\n• La stabilité et la solidité du pion.\n• La facilité de manipulation.\n• La cohérence esthétique avec le jeu.\n• La capacité à identifier un problème et à améliorer son prototype.\n• L'autonomie et l'implication dans les différentes étapes de conception.\nSur le plan pédagogique, nous pensons que cette activité permettrait de développer la créativité, la logique spatiale, les compétences numériques et la capacité à résoudre des problèmes.\nL'essentiel ne serait pas uniquement que chaque élève obtienne un pion réussi, mais qu'il soit capable d'expliquer ses choix, d'identifier les difficultés rencontrées et de justifier les modifications\napportées à son modèle. La démarche d'essais-erreurs deviendrait ainsi un véritable outil d'apprentissage et de progression.",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Pour notre jeu de société, nous avons opté pour une approche hybride : nous avons d'abord généré un croquis de concept sous Gemini (petit robot avec chapeau), puis nous avons modélisé le pion directement dans Tinkercad afin de garantir une base circulaire stable de 25 mm et des parois suffisamment robustes sans porte-à-faux critique. Lors du tranchage sous Bambu Studio (hauteur de couche de 0,16 mm, remplissage 15%), nous avons vérifié que les bras ne nécessitaient pas de supports complexes susceptibles de dégrader la finition. En situation de classe en secondaire (FMTTN), cette activité permet d'inscrire les élèves dans une authentique démarche d'investigation : plutôt que d'attendre un objet parfait du premier coup, le premier prototype imprimé sert de révélateur des contraintes matérielles (solidité, équilibre, échelle par rapport aux cases du plateau). L'évaluation ne se focalise pas seulement sur l'esthétique du pion final, mais sur la grille critériée du syllabus : analyse du besoin, maîtrise du logiciel, rigueur des tests et capacité de l'élève à justifier ses choix d'amélioration technique et durable.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0583",
+    "userEmail": "laura.mokeddem@student.hech.be",
+    "userName": "Laura Mokeddem",
+    "moduleId": "07",
+    "quizId": "07",
+    "moduleTitle": "6.3 La photographie & composition visuelle",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-11-19 14:33",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "En droit belge et européen (RGPD), dans quelle condition peut-on photographier et diffuser l'image d'une personne sans son autorisation écrite préalable ?",
+        "type": "qcm",
+        "userAnswer": "Lorsque la personne se trouve fortuitement dans une vue d'ensemble d'un lieu public lors d'un événement d'actualité ou d'une manifestation publique, sans être isolée ni visée au premier plan de façon préjudiciable.",
+        "correctAnswer": "Lorsque la personne se trouve fortuitement dans une vue d'ensemble d'un lieu public lors d'un événement d'actualité ou d'une manifestation publique, sans être isolée ni visée au premier plan de façon préjudiciable.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La jurisprudence reconnaît une exception pour le droit à l'information et les vues d'ensemble de foules, à condition que le cadrage n'individualise pas la personne de manière abusive."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Quel est le rôle technique et visuel de la règle des tiers dans la composition d'une image ?",
+        "type": "qcm",
+        "userAnswer": "Découper le cadre par deux lignes horizontales et deux lignes verticales pour positionner les points d'intérêt sur les lignes de force et dynamiser la lecture visuelle.",
+        "correctAnswer": "Découper le cadre par deux lignes horizontales et deux lignes verticales pour positionner les points d'intérêt sur les lignes de force et dynamiser la lecture visuelle.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La règle des tiers rompt avec la symétrie statique du centrage pour créer un parcours visuel dynamique guidant l'œil vers les points d'accroche."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "En quoi consiste le surcadrage et quel effet esthétique et sémiotique permet-il de produire ?",
+        "type": "qcm",
+        "userAnswer": "Utiliser un élément de l'environnement (embrasure de porte, arche, feuillage, fenêtre) pour encadrer le sujet à l'intérieur de l'image, créant de la profondeur et focalisant le regard.",
+        "correctAnswer": "Utiliser un élément de l'environnement (embrasure de porte, arche, feuillage, fenêtre) pour encadrer le sujet à l'intérieur de l'image, créant de la profondeur et focalisant le regard.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le surcadrage structure la composition en isolant le sujet et en créant une impression de tableau dans le tableau qui théâtralise la scène."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Que désigne la notion d'« instant prégnant » en photographie et en analyse d'image ?",
+        "type": "qcm",
+        "userAnswer": "Le moment unique où les éléments spatiaux, les gestes et la lumière s'alignent pour synthétiser et exprimer toute la tension et le sens de l'action.",
+        "correctAnswer": "Le moment unique où les éléments spatiaux, les gestes et la lumière s'alignent pour synthétiser et exprimer toute la tension et le sens de l'action.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Hérité de Lessing et magnifié par Cartier-Bresson, l'instant prégnant fige le moment décisif qui résume le passé et annonce le futur de la scène."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Selon la Gestalt-théorie présentée dans le syllabus, comment notre cerveau appréhende-t-il une image complexe ?",
+        "type": "qcm",
+        "userAnswer": "Le tout est perçu comme différent de la simple somme des parties : le cerveau comble les manques et reconstruit une structure globale dotée de sens.",
+        "correctAnswer": "Le tout est perçu comme différent de la simple somme des parties : le cerveau comble les manques et reconstruit une structure globale dotée de sens.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La théorie de la forme (Gestalt) démontre que notre perception organise spontanément les stimuli visuels en touts cohérents (comme le fusil reconstitué avec des ossements)."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "Dans le cadre de l'Exercice 10, parmi les 6 techniques de composition réalisées (surcadrage, tiers, regard, instant prégnant, opposition, analogie), choisissez celle qui a le plus renforcé votre message critique sur la société numérique. Décrivez votre cliché (mise en scène, sujet) et justifiez l'effet produit sur le spectateur.",
+        "type": "open",
+        "userAnswer": "Je choisirais la technique de l'opposition, car elle permet de mettre en évidence les contradictions de notre société numérique.\n\nMon cliché représente une personne seule, absorbée par son smartphone, entourée d'autres personnes qui font exactement la même chose. La mise en scène montre un contraste entre la proximité physique des individus et leur isolement numérique.\n\nCe choix permet de dénoncer la place excessive des écrans dans notre quotidien et la diminution des interactions humaines réelles.\n\nL'effet recherché sur le spectateur est de provoquer une prise de conscience : nous sommes constamment connectés virtuellement, mais parfois de plus en plus déconnectés les uns des autres.\n\nCette photographie invite donc à réfléchir à notre dépendance aux technologies et à notre manière de les utiliser.",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Nous avons mobilisé l'opposition dans l'image et le jeu sur le regard pour dénoncer l'isolement provoqué par l'hyperconnexion. Au premier plan, un adolescent est absorbé par la lumière bleue de son smartphone dans une posture prostrée ; en arrière-plan flou mais identifiable, un groupe d'amis rit autour d'une table sans qu'il ne lève les yeux. L'opposition entre la lumière froide de l'écran et la chaleur du groupe crée un contraste émotionnel saisissant : le cadrage ne documente pas simplement un fait, il met en tension visuelle l'illusion de connexion numérique face à la rupture du lien social réel.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0584",
+    "userEmail": "laura.mokeddem@student.hech.be",
+    "userName": "Laura Mokeddem",
+    "moduleId": "08",
+    "quizId": "08",
+    "moduleTitle": "6.4 Créer des cartes et supports de jeu avec l'IA",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-11-19 14:38",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon le syllabus, comment l'intelligence artificielle générative doit-elle être considérée lors de la création de supports pédagogiques et de jeux ?",
+        "type": "qcm",
+        "userAnswer": "Comme un outil d'assistance à la conception, l'enseignant devant conserver la maîtrise des objectifs, des contenus, de la progression et des choix didactiques.",
+        "correctAnswer": "Comme un outil d'assistance à la conception, l'enseignant devant conserver la maîtrise des objectifs, des contenus, de la progression et des choix didactiques.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'IA fournit une matière première brute ; l'enjeu didactique réside dans la maîtrise humaine des intentions pédagogiques et des arbitrages de contenu."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Pourquoi est-il fortement recommandé de « saucissonner la matière » plutôt que de demander à ChatGPT de générer l'ensemble des règles ou des cartes en un seul prompt ?",
+        "type": "qcm",
+        "userAnswer": "Pour conserver le contrôle cognitif sur le contenu, vérifier chaque unité séparément et éviter qu'une production massive ne devienne confuse ou sujette aux hallucinations.",
+        "correctAnswer": "Pour conserver le contrôle cognitif sur le contenu, vérifier chaque unité séparément et éviter qu'une production massive ne devienne confuse ou sujette aux hallucinations.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le découpage en unités identifiées permet d'ajuster précisément chaque bloc (objectifs, mécaniques, rédaction) avant d'harmoniser l'ensemble."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Dans le cadre de la création visuelle des cartes de jeu, que permet spécifiquement l'approche multimodale avec Google Gemini ?",
+        "type": "qcm",
+        "userAnswer": "Partir d'une image existante (croquis, photo, gabarit), en analyser les caractéristiques visuelles et demander des transformations, des variations stylistiques ou de nouvelles propositions ciblées.",
+        "correctAnswer": "Partir d'une image existante (croquis, photo, gabarit), en analyser les caractéristiques visuelles et demander des transformations, des variations stylistiques ou de nouvelles propositions ciblées.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le multimodal permet d'alimenter l'IA avec ses propres références visuelles pour orienter précisément le rendu graphique souhaité."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Pourquoi une image brute générée par IA ne constitue-t-elle que rarement un produit final directement exploitable pour un jeu de cartes ?",
+        "type": "qcm",
+        "userAnswer": "Parce que l'IA produit une matière première visuelle brute qui nécessite recadrage, détourage, hiérarchie typographique, harmonisation de la charte et gabarit d'impression.",
+        "correctAnswer": "Parce que l'IA produit une matière première visuelle brute qui nécessite recadrage, détourage, hiérarchie typographique, harmonisation de la charte et gabarit d'impression.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Canva assure la finalisation ergonomique et éditoriale : calibrage aux formats réels de cartes, contrastes, ajout de pictogrammes et lisibilité des textes."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Pour maintenir la cohérence visuelle d'un personnage de jeu à travers différentes cartes et postures, quelle démarche le syllabus préconise-t-il ?",
+        "type": "qcm",
+        "userAnswer": "Établir une fiche d'identité visuelle détaillée (physique, tenue, palette de couleurs, accessoires, style) et la réutiliser comme ancrage permanent, éventuellement via un agent dédié (Gem ou Mistral).",
+        "correctAnswer": "Établir une fiche d'identité visuelle détaillée (physique, tenue, palette de couleurs, accessoires, style) et la réutiliser comme ancrage permanent, éventuellement via un agent dédié (Gem ou Mistral).",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'ancrage d'une fiche d'identité descriptive et la conservation d'images de référence réduisent les dérives stylistiques inhérentes aux modèles génératifs."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "À partir de votre travail de conception des cartes, du logo et du manuel de règles de votre jeu (Exercice 11), quelles difficultés majeures avez-vous rencontrées dans l'interaction avec les outils d'IA (ex : hallucinations textuelles de ChatGPT, incohérences visuelles de Gemini, contraintes de cadrage dans Canva) ? Comment vos ajustements successifs de prompts et vos choix de mise en page ont-ils permis de transformer cette matière brute générée en supports ludo-pédagogiques rigoureux et jouables ?",
+        "type": "open",
+        "userAnswer": "On n'a pas eu de soucis pour réaliser les cartes. ",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Lors de la conception de notre jeu, nous avons d'abord été confrontés à des règles trop génériques produites par ChatGPT, qui omettait certaines conditions de victoire. Nous avons appliqué la méthode du saucissonnement en lui faisant rédiger chaque phase de tour isolément, puis en reformulant nous-mêmes les cas litigieux. Côté cartes, Gemini modifiait constamment le style de notre personnage enquêteur ; nous avons stabilisé une fiche d'identité visuelle (3D cartoon, veste jaune, loupe) et importé les fonds sous Canva pour harmoniser les bordures et les cartouches de texte. Ce processus a montré que l'IA ne remplace pas l'intention pédagogique : elle accélère la création graphique et textuelle mais exige un arbitrage critique permanent sur la jouabilité et la clarté des consignes.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0585",
+    "userEmail": "laura.mokeddem@student.hech.be",
+    "userName": "Laura Mokeddem",
+    "moduleId": "09",
+    "quizId": "09",
+    "moduleTitle": "6.6 Concevoir les pions à l'imprimante 3D",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-11-19 14:46",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon le syllabus et les théories de Seymour Papert, quelle est la plus-value pédagogique centrale de l'introduction de l'impression 3D dans le cours de didactique du numérique (référentiel FMTTN) ?",
+        "type": "qcm",
+        "userAnswer": "Permettre aux élèves de passer du statut de simples consommateurs/utilisateurs à celui de concepteurs et fabricants, en confrontant leurs hypothèses à des objets physiques tangibles dans une démarche itérative.",
+        "correctAnswer": "Permettre aux élèves de passer du statut de simples consommateurs/utilisateurs à celui de concepteurs et fabricants, en confrontant leurs hypothèses à des objets physiques tangibles dans une démarche itérative.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'impression 3D concrétise le constructionnisme de Papert : fabriquer un objet réel force l'élève à analyser un besoin, décomposer le problème, tester un prototype et itérer sur ses erreurs."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Lors de la phase de conception du modèle de pion, quelles sont les caractéristiques distinctives entre la modélisation directe sous Tinkercad et la génération d'image via Gemini suivie d'une conversion 3D ?",
+        "type": "qcm",
+        "userAnswer": "Tinkercad permet de contrôler directement la géométrie exacte, les dimensions et les assemblages de formes élémentaires, tandis que Gemini favorise l'idéation rapide de formes organiques et cartoon mais nécessite une étape ultérieure de conversion 2D vers 3D.",
+        "correctAnswer": "Tinkercad permet de contrôler directement la géométrie exacte, les dimensions et les assemblages de formes élémentaires, tandis que Gemini favorise l'idéation rapide de formes organiques et cartoon mais nécessite une étape ultérieure de conversion 2D vers 3D.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Tinkercad offre une maîtrise volumétrique et dimensionnelle précise (formes solides, perçages), alors que l'IA générative apporte une richesse créative visuelle dont la faisabilité 3D reste à convertir et à vérifier."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Pourquoi un modèle 3D généré à partir d'une image 2D (via Studio 3D EduFog, Hunyuan3D ou Meshy) ne peut-il pas être envoyé aveuglément à l'impression sans inspection préalable ?",
+        "type": "qcm",
+        "userAnswer": "Parce qu'il faut impérativement distinguer la ressemblance visuelle, la qualité géométrique (continuité, absence de trous) et l'imprimabilité physique (parois fines, maillage étanche, surfaces planes d'appui).",
+        "correctAnswer": "Parce qu'il faut impérativement distinguer la ressemblance visuelle, la qualité géométrique (continuité, absence de trous) et l'imprimabilité physique (parois fines, maillage étanche, surfaces planes d'appui).",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Une IA estime ou devine les volumes non visibles. Le modèle virtuel peut paraître réussi à l'écran tout en présentant des défauts majeurs (coques ouvertes, parties flottantes, parois infimes) rendant l'impression impossible."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Quelle est la fonction exacte d'un logiciel de tranchage (tel que Bambu Studio au pôle TechnoP de la HECh, PrusaSlicer ou Cura) dans la chaîne de fabrication additive ?",
+        "type": "qcm",
+        "userAnswer": "Découper le modèle volumétrique (STL/3MF) en couches horizontales successives et calculer les trajectoires d'extrusion de matière (G-code), le remplissage et les supports pour la machine.",
+        "correctAnswer": "Découper le modèle volumétrique (STL/3MF) en couches horizontales successives et calculer les trajectoires d'extrusion de matière (G-code), le remplissage et les supports pour la machine.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le trancheur traduit la géométrie mathématique 3D en instructions concrètes pas-à-pas pour l'imprimante : trajectoires de la buse chauffante, vitesse, débit de fil, structure interne (infill) et supports d'accroche."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Pour réussir l'impression d'un pion de jeu de société en PLA avec un compromis optimal entre qualité, solidité et temps d'impression, quelle recommandation technique du syllabus devez-vous appliquer ?",
+        "type": "qcm",
+        "userAnswer": "Utiliser une hauteur de couche entre 0,12 et 0,20 mm, orienter une surface plane sur le plateau pour assurer l'adhérence et minimiser les supports, et surveiller attentivement le dépôt des premières couches.",
+        "correctAnswer": "Utiliser une hauteur de couche entre 0,12 et 0,20 mm, orienter une surface plane sur le plateau pour assurer l'adhérence et minimiser les supports, et surveiller attentivement le dépôt des premières couches.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Une hauteur de couche de 0,12-0,20 mm offre un excellent compromis détails/temps. Une base plane plaquée au plateau garantit la stabilité, évite les décollements (crucial lors des premières couches) et limite le gaspillage de supports."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "Dans le cadre de l'Exercice 13 (Réalisation des pions de votre jeu de société), analysez votre démarche de conception : quelle méthode avez-vous privilégiée (modélisation géométrique directe sous Tinkercad ou génération visuelle IA via Gemini puis conversion 3D) et pourquoi ? Quelles contraintes d'imprimabilité avez-vous dû anticiper ou rectifier (base plane, épaisseur des parois, surplombs, taille du pion adaptée au plateau) ? Enfin, comment transposeriez-vous cette activité dans une classe de secondaire en FMTTN en valorisant la démarche d'essais-erreurs et l'évaluation critériée ?",
+        "type": "open",
+        "userAnswer": "Pour réaliser nos pions, nous avons choisi de passer par une génération visuelle à l'aide de Gemini. Nous avions déjà une idée assez précise du résultat souhaité, mais il a fallu plusieurs échanges avec l'intelligence artificielle afin d'obtenir un modèle correspondant réellement à nos attentes. Par exemple, les premières propositions représentaient des anneaux de tailles progressivement décroissantes, ce qui pouvait laisser penser à une certaine hiérarchie entre les différentes questions du jeu. Or, nous souhaitions que tous les anneaux, aient exactement les mêmes dimensions. Nous avons donc dû affiner notre prompt à plusieurs reprises pour obtenir le résultat souhaité. \n\nUne fois l'image générée, nous nous sommes rendus au laboratoire afin de transformer notre création en fichier exploitable pour l'impression 3D. Nous sommes notamment passés par la création d'un fichier STL, puis par le logiciel Blender et enfin par PrusaSlicer pour préparer l'impression. Nous avons été accompagnés par Monsieur Guillaume Poti, qui nous a aidés à réaliser le pion, notamment sa base et ses anneaux. Nous avons également utilisé un modèle disponible dans la bibliothèque du logiciel pour construire certains éléments. Une attention particulière a été portée aux dimensions : nous avons mesuré les cases du plateau afin que les pions soient adaptés à leur emplacement et ne dépassent pas de la base prévue. \n\nConcernant les contraintes d'impression, nous avons d'abord réalisé un test avec différentes couleurs. Nous avions initialement choisi une qualité d'impression moyenne, mais nous avons constaté la présence de nombreux petits résidus de filament sur le résultat obtenu. Nous avons donc décidé d'augmenter la qualité d'impression pour la version finale. Les principales modifications ont ainsi concerné les paramètres de qualité et le choix des couleurs. La conception initiale du fichier étant suffisamment satisfaisante, nous n'avons pas dû modifier fondamentalement la géométrie du pion. \n\nSi nous devions transposer cette activité dans une classe de secondaire en FMTTN, nous laisserions une place importante à la créativité et à l'imagination des élèves lors de la conception de leurs pions. Cependant, nous pensons qu'il est également intéressant de leur montrer qu'il existe déjà de nombreuses ressources et bibliothèques de modèles 3D. Comme nous l'avons évoqué avec Monsieur Guillaume Poti, il est probable que certains objets que nous souhaitons créer existent déjà sous une forme ou une autre. Il peut donc être pertinent d'apprendre aux élèves à rechercher, sélectionner et adapter des modèles existants plutôt que de vouloir systématiquement tout concevoir eux-mêmes. \n\nCette activité permettrait de développer plusieurs compétences, notamment la créativité, l'imagination, la maîtrise des outils numériques et le travail en équipe. La découverte de logiciels de modélisation et d'impression 3D peut être particulièrement motivante pour les élèves, car elle leur permet de passer d'une idée à un objet concret qu'ils peuvent manipuler. \n\nPour évaluer le travail des élèves, nous privilégierions une évaluation critériée qui prendrait en compte l'ensemble des étapes du projet et pas uniquement le résultat final. La conception du pion, la préparation du fichier numérique, le respect des dimensions, les choix effectués pour l'impression et la qualité du produit obtenu seraient autant d'éléments à observer et à évaluer. Cela permettrait de valoriser le cheminement de chaque élève et les compétences développées tout au long de l'activité. \n\nEnfin, nous accordons une importance particulière à la démarche d'essais-erreurs. Selon nous, l'erreur fait naturellement partie du processus d'apprentissage. Une impression qui ne fonctionne pas parfaitement n'est pas nécessairement un échec : elle permet de comprendre les contraintes techniques et d'envisager des améliorations. Nous devons toutefois tenir compte des contraintes matérielles et financières de l'école. La fabrication d'un petit pion nécessite relativement peu de filament, mais il est préférable de commencer par imprimer de petites pièces de test avant de lancer des impressions plus volumineuses qui peuvent durer plusieurs heures et entraîner une consommation de matière plus importante. L'objectif est donc d'apprendre progressivement à tester, observer, corriger et améliorer notre travail. Finalement, le résultat obtenu est important, mais c'est surtout l'ensemble du processus de conception et d'expérimentation qui constitue une véritable source d'apprentissage. \n\n ",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Pour notre jeu de société, nous avons opté pour une approche hybride : nous avons d'abord généré un croquis de concept sous Gemini (petit robot avec chapeau), puis nous avons modélisé le pion directement dans Tinkercad afin de garantir une base circulaire stable de 25 mm et des parois suffisamment robustes sans porte-à-faux critique. Lors du tranchage sous Bambu Studio (hauteur de couche de 0,16 mm, remplissage 15%), nous avons vérifié que les bras ne nécessitaient pas de supports complexes susceptibles de dégrader la finition. En situation de classe en secondaire (FMTTN), cette activité permet d'inscrire les élèves dans une authentique démarche d'investigation : plutôt que d'attendre un objet parfait du premier coup, le premier prototype imprimé sert de révélateur des contraintes matérielles (solidité, équilibre, échelle par rapport aux cases du plateau). L'évaluation ne se focalise pas seulement sur l'esthétique du pion final, mais sur la grille critériée du syllabus : analyse du besoin, maîtrise du logiciel, rigueur des tests et capacité de l'élève à justifier ses choix d'amélioration technique et durable.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0586",
+    "userEmail": "ctp.truong@student.hech.be",
+    "userName": "Thien Truong",
+    "moduleId": "07",
+    "quizId": "07",
+    "moduleTitle": "6.3 La photographie & composition visuelle",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-11-17 20:52",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "En droit belge et européen (RGPD), dans quelle condition peut-on photographier et diffuser l'image d'une personne sans son autorisation écrite préalable ?",
+        "type": "qcm",
+        "userAnswer": "Lorsque la personne se trouve fortuitement dans une vue d'ensemble d'un lieu public lors d'un événement d'actualité ou d'une manifestation publique, sans être isolée ni visée au premier plan de façon préjudiciable.",
+        "correctAnswer": "Lorsque la personne se trouve fortuitement dans une vue d'ensemble d'un lieu public lors d'un événement d'actualité ou d'une manifestation publique, sans être isolée ni visée au premier plan de façon préjudiciable.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La jurisprudence reconnaît une exception pour le droit à l'information et les vues d'ensemble de foules, à condition que le cadrage n'individualise pas la personne de manière abusive."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Quel est le rôle technique et visuel de la règle des tiers dans la composition d'une image ?",
+        "type": "qcm",
+        "userAnswer": "Découper le cadre par deux lignes horizontales et deux lignes verticales pour positionner les points d'intérêt sur les lignes de force et dynamiser la lecture visuelle.",
+        "correctAnswer": "Découper le cadre par deux lignes horizontales et deux lignes verticales pour positionner les points d'intérêt sur les lignes de force et dynamiser la lecture visuelle.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La règle des tiers rompt avec la symétrie statique du centrage pour créer un parcours visuel dynamique guidant l'œil vers les points d'accroche."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "En quoi consiste le surcadrage et quel effet esthétique et sémiotique permet-il de produire ?",
+        "type": "qcm",
+        "userAnswer": "Utiliser un élément de l'environnement (embrasure de porte, arche, feuillage, fenêtre) pour encadrer le sujet à l'intérieur de l'image, créant de la profondeur et focalisant le regard.",
+        "correctAnswer": "Utiliser un élément de l'environnement (embrasure de porte, arche, feuillage, fenêtre) pour encadrer le sujet à l'intérieur de l'image, créant de la profondeur et focalisant le regard.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le surcadrage structure la composition en isolant le sujet et en créant une impression de tableau dans le tableau qui théâtralise la scène."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Que désigne la notion d'« instant prégnant » en photographie et en analyse d'image ?",
+        "type": "qcm",
+        "userAnswer": "Le moment unique où les éléments spatiaux, les gestes et la lumière s'alignent pour synthétiser et exprimer toute la tension et le sens de l'action.",
+        "correctAnswer": "Le moment unique où les éléments spatiaux, les gestes et la lumière s'alignent pour synthétiser et exprimer toute la tension et le sens de l'action.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Hérité de Lessing et magnifié par Cartier-Bresson, l'instant prégnant fige le moment décisif qui résume le passé et annonce le futur de la scène."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Selon la Gestalt-théorie présentée dans le syllabus, comment notre cerveau appréhende-t-il une image complexe ?",
+        "type": "qcm",
+        "userAnswer": "Le tout est perçu comme différent de la simple somme des parties : le cerveau comble les manques et reconstruit une structure globale dotée de sens.",
+        "correctAnswer": "Le tout est perçu comme différent de la simple somme des parties : le cerveau comble les manques et reconstruit une structure globale dotée de sens.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La théorie de la forme (Gestalt) démontre que notre perception organise spontanément les stimuli visuels en touts cohérents (comme le fusil reconstitué avec des ossements)."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "Dans le cadre de l'Exercice 10, parmi les 6 techniques de composition réalisées (surcadrage, tiers, regard, instant prégnant, opposition, analogie), choisissez celle qui a le plus renforcé votre message critique sur la société numérique. Décrivez votre cliché (mise en scène, sujet) et justifiez l'effet produit sur le spectateur.",
+        "type": "open",
+        "userAnswer": "Je choisirais la technique de l’opposition, en montrant deux élèves : l’un absorbé par son écran et l’autre qui profite d’un moment réel. Ce contraste permettrait de sensibiliser à l’importance de trouver un équilibre entre le numérique et la vie réelle, tout en développant l’esprit critique.",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Nous avons mobilisé l'opposition dans l'image et le jeu sur le regard pour dénoncer l'isolement provoqué par l'hyperconnexion. Au premier plan, un adolescent est absorbé par la lumière bleue de son smartphone dans une posture prostrée ; en arrière-plan flou mais identifiable, un groupe d'amis rit autour d'une table sans qu'il ne lève les yeux. L'opposition entre la lumière froide de l'écran et la chaleur du groupe crée un contraste émotionnel saisissant : le cadrage ne documente pas simplement un fait, il met en tension visuelle l'illusion de connexion numérique face à la rupture du lien social réel.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0587",
+    "userEmail": "ctp.truong@student.hech.be",
+    "userName": "Thien Truong",
+    "moduleId": "08",
+    "quizId": "08",
+    "moduleTitle": "6.4 Créer des cartes et supports de jeu avec l'IA",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-11-17 20:54",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon le syllabus, comment l'intelligence artificielle générative doit-elle être considérée lors de la création de supports pédagogiques et de jeux ?",
+        "type": "qcm",
+        "userAnswer": "Comme un outil d'assistance à la conception, l'enseignant devant conserver la maîtrise des objectifs, des contenus, de la progression et des choix didactiques.",
+        "correctAnswer": "Comme un outil d'assistance à la conception, l'enseignant devant conserver la maîtrise des objectifs, des contenus, de la progression et des choix didactiques.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'IA fournit une matière première brute ; l'enjeu didactique réside dans la maîtrise humaine des intentions pédagogiques et des arbitrages de contenu."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Pourquoi est-il fortement recommandé de « saucissonner la matière » plutôt que de demander à ChatGPT de générer l'ensemble des règles ou des cartes en un seul prompt ?",
+        "type": "qcm",
+        "userAnswer": "Pour conserver le contrôle cognitif sur le contenu, vérifier chaque unité séparément et éviter qu'une production massive ne devienne confuse ou sujette aux hallucinations.",
+        "correctAnswer": "Pour conserver le contrôle cognitif sur le contenu, vérifier chaque unité séparément et éviter qu'une production massive ne devienne confuse ou sujette aux hallucinations.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le découpage en unités identifiées permet d'ajuster précisément chaque bloc (objectifs, mécaniques, rédaction) avant d'harmoniser l'ensemble."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Dans le cadre de la création visuelle des cartes de jeu, que permet spécifiquement l'approche multimodale avec Google Gemini ?",
+        "type": "qcm",
+        "userAnswer": "Partir d'une image existante (croquis, photo, gabarit), en analyser les caractéristiques visuelles et demander des transformations, des variations stylistiques ou de nouvelles propositions ciblées.",
+        "correctAnswer": "Partir d'une image existante (croquis, photo, gabarit), en analyser les caractéristiques visuelles et demander des transformations, des variations stylistiques ou de nouvelles propositions ciblées.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le multimodal permet d'alimenter l'IA avec ses propres références visuelles pour orienter précisément le rendu graphique souhaité."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Pourquoi une image brute générée par IA ne constitue-t-elle que rarement un produit final directement exploitable pour un jeu de cartes ?",
+        "type": "qcm",
+        "userAnswer": "Parce que l'IA produit une matière première visuelle brute qui nécessite recadrage, détourage, hiérarchie typographique, harmonisation de la charte et gabarit d'impression.",
+        "correctAnswer": "Parce que l'IA produit une matière première visuelle brute qui nécessite recadrage, détourage, hiérarchie typographique, harmonisation de la charte et gabarit d'impression.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Canva assure la finalisation ergonomique et éditoriale : calibrage aux formats réels de cartes, contrastes, ajout de pictogrammes et lisibilité des textes."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Pour maintenir la cohérence visuelle d'un personnage de jeu à travers différentes cartes et postures, quelle démarche le syllabus préconise-t-il ?",
+        "type": "qcm",
+        "userAnswer": "Établir une fiche d'identité visuelle détaillée (physique, tenue, palette de couleurs, accessoires, style) et la réutiliser comme ancrage permanent, éventuellement via un agent dédié (Gem ou Mistral).",
+        "correctAnswer": "Établir une fiche d'identité visuelle détaillée (physique, tenue, palette de couleurs, accessoires, style) et la réutiliser comme ancrage permanent, éventuellement via un agent dédié (Gem ou Mistral).",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'ancrage d'une fiche d'identité descriptive et la conservation d'images de référence réduisent les dérives stylistiques inhérentes aux modèles génératifs."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "À partir de votre travail de conception des cartes, du logo et du manuel de règles de votre jeu (Exercice 11), quelles difficultés majeures avez-vous rencontrées dans l'interaction avec les outils d'IA (ex : hallucinations textuelles de ChatGPT, incohérences visuelles de Gemini, contraintes de cadrage dans Canva) ? Comment vos ajustements successifs de prompts et vos choix de mise en page ont-ils permis de transformer cette matière brute générée en supports ludo-pédagogiques rigoureux et jouables ?",
+        "type": "open",
+        "userAnswer": "La principale difficulté a été de formuler des prompts suffisamment précis pour obtenir des images fidèles à mes attentes. Les incohérences visuelles et les textes générés ont nécessité plusieurs ajustements. Cela montre l’importance de garder un regard critique sur l’IA et de vérifier ses productions avant de les utiliser en classe.",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Lors de la conception de notre jeu, nous avons d'abord été confrontés à des règles trop génériques produites par ChatGPT, qui omettait certaines conditions de victoire. Nous avons appliqué la méthode du saucissonnement en lui faisant rédiger chaque phase de tour isolément, puis en reformulant nous-mêmes les cas litigieux. Côté cartes, Gemini modifiait constamment le style de notre personnage enquêteur ; nous avons stabilisé une fiche d'identité visuelle (3D cartoon, veste jaune, loupe) et importé les fonds sous Canva pour harmoniser les bordures et les cartouches de texte. Ce processus a montré que l'IA ne remplace pas l'intention pédagogique : elle accélère la création graphique et textuelle mais exige un arbitrage critique permanent sur la jouabilité et la clarté des consignes.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0588",
+    "userEmail": "ctp.truong@student.hech.be",
+    "userName": "Thien Truong",
+    "moduleId": "09",
+    "quizId": "09",
+    "moduleTitle": "6.6 Concevoir les pions à l'imprimante 3D",
+    "score": 15,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 75,
+    "submittedAt": "2026-11-20 14:20",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon le syllabus et les théories de Seymour Papert, quelle est la plus-value pédagogique centrale de l'introduction de l'impression 3D dans le cours de didactique du numérique (référentiel FMTTN) ?",
+        "type": "qcm",
+        "userAnswer": "Permettre aux élèves de passer du statut de simples consommateurs/utilisateurs à celui de concepteurs et fabricants, en confrontant leurs hypothèses à des objets physiques tangibles dans une démarche itérative.",
+        "correctAnswer": "Permettre aux élèves de passer du statut de simples consommateurs/utilisateurs à celui de concepteurs et fabricants, en confrontant leurs hypothèses à des objets physiques tangibles dans une démarche itérative.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'impression 3D concrétise le constructionnisme de Papert : fabriquer un objet réel force l'élève à analyser un besoin, décomposer le problème, tester un prototype et itérer sur ses erreurs."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Lors de la phase de conception du modèle de pion, quelles sont les caractéristiques distinctives entre la modélisation directe sous Tinkercad et la génération d'image via Gemini suivie d'une conversion 3D ?",
+        "type": "qcm",
+        "userAnswer": "Tinkercad permet de contrôler directement la géométrie exacte, les dimensions et les assemblages de formes élémentaires, tandis que Gemini favorise l'idéation rapide de formes organiques et cartoon mais nécessite une étape ultérieure de conversion 2D vers 3D.",
+        "correctAnswer": "Tinkercad permet de contrôler directement la géométrie exacte, les dimensions et les assemblages de formes élémentaires, tandis que Gemini favorise l'idéation rapide de formes organiques et cartoon mais nécessite une étape ultérieure de conversion 2D vers 3D.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Tinkercad offre une maîtrise volumétrique et dimensionnelle précise (formes solides, perçages), alors que l'IA générative apporte une richesse créative visuelle dont la faisabilité 3D reste à convertir et à vérifier."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Pourquoi un modèle 3D généré à partir d'une image 2D (via Studio 3D EduFog, Hunyuan3D ou Meshy) ne peut-il pas être envoyé aveuglément à l'impression sans inspection préalable ?",
+        "type": "qcm",
+        "userAnswer": "Parce qu'il faut impérativement distinguer la ressemblance visuelle, la qualité géométrique (continuité, absence de trous) et l'imprimabilité physique (parois fines, maillage étanche, surfaces planes d'appui).",
+        "correctAnswer": "Parce qu'il faut impérativement distinguer la ressemblance visuelle, la qualité géométrique (continuité, absence de trous) et l'imprimabilité physique (parois fines, maillage étanche, surfaces planes d'appui).",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Une IA estime ou devine les volumes non visibles. Le modèle virtuel peut paraître réussi à l'écran tout en présentant des défauts majeurs (coques ouvertes, parties flottantes, parois infimes) rendant l'impression impossible."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Quelle est la fonction exacte d'un logiciel de tranchage (tel que Bambu Studio au pôle TechnoP de la HECh, PrusaSlicer ou Cura) dans la chaîne de fabrication additive ?",
+        "type": "qcm",
+        "userAnswer": "Découper le modèle volumétrique (STL/3MF) en couches horizontales successives et calculer les trajectoires d'extrusion de matière (G-code), le remplissage et les supports pour la machine.",
+        "correctAnswer": "Découper le modèle volumétrique (STL/3MF) en couches horizontales successives et calculer les trajectoires d'extrusion de matière (G-code), le remplissage et les supports pour la machine.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le trancheur traduit la géométrie mathématique 3D en instructions concrètes pas-à-pas pour l'imprimante : trajectoires de la buse chauffante, vitesse, débit de fil, structure interne (infill) et supports d'accroche."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Pour réussir l'impression d'un pion de jeu de société en PLA avec un compromis optimal entre qualité, solidité et temps d'impression, quelle recommandation technique du syllabus devez-vous appliquer ?",
+        "type": "qcm",
+        "userAnswer": "Utiliser une hauteur de couche entre 0,12 et 0,20 mm, orienter une surface plane sur le plateau pour assurer l'adhérence et minimiser les supports, et surveiller attentivement le dépôt des premières couches.",
+        "correctAnswer": "Utiliser une hauteur de couche entre 0,12 et 0,20 mm, orienter une surface plane sur le plateau pour assurer l'adhérence et minimiser les supports, et surveiller attentivement le dépôt des premières couches.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Une hauteur de couche de 0,12-0,20 mm offre un excellent compromis détails/temps. Une base plane plaquée au plateau garantit la stabilité, évite les décollements (crucial lors des premières couches) et limite le gaspillage de supports."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "Dans le cadre de l'Exercice 13 (Réalisation des pions de votre jeu de société), analysez votre démarche de conception : quelle méthode avez-vous privilégiée (modélisation géométrique directe sous Tinkercad ou génération visuelle IA via Gemini puis conversion 3D) et pourquoi ? Quelles contraintes d'imprimabilité avez-vous dû anticiper ou rectifier (base plane, épaisseur des parois, surplombs, taille du pion adaptée au plateau) ? Enfin, comment transposeriez-vous cette activité dans une classe de secondaire en FMTTN en valorisant la démarche d'essais-erreurs et l'évaluation critériée ?",
+        "type": "open",
+        "userAnswer": "Non répondu",
+        "points": 0,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Pour notre jeu de société, nous avons opté pour une approche hybride : nous avons d'abord généré un croquis de concept sous Gemini (petit robot avec chapeau), puis nous avons modélisé le pion directement dans Tinkercad afin de garantir une base circulaire stable de 25 mm et des parois suffisamment robustes sans porte-à-faux critique. Lors du tranchage sous Bambu Studio (hauteur de couche de 0,16 mm, remplissage 15%), nous avons vérifié que les bras ne nécessitaient pas de supports complexes susceptibles de dégrader la finition. En situation de classe en secondaire (FMTTN), cette activité permet d'inscrire les élèves dans une authentique démarche d'investigation : plutôt que d'attendre un objet parfait du premier coup, le premier prototype imprimé sert de révélateur des contraintes matérielles (solidité, équilibre, échelle par rapport aux cases du plateau). L'évaluation ne se focalise pas seulement sur l'esthétique du pion final, mais sur la grille critériée du syllabus : analyse du besoin, maîtrise du logiciel, rigueur des tests et capacité de l'élève à justifier ses choix d'amélioration technique et durable.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0589",
+    "userEmail": "anita.langhor@student.hech.be",
+    "userName": "Anita Langhor",
+    "moduleId": "07",
+    "quizId": "07",
+    "moduleTitle": "6.3 La photographie & composition visuelle",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-11-28 20:26",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "En droit belge et européen (RGPD), dans quelle condition peut-on photographier et diffuser l'image d'une personne sans son autorisation écrite préalable ?",
+        "type": "qcm",
+        "userAnswer": "Lorsque la personne se trouve fortuitement dans une vue d'ensemble d'un lieu public lors d'un événement d'actualité ou d'une manifestation publique, sans être isolée ni visée au premier plan de façon préjudiciable.",
+        "correctAnswer": "Lorsque la personne se trouve fortuitement dans une vue d'ensemble d'un lieu public lors d'un événement d'actualité ou d'une manifestation publique, sans être isolée ni visée au premier plan de façon préjudiciable.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La jurisprudence reconnaît une exception pour le droit à l'information et les vues d'ensemble de foules, à condition que le cadrage n'individualise pas la personne de manière abusive."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Quel est le rôle technique et visuel de la règle des tiers dans la composition d'une image ?",
+        "type": "qcm",
+        "userAnswer": "Découper le cadre par deux lignes horizontales et deux lignes verticales pour positionner les points d'intérêt sur les lignes de force et dynamiser la lecture visuelle.",
+        "correctAnswer": "Découper le cadre par deux lignes horizontales et deux lignes verticales pour positionner les points d'intérêt sur les lignes de force et dynamiser la lecture visuelle.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La règle des tiers rompt avec la symétrie statique du centrage pour créer un parcours visuel dynamique guidant l'œil vers les points d'accroche."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "En quoi consiste le surcadrage et quel effet esthétique et sémiotique permet-il de produire ?",
+        "type": "qcm",
+        "userAnswer": "Utiliser un élément de l'environnement (embrasure de porte, arche, feuillage, fenêtre) pour encadrer le sujet à l'intérieur de l'image, créant de la profondeur et focalisant le regard.",
+        "correctAnswer": "Utiliser un élément de l'environnement (embrasure de porte, arche, feuillage, fenêtre) pour encadrer le sujet à l'intérieur de l'image, créant de la profondeur et focalisant le regard.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le surcadrage structure la composition en isolant le sujet et en créant une impression de tableau dans le tableau qui théâtralise la scène."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Que désigne la notion d'« instant prégnant » en photographie et en analyse d'image ?",
+        "type": "qcm",
+        "userAnswer": "Le moment unique où les éléments spatiaux, les gestes et la lumière s'alignent pour synthétiser et exprimer toute la tension et le sens de l'action.",
+        "correctAnswer": "Le moment unique où les éléments spatiaux, les gestes et la lumière s'alignent pour synthétiser et exprimer toute la tension et le sens de l'action.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Hérité de Lessing et magnifié par Cartier-Bresson, l'instant prégnant fige le moment décisif qui résume le passé et annonce le futur de la scène."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Selon la Gestalt-théorie présentée dans le syllabus, comment notre cerveau appréhende-t-il une image complexe ?",
+        "type": "qcm",
+        "userAnswer": "Le tout est perçu comme différent de la simple somme des parties : le cerveau comble les manques et reconstruit une structure globale dotée de sens.",
+        "correctAnswer": "Le tout est perçu comme différent de la simple somme des parties : le cerveau comble les manques et reconstruit une structure globale dotée de sens.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La théorie de la forme (Gestalt) démontre que notre perception organise spontanément les stimuli visuels en touts cohérents (comme le fusil reconstitué avec des ossements)."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "Dans le cadre de l'Exercice 10, parmi les 6 techniques de composition réalisées (surcadrage, tiers, regard, instant prégnant, opposition, analogie), choisissez celle qui a le plus renforcé votre message critique sur la société numérique. Décrivez votre cliché (mise en scène, sujet) et justifiez l'effet produit sur le spectateur.",
+        "type": "open",
+        "userAnswer": "Nous avons choisi le surcadrage. Nous avons photographié un dé à travers l’ouverture d’un cadenas rouge. Cette composition attire le regard du spectateur et l’invite à réfléchir à la sécurité numérique et à la protection des données, qui ne doivent pas être laissées au hasard.",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Nous avons mobilisé l'opposition dans l'image et le jeu sur le regard pour dénoncer l'isolement provoqué par l'hyperconnexion. Au premier plan, un adolescent est absorbé par la lumière bleue de son smartphone dans une posture prostrée ; en arrière-plan flou mais identifiable, un groupe d'amis rit autour d'une table sans qu'il ne lève les yeux. L'opposition entre la lumière froide de l'écran et la chaleur du groupe crée un contraste émotionnel saisissant : le cadrage ne documente pas simplement un fait, il met en tension visuelle l'illusion de connexion numérique face à la rupture du lien social réel.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0590",
+    "userEmail": "anita.langhor@student.hech.be",
+    "userName": "Anita Langhor",
+    "moduleId": "08",
+    "quizId": "08",
+    "moduleTitle": "6.4 Créer des cartes et supports de jeu avec l'IA",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-11-28 20:42",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon le syllabus, comment l'intelligence artificielle générative doit-elle être considérée lors de la création de supports pédagogiques et de jeux ?",
+        "type": "qcm",
+        "userAnswer": "Comme un outil d'assistance à la conception, l'enseignant devant conserver la maîtrise des objectifs, des contenus, de la progression et des choix didactiques.",
+        "correctAnswer": "Comme un outil d'assistance à la conception, l'enseignant devant conserver la maîtrise des objectifs, des contenus, de la progression et des choix didactiques.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'IA fournit une matière première brute ; l'enjeu didactique réside dans la maîtrise humaine des intentions pédagogiques et des arbitrages de contenu."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Pourquoi est-il fortement recommandé de « saucissonner la matière » plutôt que de demander à ChatGPT de générer l'ensemble des règles ou des cartes en un seul prompt ?",
+        "type": "qcm",
+        "userAnswer": "Pour conserver le contrôle cognitif sur le contenu, vérifier chaque unité séparément et éviter qu'une production massive ne devienne confuse ou sujette aux hallucinations.",
+        "correctAnswer": "Pour conserver le contrôle cognitif sur le contenu, vérifier chaque unité séparément et éviter qu'une production massive ne devienne confuse ou sujette aux hallucinations.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le découpage en unités identifiées permet d'ajuster précisément chaque bloc (objectifs, mécaniques, rédaction) avant d'harmoniser l'ensemble."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Dans le cadre de la création visuelle des cartes de jeu, que permet spécifiquement l'approche multimodale avec Google Gemini ?",
+        "type": "qcm",
+        "userAnswer": "Partir d'une image existante (croquis, photo, gabarit), en analyser les caractéristiques visuelles et demander des transformations, des variations stylistiques ou de nouvelles propositions ciblées.",
+        "correctAnswer": "Partir d'une image existante (croquis, photo, gabarit), en analyser les caractéristiques visuelles et demander des transformations, des variations stylistiques ou de nouvelles propositions ciblées.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le multimodal permet d'alimenter l'IA avec ses propres références visuelles pour orienter précisément le rendu graphique souhaité."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Pourquoi une image brute générée par IA ne constitue-t-elle que rarement un produit final directement exploitable pour un jeu de cartes ?",
+        "type": "qcm",
+        "userAnswer": "Parce que l'IA produit une matière première visuelle brute qui nécessite recadrage, détourage, hiérarchie typographique, harmonisation de la charte et gabarit d'impression.",
+        "correctAnswer": "Parce que l'IA produit une matière première visuelle brute qui nécessite recadrage, détourage, hiérarchie typographique, harmonisation de la charte et gabarit d'impression.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Canva assure la finalisation ergonomique et éditoriale : calibrage aux formats réels de cartes, contrastes, ajout de pictogrammes et lisibilité des textes."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Pour maintenir la cohérence visuelle d'un personnage de jeu à travers différentes cartes et postures, quelle démarche le syllabus préconise-t-il ?",
+        "type": "qcm",
+        "userAnswer": "Établir une fiche d'identité visuelle détaillée (physique, tenue, palette de couleurs, accessoires, style) et la réutiliser comme ancrage permanent, éventuellement via un agent dédié (Gem ou Mistral).",
+        "correctAnswer": "Établir une fiche d'identité visuelle détaillée (physique, tenue, palette de couleurs, accessoires, style) et la réutiliser comme ancrage permanent, éventuellement via un agent dédié (Gem ou Mistral).",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'ancrage d'une fiche d'identité descriptive et la conservation d'images de référence réduisent les dérives stylistiques inhérentes aux modèles génératifs."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "À partir de votre travail de conception des cartes, du logo et du manuel de règles de votre jeu (Exercice 11), quelles difficultés majeures avez-vous rencontrées dans l'interaction avec les outils d'IA (ex : hallucinations textuelles de ChatGPT, incohérences visuelles de Gemini, contraintes de cadrage dans Canva) ? Comment vos ajustements successifs de prompts et vos choix de mise en page ont-ils permis de transformer cette matière brute générée en supports ludo-pédagogiques rigoureux et jouables ?",
+        "type": "open",
+        "userAnswer": "Les principales difficultés étaient d’obtenir des images cohérentes, des questions adaptées à l’âge des élèves et des règles de jeu claires. En précisant progressivement nos prompts, en vérifiant les réponses et en harmonisant les couleurs et la mise en page, nous avons pu créer des supports attractifs, compréhensibles et adaptés à notre jeu GANS.",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Lors de la conception de notre jeu, nous avons d'abord été confrontés à des règles trop génériques produites par ChatGPT, qui omettait certaines conditions de victoire. Nous avons appliqué la méthode du saucissonnement en lui faisant rédiger chaque phase de tour isolément, puis en reformulant nous-mêmes les cas litigieux. Côté cartes, Gemini modifiait constamment le style de notre personnage enquêteur ; nous avons stabilisé une fiche d'identité visuelle (3D cartoon, veste jaune, loupe) et importé les fonds sous Canva pour harmoniser les bordures et les cartouches de texte. Ce processus a montré que l'IA ne remplace pas l'intention pédagogique : elle accélère la création graphique et textuelle mais exige un arbitrage critique permanent sur la jouabilité et la clarté des consignes.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0591",
+    "userEmail": "anita.langhor@student.hech.be",
+    "userName": "Anita Langhor",
+    "moduleId": "09",
+    "quizId": "09",
+    "moduleTitle": "6.6 Concevoir les pions à l'imprimante 3D",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-11-28 21:02",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon le syllabus et les théories de Seymour Papert, quelle est la plus-value pédagogique centrale de l'introduction de l'impression 3D dans le cours de didactique du numérique (référentiel FMTTN) ?",
+        "type": "qcm",
+        "userAnswer": "Permettre aux élèves de passer du statut de simples consommateurs/utilisateurs à celui de concepteurs et fabricants, en confrontant leurs hypothèses à des objets physiques tangibles dans une démarche itérative.",
+        "correctAnswer": "Permettre aux élèves de passer du statut de simples consommateurs/utilisateurs à celui de concepteurs et fabricants, en confrontant leurs hypothèses à des objets physiques tangibles dans une démarche itérative.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'impression 3D concrétise le constructionnisme de Papert : fabriquer un objet réel force l'élève à analyser un besoin, décomposer le problème, tester un prototype et itérer sur ses erreurs."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Lors de la phase de conception du modèle de pion, quelles sont les caractéristiques distinctives entre la modélisation directe sous Tinkercad et la génération d'image via Gemini suivie d'une conversion 3D ?",
+        "type": "qcm",
+        "userAnswer": "Tinkercad permet de contrôler directement la géométrie exacte, les dimensions et les assemblages de formes élémentaires, tandis que Gemini favorise l'idéation rapide de formes organiques et cartoon mais nécessite une étape ultérieure de conversion 2D vers 3D.",
+        "correctAnswer": "Tinkercad permet de contrôler directement la géométrie exacte, les dimensions et les assemblages de formes élémentaires, tandis que Gemini favorise l'idéation rapide de formes organiques et cartoon mais nécessite une étape ultérieure de conversion 2D vers 3D.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Tinkercad offre une maîtrise volumétrique et dimensionnelle précise (formes solides, perçages), alors que l'IA générative apporte une richesse créative visuelle dont la faisabilité 3D reste à convertir et à vérifier."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Pourquoi un modèle 3D généré à partir d'une image 2D (via Studio 3D EduFog, Hunyuan3D ou Meshy) ne peut-il pas être envoyé aveuglément à l'impression sans inspection préalable ?",
+        "type": "qcm",
+        "userAnswer": "Parce qu'il faut impérativement distinguer la ressemblance visuelle, la qualité géométrique (continuité, absence de trous) et l'imprimabilité physique (parois fines, maillage étanche, surfaces planes d'appui).",
+        "correctAnswer": "Parce qu'il faut impérativement distinguer la ressemblance visuelle, la qualité géométrique (continuité, absence de trous) et l'imprimabilité physique (parois fines, maillage étanche, surfaces planes d'appui).",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Une IA estime ou devine les volumes non visibles. Le modèle virtuel peut paraître réussi à l'écran tout en présentant des défauts majeurs (coques ouvertes, parties flottantes, parois infimes) rendant l'impression impossible."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Quelle est la fonction exacte d'un logiciel de tranchage (tel que Bambu Studio au pôle TechnoP de la HECh, PrusaSlicer ou Cura) dans la chaîne de fabrication additive ?",
+        "type": "qcm",
+        "userAnswer": "Découper le modèle volumétrique (STL/3MF) en couches horizontales successives et calculer les trajectoires d'extrusion de matière (G-code), le remplissage et les supports pour la machine.",
+        "correctAnswer": "Découper le modèle volumétrique (STL/3MF) en couches horizontales successives et calculer les trajectoires d'extrusion de matière (G-code), le remplissage et les supports pour la machine.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le trancheur traduit la géométrie mathématique 3D en instructions concrètes pas-à-pas pour l'imprimante : trajectoires de la buse chauffante, vitesse, débit de fil, structure interne (infill) et supports d'accroche."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Pour réussir l'impression d'un pion de jeu de société en PLA avec un compromis optimal entre qualité, solidité et temps d'impression, quelle recommandation technique du syllabus devez-vous appliquer ?",
+        "type": "qcm",
+        "userAnswer": "Utiliser une hauteur de couche entre 0,12 et 0,20 mm, orienter une surface plane sur le plateau pour assurer l'adhérence et minimiser les supports, et surveiller attentivement le dépôt des premières couches.",
+        "correctAnswer": "Utiliser une hauteur de couche entre 0,12 et 0,20 mm, orienter une surface plane sur le plateau pour assurer l'adhérence et minimiser les supports, et surveiller attentivement le dépôt des premières couches.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Une hauteur de couche de 0,12-0,20 mm offre un excellent compromis détails/temps. Une base plane plaquée au plateau garantit la stabilité, évite les décollements (crucial lors des premières couches) et limite le gaspillage de supports."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "Dans le cadre de l'Exercice 13 (Réalisation des pions de votre jeu de société), analysez votre démarche de conception : quelle méthode avez-vous privilégiée (modélisation géométrique directe sous Tinkercad ou génération visuelle IA via Gemini puis conversion 3D) et pourquoi ? Quelles contraintes d'imprimabilité avez-vous dû anticiper ou rectifier (base plane, épaisseur des parois, surplombs, taille du pion adaptée au plateau) ? Enfin, comment transposeriez-vous cette activité dans une classe de secondaire en FMTTN en valorisant la démarche d'essais-erreurs et l'évaluation critériée ?",
+        "type": "open",
+        "userAnswer": "Pour notre jeu GANS, nous avons choisi quatre pions représentant des objets numériques : une clé USB, un écran, un cadenas et un nuage. \n\nEn classe, je demanderais aux élèves de créer un pion, de tester son impression et de corriger les défauts. L’évaluation porterait sur des critères précis : la créativité, la stabilité, les dimensions et la qualité de l’impression.",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Pour notre jeu de société, nous avons opté pour une approche hybride : nous avons d'abord généré un croquis de concept sous Gemini (petit robot avec chapeau), puis nous avons modélisé le pion directement dans Tinkercad afin de garantir une base circulaire stable de 25 mm et des parois suffisamment robustes sans porte-à-faux critique. Lors du tranchage sous Bambu Studio (hauteur de couche de 0,16 mm, remplissage 15%), nous avons vérifié que les bras ne nécessitaient pas de supports complexes susceptibles de dégrader la finition. En situation de classe en secondaire (FMTTN), cette activité permet d'inscrire les élèves dans une authentique démarche d'investigation : plutôt que d'attendre un objet parfait du premier coup, le premier prototype imprimé sert de révélateur des contraintes matérielles (solidité, équilibre, échelle par rapport aux cases du plateau). L'évaluation ne se focalise pas seulement sur l'esthétique du pion final, mais sur la grille critériée du syllabus : analyse du besoin, maîtrise du logiciel, rigueur des tests et capacité de l'élève à justifier ses choix d'amélioration technique et durable.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0592",
+    "userEmail": "g.vromen@student.hech.be",
+    "userName": "Gérard Vromen",
+    "moduleId": "07",
+    "quizId": "07",
+    "moduleTitle": "6.3 La photographie & composition visuelle",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-11-30 17:44",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "En droit belge et européen (RGPD), dans quelle condition peut-on photographier et diffuser l'image d'une personne sans son autorisation écrite préalable ?",
+        "type": "qcm",
+        "userAnswer": "Lorsque la personne se trouve fortuitement dans une vue d'ensemble d'un lieu public lors d'un événement d'actualité ou d'une manifestation publique, sans être isolée ni visée au premier plan de façon préjudiciable.",
+        "correctAnswer": "Lorsque la personne se trouve fortuitement dans une vue d'ensemble d'un lieu public lors d'un événement d'actualité ou d'une manifestation publique, sans être isolée ni visée au premier plan de façon préjudiciable.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La jurisprudence reconnaît une exception pour le droit à l'information et les vues d'ensemble de foules, à condition que le cadrage n'individualise pas la personne de manière abusive."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Quel est le rôle technique et visuel de la règle des tiers dans la composition d'une image ?",
+        "type": "qcm",
+        "userAnswer": "Découper le cadre par deux lignes horizontales et deux lignes verticales pour positionner les points d'intérêt sur les lignes de force et dynamiser la lecture visuelle.",
+        "correctAnswer": "Découper le cadre par deux lignes horizontales et deux lignes verticales pour positionner les points d'intérêt sur les lignes de force et dynamiser la lecture visuelle.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La règle des tiers rompt avec la symétrie statique du centrage pour créer un parcours visuel dynamique guidant l'œil vers les points d'accroche."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "En quoi consiste le surcadrage et quel effet esthétique et sémiotique permet-il de produire ?",
+        "type": "qcm",
+        "userAnswer": "Utiliser un élément de l'environnement (embrasure de porte, arche, feuillage, fenêtre) pour encadrer le sujet à l'intérieur de l'image, créant de la profondeur et focalisant le regard.",
+        "correctAnswer": "Utiliser un élément de l'environnement (embrasure de porte, arche, feuillage, fenêtre) pour encadrer le sujet à l'intérieur de l'image, créant de la profondeur et focalisant le regard.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le surcadrage structure la composition en isolant le sujet et en créant une impression de tableau dans le tableau qui théâtralise la scène."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Que désigne la notion d'« instant prégnant » en photographie et en analyse d'image ?",
+        "type": "qcm",
+        "userAnswer": "Le moment unique où les éléments spatiaux, les gestes et la lumière s'alignent pour synthétiser et exprimer toute la tension et le sens de l'action.",
+        "correctAnswer": "Le moment unique où les éléments spatiaux, les gestes et la lumière s'alignent pour synthétiser et exprimer toute la tension et le sens de l'action.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Hérité de Lessing et magnifié par Cartier-Bresson, l'instant prégnant fige le moment décisif qui résume le passé et annonce le futur de la scène."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Selon la Gestalt-théorie présentée dans le syllabus, comment notre cerveau appréhende-t-il une image complexe ?",
+        "type": "qcm",
+        "userAnswer": "Le tout est perçu comme différent de la simple somme des parties : le cerveau comble les manques et reconstruit une structure globale dotée de sens.",
+        "correctAnswer": "Le tout est perçu comme différent de la simple somme des parties : le cerveau comble les manques et reconstruit une structure globale dotée de sens.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La théorie de la forme (Gestalt) démontre que notre perception organise spontanément les stimuli visuels en touts cohérents (comme le fusil reconstitué avec des ossements)."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "Dans le cadre de l'Exercice 10, parmi les 6 techniques de composition réalisées (surcadrage, tiers, regard, instant prégnant, opposition, analogie), choisissez celle qui a le plus renforcé votre message critique sur la société numérique. Décrivez votre cliché (mise en scène, sujet) et justifiez l'effet produit sur le spectateur.",
+        "type": "open",
+        "userAnswer": "Choix : instant prégnant Description : une personne commandant un café qui est sur le point d'appuyer sur la touche de la machine à café. On imagine donc le moment qu’elle le touche et que la machine prépare le café dans un goblet. Effet produit : on prend en photo un moment qui s'arrête dans le temps mais malgré tout nous imaginons la suite des évènements. Le cerveau veut donc s'adapter à la situation. Il y a donc une tension qui se crée que la personne va faire partir en imaginant la suite de la scène",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Nous avons mobilisé l'opposition dans l'image et le jeu sur le regard pour dénoncer l'isolement provoqué par l'hyperconnexion. Au premier plan, un adolescent est absorbé par la lumière bleue de son smartphone dans une posture prostrée ; en arrière-plan flou mais identifiable, un groupe d'amis rit autour d'une table sans qu'il ne lève les yeux. L'opposition entre la lumière froide de l'écran et la chaleur du groupe crée un contraste émotionnel saisissant : le cadrage ne documente pas simplement un fait, il met en tension visuelle l'illusion de connexion numérique face à la rupture du lien social réel.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0593",
+    "userEmail": "g.vromen@student.hech.be",
+    "userName": "Gérard Vromen",
+    "moduleId": "09",
+    "quizId": "09",
+    "moduleTitle": "6.6 Concevoir les pions à l'imprimante 3D",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-11-30 17:49",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon le syllabus et les théories de Seymour Papert, quelle est la plus-value pédagogique centrale de l'introduction de l'impression 3D dans le cours de didactique du numérique (référentiel FMTTN) ?",
+        "type": "qcm",
+        "userAnswer": "Permettre aux élèves de passer du statut de simples consommateurs/utilisateurs à celui de concepteurs et fabricants, en confrontant leurs hypothèses à des objets physiques tangibles dans une démarche itérative.",
+        "correctAnswer": "Permettre aux élèves de passer du statut de simples consommateurs/utilisateurs à celui de concepteurs et fabricants, en confrontant leurs hypothèses à des objets physiques tangibles dans une démarche itérative.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'impression 3D concrétise le constructionnisme de Papert : fabriquer un objet réel force l'élève à analyser un besoin, décomposer le problème, tester un prototype et itérer sur ses erreurs."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Lors de la phase de conception du modèle de pion, quelles sont les caractéristiques distinctives entre la modélisation directe sous Tinkercad et la génération d'image via Gemini suivie d'une conversion 3D ?",
+        "type": "qcm",
+        "userAnswer": "Tinkercad permet de contrôler directement la géométrie exacte, les dimensions et les assemblages de formes élémentaires, tandis que Gemini favorise l'idéation rapide de formes organiques et cartoon mais nécessite une étape ultérieure de conversion 2D vers 3D.",
+        "correctAnswer": "Tinkercad permet de contrôler directement la géométrie exacte, les dimensions et les assemblages de formes élémentaires, tandis que Gemini favorise l'idéation rapide de formes organiques et cartoon mais nécessite une étape ultérieure de conversion 2D vers 3D.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Tinkercad offre une maîtrise volumétrique et dimensionnelle précise (formes solides, perçages), alors que l'IA générative apporte une richesse créative visuelle dont la faisabilité 3D reste à convertir et à vérifier."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Pourquoi un modèle 3D généré à partir d'une image 2D (via Studio 3D EduFog, Hunyuan3D ou Meshy) ne peut-il pas être envoyé aveuglément à l'impression sans inspection préalable ?",
+        "type": "qcm",
+        "userAnswer": "Parce qu'il faut impérativement distinguer la ressemblance visuelle, la qualité géométrique (continuité, absence de trous) et l'imprimabilité physique (parois fines, maillage étanche, surfaces planes d'appui).",
+        "correctAnswer": "Parce qu'il faut impérativement distinguer la ressemblance visuelle, la qualité géométrique (continuité, absence de trous) et l'imprimabilité physique (parois fines, maillage étanche, surfaces planes d'appui).",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Une IA estime ou devine les volumes non visibles. Le modèle virtuel peut paraître réussi à l'écran tout en présentant des défauts majeurs (coques ouvertes, parties flottantes, parois infimes) rendant l'impression impossible."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Quelle est la fonction exacte d'un logiciel de tranchage (tel que Bambu Studio au pôle TechnoP de la HECh, PrusaSlicer ou Cura) dans la chaîne de fabrication additive ?",
+        "type": "qcm",
+        "userAnswer": "Découper le modèle volumétrique (STL/3MF) en couches horizontales successives et calculer les trajectoires d'extrusion de matière (G-code), le remplissage et les supports pour la machine.",
+        "correctAnswer": "Découper le modèle volumétrique (STL/3MF) en couches horizontales successives et calculer les trajectoires d'extrusion de matière (G-code), le remplissage et les supports pour la machine.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le trancheur traduit la géométrie mathématique 3D en instructions concrètes pas-à-pas pour l'imprimante : trajectoires de la buse chauffante, vitesse, débit de fil, structure interne (infill) et supports d'accroche."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Pour réussir l'impression d'un pion de jeu de société en PLA avec un compromis optimal entre qualité, solidité et temps d'impression, quelle recommandation technique du syllabus devez-vous appliquer ?",
+        "type": "qcm",
+        "userAnswer": "Utiliser une hauteur de couche entre 0,12 et 0,20 mm, orienter une surface plane sur le plateau pour assurer l'adhérence et minimiser les supports, et surveiller attentivement le dépôt des premières couches.",
+        "correctAnswer": "Utiliser une hauteur de couche entre 0,12 et 0,20 mm, orienter une surface plane sur le plateau pour assurer l'adhérence et minimiser les supports, et surveiller attentivement le dépôt des premières couches.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Une hauteur de couche de 0,12-0,20 mm offre un excellent compromis détails/temps. Une base plane plaquée au plateau garantit la stabilité, évite les décollements (crucial lors des premières couches) et limite le gaspillage de supports."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "Dans le cadre de l'Exercice 13 (Réalisation des pions de votre jeu de société), analysez votre démarche de conception : quelle méthode avez-vous privilégiée (modélisation géométrique directe sous Tinkercad ou génération visuelle IA via Gemini puis conversion 3D) et pourquoi ? Quelles contraintes d'imprimabilité avez-vous dû anticiper ou rectifier (base plane, épaisseur des parois, surplombs, taille du pion adaptée au plateau) ? Enfin, comment transposeriez-vous cette activité dans une classe de secondaire en FMTTN en valorisant la démarche d'essais-erreurs et l'évaluation critériée ?",
+        "type": "open",
+        "userAnswer": "J'ai préféré l'utilisation de gemini. Car avec un prompt assez précis on peut obtenir déjà un résultat proche de ce que nous souhaitons. Je trouve que l'utilisation de tinkercad n'est pas spécialement facile. Lorsque j'ai voulu intégrer une lettre (lettre que l'imprimante 3D ne devait pas imprimer dans le jeton), elle ne se mettait pas correctement. De plus le placement des figures n'étaient pas toujours facile. La vision 3D ne se mettait pas souvent à l'endroit où je souhaitais. Voulant un pion assez simple au départ, la personne du centre multimédia ne m'a pas communiqué des problèmes d'impression. L'impression en 3D pourrait être imaginé dans le cadre d'un cours interdisciplinaire (FMTT et N) où les élèves doivent imaginer un créer un plan en P6",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Pour notre jeu de société, nous avons opté pour une approche hybride : nous avons d'abord généré un croquis de concept sous Gemini (petit robot avec chapeau), puis nous avons modélisé le pion directement dans Tinkercad afin de garantir une base circulaire stable de 25 mm et des parois suffisamment robustes sans porte-à-faux critique. Lors du tranchage sous Bambu Studio (hauteur de couche de 0,16 mm, remplissage 15%), nous avons vérifié que les bras ne nécessitaient pas de supports complexes susceptibles de dégrader la finition. En situation de classe en secondaire (FMTTN), cette activité permet d'inscrire les élèves dans une authentique démarche d'investigation : plutôt que d'attendre un objet parfait du premier coup, le premier prototype imprimé sert de révélateur des contraintes matérielles (solidité, équilibre, échelle par rapport aux cases du plateau). L'évaluation ne se focalise pas seulement sur l'esthétique du pion final, mais sur la grille critériée du syllabus : analyse du besoin, maîtrise du logiciel, rigueur des tests et capacité de l'élève à justifier ses choix d'amélioration technique et durable.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0594",
+    "userEmail": "g.vromen@student.hech.be",
+    "userName": "Gérard Vromen",
+    "moduleId": "08",
+    "quizId": "08",
+    "moduleTitle": "6.4 Créer des cartes et supports de jeu avec l'IA",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-11-30 17:55",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon le syllabus, comment l'intelligence artificielle générative doit-elle être considérée lors de la création de supports pédagogiques et de jeux ?",
+        "type": "qcm",
+        "userAnswer": "Comme un outil d'assistance à la conception, l'enseignant devant conserver la maîtrise des objectifs, des contenus, de la progression et des choix didactiques.",
+        "correctAnswer": "Comme un outil d'assistance à la conception, l'enseignant devant conserver la maîtrise des objectifs, des contenus, de la progression et des choix didactiques.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'IA fournit une matière première brute ; l'enjeu didactique réside dans la maîtrise humaine des intentions pédagogiques et des arbitrages de contenu."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Pourquoi est-il fortement recommandé de « saucissonner la matière » plutôt que de demander à ChatGPT de générer l'ensemble des règles ou des cartes en un seul prompt ?",
+        "type": "qcm",
+        "userAnswer": "Pour conserver le contrôle cognitif sur le contenu, vérifier chaque unité séparément et éviter qu'une production massive ne devienne confuse ou sujette aux hallucinations.",
+        "correctAnswer": "Pour conserver le contrôle cognitif sur le contenu, vérifier chaque unité séparément et éviter qu'une production massive ne devienne confuse ou sujette aux hallucinations.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le découpage en unités identifiées permet d'ajuster précisément chaque bloc (objectifs, mécaniques, rédaction) avant d'harmoniser l'ensemble."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Dans le cadre de la création visuelle des cartes de jeu, que permet spécifiquement l'approche multimodale avec Google Gemini ?",
+        "type": "qcm",
+        "userAnswer": "Partir d'une image existante (croquis, photo, gabarit), en analyser les caractéristiques visuelles et demander des transformations, des variations stylistiques ou de nouvelles propositions ciblées.",
+        "correctAnswer": "Partir d'une image existante (croquis, photo, gabarit), en analyser les caractéristiques visuelles et demander des transformations, des variations stylistiques ou de nouvelles propositions ciblées.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le multimodal permet d'alimenter l'IA avec ses propres références visuelles pour orienter précisément le rendu graphique souhaité."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Pourquoi une image brute générée par IA ne constitue-t-elle que rarement un produit final directement exploitable pour un jeu de cartes ?",
+        "type": "qcm",
+        "userAnswer": "Parce que l'IA produit une matière première visuelle brute qui nécessite recadrage, détourage, hiérarchie typographique, harmonisation de la charte et gabarit d'impression.",
+        "correctAnswer": "Parce que l'IA produit une matière première visuelle brute qui nécessite recadrage, détourage, hiérarchie typographique, harmonisation de la charte et gabarit d'impression.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Canva assure la finalisation ergonomique et éditoriale : calibrage aux formats réels de cartes, contrastes, ajout de pictogrammes et lisibilité des textes."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Pour maintenir la cohérence visuelle d'un personnage de jeu à travers différentes cartes et postures, quelle démarche le syllabus préconise-t-il ?",
+        "type": "qcm",
+        "userAnswer": "Établir une fiche d'identité visuelle détaillée (physique, tenue, palette de couleurs, accessoires, style) et la réutiliser comme ancrage permanent, éventuellement via un agent dédié (Gem ou Mistral).",
+        "correctAnswer": "Établir une fiche d'identité visuelle détaillée (physique, tenue, palette de couleurs, accessoires, style) et la réutiliser comme ancrage permanent, éventuellement via un agent dédié (Gem ou Mistral).",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'ancrage d'une fiche d'identité descriptive et la conservation d'images de référence réduisent les dérives stylistiques inhérentes aux modèles génératifs."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "À partir de votre travail de conception des cartes, du logo et du manuel de règles de votre jeu (Exercice 11), quelles difficultés majeures avez-vous rencontrées dans l'interaction avec les outils d'IA (ex : hallucinations textuelles de ChatGPT, incohérences visuelles de Gemini, contraintes de cadrage dans Canva) ? Comment vos ajustements successifs de prompts et vos choix de mise en page ont-ils permis de transformer cette matière brute générée en supports ludo-pédagogiques rigoureux et jouables ?",
+        "type": "open",
+        "userAnswer": "Problèmes rencontrées: il a fallu ajuster à plusieurs reprises les prompts pour obtenir une image qui correspondait à nos attentes. Malgré un prompt précis, ce que nous avions dans la tête ne correspondait pas toujours à ce que nous espérions. Parfois des textes se sont ajoutées ou alors avec des fautes d'orthographe. Et même en expliquant précisément ce qu'il fallait changer il ne le faisait pas. Nous n'avons donc plus demandé d'ajouter du texte sur nos images et les avons inclus nous même lors de la création d'images avec l'IA. Parfois nous sommes partis de croquis qui permettait de réaliser de meilleurs images correspondants à nos attentes. Nous avons aussi parfois utilisé plusieurs IA et importer nos images dans chacun et comparer et améliorer en jouant avec Chat, Gemini, Canva et perplexity.",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Lors de la conception de notre jeu, nous avons d'abord été confrontés à des règles trop génériques produites par ChatGPT, qui omettait certaines conditions de victoire. Nous avons appliqué la méthode du saucissonnement en lui faisant rédiger chaque phase de tour isolément, puis en reformulant nous-mêmes les cas litigieux. Côté cartes, Gemini modifiait constamment le style de notre personnage enquêteur ; nous avons stabilisé une fiche d'identité visuelle (3D cartoon, veste jaune, loupe) et importé les fonds sous Canva pour harmoniser les bordures et les cartouches de texte. Ce processus a montré que l'IA ne remplace pas l'intention pédagogique : elle accélère la création graphique et textuelle mais exige un arbitrage critique permanent sur la jouabilité et la clarté des consignes.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0595",
+    "userEmail": "e2301877@student.hech.be",
+    "userName": "Amélie Sarlet",
+    "moduleId": "07",
+    "quizId": "07",
+    "moduleTitle": "6.3 La photographie & composition visuelle",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-11-20 12:26",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "En droit belge et européen (RGPD), dans quelle condition peut-on photographier et diffuser l'image d'une personne sans son autorisation écrite préalable ?",
+        "type": "qcm",
+        "userAnswer": "Lorsque la personne se trouve fortuitement dans une vue d'ensemble d'un lieu public lors d'un événement d'actualité ou d'une manifestation publique, sans être isolée ni visée au premier plan de façon préjudiciable.",
+        "correctAnswer": "Lorsque la personne se trouve fortuitement dans une vue d'ensemble d'un lieu public lors d'un événement d'actualité ou d'une manifestation publique, sans être isolée ni visée au premier plan de façon préjudiciable.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La jurisprudence reconnaît une exception pour le droit à l'information et les vues d'ensemble de foules, à condition que le cadrage n'individualise pas la personne de manière abusive."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Quel est le rôle technique et visuel de la règle des tiers dans la composition d'une image ?",
+        "type": "qcm",
+        "userAnswer": "Découper le cadre par deux lignes horizontales et deux lignes verticales pour positionner les points d'intérêt sur les lignes de force et dynamiser la lecture visuelle.",
+        "correctAnswer": "Découper le cadre par deux lignes horizontales et deux lignes verticales pour positionner les points d'intérêt sur les lignes de force et dynamiser la lecture visuelle.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La règle des tiers rompt avec la symétrie statique du centrage pour créer un parcours visuel dynamique guidant l'œil vers les points d'accroche."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "En quoi consiste le surcadrage et quel effet esthétique et sémiotique permet-il de produire ?",
+        "type": "qcm",
+        "userAnswer": "Utiliser un élément de l'environnement (embrasure de porte, arche, feuillage, fenêtre) pour encadrer le sujet à l'intérieur de l'image, créant de la profondeur et focalisant le regard.",
+        "correctAnswer": "Utiliser un élément de l'environnement (embrasure de porte, arche, feuillage, fenêtre) pour encadrer le sujet à l'intérieur de l'image, créant de la profondeur et focalisant le regard.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le surcadrage structure la composition en isolant le sujet et en créant une impression de tableau dans le tableau qui théâtralise la scène."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Que désigne la notion d'« instant prégnant » en photographie et en analyse d'image ?",
+        "type": "qcm",
+        "userAnswer": "Le moment unique où les éléments spatiaux, les gestes et la lumière s'alignent pour synthétiser et exprimer toute la tension et le sens de l'action.",
+        "correctAnswer": "Le moment unique où les éléments spatiaux, les gestes et la lumière s'alignent pour synthétiser et exprimer toute la tension et le sens de l'action.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Hérité de Lessing et magnifié par Cartier-Bresson, l'instant prégnant fige le moment décisif qui résume le passé et annonce le futur de la scène."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Selon la Gestalt-théorie présentée dans le syllabus, comment notre cerveau appréhende-t-il une image complexe ?",
+        "type": "qcm",
+        "userAnswer": "Le tout est perçu comme différent de la simple somme des parties : le cerveau comble les manques et reconstruit une structure globale dotée de sens.",
+        "correctAnswer": "Le tout est perçu comme différent de la simple somme des parties : le cerveau comble les manques et reconstruit une structure globale dotée de sens.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La théorie de la forme (Gestalt) démontre que notre perception organise spontanément les stimuli visuels en touts cohérents (comme le fusil reconstitué avec des ossements)."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "Dans le cadre de l'Exercice 10, parmi les 6 techniques de composition réalisées (surcadrage, tiers, regard, instant prégnant, opposition, analogie), choisissez celle qui a le plus renforcé votre message critique sur la société numérique. Décrivez votre cliché (mise en scène, sujet) et justifiez l'effet produit sur le spectateur.",
+        "type": "open",
+        "userAnswer": "Parmi les six techniques de composition, c'est le surcadrage qui a le plus renforcé mon message critique sur la société numérique.\n\nDescription du cliché : La photo met en scène une personne placée au centre de l'image, visiblement bloquée ou prise au piège entre deux mains qui se referment ou exercent une pression de chaque côté. Ces deux mains créent un cadre naturel et oppressant autour du sujet, réduisant l'espace qui l'entoure.\n\nEffet produit sur le spectateur : Ce surcadrage produit un effet immédiat d'enfermement, de contrôle et de perte de liberté. Sur le plan critique, il illustre la manière dont les systèmes numériques, les écrans, les algorithmes ou la pression constante de la connectivité peuvent enserrer et contraindre l'individu, poussant le spectateur à ressentir physiquement cette sensation de blocage.",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Nous avons mobilisé l'opposition dans l'image et le jeu sur le regard pour dénoncer l'isolement provoqué par l'hyperconnexion. Au premier plan, un adolescent est absorbé par la lumière bleue de son smartphone dans une posture prostrée ; en arrière-plan flou mais identifiable, un groupe d'amis rit autour d'une table sans qu'il ne lève les yeux. L'opposition entre la lumière froide de l'écran et la chaleur du groupe crée un contraste émotionnel saisissant : le cadrage ne documente pas simplement un fait, il met en tension visuelle l'illusion de connexion numérique face à la rupture du lien social réel.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0596",
+    "userEmail": "e2301877@student.hech.be",
+    "userName": "Amélie Sarlet",
+    "moduleId": "08",
+    "quizId": "08",
+    "moduleTitle": "6.4 Créer des cartes et supports de jeu avec l'IA",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-11-20 12:28",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon le syllabus, comment l'intelligence artificielle générative doit-elle être considérée lors de la création de supports pédagogiques et de jeux ?",
+        "type": "qcm",
+        "userAnswer": "Comme un outil d'assistance à la conception, l'enseignant devant conserver la maîtrise des objectifs, des contenus, de la progression et des choix didactiques.",
+        "correctAnswer": "Comme un outil d'assistance à la conception, l'enseignant devant conserver la maîtrise des objectifs, des contenus, de la progression et des choix didactiques.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'IA fournit une matière première brute ; l'enjeu didactique réside dans la maîtrise humaine des intentions pédagogiques et des arbitrages de contenu."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Pourquoi est-il fortement recommandé de « saucissonner la matière » plutôt que de demander à ChatGPT de générer l'ensemble des règles ou des cartes en un seul prompt ?",
+        "type": "qcm",
+        "userAnswer": "Pour conserver le contrôle cognitif sur le contenu, vérifier chaque unité séparément et éviter qu'une production massive ne devienne confuse ou sujette aux hallucinations.",
+        "correctAnswer": "Pour conserver le contrôle cognitif sur le contenu, vérifier chaque unité séparément et éviter qu'une production massive ne devienne confuse ou sujette aux hallucinations.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le découpage en unités identifiées permet d'ajuster précisément chaque bloc (objectifs, mécaniques, rédaction) avant d'harmoniser l'ensemble."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Dans le cadre de la création visuelle des cartes de jeu, que permet spécifiquement l'approche multimodale avec Google Gemini ?",
+        "type": "qcm",
+        "userAnswer": "Partir d'une image existante (croquis, photo, gabarit), en analyser les caractéristiques visuelles et demander des transformations, des variations stylistiques ou de nouvelles propositions ciblées.",
+        "correctAnswer": "Partir d'une image existante (croquis, photo, gabarit), en analyser les caractéristiques visuelles et demander des transformations, des variations stylistiques ou de nouvelles propositions ciblées.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le multimodal permet d'alimenter l'IA avec ses propres références visuelles pour orienter précisément le rendu graphique souhaité."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Pourquoi une image brute générée par IA ne constitue-t-elle que rarement un produit final directement exploitable pour un jeu de cartes ?",
+        "type": "qcm",
+        "userAnswer": "Parce que l'IA produit une matière première visuelle brute qui nécessite recadrage, détourage, hiérarchie typographique, harmonisation de la charte et gabarit d'impression.",
+        "correctAnswer": "Parce que l'IA produit une matière première visuelle brute qui nécessite recadrage, détourage, hiérarchie typographique, harmonisation de la charte et gabarit d'impression.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Canva assure la finalisation ergonomique et éditoriale : calibrage aux formats réels de cartes, contrastes, ajout de pictogrammes et lisibilité des textes."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Pour maintenir la cohérence visuelle d'un personnage de jeu à travers différentes cartes et postures, quelle démarche le syllabus préconise-t-il ?",
+        "type": "qcm",
+        "userAnswer": "Établir une fiche d'identité visuelle détaillée (physique, tenue, palette de couleurs, accessoires, style) et la réutiliser comme ancrage permanent, éventuellement via un agent dédié (Gem ou Mistral).",
+        "correctAnswer": "Établir une fiche d'identité visuelle détaillée (physique, tenue, palette de couleurs, accessoires, style) et la réutiliser comme ancrage permanent, éventuellement via un agent dédié (Gem ou Mistral).",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'ancrage d'une fiche d'identité descriptive et la conservation d'images de référence réduisent les dérives stylistiques inhérentes aux modèles génératifs."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "À partir de votre travail de conception des cartes, du logo et du manuel de règles de votre jeu (Exercice 11), quelles difficultés majeures avez-vous rencontrées dans l'interaction avec les outils d'IA (ex : hallucinations textuelles de ChatGPT, incohérences visuelles de Gemini, contraintes de cadrage dans Canva) ? Comment vos ajustements successifs de prompts et vos choix de mise en page ont-ils permis de transformer cette matière brute générée en supports ludo-pédagogiques rigoureux et jouables ?",
+        "type": "open",
+        "userAnswer": "on n'a pas fait nos cartes de jeu avec l'ia, on les a construit seulement avec Canva.",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Lors de la conception de notre jeu, nous avons d'abord été confrontés à des règles trop génériques produites par ChatGPT, qui omettait certaines conditions de victoire. Nous avons appliqué la méthode du saucissonnement en lui faisant rédiger chaque phase de tour isolément, puis en reformulant nous-mêmes les cas litigieux. Côté cartes, Gemini modifiait constamment le style de notre personnage enquêteur ; nous avons stabilisé une fiche d'identité visuelle (3D cartoon, veste jaune, loupe) et importé les fonds sous Canva pour harmoniser les bordures et les cartouches de texte. Ce processus a montré que l'IA ne remplace pas l'intention pédagogique : elle accélère la création graphique et textuelle mais exige un arbitrage critique permanent sur la jouabilité et la clarté des consignes.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0597",
+    "userEmail": "e2301877@student.hech.be",
+    "userName": "Amélie Sarlet",
+    "moduleId": "09",
+    "quizId": "09",
+    "moduleTitle": "6.6 Concevoir les pions à l'imprimante 3D",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-11-20 12:35",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon le syllabus et les théories de Seymour Papert, quelle est la plus-value pédagogique centrale de l'introduction de l'impression 3D dans le cours de didactique du numérique (référentiel FMTTN) ?",
+        "type": "qcm",
+        "userAnswer": "Permettre aux élèves de passer du statut de simples consommateurs/utilisateurs à celui de concepteurs et fabricants, en confrontant leurs hypothèses à des objets physiques tangibles dans une démarche itérative.",
+        "correctAnswer": "Permettre aux élèves de passer du statut de simples consommateurs/utilisateurs à celui de concepteurs et fabricants, en confrontant leurs hypothèses à des objets physiques tangibles dans une démarche itérative.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'impression 3D concrétise le constructionnisme de Papert : fabriquer un objet réel force l'élève à analyser un besoin, décomposer le problème, tester un prototype et itérer sur ses erreurs."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Lors de la phase de conception du modèle de pion, quelles sont les caractéristiques distinctives entre la modélisation directe sous Tinkercad et la génération d'image via Gemini suivie d'une conversion 3D ?",
+        "type": "qcm",
+        "userAnswer": "Tinkercad permet de contrôler directement la géométrie exacte, les dimensions et les assemblages de formes élémentaires, tandis que Gemini favorise l'idéation rapide de formes organiques et cartoon mais nécessite une étape ultérieure de conversion 2D vers 3D.",
+        "correctAnswer": "Tinkercad permet de contrôler directement la géométrie exacte, les dimensions et les assemblages de formes élémentaires, tandis que Gemini favorise l'idéation rapide de formes organiques et cartoon mais nécessite une étape ultérieure de conversion 2D vers 3D.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Tinkercad offre une maîtrise volumétrique et dimensionnelle précise (formes solides, perçages), alors que l'IA générative apporte une richesse créative visuelle dont la faisabilité 3D reste à convertir et à vérifier."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Pourquoi un modèle 3D généré à partir d'une image 2D (via Studio 3D EduFog, Hunyuan3D ou Meshy) ne peut-il pas être envoyé aveuglément à l'impression sans inspection préalable ?",
+        "type": "qcm",
+        "userAnswer": "Parce qu'il faut impérativement distinguer la ressemblance visuelle, la qualité géométrique (continuité, absence de trous) et l'imprimabilité physique (parois fines, maillage étanche, surfaces planes d'appui).",
+        "correctAnswer": "Parce qu'il faut impérativement distinguer la ressemblance visuelle, la qualité géométrique (continuité, absence de trous) et l'imprimabilité physique (parois fines, maillage étanche, surfaces planes d'appui).",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Une IA estime ou devine les volumes non visibles. Le modèle virtuel peut paraître réussi à l'écran tout en présentant des défauts majeurs (coques ouvertes, parties flottantes, parois infimes) rendant l'impression impossible."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Quelle est la fonction exacte d'un logiciel de tranchage (tel que Bambu Studio au pôle TechnoP de la HECh, PrusaSlicer ou Cura) dans la chaîne de fabrication additive ?",
+        "type": "qcm",
+        "userAnswer": "Découper le modèle volumétrique (STL/3MF) en couches horizontales successives et calculer les trajectoires d'extrusion de matière (G-code), le remplissage et les supports pour la machine.",
+        "correctAnswer": "Découper le modèle volumétrique (STL/3MF) en couches horizontales successives et calculer les trajectoires d'extrusion de matière (G-code), le remplissage et les supports pour la machine.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le trancheur traduit la géométrie mathématique 3D en instructions concrètes pas-à-pas pour l'imprimante : trajectoires de la buse chauffante, vitesse, débit de fil, structure interne (infill) et supports d'accroche."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Pour réussir l'impression d'un pion de jeu de société en PLA avec un compromis optimal entre qualité, solidité et temps d'impression, quelle recommandation technique du syllabus devez-vous appliquer ?",
+        "type": "qcm",
+        "userAnswer": "Utiliser une hauteur de couche entre 0,12 et 0,20 mm, orienter une surface plane sur le plateau pour assurer l'adhérence et minimiser les supports, et surveiller attentivement le dépôt des premières couches.",
+        "correctAnswer": "Utiliser une hauteur de couche entre 0,12 et 0,20 mm, orienter une surface plane sur le plateau pour assurer l'adhérence et minimiser les supports, et surveiller attentivement le dépôt des premières couches.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Une hauteur de couche de 0,12-0,20 mm offre un excellent compromis détails/temps. Une base plane plaquée au plateau garantit la stabilité, évite les décollements (crucial lors des premières couches) et limite le gaspillage de supports."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "Dans le cadre de l'Exercice 13 (Réalisation des pions de votre jeu de société), analysez votre démarche de conception : quelle méthode avez-vous privilégiée (modélisation géométrique directe sous Tinkercad ou génération visuelle IA via Gemini puis conversion 3D) et pourquoi ? Quelles contraintes d'imprimabilité avez-vous dû anticiper ou rectifier (base plane, épaisseur des parois, surplombs, taille du pion adaptée au plateau) ? Enfin, comment transposeriez-vous cette activité dans une classe de secondaire en FMTTN en valorisant la démarche d'essais-erreurs et l'évaluation critériée ?",
+        "type": "open",
+        "userAnswer": "Nous avons privilégié la modélisation géométrique directe sur le site plutôt que la génération visuelle par IA suivie d'une conversion 3D. Concevoir directement sur l'outil de modélisation permet d'éviter une étape de transformation supplémentaire.\nNous avons rencontré une contrainte majeure sur la taille, nos jetons s'avérant beaucoup trop hauts.\nValoriser la démarche d'essais-erreurs : Plutôt que de sanctionner un prototype trop haut, trop fin ou mal posé sur le plan de travail, on peut instaurer un cycle concevoir – tester / mesurer – analyser – ajuster (par exemple à l'aide d'une fiche de suivi des versions et d'impressions tests rapides ou de vérifications dimensionnelles). Les élèves comprennent ainsi que l'itération fait partie intégrante de la démarche de conception technique.",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Pour notre jeu de société, nous avons opté pour une approche hybride : nous avons d'abord généré un croquis de concept sous Gemini (petit robot avec chapeau), puis nous avons modélisé le pion directement dans Tinkercad afin de garantir une base circulaire stable de 25 mm et des parois suffisamment robustes sans porte-à-faux critique. Lors du tranchage sous Bambu Studio (hauteur de couche de 0,16 mm, remplissage 15%), nous avons vérifié que les bras ne nécessitaient pas de supports complexes susceptibles de dégrader la finition. En situation de classe en secondaire (FMTTN), cette activité permet d'inscrire les élèves dans une authentique démarche d'investigation : plutôt que d'attendre un objet parfait du premier coup, le premier prototype imprimé sert de révélateur des contraintes matérielles (solidité, équilibre, échelle par rapport aux cases du plateau). L'évaluation ne se focalise pas seulement sur l'esthétique du pion final, mais sur la grille critériée du syllabus : analyse du besoin, maîtrise du logiciel, rigueur des tests et capacité de l'élève à justifier ses choix d'amélioration technique et durable.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0598",
+    "userEmail": "e2303712@student.hech.be",
+    "userName": "Michael Jamar",
+    "moduleId": "03-5",
+    "quizId": "03-5",
+    "moduleTitle": "3.5 La démarche de conception itérative",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-12-10 18:24",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Quel principe essentiel caractérise la démarche de conception itérative dans le domaine des technologies numériques ?",
+        "type": "qcm",
+        "userAnswer": "Une première production n'est jamais définitive : elle constitue un prototype destiné à être testé auprès de véritables utilisateurs, analysé et progressivement amélioré.",
+        "correctAnswer": "Une première production n'est jamais définitive : elle constitue un prototype destiné à être testé auprès de véritables utilisateurs, analysé et progressivement amélioré.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'itération repose sur l'humilité du concepteur : c'est la confrontation au réel et l'observation des usages qui révèlent les forces et les faiblesses d'un produit."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Pourquoi les créateurs d'un jeu ou d'un site sont-ils généralement de mauvais évaluateurs de leur propre production ?",
+        "type": "qcm",
+        "userAnswer": "Parce qu'ils connaissent déjà la logique de leur création et ne perçoivent plus les incohérences, manques d'ergonomie ou consignes implicites qui bloquent un utilisateur candide.",
+        "correctAnswer": "Parce qu'ils connaissent déjà la logique de leur création et ne perçoivent plus les incohérences, manques d'ergonomie ou consignes implicites qui bloquent un utilisateur candide.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'œil du créateur compense inconsciemment les défauts : seul un utilisateur découvrant l'interface pour la première fois permet d'identifier les vrais obstacles."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Pourquoi est-il crucial d'outiller le recueil de données par un questionnaire structuré (ex : Google Forms) plutôt que de demander un simple « Qu'en pensez-vous ? » ?",
+        "type": "qcm",
+        "userAnswer": "Pour transformer des avis vagues ou de la politesse en données objectives critériées (compréhension, fluidité, pertinence) permettant d'arbitrer rationnellement les correctifs.",
+        "correctAnswer": "Pour transformer des avis vagues ou de la politesse en données objectives critériées (compréhension, fluidité, pertinence) permettant d'arbitrer rationnellement les correctifs.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Un questionnaire structuré permet de poser des questions fermées (échelles d'utilisabilité) et ouvertes précises pour hiérarchiser les priorités d'amélioration de la V2."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Quels niveaux élevés de la taxonomie de Bloom révisée sont mobilisés lorsqu'un groupe analyse les retours d'un test pour créer la version 2 de son projet ?",
+        "type": "qcm",
+        "userAnswer": "Les niveaux Analyser (décomposer les retours et déceler les causes), Évaluer (juger l'efficacité des solutions) et Créer (concevoir une version optimisée).",
+        "correctAnswer": "Les niveaux Analyser (décomposer les retours et déceler les causes), Évaluer (juger l'efficacité des solutions) et Créer (concevoir une version optimisée).",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'itération est un entraînement cognitif d'excellence : l'apprenant doit faire preuve de discernement critique et de créativité pour réinventer sa solution."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Dans la boucle itérative « Concevoir ➔ Tester ➔ Analyser ➔ Améliorer », quel est le statut accordé à l'erreur ou au bug ?",
+        "type": "qcm",
+        "userAnswer": "Un signal précieux et constructif qui fournit la matière première indispensable au perfectionnement de la production.",
+        "correctAnswer": "Un signal précieux et constructif qui fournit la matière première indispensable au perfectionnement de la production.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'erreur devient un levier d'apprentissage : chaque difficulté rencontrée par le joueur renseigne sur ce qui doit être clarifié dans les règles ou l'interface."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "En vous fondant sur l'Exercice 06 que vous avez mené (création du prototype Genially, test Google Forms par les pairs, analyse et version 2), quelles difficultés imprévues ont été mises en lumière par les testeurs ? Comment avez-vous sélectionné et appliqué les 3 améliorations majeures de la V2, et qu'avez-vous appris sur la posture d'écoute de l'utilisateur ?",
+        "type": "open",
+        "userAnswer": "La difficulté lorsqu'on crée un jeu est qu'on connaît déjà son fonctionnement. Certaines consignes ou mécaniques de jeu peuvent donc nous sembler évidentes alors qu'elles ne le sont pas pour l'utilisateur. C'est ce qu'on appelle le biais de l'expert.\n\nL'intérêt de faire tester le jeu sans intervenir est justement de mettre en évidence ces difficultés. Le questionnaire Google Forms permet ensuite de structurer les feedbacks selon différents critères plutôt que de se limiter à un avis général sur le jeu.\n\nPour construire la V2, je privilégierais trois types d'améliorations : la clarification des consignes, l'amélioration de l'ergonomie et la pertinence des feedbacks donnés aux élèves lorsqu'ils se trompent. L'idée est de prioriser les modifications qui ont un réel impact sur l'apprentissage plutôt que de se concentrer uniquement sur l'esthétique du jeu.\n\nCe que je retiens de cette démarche de conception itérative, c'est qu'il faut réussir à prendre du recul sur sa propre production. On ne conçoit pas un jeu pour soi, mais pour un public cible. L'erreur et les difficultés rencontrées par les utilisateurs deviennent donc des ressources permettant d'améliorer progressivement la production.",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "Lors du test de notre prototype Genially sur le tri des déchets, les retours des testeurs ont révélé que certaines consignes écrites étaient ignorées et que la zone de glisser-déposer manquait de visibilité. En tant que concepteurs, nous pensions que le jeu était limpide, mais l'analyse du Google Forms a objectivé ces incompréhensions. Pour la V2, nous avons retenu 3 améliorations : 1° Ajout d'une consigne audio courte, 2° Renforcement des contrastes visuels des poubelles de tri, 3° Feedback immédiat sonifié en cas d'erreur. Cette démarche apprend l'humilité didactique : enseigner et concevoir avec le numérique exige d'adapter en continu son dispositif en fonction des réactions effectives des apprenants.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0599",
+    "userEmail": "e2303712@student.hech.be",
+    "userName": "Michael Jamar",
+    "moduleId": "03-6",
+    "quizId": "03-6",
+    "moduleTitle": "3.6 Apprentissage expérientiel et peer learning",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-12-10 18:26",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon le cycle d'apprentissage expérientiel de David Kolb, quelle étape doit impérativement succéder à l'expérience concrète pour qu'il y ait véritable apprentissage ?",
+        "type": "qcm",
+        "userAnswer": "L'observation réflexive suivie de la conceptualisation abstraite, permettant de donner du sens à ce qui a été vécu et de formuler des règles générales.",
+        "correctAnswer": "L'observation réflexive suivie de la conceptualisation abstraite, permettant de donner du sens à ce qui a été vécu et de formuler des règles générales.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'action seule ne suffit pas : c'est le temps de recul réflexif ('Qu'avons-nous fait ? Pourquoi ?') qui transforme une manipulation en connaissance transférable."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Dans une classe fonctionnant en apprentissage entre pairs, quelle attitude doit adopter un étudiant lorsqu'un camarade sollicite son aide ?",
+        "type": "qcm",
+        "userAnswer": "Expliquer son raisonnement, guider le questionnement et amener son pair à trouver lui-même la solution.",
+        "correctAnswer": "Expliquer son raisonnement, guider le questionnement et amener son pair à trouver lui-même la solution.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Faire à la place de l'autre empêche l'apprentissage : en explicitant sa méthode, celui qui aide consolide ses propres savoirs tout en rendant son pair autonome."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Quel changement fondamental de posture le modèle de l'École 42 illustre-t-il pour l'enseignement du numérique ?",
+        "type": "qcm",
+        "userAnswer": "Le déplacement de la question 'Que dois-je mémoriser ?' vers 'Quel problème dois-je résoudre et comment mobiliser les ressources collectives pour y parvenir ?'.",
+        "correctAnswer": "Le déplacement de la question 'Que dois-je mémoriser ?' vers 'Quel problème dois-je résoudre et comment mobiliser les ressources collectives pour y parvenir ?'.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le modèle 42 valorise l'autonomie, l'enquête collective, le droit à l'erreur et l'entraide mutuelle sans cours magistraux magistro-centrés."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Lorsque les élèves travaillent en résolution de problème coopérative (ex : défi hardware), quel est le rôle prioritaire de l'enseignant ?",
+        "type": "qcm",
+        "userAnswer": "Agir comme facilitateur et observateur bienveillant, veillant à la sécurité, régulant les dynamiques de groupe et n'intervenant en étayage que si les ressources des pairs sont épuisées.",
+        "correctAnswer": "Agir comme facilitateur et observateur bienveillant, veillant à la sécurité, régulant les dynamiques de groupe et n'intervenant en étayage que si les ressources des pairs sont épuisées.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'enseignant n'est plus le détenteur monopolistique des réponses : il crée le cadre, encourage l'exploration et aide à formaliser le bilan final."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Pourquoi la confrontation d'idées différentes au sein d'un groupe d'élèves face à une panne informatique est-elle didactiquement féconde ?",
+        "type": "qcm",
+        "userAnswer": "Parce que devoir argumenter et défendre ses hypothèses oblige chaque élève à restructurer ses connaissances, à prendre conscience de ses erreurs et à construire une solution plus robuste.",
+        "correctAnswer": "Parce que devoir argumenter et défendre ses hypothèses oblige chaque élève à restructurer ses connaissances, à prendre conscience de ses erreurs et à construire une solution plus robuste.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le conflit sociocognitif est le moteur de l'apprentissage entre pairs : la divergence oblige à expliciter, confronter les preuves et progresser ensemble."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "À partir de votre participation au Défi Hardware (démontage, identification des composants et remontage d'une unité centrale), quelle énigme technique ou difficulté de remontage avez-vous résolue grâce à l'aide d'un pair ou à l'expérimentation collective ? En quoi cette manipulation concrète a-t-elle modifié votre compréhension de l'ordinateur par rapport à un cours purement magistral ?",
+        "type": "open",
+        "userAnswer": "Lors du remontage d'un ordinateur, connaître le nom et la fonction des composants ne suffit pas nécessairement à savoir comment les reconnecter. L'intérêt du travail entre pairs est de pouvoir confronter nos connaissances, formuler différentes hypothèses et expérimenter pour trouver une solution.\n\nCe que je trouve intéressant dans cette démarche, c'est qu'on ne découvre pas les composants de manière isolée. On comprend également les relations entre ceux-ci et leur rôle dans le fonctionnement global de l'ordinateur. Les connaissances prennent donc du sens à travers leur mobilisation dans une situation concrète.\n\nOn retrouve ici le cycle d'apprentissage expérientiel de Kolb : on part de l'expérience concrète, on analyse ce qu'on a réalisé, on conceptualise les apprentissages et on les réinvestit dans une nouvelle situation.\n\nAu niveau du peer learning, l'intérêt n'est pas simplement qu'un étudiant plus expérimenté résolve le problème à la place des autres, mais qu'il explicite son raisonnement afin que chacun puisse construire ses propres connaissances. On développe ainsi à la fois des compétences techniques, des stratégies de résolution de problèmes et une certaine autonomie.",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "Lors du Défi Hardware, notre groupe s'est heurté au branchement des connecteurs du panneau avant (bouton Power, LED, USB) sur la carte mère, ainsi qu'à l'insertion correcte des barrettes de RAM. Bloqués, nous avons sollicité un autre groupe qui nous a orientés vers les repères sérigraphiés de la carte mère et nous a expliqué le détrompeur de la RAM sans faire la manipulation à notre place. Cette expérience physique a transformé des concepts abstraits (carte mère, bus de données, pâte thermique) en réalités matérielles observables et tangibles, rendant l'architecture d'un PC compréhensible et démystifiée de manière bien plus pérenne qu'un schéma 2D sur transparent.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0600",
+    "userEmail": "e2303712@student.hech.be",
+    "userName": "Michael Jamar",
+    "moduleId": "03-7",
+    "quizId": "03-7",
+    "moduleTitle": "3.7 L'enseignement à distance",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-12-10 18:27",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Pourquoi concevoir un enseignement à distance ne peut-il pas se limiter à enregistrer son cours en amphi ou à déposer des documents PDF en ligne ?",
+        "type": "qcm",
+        "userAnswer": "Parce que l'absence de coprésence physique exige une scénarisation rigoureuse alternant ressources, activités guidées, temps d'interactions et rétroactions explicites.",
+        "correctAnswer": "Parce que l'absence de coprésence physique exige une scénarisation rigoureuse alternant ressources, activités guidées, temps d'interactions et rétroactions explicites.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "À distance, la simple mise à disposition de documents génère passivité et isolement : la scénarisation organise le rythme d'apprentissage et maintient l'engagement de l'étudiant."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Dans un dispositif de formation hybride ou à distance, quelle est la plus-value essentielle des séances synchrones (visioconférences en direct) ?",
+        "type": "qcm",
+        "userAnswer": "Privilégier les interactions dynamiques : répondre aux questions, débattre, résoudre des études de cas collaboratives et offrir des rétroactions formatives collectives.",
+        "correctAnswer": "Privilégier les interactions dynamiques : répondre aux questions, débattre, résoudre des études de cas collaboratives et offrir des rétroactions formatives collectives.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le temps synchrone est précieux : il doit être réservé aux échanges humains, à l'élucidation des incompréhensions et à la co-construction, les exposés pouvant être consultés en asynchrone."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Quelles sont les trois formes d'interactions indispensables à orchestrer pour rompre le sentiment d'isolement à distance ?",
+        "type": "qcm",
+        "userAnswer": "Interactions Étudiant ↔ Enseignant (étayage/feedback), Étudiant ↔ Étudiant (collaboration/pairs) et Étudiant ↔ Contenu (interactivité/tâches concrètes).",
+        "correctAnswer": "Interactions Étudiant ↔ Enseignant (étayage/feedback), Étudiant ↔ Étudiant (collaboration/pairs) et Étudiant ↔ Contenu (interactivité/tâches concrètes).",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'isolement ne provient pas de la distance géographique mais de la distance transactionnelle : nourrir ces 3 types d'interactions garantit la présence pédagogique."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Quelle est la cause majeure de décrochage d'un apprenant lors d'un travail autonome à distance ?",
+        "type": "qcm",
+        "userAnswer": "L'ambiguïté des consignes, l'absence de jalons temporels explicites et l'incertitude sur ce qui est attendu pour réussir la tâche.",
+        "correctAnswer": "L'ambiguïté des consignes, l'absence de jalons temporels explicites et l'incertitude sur ce qui est attendu pour réussir la tâche.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Sans enseignant à proximité pour reformuler oralement, une consigne floue génère anxiété et sentiment d'impuissance : les attentes doivent être chirurgicales et exemplifiées."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Pourquoi les rétroactions (feedbacks) régulières sont-elles encore plus cruciales à distance qu'en présentiel ?",
+        "type": "qcm",
+        "userAnswer": "Pour rassurer l'étudiant sur sa progression, corriger rapidement les représentations erronées et maintenir la motivation intrinsèque dans la durée.",
+        "correctAnswer": "Pour rassurer l'étudiant sur sa progression, corriger rapidement les représentations erronées et maintenir la motivation intrinsèque dans la durée.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le silence pédagogique est le pire ennemi du distanciel : un retour rapide et constructif donne à l'apprenant le sentiment d'exister et d'être accompagné."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "En analysant votre propre parcours sur cette plateforme numérique de Master 1 (arborescence des 6 catégories, modules progressifs, espace membre, quiz formatifs, fiches d'exercices avec documents Google Docs téléchargeables), évaluez comment les principes de scénarisation à distance ont été appliqués. Quels éléments ont facilité votre autonomie et quelle amélioration concrète proposeriez-vous pour enrichir votre apprentissage ?",
+        "type": "open",
+        "userAnswer": "Ce que je trouve intéressant dans cette plateforme, c'est qu'on ne retrouve pas simplement une succession de documents à lire. Le cours est scénarisé en différents modules dans lesquels on retrouve de la théorie, des exemples concrets, des activités pratiques et des évaluations formatives.\n\nAu niveau de l'autonomie, l'arborescence permet de se repérer facilement dans la matière et de revenir sur certaines notions en fonction de ses besoins. L'espace membre permet également de visualiser sa progression. Les quiz formatifs donnent quant à eux un feedback immédiat permettant d'identifier les connaissances qui nécessitent d'être retravaillées.\n\nL'amélioration que je proposerais serait d'exploiter davantage les résultats de ces évaluations pour personnaliser le parcours d'apprentissage. Par exemple, lorsqu'un étudiant commet une erreur dans un QCM, on pourrait lui proposer une explication ciblée, un renvoi vers la partie concernée du cours et une nouvelle question permettant de vérifier si la notion est désormais comprise.\n\nOn pourrait également développer davantage les interactions entre étudiants en leur permettant de partager leurs productions, de confronter leurs démarches et de recevoir des feedbacks de leurs pairs.\n\nL'idée est donc de ne pas simplement donner à l'étudiant la possibilité d'apprendre à son rythme, mais également de lui donner les ressources nécessaires pour réguler lui-même ses apprentissages.",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "La plateforme applique plusieurs principes clés de l'enseignement à distance : 1° Une scénarisation modulaire claire avec jalons progressifs et balises visuelles uniformes, 2° Une autonomie soutenue par l'accès immédiat aux documents officiels Google Docs (mode consultation/copie) et aux attendus critériés, 3° Une rétroaction immédiate via les QuizBox interactives à correction explicative et le tableau de bord de l'Espace Membre. Pour enrichir le dispositif, on pourrait envisager l'intégration d'un espace d'échange synchrone ou asynchrone entre pairs (forum de discussion par atelier) pour favoriser le co-débriefing et l'entraide communautaire.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0601",
+    "userEmail": "e2303712@student.hech.be",
+    "userName": "Michael Jamar",
+    "moduleId": "04-1",
+    "quizId": "04-1",
+    "moduleTitle": "4.1 Les éléments indispensables d'une préparation FMTTN",
+    "score": 9,
+    "totalPoints": 10,
+    "totalQuestions": 10,
+    "percentage": 90,
+    "submittedAt": "2026-12-10 18:28",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon le principe d'alignement constructif de Biggs appliqué à une leçon intégrant le numérique, que doit-on concevoir en premier ?",
+        "type": "qcm",
+        "userAnswer": "Les objectifs d'apprentissage visés et les critères d'évaluation de la maîtrise des élèves.",
+        "correctAnswer": "Les objectifs d'apprentissage visés et les critères d'évaluation de la maîtrise des élèves.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La technologie doit toujours découler de l'objectif pédagogique, jamais l'inverse. Choisir l'outil avant l'objectif est un écueil didactique fréquent."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Lors d'une évaluation sommative d'histoire ou de mathématiques, que risque-t-il d'arriver si l'outil numérique utilisé est totalement nouveau pour les élèves ?",
+        "type": "qcm",
+        "userAnswer": "On génère une surcharge cognitive et on risque d'évaluer la compétence technique sur l'outil plutôt que la compétence disciplinaire ciblée.",
+        "correctAnswer": "On génère une surcharge cognitive et on risque d'évaluer la compétence technique sur l'outil plutôt que la compétence disciplinaire ciblée.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'outil numérique ne doit pas constituer un obstacle instrumental parasite lors de l'évaluation d'un savoir disciplinaire."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Rédigez un objectif d'apprentissage opérationnel complet (avec verbe d'action observable, conditions et critères de réussite) intégrant une compétence numérique pour une classe de secondaire.",
+        "type": "open",
+        "userAnswer": "À l'issue de la leçon, l'élève de première secondaire sera capable d'identifier une situation de cyberharcèlement et de déterminer les comportements à adopter face à celle-ci.\n\nÀ partir de cinq situations fictives présentant des interactions sur les réseaux sociaux, et sans aide de l'enseignant, l'élève devra identifier les situations relevant du cyberharcèlement, justifier ses réponses à partir des caractéristiques vues au cours et proposer au moins deux comportements adaptés pour chaque situation de cyberharcèlement.\n\nL'objectif sera considéré comme atteint si l'élève identifie et justifie correctement au moins quatre situations sur cinq et propose des comportements pertinents face aux risques identifiés.",
+        "points": 3,
+        "maxPoints": 4,
+        "explanation": "Exemple : « À partir d'un corpus de 3 articles en ligne fournis sur un sujet scientifique, l'élève sera capable d'identifier au moins 2 arguments fiables et 1 fausse information en justifiant son choix par la vérification de la source et de la date de publication, avec un seuil de réussite de 100% sur la grille critériée. »",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0602",
+    "userEmail": "e2303712@student.hech.be",
+    "userName": "Michael Jamar",
+    "moduleId": "05",
+    "quizId": "05",
+    "moduleTitle": "5. Évaluer un cours de numérique",
+    "score": 18.5,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 93,
+    "submittedAt": "2026-12-10 18:31",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Dans le cadre du référentiel FMTTN, à partir de quoi l'évaluation didactique doit-elle être prioritairement pensée ?",
+        "type": "qcm",
+        "userAnswer": "À partir de la vérification de l'atteinte des attendus (ce que l'élève doit apprendre, démontrer et mobiliser).",
+        "correctAnswer": "À partir de la vérification de l'atteinte des attendus (ce que l'élève doit apprendre, démontrer et mobiliser).",
+        "isCorrect": true,
+        "points": 2,
+        "maxPoints": 2,
+        "explanation": "L'évaluation se fonde sur les résultats d'apprentissage (attendus du référentiel) et non sur les outils techniques mobilisés ou une simple conformité cosmétique."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Pourquoi les savoir-faire et les compétences numériques doivent-ils être prioritairement évalués en situation complexe (projets, défis, manipulations) plutôt que par un quiz théorique isolé ?",
+        "type": "qcm",
+        "userAnswer": "Parce qu'une compétence implique la mobilisation et la combinaison en contexte de plusieurs ressources (cognitives, techniques, critiques), ce qu'un QCM théorique ne peut mesurer.",
+        "correctAnswer": "Parce qu'une compétence implique la mobilisation et la combinaison en contexte de plusieurs ressources (cognitives, techniques, critiques), ce qu'un QCM théorique ne peut mesurer.",
+        "isCorrect": true,
+        "points": 2,
+        "maxPoints": 2,
+        "explanation": "Connaître une règle (savoir) ne garantit pas la capacité à la mobiliser dans l'action : l'évaluation en situation permet d'observer la démarche authentique et l'adaptation de l'élève face à un problème concret."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Pourquoi est-il insuffisant de demander à un élève de définir ce qu'est une « fake news » ou la « désinformation » pour évaluer ses compétences en éducation aux médias ?",
+        "type": "qcm",
+        "userAnswer": "Parce que l'éducation aux médias relève du développement d'une posture (réflexivité, esprit critique, discernement) qui se manifeste dans la justification de choix réels et non dans la récitation d'une définition.",
+        "correctAnswer": "Parce que l'éducation aux médias relève du développement d'une posture (réflexivité, esprit critique, discernement) qui se manifeste dans la justification de choix réels et non dans la récitation d'une définition.",
+        "isCorrect": true,
+        "points": 2,
+        "maxPoints": 2,
+        "explanation": "L'esprit critique est une posture : l'élève doit démontrer sa démarche de doute méthodique, de recoupement de sources et d'argumentation face à un contenu réel (analyses de cas, débats, portfolios)."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Selon le syllabus, quel est l'un des bénéfices majeurs de l'évaluation par les pairs pour l'élève évaluateur ?",
+        "type": "qcm",
+        "userAnswer": "En analysant le travail d'un camarade à l'aide de critères explicites, l'élève développe sa réflexivité et porte un regard plus critique sur sa propre production.",
+        "correctAnswer": "En analysant le travail d'un camarade à l'aide de critères explicites, l'élève développe sa réflexivité et porte un regard plus critique sur sa propre production.",
+        "isCorrect": true,
+        "points": 2,
+        "maxPoints": 2,
+        "explanation": "Évaluer autrui avec une grille critériée oblige l'apprenant à s'approprier les critères de réussite, ce qui stimule directement sa propre métacognition et son autorégulation."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Pour qu'un retour d'évaluation par les pairs soit véritablement formateur et actionnable avant la remise finale, quelle formulation doit-on privilégier ?",
+        "type": "qcm",
+        "userAnswer": "Fournir un retour qualitatif structuré : identifier au moins une réussite, un point précis d'amélioration et une proposition concrète de modification.",
+        "correctAnswer": "Fournir un retour qualitatif structuré : identifier au moins une réussite, un point précis d'amélioration et une proposition concrète de modification.",
+        "isCorrect": true,
+        "points": 2,
+        "maxPoints": 2,
+        "explanation": "Le triptyque formatif (une réussite, un axe de progression, une recommandation concrète) permet à l'élève récepteur de comprendre exactement comment réviser son prototype."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "Dans une grille critériée, quelle est la distinction fondamentale entre un « critère » et un « indicateur » ?",
+        "type": "qcm",
+        "userAnswer": "Le critère désigne la dimension générale de l'apprentissage évaluée (ex. esprit critique), tandis que les indicateurs précisent les comportements et éléments concrets directement observables (ex. vérifie les sources, compare les dates, repère les biais).",
+        "correctAnswer": "Le critère désigne la dimension générale de l'apprentissage évaluée (ex. esprit critique), tandis que les indicateurs précisent les comportements et éléments concrets directement observables (ex. vérifie les sources, compare les dates, repère les biais).",
+        "isCorrect": true,
+        "points": 2,
+        "maxPoints": 2,
+        "explanation": "Le critère pose la dimension évaluée (ex. autonomie, esprit critique) ; les indicateurs fournissent les preuves observables qui attestent de sa maîtrise concrète."
+      },
+      {
+        "questionId": "q7",
+        "questionText": "Quel principe garantit la cohérence didactique d'un dispositif d'évaluation dans une leçon FMTTN ?",
+        "type": "qcm",
+        "userAnswer": "La chaîne de concordance : Attendu du référentiel ➔ Activité d'apprentissage ➔ Situation d'évaluation ➔ Critère ➔ Indicateur ➔ Niveau de maîtrise.",
+        "correctAnswer": "La chaîne de concordance : Attendu du référentiel ➔ Activité d'apprentissage ➔ Situation d'évaluation ➔ Critère ➔ Indicateur ➔ Niveau de maîtrise.",
+        "isCorrect": true,
+        "points": 2,
+        "maxPoints": 2,
+        "explanation": "Une évaluation valide aligne étroitement l'attendu institutionnel, la tâche vécue en classe, le critère d'observation et les descripteurs qualitatifs de progression."
+      },
+      {
+        "questionId": "q8",
+        "questionText": "Dans le cadre d'un projet de création d'une capsule vidéo explicative en FMTTN, choisissez le critère « Qualité de la communication » ou « Autonomie ». Définissez pour ce critère 2 indicateurs observables concrets, puis rédigez les descripteurs pour 3 niveaux de maîtrise distincts (À renforcer / En développement / Maîtrisé).",
+        "type": "open",
+        "userAnswer": "Critère : Qualité de la communication\n\nIndicateurs observables :\n- L'élève organise les informations de manière logique en introduisant le concept, en l'expliquant et en proposant un exemple.\n- L'élève utilise un vocabulaire adapté au public cible et explique les termes techniques nécessaires à la compréhension du concept.\nNiveaux de maîtrise :\n\nÀ renforcer : Les informations sont présentées sans ordre logique. Plusieurs termes techniques sont utilisés sans explication, ce qui rend le message difficilement compréhensible pour le public cible.\n\nEn développement : Les informations suivent une structure identifiable, mais certaines idées sont mal articulées ou ne sont pas illustrées. Le vocabulaire est globalement adapté, même si certains termes techniques restent inexpliqués.\n\nMaîtrisé : Les informations sont organisées de manière logique. Le concept est introduit, expliqué et illustré par un exemple pertinent. Le vocabulaire est adapté au public cible et les termes techniques nécessaires sont explicités.\n\nL'idée est d'évaluer la capacité de l'élève à communiquer une information en fonction d'un destinataire, et non simplement la qualité esthétique ou technique de sa vidéo.",
+        "points": 4.5,
+        "maxPoints": 6,
+        "explanation": "Exemple pour le critère 'Qualité de la communication' :\\n- Indicateurs observables : 1. Clarté et intelligibilité de la prise de son (voix audible sans souffle ni saturation) ; 2. Pertinence du rythme et de la lisibilité des textes/schémas affichés à l'écran.\\n- Descripteurs par niveau :\\n  * À renforcer : Le son est inaudible ou saturé, le rythme trop rapide ou confus, les textes à l'écran sont illisibles ou absents.\\n  * En développement : Le son est compréhensible mais avec des bruits parasites ; les explications sont présentes mais le montage manque de fluidité ou les schémas restent surchargés.\\n  * Maîtrisé : Prise de son nette et articulée ; découpage dynamique et équilibré ; les incrustations visuelles complètent et renforcent efficacement le propos oral sans surcharge cognitive.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0603",
+    "userEmail": "e2303712@student.hech.be",
+    "userName": "Michael Jamar",
+    "moduleId": "05-1",
+    "quizId": "05-1",
+    "moduleTitle": "6.1 Ludopédagogie & Édumédias",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-12-10 18:46",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon le syllabus (notamment les travaux de l'Université de Bordeaux), qu'est-ce qui distingue une véritable démarche de ludopédagogie d'un simple habillage ludique ?",
+        "type": "qcm",
+        "userAnswer": "Les apprentissages doivent être construits à travers l'expérience de jeu elle-même, et non par un vernis superficiel plaqué sur un cours magistral.",
+        "correctAnswer": "Les apprentissages doivent être construits à travers l'expérience de jeu elle-même, et non par un vernis superficiel plaqué sur un cours magistral.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Pour qu'il y ait ludopédagogie, les savoirs et compétences doivent émerger organiquement des interactions et décisions requises par le jeu."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Dans Homo ludens (1938), quel principe fondamental Johan Huizinga met-il en évidence à propos de l'espace de jeu ?",
+        "type": "qcm",
+        "userAnswer": "Le jeu crée un espace-temps séparé de la vie ordinaire (« cercle magique »), régi par ses propres règles, où l'erreur est dédramatisée et permet d'expérimenter sans danger.",
+        "correctAnswer": "Le jeu crée un espace-temps séparé de la vie ordinaire (« cercle magique »), régi par ses propres règles, où l'erreur est dédramatisée et permet d'expérimenter sans danger.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le cercle magique suspend temporairement les conséquences du réel, autorisant l'essai, le tâtonnement et la liberté d'action."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Quelles sont les 4 grandes catégories d'attitudes ludiques définies par Roger Caillois ?",
+        "type": "qcm",
+        "userAnswer": "Agôn (compétition), Alea (hasard), Mimicry (simulation/rôle) et Ilinx (vertige/rupture de perception).",
+        "correctAnswer": "Agôn (compétition), Alea (hasard), Mimicry (simulation/rôle) et Ilinx (vertige/rupture de perception).",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Caillois distingue ces 4 attitudes et les articule entre Paidia (spontanéité libre) et Ludus (règles et discipline construite)."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Comment la situation de jeu favorise-t-elle le traitement positif de l'erreur dans l'apprentissage ?",
+        "type": "qcm",
+        "userAnswer": "En intégrant l'erreur comme une information utile au sein d'une boucle authentique : décision → conséquence immédiate → analyse → régulation.",
+        "correctAnswer": "En intégrant l'erreur comme une information utile au sein d'une boucle authentique : décision → conséquence immédiate → analyse → régulation.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Dans un jeu, perdre une manche n'est pas un stigmate d'incompétence : c'est un feedback immédiat qui pousse à comprendre le système."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Pourquoi le syllabus précise-t-il qu'il faut rejeter l'équation simpliste « jeu = motivation = meilleur apprentissage » ?",
+        "type": "qcm",
+        "userAnswer": "Parce que le jeu ne produit aucun effet d'apprentissage sans un alignement didactique rigoureux entre mécanismes, objectifs, consignes et phase de débriefing.",
+        "correctAnswer": "Parce que le jeu ne produit aucun effet d'apprentissage sans un alignement didactique rigoureux entre mécanismes, objectifs, consignes et phase de débriefing.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le jeu n'est pas magique en soi : sans ingénierie pédagogique pensée et sans débriefing réflexif formalisé, il reste une récréation vide de sens didactique."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "En vous appuyant sur les concepts de Huizinga (cercle magique) et de Caillois (Agôn, Alea, Mimicry, Ilinx), analysez comment vous envisagez de concevoir votre jeu sur l'éducation aux médias. Pourquoi placer l'étudiant dans la posture de créateur de jeu est-il pédagogiquement plus puissant que de simplement le faire jouer ?",
+        "type": "open",
+        "userAnswer": "Dans le cadre de notre Cluedo sur le cyberharcèlement, l'idée est de placer les élèves dans une situation d'enquête. Le cercle magique de Huizinga nous permet ici d'aborder des situations sensibles à travers un espace fictif dans lequel les élèves peuvent expérimenter, formuler des hypothèses et se tromper sans être directement confrontés aux conséquences d'une situation réelle de cyberharcèlement.\n\nAu niveau des catégories de Caillois, on retrouve principalement l'Agôn à travers la compétition entre les enquêteurs, l'Alea à travers le hasard lié à la distribution des cartes et le Mimicry à travers le rôle d'enquêteur incarné par le joueur. L'Ilinx n'est pas particulièrement mobilisé dans notre jeu. Il n'est d'ailleurs pas nécessaire de mobiliser les quatre catégories pour construire un jeu pertinent.\n\nL'enjeu est de faire en sorte que les mécaniques du jeu participent directement aux apprentissages. Pour résoudre l'enquête, l'élève est amené à mobiliser des connaissances liées aux différentes formes de cyberharcèlement. Le débriefing permet ensuite d'expliciter ces connaissances et de les transférer vers des situations réelles.\n\nEn tant que concepteur, on doit aller plus loin que le simple fait de mobiliser ces connaissances. On doit réfléchir à la manière dont on va les faire mobiliser par les autres, anticiper leurs difficultés, construire des mécaniques pertinentes, tester notre production et l'améliorer.\n\nOn mobilise donc des niveaux cognitifs plus élevés de la taxonomie de Bloom, notamment analyser, évaluer et créer. L'intérêt est de passer d'une posture de joueur à une posture de concepteur capable de justifier ses choix ludiques et didactiques.",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "Passer de la posture de joueur à celle de créateur inverse le rapport au savoir : l'étudiant ne subit plus des règles préétablies, il doit modéliser la complexité d'un enjeu d'éducation aux médias (infox, algorithmes, bulles de filtres) sous forme de mécanismes interactifs cohérents. Par exemple, mobiliser l'Agôn (défi critique entre joueurs) ou la Mimicry (incarner un journaliste vs un propagateur de rumeurs) dans le cadre d'un cercle magique protégé force les concepteurs à décomposer les notions didactiques, à anticiper les incompréhensions d'autrui et à formaliser une ingénierie de règles rigoureuse.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0604",
+    "userEmail": "e2303712@student.hech.be",
+    "userName": "Michael Jamar",
+    "moduleId": "07",
+    "quizId": "07",
+    "moduleTitle": "6.3 La photographie & composition visuelle",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-12-10 18:47",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "En droit belge et européen (RGPD), dans quelle condition peut-on photographier et diffuser l'image d'une personne sans son autorisation écrite préalable ?",
+        "type": "qcm",
+        "userAnswer": "Lorsque la personne se trouve fortuitement dans une vue d'ensemble d'un lieu public lors d'un événement d'actualité ou d'une manifestation publique, sans être isolée ni visée au premier plan de façon préjudiciable.",
+        "correctAnswer": "Lorsque la personne se trouve fortuitement dans une vue d'ensemble d'un lieu public lors d'un événement d'actualité ou d'une manifestation publique, sans être isolée ni visée au premier plan de façon préjudiciable.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La jurisprudence reconnaît une exception pour le droit à l'information et les vues d'ensemble de foules, à condition que le cadrage n'individualise pas la personne de manière abusive."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Quel est le rôle technique et visuel de la règle des tiers dans la composition d'une image ?",
+        "type": "qcm",
+        "userAnswer": "Découper le cadre par deux lignes horizontales et deux lignes verticales pour positionner les points d'intérêt sur les lignes de force et dynamiser la lecture visuelle.",
+        "correctAnswer": "Découper le cadre par deux lignes horizontales et deux lignes verticales pour positionner les points d'intérêt sur les lignes de force et dynamiser la lecture visuelle.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La règle des tiers rompt avec la symétrie statique du centrage pour créer un parcours visuel dynamique guidant l'œil vers les points d'accroche."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "En quoi consiste le surcadrage et quel effet esthétique et sémiotique permet-il de produire ?",
+        "type": "qcm",
+        "userAnswer": "Utiliser un élément de l'environnement (embrasure de porte, arche, feuillage, fenêtre) pour encadrer le sujet à l'intérieur de l'image, créant de la profondeur et focalisant le regard.",
+        "correctAnswer": "Utiliser un élément de l'environnement (embrasure de porte, arche, feuillage, fenêtre) pour encadrer le sujet à l'intérieur de l'image, créant de la profondeur et focalisant le regard.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le surcadrage structure la composition en isolant le sujet et en créant une impression de tableau dans le tableau qui théâtralise la scène."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Que désigne la notion d'« instant prégnant » en photographie et en analyse d'image ?",
+        "type": "qcm",
+        "userAnswer": "Le moment unique où les éléments spatiaux, les gestes et la lumière s'alignent pour synthétiser et exprimer toute la tension et le sens de l'action.",
+        "correctAnswer": "Le moment unique où les éléments spatiaux, les gestes et la lumière s'alignent pour synthétiser et exprimer toute la tension et le sens de l'action.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Hérité de Lessing et magnifié par Cartier-Bresson, l'instant prégnant fige le moment décisif qui résume le passé et annonce le futur de la scène."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Selon la Gestalt-théorie présentée dans le syllabus, comment notre cerveau appréhende-t-il une image complexe ?",
+        "type": "qcm",
+        "userAnswer": "Le tout est perçu comme différent de la simple somme des parties : le cerveau comble les manques et reconstruit une structure globale dotée de sens.",
+        "correctAnswer": "Le tout est perçu comme différent de la simple somme des parties : le cerveau comble les manques et reconstruit une structure globale dotée de sens.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La théorie de la forme (Gestalt) démontre que notre perception organise spontanément les stimuli visuels en touts cohérents (comme le fusil reconstitué avec des ossements)."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "Dans le cadre de l'Exercice 10, parmi les 6 techniques de composition réalisées (surcadrage, tiers, regard, instant prégnant, opposition, analogie), choisissez celle qui a le plus renforcé votre message critique sur la société numérique. Décrivez votre cliché (mise en scène, sujet) et justifiez l'effet produit sur le spectateur.",
+        "type": "open",
+        "userAnswer": "La technique que je trouve la plus intéressante est celle de l'opposition. On peut mettre en scène deux groupes d'élèves dans un même espace. D'un côté, des élèves discutent entre eux et, de l'autre, des élèves sont physiquement proches, mais chacun regarde son téléphone.\n\nL'idée est de mettre en évidence un paradoxe du numérique : il nous permet de communiquer avec des personnes à distance, mais peut également nous éloigner des personnes qui se trouvent directement à côté de nous.\n\nCe qui donne du sens à la photographie, c'est la relation entre les deux situations. Prises séparément, elles n'ont pas nécessairement la même puissance communicative. C'est leur opposition au sein d'une même image qui amène le spectateur à s'interroger sur ses propres pratiques numériques.\n\nL'intérêt de cet exercice est également de comprendre qu'une photographie n'est pas simplement une représentation du réel. À travers ses choix de cadrage, de composition et de mise en scène, le photographe construit un message et influence la manière dont le spectateur perçoit la réalité.",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Nous avons mobilisé l'opposition dans l'image et le jeu sur le regard pour dénoncer l'isolement provoqué par l'hyperconnexion. Au premier plan, un adolescent est absorbé par la lumière bleue de son smartphone dans une posture prostrée ; en arrière-plan flou mais identifiable, un groupe d'amis rit autour d'une table sans qu'il ne lève les yeux. L'opposition entre la lumière froide de l'écran et la chaleur du groupe crée un contraste émotionnel saisissant : le cadrage ne documente pas simplement un fait, il met en tension visuelle l'illusion de connexion numérique face à la rupture du lien social réel.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0605",
+    "userEmail": "e2303712@student.hech.be",
+    "userName": "Michael Jamar",
+    "moduleId": "08",
+    "quizId": "08",
+    "moduleTitle": "6.4 Créer des cartes et supports de jeu avec l'IA",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-12-10 18:50",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon le syllabus, comment l'intelligence artificielle générative doit-elle être considérée lors de la création de supports pédagogiques et de jeux ?",
+        "type": "qcm",
+        "userAnswer": "Comme un outil d'assistance à la conception, l'enseignant devant conserver la maîtrise des objectifs, des contenus, de la progression et des choix didactiques.",
+        "correctAnswer": "Comme un outil d'assistance à la conception, l'enseignant devant conserver la maîtrise des objectifs, des contenus, de la progression et des choix didactiques.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'IA fournit une matière première brute ; l'enjeu didactique réside dans la maîtrise humaine des intentions pédagogiques et des arbitrages de contenu."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Pourquoi est-il fortement recommandé de « saucissonner la matière » plutôt que de demander à ChatGPT de générer l'ensemble des règles ou des cartes en un seul prompt ?",
+        "type": "qcm",
+        "userAnswer": "Pour conserver le contrôle cognitif sur le contenu, vérifier chaque unité séparément et éviter qu'une production massive ne devienne confuse ou sujette aux hallucinations.",
+        "correctAnswer": "Pour conserver le contrôle cognitif sur le contenu, vérifier chaque unité séparément et éviter qu'une production massive ne devienne confuse ou sujette aux hallucinations.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le découpage en unités identifiées permet d'ajuster précisément chaque bloc (objectifs, mécaniques, rédaction) avant d'harmoniser l'ensemble."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Dans le cadre de la création visuelle des cartes de jeu, que permet spécifiquement l'approche multimodale avec Google Gemini ?",
+        "type": "qcm",
+        "userAnswer": "Partir d'une image existante (croquis, photo, gabarit), en analyser les caractéristiques visuelles et demander des transformations, des variations stylistiques ou de nouvelles propositions ciblées.",
+        "correctAnswer": "Partir d'une image existante (croquis, photo, gabarit), en analyser les caractéristiques visuelles et demander des transformations, des variations stylistiques ou de nouvelles propositions ciblées.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le multimodal permet d'alimenter l'IA avec ses propres références visuelles pour orienter précisément le rendu graphique souhaité."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Pourquoi une image brute générée par IA ne constitue-t-elle que rarement un produit final directement exploitable pour un jeu de cartes ?",
+        "type": "qcm",
+        "userAnswer": "Parce que l'IA produit une matière première visuelle brute qui nécessite recadrage, détourage, hiérarchie typographique, harmonisation de la charte et gabarit d'impression.",
+        "correctAnswer": "Parce que l'IA produit une matière première visuelle brute qui nécessite recadrage, détourage, hiérarchie typographique, harmonisation de la charte et gabarit d'impression.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Canva assure la finalisation ergonomique et éditoriale : calibrage aux formats réels de cartes, contrastes, ajout de pictogrammes et lisibilité des textes."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Pour maintenir la cohérence visuelle d'un personnage de jeu à travers différentes cartes et postures, quelle démarche le syllabus préconise-t-il ?",
+        "type": "qcm",
+        "userAnswer": "Établir une fiche d'identité visuelle détaillée (physique, tenue, palette de couleurs, accessoires, style) et la réutiliser comme ancrage permanent, éventuellement via un agent dédié (Gem ou Mistral).",
+        "correctAnswer": "Établir une fiche d'identité visuelle détaillée (physique, tenue, palette de couleurs, accessoires, style) et la réutiliser comme ancrage permanent, éventuellement via un agent dédié (Gem ou Mistral).",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'ancrage d'une fiche d'identité descriptive et la conservation d'images de référence réduisent les dérives stylistiques inhérentes aux modèles génératifs."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "À partir de votre travail de conception des cartes, du logo et du manuel de règles de votre jeu (Exercice 11), quelles difficultés majeures avez-vous rencontrées dans l'interaction avec les outils d'IA (ex : hallucinations textuelles de ChatGPT, incohérences visuelles de Gemini, contraintes de cadrage dans Canva) ? Comment vos ajustements successifs de prompts et vos choix de mise en page ont-ils permis de transformer cette matière brute générée en supports ludo-pédagogiques rigoureux et jouables ?",
+        "type": "open",
+        "userAnswer": "La principale difficulté que j'ai rencontrée avec l'IA est de maintenir une cohérence graphique entre les différentes productions. Pour notre Cluedo sur le cyberharcèlement, nous avons notamment rencontré des problèmes au niveau des proportions, de la perspective, du mobilier et de l'homogénéité du style pixel art.\n\nPour résoudre ces problèmes, j'ai progressivement découpé le travail en plusieurs unités. Plutôt que de demander à l'IA de générer l'ensemble du plateau en une seule fois, j'ai travaillé séparément sur les différentes salles et les éléments graphiques. On retrouve ici le principe de « saucissonner la matière ». Cela permet de garder davantage de contrôle sur la production et de modifier certains éléments sans devoir recommencer l'ensemble du travail.\n\nJ'ai également utilisé Inkscape pour retravailler les productions générées, notamment en séparant les éléments graphiques afin de pouvoir les déplacer et les redimensionner indépendamment. L'idée était de conserver une cohérence visuelle tout en respectant les contraintes matérielles d'impression et les mécaniques du jeu.\n\nCe que je retiens de cette expérience, c'est que la qualité esthétique d'une production générée par IA ne garantit ni sa jouabilité ni sa pertinence pédagogique. Il faut constamment confronter les résultats obtenus aux objectifs d'apprentissage et aux besoins des joueurs.\n\nL'IA reste donc un outil d'assistance à la conception. C'est au concepteur de définir les contraintes, d'analyser les productions, de réguler ses demandes et de conserver la maîtrise des choix graphiques, ergonomiques et didactiques.",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Lors de la conception de notre jeu, nous avons d'abord été confrontés à des règles trop génériques produites par ChatGPT, qui omettait certaines conditions de victoire. Nous avons appliqué la méthode du saucissonnement en lui faisant rédiger chaque phase de tour isolément, puis en reformulant nous-mêmes les cas litigieux. Côté cartes, Gemini modifiait constamment le style de notre personnage enquêteur ; nous avons stabilisé une fiche d'identité visuelle (3D cartoon, veste jaune, loupe) et importé les fonds sous Canva pour harmoniser les bordures et les cartouches de texte. Ce processus a montré que l'IA ne remplace pas l'intention pédagogique : elle accélère la création graphique et textuelle mais exige un arbitrage critique permanent sur la jouabilité et la clarté des consignes.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0606",
+    "userEmail": "e2303712@student.hech.be",
+    "userName": "Michael Jamar",
+    "moduleId": "09-1",
+    "quizId": "09-1",
+    "moduleTitle": "6.5 Fabriquer le plateau de jeu avec la découpeuse laser",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-12-10 18:52",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon le syllabus, pourquoi la découpeuse laser constitue-t-elle un outil particulièrement pertinent dans le cadre du cours de FMTTN (Formation Manuelle, Technique, Technologique et Numérique) ?",
+        "type": "qcm",
+        "userAnswer": "Parce qu'elle se situe précisément à l'intersection des dimensions manuelle, technique, technologique et numérique, transformant l'élève de simple consommateur en concepteur et producteur à travers une démarche de résolution de problème.",
+        "correctAnswer": "Parce qu'elle se situe précisément à l'intersection des dimensions manuelle, technique, technologique et numérique, transformant l'élève de simple consommateur en concepteur et producteur à travers une démarche de résolution de problème.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La découpeuse laser concrétise l'articulation FMTTN : l'élève part d'un besoin réel, conçoit numériquement, calibre des paramètres physiques et analyse le résultat tangible."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Pourquoi le syllabus préconise-t-il une étape de vectorisation dans VectorCraft (Suite ArtCraft) plutôt que d'envoyer directement l'image PNG exportée de Canva à la découpeuse laser ?",
+        "type": "qcm",
+        "userAnswer": "Parce qu'une image PNG matricielle est constituée d'une grille fixe de pixels, alors qu'une découpeuse laser travaille avec une précision géométrique optimale à partir de tracés vectoriels définis mathématiquement (chemins de découpe et contours).",
+        "correctAnswer": "Parce qu'une image PNG matricielle est constituée d'une grille fixe de pixels, alors qu'une découpeuse laser travaille avec une précision géométrique optimale à partir de tracés vectoriels définis mathématiquement (chemins de découpe et contours).",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le laser suit des coordonnées vectorielles continues (chemins) pour couper ou graver avec netteté, contrairement aux pixels d'une image matricielle qui créent des contours flous ou crénelés."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Dans le logiciel de pilotage LightBurn, quel procédé technique permet de signifier à la machine quels éléments doivent être découpés et lesquels doivent être gravés sur le plateau de jeu ?",
+        "type": "qcm",
+        "userAnswer": "L'assignation de calques de couleurs différentes (ex. Noir pour la gravure des textes/illustrations, Rouge pour la découpe du contour extérieur et Bleu pour les perçages).",
+        "correctAnswer": "L'assignation de calques de couleurs différentes (ex. Noir pour la gravure des textes/illustrations, Rouge pour la découpe du contour extérieur et Bleu pour les perçages).",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Dans LightBurn, chaque couleur de calque correspond à un mode d'opération distinct (Cut, Scan/Fill) avec ses propres réglages de vitesse, puissance et nombre de passages."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Pourquoi est-il impératif de paramétrer l'ordre des opérations pour effectuer la gravure des éléments graphiques AVANT la découpe du contour extérieur du plateau ?",
+        "type": "qcm",
+        "userAnswer": "Parce que si le plateau était découpé en premier, la pièce détachée risquerait de bouger, de vibrer ou de basculer sur le nid d'abeille, ruinant la précision des gravures ultérieures.",
+        "correctAnswer": "Parce que si le plateau était découpé en premier, la pièce détachée risquerait de bouger, de vibrer ou de basculer sur le nid d'abeille, ruinant la précision des gravures ultérieures.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La pièce doit rester solidaire de la plaque brute pour conserver une stabilité parfaite pendant que la tête laser exécute les gravures fines et les perçages intérieurs."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Quelle double précaution méthodologique le syllabus recommande-t-il avant de lancer la fabrication définitive d'un plateau A3 à la découpeuse laser ?",
+        "type": "qcm",
+        "userAnswer": "Utiliser la fonction Preview pour simuler les trajectoires et temps d'exécution, puis réaliser un test préliminaire sur une chute du même matériau pour valider le triplet vitesse/puissance/passes.",
+        "correctAnswer": "Utiliser la fonction Preview pour simuler les trajectoires et temps d'exécution, puis réaliser un test préliminaire sur une chute du même matériau pour valider le triplet vitesse/puissance/passes.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La simulation numérique (Preview) évite les erreurs de parcours et le test sur chute permet d'ajuster expérimentalement la gravure et la découpe en fonction des réactions réelles du matériau."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "Dans le cadre de l'Exercice 12 (Réalisation du plateau de jeu à la découpeuse laser), analysez votre démarche : comment avez-vous structuré votre plateau sous Canva pour qu'il fonctionne comme une interface lisible (cases, zones cartes, marges techniques) ? Quelles difficultés avez-vous rencontrées lors de la vectorisation sous VectorCraft ou du paramétrage sous LightBurn (calques découpe/gravure, gestion de l'échelle A3, essais sur chutes) ? Enfin, comment exploiteriez-vous cette situation d'apprentissage avec des élèves en valorisant la démarche d'essais-erreurs ?",
+        "type": "open",
+        "userAnswer": "Pour notre Cluedo sur le cyberharcèlement, j'ai d'abord construit la structure du plateau indépendamment de son esthétique. J'ai travaillé à partir d'une grille de 25 × 25 cases sur laquelle j'ai organisé les salles, les couloirs, les points de départ et les passages secrets. L'idée était de penser le plateau comme une interface permettant au joueur de comprendre rapidement les déplacements et les interactions possibles.\n\nJ'ai principalement travaillé avec Inkscape et des fichiers SVG. L'intérêt du format vectoriel est de pouvoir modifier les dimensions du plateau et de ses différents éléments sans perte de qualité. La principale difficulté était de conserver une cohérence entre les illustrations, les proportions des salles et les contraintes imposées par les mécaniques du jeu.\n\nPour une fabrication à la découpeuse laser, il faut également prendre en compte la séparation des calques de gravure et de découpe, le respect des dimensions ainsi que l'ordre des opérations. La simulation Preview et les essais sur des chutes permettent de vérifier ces différents paramètres avant la fabrication définitive.\n\nAu niveau pédagogique, je trouve intéressant de faire expérimenter les élèves sur les relations entre la vitesse, la puissance du laser et le nombre de passages, dans les limites des paramètres de sécurité autorisés. Plutôt que de leur fournir directement tous les réglages, on peut leur demander de formuler des hypothèses, d'observer les résultats et d'ajuster leurs paramètres.\n\nOn s'inscrit ainsi dans une démarche de conception itérative dans laquelle l'erreur devient une source d'information. L'objectif n'est pas simplement de fabriquer un objet, mais de comprendre le processus qui permet de passer d'une conception numérique à une production physique.",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Pour notre jeu, nous avons conçu un plateau A3 horizontal sous Canva en intégrant des marges de sécurité de 10 mm et des emplacements réservés pour les cartes de jeu. Lors du passage sous VectorCraft, la fonction Image Trace en mode noir et blanc a nécessité d'ajuster le seuil et le lissage pour épurer les détails pour éviter un crénelage excessif du bois. Dans LightBurn, nous avons séparé les éléments en deux calques : calque noir en mode remplissage (vitesse 300 mm/s, puissance 20%) pour graver le logo et le parcours, et calque rouge en mode ligne (vitesse 15 mm/s, puissance 80%, 2 passes) pour découper les contours extérieurs. Le test sur une chute de MDF 3 mm a révélé de légères traces de brûlure que nous avons atténuées en augmentant la vitesse. En classe de secondaire (FMTTN), cette démarche transforme l'erreur en levier pédagogique : tester sur chute permet aux élèves de confronter le modèle virtuel aux contraintes physiques réelles de la matière.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0607",
+    "userEmail": "e2303712@student.hech.be",
+    "userName": "Michael Jamar",
+    "moduleId": "09",
+    "quizId": "09",
+    "moduleTitle": "6.6 Concevoir les pions à l'imprimante 3D",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-12-10 18:54",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon le syllabus et les théories de Seymour Papert, quelle est la plus-value pédagogique centrale de l'introduction de l'impression 3D dans le cours de didactique du numérique (référentiel FMTTN) ?",
+        "type": "qcm",
+        "userAnswer": "Permettre aux élèves de passer du statut de simples consommateurs/utilisateurs à celui de concepteurs et fabricants, en confrontant leurs hypothèses à des objets physiques tangibles dans une démarche itérative.",
+        "correctAnswer": "Permettre aux élèves de passer du statut de simples consommateurs/utilisateurs à celui de concepteurs et fabricants, en confrontant leurs hypothèses à des objets physiques tangibles dans une démarche itérative.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'impression 3D concrétise le constructionnisme de Papert : fabriquer un objet réel force l'élève à analyser un besoin, décomposer le problème, tester un prototype et itérer sur ses erreurs."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Lors de la phase de conception du modèle de pion, quelles sont les caractéristiques distinctives entre la modélisation directe sous Tinkercad et la génération d'image via Gemini suivie d'une conversion 3D ?",
+        "type": "qcm",
+        "userAnswer": "Tinkercad permet de contrôler directement la géométrie exacte, les dimensions et les assemblages de formes élémentaires, tandis que Gemini favorise l'idéation rapide de formes organiques et cartoon mais nécessite une étape ultérieure de conversion 2D vers 3D.",
+        "correctAnswer": "Tinkercad permet de contrôler directement la géométrie exacte, les dimensions et les assemblages de formes élémentaires, tandis que Gemini favorise l'idéation rapide de formes organiques et cartoon mais nécessite une étape ultérieure de conversion 2D vers 3D.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Tinkercad offre une maîtrise volumétrique et dimensionnelle précise (formes solides, perçages), alors que l'IA générative apporte une richesse créative visuelle dont la faisabilité 3D reste à convertir et à vérifier."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Pourquoi un modèle 3D généré à partir d'une image 2D (via Studio 3D EduFog, Hunyuan3D ou Meshy) ne peut-il pas être envoyé aveuglément à l'impression sans inspection préalable ?",
+        "type": "qcm",
+        "userAnswer": "Parce qu'il faut impérativement distinguer la ressemblance visuelle, la qualité géométrique (continuité, absence de trous) et l'imprimabilité physique (parois fines, maillage étanche, surfaces planes d'appui).",
+        "correctAnswer": "Parce qu'il faut impérativement distinguer la ressemblance visuelle, la qualité géométrique (continuité, absence de trous) et l'imprimabilité physique (parois fines, maillage étanche, surfaces planes d'appui).",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Une IA estime ou devine les volumes non visibles. Le modèle virtuel peut paraître réussi à l'écran tout en présentant des défauts majeurs (coques ouvertes, parties flottantes, parois infimes) rendant l'impression impossible."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Quelle est la fonction exacte d'un logiciel de tranchage (tel que Bambu Studio au pôle TechnoP de la HECh, PrusaSlicer ou Cura) dans la chaîne de fabrication additive ?",
+        "type": "qcm",
+        "userAnswer": "Découper le modèle volumétrique (STL/3MF) en couches horizontales successives et calculer les trajectoires d'extrusion de matière (G-code), le remplissage et les supports pour la machine.",
+        "correctAnswer": "Découper le modèle volumétrique (STL/3MF) en couches horizontales successives et calculer les trajectoires d'extrusion de matière (G-code), le remplissage et les supports pour la machine.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le trancheur traduit la géométrie mathématique 3D en instructions concrètes pas-à-pas pour l'imprimante : trajectoires de la buse chauffante, vitesse, débit de fil, structure interne (infill) et supports d'accroche."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Pour réussir l'impression d'un pion de jeu de société en PLA avec un compromis optimal entre qualité, solidité et temps d'impression, quelle recommandation technique du syllabus devez-vous appliquer ?",
+        "type": "qcm",
+        "userAnswer": "Utiliser une hauteur de couche entre 0,12 et 0,20 mm, orienter une surface plane sur le plateau pour assurer l'adhérence et minimiser les supports, et surveiller attentivement le dépôt des premières couches.",
+        "correctAnswer": "Utiliser une hauteur de couche entre 0,12 et 0,20 mm, orienter une surface plane sur le plateau pour assurer l'adhérence et minimiser les supports, et surveiller attentivement le dépôt des premières couches.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Une hauteur de couche de 0,12-0,20 mm offre un excellent compromis détails/temps. Une base plane plaquée au plateau garantit la stabilité, évite les décollements (crucial lors des premières couches) et limite le gaspillage de supports."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "Dans le cadre de l'Exercice 13 (Réalisation des pions de votre jeu de société), analysez votre démarche de conception : quelle méthode avez-vous privilégiée (modélisation géométrique directe sous Tinkercad ou génération visuelle IA via Gemini puis conversion 3D) et pourquoi ? Quelles contraintes d'imprimabilité avez-vous dû anticiper ou rectifier (base plane, épaisseur des parois, surplombs, taille du pion adaptée au plateau) ? Enfin, comment transposeriez-vous cette activité dans une classe de secondaire en FMTTN en valorisant la démarche d'essais-erreurs et l'évaluation critériée ?",
+        "type": "open",
+        "userAnswer": "Pour notre Cluedo sur le cyberharcèlement, l'intérêt de l'IA est de pouvoir générer rapidement des concepts visuels cohérents avec l'univers graphique du jeu. La modélisation 3D permet ensuite de retravailler ces concepts en fonction des contraintes techniques liées à l'impression.\n\nIl faut notamment distinguer la ressemblance visuelle, la qualité géométrique et l'imprimabilité physique. Un pion peut être très réussi visuellement sans pour autant être imprimable ou adapté aux mécaniques du jeu. Il faut prendre en compte les dimensions des cases du plateau, la stabilité du socle, l'épaisseur des différents éléments et les éventuels surplombs.\n\nDans ma propre classe, je partirais d'un cahier des charges comportant différentes contraintes fonctionnelles. Les élèves devraient concevoir un premier prototype, le tester, identifier ses défauts et apporter des modifications en fonction des résultats obtenus.\n\nAu niveau de l'évaluation critériée, je ne me limiterais pas à la qualité du produit final. J'évaluerais également l'analyse du besoin, le respect des contraintes, la démarche d'expérimentation et la capacité à justifier les améliorations apportées.\n\nOn retrouve ici le constructionnisme de Papert et la démarche de conception itérative. L'objet physique permet à l'élève de confronter ses hypothèses à la réalité. L'erreur devient alors une ressource permettant de faire évoluer sa conception plutôt qu'un simple échec.",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Pour notre jeu de société, nous avons opté pour une approche hybride : nous avons d'abord généré un croquis de concept sous Gemini (petit robot avec chapeau), puis nous avons modélisé le pion directement dans Tinkercad afin de garantir une base circulaire stable de 25 mm et des parois suffisamment robustes sans porte-à-faux critique. Lors du tranchage sous Bambu Studio (hauteur de couche de 0,16 mm, remplissage 15%), nous avons vérifié que les bras ne nécessitaient pas de supports complexes susceptibles de dégrader la finition. En situation de classe en secondaire (FMTTN), cette activité permet d'inscrire les élèves dans une authentique démarche d'investigation : plutôt que d'attendre un objet parfait du premier coup, le premier prototype imprimé sert de révélateur des contraintes matérielles (solidité, équilibre, échelle par rapport aux cases du plateau). L'évaluation ne se focalise pas seulement sur l'esthétique du pion final, mais sur la grille critériée du syllabus : analyse du besoin, maîtrise du logiciel, rigueur des tests et capacité de l'élève à justifier ses choix d'amélioration technique et durable.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0608",
+    "userEmail": "jonathan.valenzano@student.hech.be",
+    "userName": "Jonathan Valenzano",
+    "moduleId": "09",
+    "quizId": "09",
+    "moduleTitle": "6.6 Concevoir les pions à l'imprimante 3D",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-11-14 09:21",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon le syllabus et les théories de Seymour Papert, quelle est la plus-value pédagogique centrale de l'introduction de l'impression 3D dans le cours de didactique du numérique (référentiel FMTTN) ?",
+        "type": "qcm",
+        "userAnswer": "Permettre aux élèves de passer du statut de simples consommateurs/utilisateurs à celui de concepteurs et fabricants, en confrontant leurs hypothèses à des objets physiques tangibles dans une démarche itérative.",
+        "correctAnswer": "Permettre aux élèves de passer du statut de simples consommateurs/utilisateurs à celui de concepteurs et fabricants, en confrontant leurs hypothèses à des objets physiques tangibles dans une démarche itérative.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'impression 3D concrétise le constructionnisme de Papert : fabriquer un objet réel force l'élève à analyser un besoin, décomposer le problème, tester un prototype et itérer sur ses erreurs."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Lors de la phase de conception du modèle de pion, quelles sont les caractéristiques distinctives entre la modélisation directe sous Tinkercad et la génération d'image via Gemini suivie d'une conversion 3D ?",
+        "type": "qcm",
+        "userAnswer": "Tinkercad permet de contrôler directement la géométrie exacte, les dimensions et les assemblages de formes élémentaires, tandis que Gemini favorise l'idéation rapide de formes organiques et cartoon mais nécessite une étape ultérieure de conversion 2D vers 3D.",
+        "correctAnswer": "Tinkercad permet de contrôler directement la géométrie exacte, les dimensions et les assemblages de formes élémentaires, tandis que Gemini favorise l'idéation rapide de formes organiques et cartoon mais nécessite une étape ultérieure de conversion 2D vers 3D.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Tinkercad offre une maîtrise volumétrique et dimensionnelle précise (formes solides, perçages), alors que l'IA générative apporte une richesse créative visuelle dont la faisabilité 3D reste à convertir et à vérifier."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Pourquoi un modèle 3D généré à partir d'une image 2D (via Studio 3D EduFog, Hunyuan3D ou Meshy) ne peut-il pas être envoyé aveuglément à l'impression sans inspection préalable ?",
+        "type": "qcm",
+        "userAnswer": "Parce qu'il faut impérativement distinguer la ressemblance visuelle, la qualité géométrique (continuité, absence de trous) et l'imprimabilité physique (parois fines, maillage étanche, surfaces planes d'appui).",
+        "correctAnswer": "Parce qu'il faut impérativement distinguer la ressemblance visuelle, la qualité géométrique (continuité, absence de trous) et l'imprimabilité physique (parois fines, maillage étanche, surfaces planes d'appui).",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Une IA estime ou devine les volumes non visibles. Le modèle virtuel peut paraître réussi à l'écran tout en présentant des défauts majeurs (coques ouvertes, parties flottantes, parois infimes) rendant l'impression impossible."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Quelle est la fonction exacte d'un logiciel de tranchage (tel que Bambu Studio au pôle TechnoP de la HECh, PrusaSlicer ou Cura) dans la chaîne de fabrication additive ?",
+        "type": "qcm",
+        "userAnswer": "Découper le modèle volumétrique (STL/3MF) en couches horizontales successives et calculer les trajectoires d'extrusion de matière (G-code), le remplissage et les supports pour la machine.",
+        "correctAnswer": "Découper le modèle volumétrique (STL/3MF) en couches horizontales successives et calculer les trajectoires d'extrusion de matière (G-code), le remplissage et les supports pour la machine.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le trancheur traduit la géométrie mathématique 3D en instructions concrètes pas-à-pas pour l'imprimante : trajectoires de la buse chauffante, vitesse, débit de fil, structure interne (infill) et supports d'accroche."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Pour réussir l'impression d'un pion de jeu de société en PLA avec un compromis optimal entre qualité, solidité et temps d'impression, quelle recommandation technique du syllabus devez-vous appliquer ?",
+        "type": "qcm",
+        "userAnswer": "Utiliser une hauteur de couche entre 0,12 et 0,20 mm, orienter une surface plane sur le plateau pour assurer l'adhérence et minimiser les supports, et surveiller attentivement le dépôt des premières couches.",
+        "correctAnswer": "Utiliser une hauteur de couche entre 0,12 et 0,20 mm, orienter une surface plane sur le plateau pour assurer l'adhérence et minimiser les supports, et surveiller attentivement le dépôt des premières couches.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Une hauteur de couche de 0,12-0,20 mm offre un excellent compromis détails/temps. Une base plane plaquée au plateau garantit la stabilité, évite les décollements (crucial lors des premières couches) et limite le gaspillage de supports."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "Dans le cadre de l'Exercice 13 (Réalisation des pions de votre jeu de société), analysez votre démarche de conception : quelle méthode avez-vous privilégiée (modélisation géométrique directe sous Tinkercad ou génération visuelle IA via Gemini puis conversion 3D) et pourquoi ? Quelles contraintes d'imprimabilité avez-vous dû anticiper ou rectifier (base plane, épaisseur des parois, surplombs, taille du pion adaptée au plateau) ? Enfin, comment transposeriez-vous cette activité dans une classe de secondaire en FMTTN en valorisant la démarche d'essais-erreurs et l'évaluation critériée ?",
+        "type": "open",
+        "userAnswer": "Pour la conception des pions pour notre jeu de société sur la sécurité numérique, nous avons utilisé deux méthodes différentes : l’usage de l’IA « Gemini » combiné à « Meshy » pour la modélisation 3D (clé USB et l’écran), et la modélisation construite avec « Tinkercad » pour le cadenas et le nuage. Cela nous a demandé d’anticiper plusieurs contraintes d’imprimabilité, comme la création d’un socle stable, l’ajustement des dimensions pour le plateau, ainsi que la correction des irrégularités. \nEnfin, cette activité, transposée dans une classe de secondaire en FMTTN, met en valeur la démarche d’essais-erreurs, où chaque impression ratée permet une analyse critique et une évaluation formative.\n",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Pour notre jeu de société, nous avons opté pour une approche hybride : nous avons d'abord généré un croquis de concept sous Gemini (petit robot avec chapeau), puis nous avons modélisé le pion directement dans Tinkercad afin de garantir une base circulaire stable de 25 mm et des parois suffisamment robustes sans porte-à-faux critique. Lors du tranchage sous Bambu Studio (hauteur de couche de 0,16 mm, remplissage 15%), nous avons vérifié que les bras ne nécessitaient pas de supports complexes susceptibles de dégrader la finition. En situation de classe en secondaire (FMTTN), cette activité permet d'inscrire les élèves dans une authentique démarche d'investigation : plutôt que d'attendre un objet parfait du premier coup, le premier prototype imprimé sert de révélateur des contraintes matérielles (solidité, équilibre, échelle par rapport aux cases du plateau). L'évaluation ne se focalise pas seulement sur l'esthétique du pion final, mais sur la grille critériée du syllabus : analyse du besoin, maîtrise du logiciel, rigueur des tests et capacité de l'élève à justifier ses choix d'amélioration technique et durable.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0609",
+    "userEmail": "jonathan.valenzano@student.hech.be",
+    "userName": "Jonathan Valenzano",
+    "moduleId": "07",
+    "quizId": "07",
+    "moduleTitle": "6.3 La photographie & composition visuelle",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-11-17 18:27",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "En droit belge et européen (RGPD), dans quelle condition peut-on photographier et diffuser l'image d'une personne sans son autorisation écrite préalable ?",
+        "type": "qcm",
+        "userAnswer": "Lorsque la personne se trouve fortuitement dans une vue d'ensemble d'un lieu public lors d'un événement d'actualité ou d'une manifestation publique, sans être isolée ni visée au premier plan de façon préjudiciable.",
+        "correctAnswer": "Lorsque la personne se trouve fortuitement dans une vue d'ensemble d'un lieu public lors d'un événement d'actualité ou d'une manifestation publique, sans être isolée ni visée au premier plan de façon préjudiciable.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La jurisprudence reconnaît une exception pour le droit à l'information et les vues d'ensemble de foules, à condition que le cadrage n'individualise pas la personne de manière abusive."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Quel est le rôle technique et visuel de la règle des tiers dans la composition d'une image ?",
+        "type": "qcm",
+        "userAnswer": "Découper le cadre par deux lignes horizontales et deux lignes verticales pour positionner les points d'intérêt sur les lignes de force et dynamiser la lecture visuelle.",
+        "correctAnswer": "Découper le cadre par deux lignes horizontales et deux lignes verticales pour positionner les points d'intérêt sur les lignes de force et dynamiser la lecture visuelle.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La règle des tiers rompt avec la symétrie statique du centrage pour créer un parcours visuel dynamique guidant l'œil vers les points d'accroche."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "En quoi consiste le surcadrage et quel effet esthétique et sémiotique permet-il de produire ?",
+        "type": "qcm",
+        "userAnswer": "Utiliser un élément de l'environnement (embrasure de porte, arche, feuillage, fenêtre) pour encadrer le sujet à l'intérieur de l'image, créant de la profondeur et focalisant le regard.",
+        "correctAnswer": "Utiliser un élément de l'environnement (embrasure de porte, arche, feuillage, fenêtre) pour encadrer le sujet à l'intérieur de l'image, créant de la profondeur et focalisant le regard.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le surcadrage structure la composition en isolant le sujet et en créant une impression de tableau dans le tableau qui théâtralise la scène."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Que désigne la notion d'« instant prégnant » en photographie et en analyse d'image ?",
+        "type": "qcm",
+        "userAnswer": "Le moment unique où les éléments spatiaux, les gestes et la lumière s'alignent pour synthétiser et exprimer toute la tension et le sens de l'action.",
+        "correctAnswer": "Le moment unique où les éléments spatiaux, les gestes et la lumière s'alignent pour synthétiser et exprimer toute la tension et le sens de l'action.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Hérité de Lessing et magnifié par Cartier-Bresson, l'instant prégnant fige le moment décisif qui résume le passé et annonce le futur de la scène."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Selon la Gestalt-théorie présentée dans le syllabus, comment notre cerveau appréhende-t-il une image complexe ?",
+        "type": "qcm",
+        "userAnswer": "Le tout est perçu comme différent de la simple somme des parties : le cerveau comble les manques et reconstruit une structure globale dotée de sens.",
+        "correctAnswer": "Le tout est perçu comme différent de la simple somme des parties : le cerveau comble les manques et reconstruit une structure globale dotée de sens.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La théorie de la forme (Gestalt) démontre que notre perception organise spontanément les stimuli visuels en touts cohérents (comme le fusil reconstitué avec des ossements)."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "Dans le cadre de l'Exercice 10, parmi les 6 techniques de composition réalisées (surcadrage, tiers, regard, instant prégnant, opposition, analogie), choisissez celle qui a le plus renforcé votre message critique sur la société numérique. Décrivez votre cliché (mise en scène, sujet) et justifiez l'effet produit sur le spectateur.",
+        "type": "open",
+        "userAnswer": "Parmi les 3 photos envoyées par email, j’ai choisi celle avec le surcadrage. \nLa photo sur le surcadrage donne tout de suite une impression d’enfermement et de surveillance. Elle nous invite à voir le jeu et le numérique à travers un cadenas, elle rend bien concrète l’omniprésence du contrôle, des barrières algorithmiques et des limites à notre liberté dans un monde hyperconnecté. On ne se contente pas de regarder : on ressent visuellement l’idée d’être surveillé, coincé dans un espace dont on ne maîtrise pas les règles.",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Nous avons mobilisé l'opposition dans l'image et le jeu sur le regard pour dénoncer l'isolement provoqué par l'hyperconnexion. Au premier plan, un adolescent est absorbé par la lumière bleue de son smartphone dans une posture prostrée ; en arrière-plan flou mais identifiable, un groupe d'amis rit autour d'une table sans qu'il ne lève les yeux. L'opposition entre la lumière froide de l'écran et la chaleur du groupe crée un contraste émotionnel saisissant : le cadrage ne documente pas simplement un fait, il met en tension visuelle l'illusion de connexion numérique face à la rupture du lien social réel.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0610",
+    "userEmail": "jonathan.valenzano@student.hech.be",
+    "userName": "Jonathan Valenzano",
+    "moduleId": "08",
+    "quizId": "08",
+    "moduleTitle": "6.4 Créer des cartes et supports de jeu avec l'IA",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-11-17 18:36",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon le syllabus, comment l'intelligence artificielle générative doit-elle être considérée lors de la création de supports pédagogiques et de jeux ?",
+        "type": "qcm",
+        "userAnswer": "Comme un outil d'assistance à la conception, l'enseignant devant conserver la maîtrise des objectifs, des contenus, de la progression et des choix didactiques.",
+        "correctAnswer": "Comme un outil d'assistance à la conception, l'enseignant devant conserver la maîtrise des objectifs, des contenus, de la progression et des choix didactiques.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'IA fournit une matière première brute ; l'enjeu didactique réside dans la maîtrise humaine des intentions pédagogiques et des arbitrages de contenu."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Pourquoi est-il fortement recommandé de « saucissonner la matière » plutôt que de demander à ChatGPT de générer l'ensemble des règles ou des cartes en un seul prompt ?",
+        "type": "qcm",
+        "userAnswer": "Pour conserver le contrôle cognitif sur le contenu, vérifier chaque unité séparément et éviter qu'une production massive ne devienne confuse ou sujette aux hallucinations.",
+        "correctAnswer": "Pour conserver le contrôle cognitif sur le contenu, vérifier chaque unité séparément et éviter qu'une production massive ne devienne confuse ou sujette aux hallucinations.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le découpage en unités identifiées permet d'ajuster précisément chaque bloc (objectifs, mécaniques, rédaction) avant d'harmoniser l'ensemble."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Dans le cadre de la création visuelle des cartes de jeu, que permet spécifiquement l'approche multimodale avec Google Gemini ?",
+        "type": "qcm",
+        "userAnswer": "Partir d'une image existante (croquis, photo, gabarit), en analyser les caractéristiques visuelles et demander des transformations, des variations stylistiques ou de nouvelles propositions ciblées.",
+        "correctAnswer": "Partir d'une image existante (croquis, photo, gabarit), en analyser les caractéristiques visuelles et demander des transformations, des variations stylistiques ou de nouvelles propositions ciblées.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le multimodal permet d'alimenter l'IA avec ses propres références visuelles pour orienter précisément le rendu graphique souhaité."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Pourquoi une image brute générée par IA ne constitue-t-elle que rarement un produit final directement exploitable pour un jeu de cartes ?",
+        "type": "qcm",
+        "userAnswer": "Parce que l'IA produit une matière première visuelle brute qui nécessite recadrage, détourage, hiérarchie typographique, harmonisation de la charte et gabarit d'impression.",
+        "correctAnswer": "Parce que l'IA produit une matière première visuelle brute qui nécessite recadrage, détourage, hiérarchie typographique, harmonisation de la charte et gabarit d'impression.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Canva assure la finalisation ergonomique et éditoriale : calibrage aux formats réels de cartes, contrastes, ajout de pictogrammes et lisibilité des textes."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Pour maintenir la cohérence visuelle d'un personnage de jeu à travers différentes cartes et postures, quelle démarche le syllabus préconise-t-il ?",
+        "type": "qcm",
+        "userAnswer": "Établir une fiche d'identité visuelle détaillée (physique, tenue, palette de couleurs, accessoires, style) et la réutiliser comme ancrage permanent, éventuellement via un agent dédié (Gem ou Mistral).",
+        "correctAnswer": "Établir une fiche d'identité visuelle détaillée (physique, tenue, palette de couleurs, accessoires, style) et la réutiliser comme ancrage permanent, éventuellement via un agent dédié (Gem ou Mistral).",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'ancrage d'une fiche d'identité descriptive et la conservation d'images de référence réduisent les dérives stylistiques inhérentes aux modèles génératifs."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "À partir de votre travail de conception des cartes, du logo et du manuel de règles de votre jeu (Exercice 11), quelles difficultés majeures avez-vous rencontrées dans l'interaction avec les outils d'IA (ex : hallucinations textuelles de ChatGPT, incohérences visuelles de Gemini, contraintes de cadrage dans Canva) ? Comment vos ajustements successifs de prompts et vos choix de mise en page ont-ils permis de transformer cette matière brute générée en supports ludo-pédagogiques rigoureux et jouables ?",
+        "type": "open",
+        "userAnswer": "La rédaction des questions a montré que les IA génératives ont encore quelques petits soucis : répétitions, hallucinations ou images un peu bizarres. Pour en faire un jeu bien ficelé, il a fallu un apport humain : relire tout, trier les questions pour éviter les doublons, choisir les meilleurs éléments et relancer plusieurs fois pour varier les séries. L’IA a servi d’assistant, mais c’est l’humain qui a assuré la cohérence ludique et pédagogique du projet.",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Lors de la conception de notre jeu, nous avons d'abord été confrontés à des règles trop génériques produites par ChatGPT, qui omettait certaines conditions de victoire. Nous avons appliqué la méthode du saucissonnement en lui faisant rédiger chaque phase de tour isolément, puis en reformulant nous-mêmes les cas litigieux. Côté cartes, Gemini modifiait constamment le style de notre personnage enquêteur ; nous avons stabilisé une fiche d'identité visuelle (3D cartoon, veste jaune, loupe) et importé les fonds sous Canva pour harmoniser les bordures et les cartouches de texte. Ce processus a montré que l'IA ne remplace pas l'intention pédagogique : elle accélère la création graphique et textuelle mais exige un arbitrage critique permanent sur la jouabilité et la clarté des consignes.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0611",
+    "userEmail": "e141977@student.hech.be",
+    "userName": "Stephanie Mülverstedt",
+    "moduleId": "08",
+    "quizId": "08",
+    "moduleTitle": "6.4 Créer des cartes et supports de jeu avec l'IA",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-12-13 18:46",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon le syllabus, comment l'intelligence artificielle générative doit-elle être considérée lors de la création de supports pédagogiques et de jeux ?",
+        "type": "qcm",
+        "userAnswer": "Comme un outil d'assistance à la conception, l'enseignant devant conserver la maîtrise des objectifs, des contenus, de la progression et des choix didactiques.",
+        "correctAnswer": "Comme un outil d'assistance à la conception, l'enseignant devant conserver la maîtrise des objectifs, des contenus, de la progression et des choix didactiques.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'IA fournit une matière première brute ; l'enjeu didactique réside dans la maîtrise humaine des intentions pédagogiques et des arbitrages de contenu."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Pourquoi est-il fortement recommandé de « saucissonner la matière » plutôt que de demander à ChatGPT de générer l'ensemble des règles ou des cartes en un seul prompt ?",
+        "type": "qcm",
+        "userAnswer": "Pour conserver le contrôle cognitif sur le contenu, vérifier chaque unité séparément et éviter qu'une production massive ne devienne confuse ou sujette aux hallucinations.",
+        "correctAnswer": "Pour conserver le contrôle cognitif sur le contenu, vérifier chaque unité séparément et éviter qu'une production massive ne devienne confuse ou sujette aux hallucinations.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le découpage en unités identifiées permet d'ajuster précisément chaque bloc (objectifs, mécaniques, rédaction) avant d'harmoniser l'ensemble."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Dans le cadre de la création visuelle des cartes de jeu, que permet spécifiquement l'approche multimodale avec Google Gemini ?",
+        "type": "qcm",
+        "userAnswer": "Partir d'une image existante (croquis, photo, gabarit), en analyser les caractéristiques visuelles et demander des transformations, des variations stylistiques ou de nouvelles propositions ciblées.",
+        "correctAnswer": "Partir d'une image existante (croquis, photo, gabarit), en analyser les caractéristiques visuelles et demander des transformations, des variations stylistiques ou de nouvelles propositions ciblées.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le multimodal permet d'alimenter l'IA avec ses propres références visuelles pour orienter précisément le rendu graphique souhaité."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Pourquoi une image brute générée par IA ne constitue-t-elle que rarement un produit final directement exploitable pour un jeu de cartes ?",
+        "type": "qcm",
+        "userAnswer": "Parce que l'IA produit une matière première visuelle brute qui nécessite recadrage, détourage, hiérarchie typographique, harmonisation de la charte et gabarit d'impression.",
+        "correctAnswer": "Parce que l'IA produit une matière première visuelle brute qui nécessite recadrage, détourage, hiérarchie typographique, harmonisation de la charte et gabarit d'impression.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Canva assure la finalisation ergonomique et éditoriale : calibrage aux formats réels de cartes, contrastes, ajout de pictogrammes et lisibilité des textes."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Pour maintenir la cohérence visuelle d'un personnage de jeu à travers différentes cartes et postures, quelle démarche le syllabus préconise-t-il ?",
+        "type": "qcm",
+        "userAnswer": "Établir une fiche d'identité visuelle détaillée (physique, tenue, palette de couleurs, accessoires, style) et la réutiliser comme ancrage permanent, éventuellement via un agent dédié (Gem ou Mistral).",
+        "correctAnswer": "Établir une fiche d'identité visuelle détaillée (physique, tenue, palette de couleurs, accessoires, style) et la réutiliser comme ancrage permanent, éventuellement via un agent dédié (Gem ou Mistral).",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'ancrage d'une fiche d'identité descriptive et la conservation d'images de référence réduisent les dérives stylistiques inhérentes aux modèles génératifs."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "À partir de votre travail de conception des cartes, du logo et du manuel de règles de votre jeu (Exercice 11), quelles difficultés majeures avez-vous rencontrées dans l'interaction avec les outils d'IA (ex : hallucinations textuelles de ChatGPT, incohérences visuelles de Gemini, contraintes de cadrage dans Canva) ? Comment vos ajustements successifs de prompts et vos choix de mise en page ont-ils permis de transformer cette matière brute générée en supports ludo-pédagogiques rigoureux et jouables ?",
+        "type": "open",
+        "userAnswer": "Lors de la conception de notre jeu, nous avons principalement rencontré des difficultés liées à la génération d’images par l’intelligence artificielle. Il était notamment difficile de maintenir une cohérence graphique entre les différentes cartes. Lorsque nous demandions de modifier un élément précis d’une image, l’IA modifiait souvent d’autres éléments que nous souhaitions conserver.\n\nNous avons donc reformulé et précisé nos prompts à de nombreuses reprises. Cependant, même lorsque ceux-ci nous semblaient suffisamment précis et détaillés, les résultats obtenus restaient parfois insatisfaisants. Nous nous sommes alors interrogés sur l’origine de ces difficultés : étaient-elles réellement liées à la formulation de nos prompts ou plutôt aux limites des outils d’IA utilisés ?\n\nChaque production nécessitait une vérification minutieuse de notre part, tant au niveau du contenu que de la mise en page. Il fallait vérifier que les informations étaient correctes, que les consignes étaient respectées et que les éléments graphiques restaient cohérents. Compte tenu du nombre important de cartes, ces vérifications et corrections successives ont demandé énormément de temps. Elles nous ont également amenés à nous interroger sur l’impact environnemental des générations répétées d’images.\n\nCette expérience nous a permis de constater que l’utilisation de l’IA ne représente pas nécessairement un gain de temps et que la qualité d’un prompt ne garantit pas celle du résultat obtenu. Le regard critique et l’intervention humaine restent donc indispensables pour garantir la rigueur pédagogique, la cohérence graphique, la lisibilité et la jouabilité des supports créés.",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Lors de la conception de notre jeu, nous avons d'abord été confrontés à des règles trop génériques produites par ChatGPT, qui omettait certaines conditions de victoire. Nous avons appliqué la méthode du saucissonnement en lui faisant rédiger chaque phase de tour isolément, puis en reformulant nous-mêmes les cas litigieux. Côté cartes, Gemini modifiait constamment le style de notre personnage enquêteur ; nous avons stabilisé une fiche d'identité visuelle (3D cartoon, veste jaune, loupe) et importé les fonds sous Canva pour harmoniser les bordures et les cartouches de texte. Ce processus a montré que l'IA ne remplace pas l'intention pédagogique : elle accélère la création graphique et textuelle mais exige un arbitrage critique permanent sur la jouabilité et la clarté des consignes.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0612",
+    "userEmail": "e141977@student.hech.be",
+    "userName": "Stephanie Mülverstedt",
+    "moduleId": "07",
+    "quizId": "07",
+    "moduleTitle": "6.3 La photographie & composition visuelle",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-12-13 19:00",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "En droit belge et européen (RGPD), dans quelle condition peut-on photographier et diffuser l'image d'une personne sans son autorisation écrite préalable ?",
+        "type": "qcm",
+        "userAnswer": "Lorsque la personne se trouve fortuitement dans une vue d'ensemble d'un lieu public lors d'un événement d'actualité ou d'une manifestation publique, sans être isolée ni visée au premier plan de façon préjudiciable.",
+        "correctAnswer": "Lorsque la personne se trouve fortuitement dans une vue d'ensemble d'un lieu public lors d'un événement d'actualité ou d'une manifestation publique, sans être isolée ni visée au premier plan de façon préjudiciable.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La jurisprudence reconnaît une exception pour le droit à l'information et les vues d'ensemble de foules, à condition que le cadrage n'individualise pas la personne de manière abusive."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Quel est le rôle technique et visuel de la règle des tiers dans la composition d'une image ?",
+        "type": "qcm",
+        "userAnswer": "Découper le cadre par deux lignes horizontales et deux lignes verticales pour positionner les points d'intérêt sur les lignes de force et dynamiser la lecture visuelle.",
+        "correctAnswer": "Découper le cadre par deux lignes horizontales et deux lignes verticales pour positionner les points d'intérêt sur les lignes de force et dynamiser la lecture visuelle.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La règle des tiers rompt avec la symétrie statique du centrage pour créer un parcours visuel dynamique guidant l'œil vers les points d'accroche."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "En quoi consiste le surcadrage et quel effet esthétique et sémiotique permet-il de produire ?",
+        "type": "qcm",
+        "userAnswer": "Utiliser un élément de l'environnement (embrasure de porte, arche, feuillage, fenêtre) pour encadrer le sujet à l'intérieur de l'image, créant de la profondeur et focalisant le regard.",
+        "correctAnswer": "Utiliser un élément de l'environnement (embrasure de porte, arche, feuillage, fenêtre) pour encadrer le sujet à l'intérieur de l'image, créant de la profondeur et focalisant le regard.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le surcadrage structure la composition en isolant le sujet et en créant une impression de tableau dans le tableau qui théâtralise la scène."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Que désigne la notion d'« instant prégnant » en photographie et en analyse d'image ?",
+        "type": "qcm",
+        "userAnswer": "Le moment unique où les éléments spatiaux, les gestes et la lumière s'alignent pour synthétiser et exprimer toute la tension et le sens de l'action.",
+        "correctAnswer": "Le moment unique où les éléments spatiaux, les gestes et la lumière s'alignent pour synthétiser et exprimer toute la tension et le sens de l'action.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Hérité de Lessing et magnifié par Cartier-Bresson, l'instant prégnant fige le moment décisif qui résume le passé et annonce le futur de la scène."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Selon la Gestalt-théorie présentée dans le syllabus, comment notre cerveau appréhende-t-il une image complexe ?",
+        "type": "qcm",
+        "userAnswer": "Le tout est perçu comme différent de la simple somme des parties : le cerveau comble les manques et reconstruit une structure globale dotée de sens.",
+        "correctAnswer": "Le tout est perçu comme différent de la simple somme des parties : le cerveau comble les manques et reconstruit une structure globale dotée de sens.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La théorie de la forme (Gestalt) démontre que notre perception organise spontanément les stimuli visuels en touts cohérents (comme le fusil reconstitué avec des ossements)."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "Dans le cadre de l'Exercice 10, parmi les 6 techniques de composition réalisées (surcadrage, tiers, regard, instant prégnant, opposition, analogie), choisissez celle qui a le plus renforcé votre message critique sur la société numérique. Décrivez votre cliché (mise en scène, sujet) et justifiez l'effet produit sur le spectateur.",
+        "type": "open",
+        "userAnswer": "Parmi les six techniques de composition réalisées, le surcadrage permet de renforcer notre message critique sur l’hyperconnexion des jeunes.\n\nNotre photographie met en scène une jeune fille cachée sous un bureau pour consulter son téléphone. Les contours du bureau constituent un cadre à l’intérieur de l’image, permettant d’attirer le regard du spectateur vers le sujet principal. Ce surcadrage renforce également l’impression d’enfermement et souligne le caractère clandestin de la situation.\n\nEn tant qu’enseignant, nous sommes régulièrement confrontées à des élèves qui cherchent à dissimuler l’utilisation de leur téléphone, malgré les interdictions et les risques de sanction.\n\nÀ travers cette mise en scène, nous souhaitons amener le spectateur à s’interroger sur la place qu’occupe le téléphone dans la vie quotidienne des jeunes, au point que certains sont prêts à se cacher, à transgresser les règles ou à prendre des risques pour pouvoir l’utiliser.",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Nous avons mobilisé l'opposition dans l'image et le jeu sur le regard pour dénoncer l'isolement provoqué par l'hyperconnexion. Au premier plan, un adolescent est absorbé par la lumière bleue de son smartphone dans une posture prostrée ; en arrière-plan flou mais identifiable, un groupe d'amis rit autour d'une table sans qu'il ne lève les yeux. L'opposition entre la lumière froide de l'écran et la chaleur du groupe crée un contraste émotionnel saisissant : le cadrage ne documente pas simplement un fait, il met en tension visuelle l'illusion de connexion numérique face à la rupture du lien social réel.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0613",
+    "userEmail": "audrey.vanceulebroeck@student.hech.be",
+    "userName": "Audrey Van Ceulebroeck",
+    "moduleId": "07",
+    "quizId": "07",
+    "moduleTitle": "6.3 La photographie & composition visuelle",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-12-13 19:05",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "En droit belge et européen (RGPD), dans quelle condition peut-on photographier et diffuser l'image d'une personne sans son autorisation écrite préalable ?",
+        "type": "qcm",
+        "userAnswer": "Lorsque la personne se trouve fortuitement dans une vue d'ensemble d'un lieu public lors d'un événement d'actualité ou d'une manifestation publique, sans être isolée ni visée au premier plan de façon préjudiciable.",
+        "correctAnswer": "Lorsque la personne se trouve fortuitement dans une vue d'ensemble d'un lieu public lors d'un événement d'actualité ou d'une manifestation publique, sans être isolée ni visée au premier plan de façon préjudiciable.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La jurisprudence reconnaît une exception pour le droit à l'information et les vues d'ensemble de foules, à condition que le cadrage n'individualise pas la personne de manière abusive."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Quel est le rôle technique et visuel de la règle des tiers dans la composition d'une image ?",
+        "type": "qcm",
+        "userAnswer": "Découper le cadre par deux lignes horizontales et deux lignes verticales pour positionner les points d'intérêt sur les lignes de force et dynamiser la lecture visuelle.",
+        "correctAnswer": "Découper le cadre par deux lignes horizontales et deux lignes verticales pour positionner les points d'intérêt sur les lignes de force et dynamiser la lecture visuelle.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La règle des tiers rompt avec la symétrie statique du centrage pour créer un parcours visuel dynamique guidant l'œil vers les points d'accroche."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "En quoi consiste le surcadrage et quel effet esthétique et sémiotique permet-il de produire ?",
+        "type": "qcm",
+        "userAnswer": "Utiliser un élément de l'environnement (embrasure de porte, arche, feuillage, fenêtre) pour encadrer le sujet à l'intérieur de l'image, créant de la profondeur et focalisant le regard.",
+        "correctAnswer": "Utiliser un élément de l'environnement (embrasure de porte, arche, feuillage, fenêtre) pour encadrer le sujet à l'intérieur de l'image, créant de la profondeur et focalisant le regard.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le surcadrage structure la composition en isolant le sujet et en créant une impression de tableau dans le tableau qui théâtralise la scène."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Que désigne la notion d'« instant prégnant » en photographie et en analyse d'image ?",
+        "type": "qcm",
+        "userAnswer": "Le moment unique où les éléments spatiaux, les gestes et la lumière s'alignent pour synthétiser et exprimer toute la tension et le sens de l'action.",
+        "correctAnswer": "Le moment unique où les éléments spatiaux, les gestes et la lumière s'alignent pour synthétiser et exprimer toute la tension et le sens de l'action.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Hérité de Lessing et magnifié par Cartier-Bresson, l'instant prégnant fige le moment décisif qui résume le passé et annonce le futur de la scène."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Selon la Gestalt-théorie présentée dans le syllabus, comment notre cerveau appréhende-t-il une image complexe ?",
+        "type": "qcm",
+        "userAnswer": "Le tout est perçu comme différent de la simple somme des parties : le cerveau comble les manques et reconstruit une structure globale dotée de sens.",
+        "correctAnswer": "Le tout est perçu comme différent de la simple somme des parties : le cerveau comble les manques et reconstruit une structure globale dotée de sens.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La théorie de la forme (Gestalt) démontre que notre perception organise spontanément les stimuli visuels en touts cohérents (comme le fusil reconstitué avec des ossements)."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "Dans le cadre de l'Exercice 10, parmi les 6 techniques de composition réalisées (surcadrage, tiers, regard, instant prégnant, opposition, analogie), choisissez celle qui a le plus renforcé votre message critique sur la société numérique. Décrivez votre cliché (mise en scène, sujet) et justifiez l'effet produit sur le spectateur.",
+        "type": "open",
+        "userAnswer": "Parmi les six techniques de composition réalisées, nous avons choisi le surcadrage, car il permet de renforcer notre message critique sur l’hyperconnexion des jeunes.\n\nNotre photographie met en scène une jeune fille cachée sous un bureau pour consulter son téléphone. Les contours du bureau constituent un cadre à l’intérieur de l’image, permettant d’attirer le regard du spectateur vers le sujet principal. Ce surcadrage renforce également l’impression d’enfermement et souligne le caractère clandestin de la situation.\n\nEn tant qu’enseignantes, nous sommes régulièrement confrontées à des élèves qui cherchent à dissimuler l’utilisation de leur téléphone, malgré les interdictions et les risques de sanction.\n\nÀ travers cette mise en scène, nous souhaitons amener le spectateur à s’interroger sur la place qu’occupe le téléphone dans la vie quotidienne des jeunes, au point que certains sont prêts à se cacher, à transgresser les règles ou à prendre des risques pour pouvoir l’utiliser.",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Nous avons mobilisé l'opposition dans l'image et le jeu sur le regard pour dénoncer l'isolement provoqué par l'hyperconnexion. Au premier plan, un adolescent est absorbé par la lumière bleue de son smartphone dans une posture prostrée ; en arrière-plan flou mais identifiable, un groupe d'amis rit autour d'une table sans qu'il ne lève les yeux. L'opposition entre la lumière froide de l'écran et la chaleur du groupe crée un contraste émotionnel saisissant : le cadrage ne documente pas simplement un fait, il met en tension visuelle l'illusion de connexion numérique face à la rupture du lien social réel.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0614",
+    "userEmail": "e142155@student.hech.be",
+    "userName": "Maude Pierre",
+    "moduleId": "03-5",
+    "quizId": "03-5",
+    "moduleTitle": "3.5 La démarche de conception itérative",
+    "score": 15,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 75,
+    "submittedAt": "2026-12-17 08:56",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Quel principe essentiel caractérise la démarche de conception itérative dans le domaine des technologies numériques ?",
+        "type": "qcm",
+        "userAnswer": "Une première production n'est jamais définitive : elle constitue un prototype destiné à être testé auprès de véritables utilisateurs, analysé et progressivement amélioré.",
+        "correctAnswer": "Une première production n'est jamais définitive : elle constitue un prototype destiné à être testé auprès de véritables utilisateurs, analysé et progressivement amélioré.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'itération repose sur l'humilité du concepteur : c'est la confrontation au réel et l'observation des usages qui révèlent les forces et les faiblesses d'un produit."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Pourquoi les créateurs d'un jeu ou d'un site sont-ils généralement de mauvais évaluateurs de leur propre production ?",
+        "type": "qcm",
+        "userAnswer": "Parce qu'ils connaissent déjà la logique de leur création et ne perçoivent plus les incohérences, manques d'ergonomie ou consignes implicites qui bloquent un utilisateur candide.",
+        "correctAnswer": "Parce qu'ils connaissent déjà la logique de leur création et ne perçoivent plus les incohérences, manques d'ergonomie ou consignes implicites qui bloquent un utilisateur candide.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'œil du créateur compense inconsciemment les défauts : seul un utilisateur découvrant l'interface pour la première fois permet d'identifier les vrais obstacles."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Pourquoi est-il crucial d'outiller le recueil de données par un questionnaire structuré (ex : Google Forms) plutôt que de demander un simple « Qu'en pensez-vous ? » ?",
+        "type": "qcm",
+        "userAnswer": "Pour transformer des avis vagues ou de la politesse en données objectives critériées (compréhension, fluidité, pertinence) permettant d'arbitrer rationnellement les correctifs.",
+        "correctAnswer": "Pour transformer des avis vagues ou de la politesse en données objectives critériées (compréhension, fluidité, pertinence) permettant d'arbitrer rationnellement les correctifs.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Un questionnaire structuré permet de poser des questions fermées (échelles d'utilisabilité) et ouvertes précises pour hiérarchiser les priorités d'amélioration de la V2."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Quels niveaux élevés de la taxonomie de Bloom révisée sont mobilisés lorsqu'un groupe analyse les retours d'un test pour créer la version 2 de son projet ?",
+        "type": "qcm",
+        "userAnswer": "Les niveaux Analyser (décomposer les retours et déceler les causes), Évaluer (juger l'efficacité des solutions) et Créer (concevoir une version optimisée).",
+        "correctAnswer": "Les niveaux Analyser (décomposer les retours et déceler les causes), Évaluer (juger l'efficacité des solutions) et Créer (concevoir une version optimisée).",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'itération est un entraînement cognitif d'excellence : l'apprenant doit faire preuve de discernement critique et de créativité pour réinventer sa solution."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Dans la boucle itérative « Concevoir ➔ Tester ➔ Analyser ➔ Améliorer », quel est le statut accordé à l'erreur ou au bug ?",
+        "type": "qcm",
+        "userAnswer": "Un signal précieux et constructif qui fournit la matière première indispensable au perfectionnement de la production.",
+        "correctAnswer": "Un signal précieux et constructif qui fournit la matière première indispensable au perfectionnement de la production.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'erreur devient un levier d'apprentissage : chaque difficulté rencontrée par le joueur renseigne sur ce qui doit être clarifié dans les règles ou l'interface."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "En vous fondant sur l'Exercice 06 que vous avez mené (création du prototype Genially, test Google Forms par les pairs, analyse et version 2), quelles difficultés imprévues ont été mises en lumière par les testeurs ? Comment avez-vous sélectionné et appliqué les 3 améliorations majeures de la V2, et qu'avez-vous appris sur la posture d'écoute de l'utilisateur ?",
+        "type": "open",
+        "userAnswer": "Non répondu",
+        "points": 0,
+        "maxPoints": 5,
+        "explanation": "Lors du test de notre prototype Genially sur le tri des déchets, les retours des testeurs ont révélé que certaines consignes écrites étaient ignorées et que la zone de glisser-déposer manquait de visibilité. En tant que concepteurs, nous pensions que le jeu était limpide, mais l'analyse du Google Forms a objectivé ces incompréhensions. Pour la V2, nous avons retenu 3 améliorations : 1° Ajout d'une consigne audio courte, 2° Renforcement des contrastes visuels des poubelles de tri, 3° Feedback immédiat sonifié en cas d'erreur. Cette démarche apprend l'humilité didactique : enseigner et concevoir avec le numérique exige d'adapter en continu son dispositif en fonction des réactions effectives des apprenants.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0615",
+    "userEmail": "e142155@student.hech.be",
+    "userName": "Maude Pierre",
+    "moduleId": "03-6",
+    "quizId": "03-6",
+    "moduleTitle": "3.6 Apprentissage expérientiel et peer learning",
+    "score": 15,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 75,
+    "submittedAt": "2026-12-17 08:57",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon le cycle d'apprentissage expérientiel de David Kolb, quelle étape doit impérativement succéder à l'expérience concrète pour qu'il y ait véritable apprentissage ?",
+        "type": "qcm",
+        "userAnswer": "L'observation réflexive suivie de la conceptualisation abstraite, permettant de donner du sens à ce qui a été vécu et de formuler des règles générales.",
+        "correctAnswer": "L'observation réflexive suivie de la conceptualisation abstraite, permettant de donner du sens à ce qui a été vécu et de formuler des règles générales.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'action seule ne suffit pas : c'est le temps de recul réflexif ('Qu'avons-nous fait ? Pourquoi ?') qui transforme une manipulation en connaissance transférable."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Dans une classe fonctionnant en apprentissage entre pairs, quelle attitude doit adopter un étudiant lorsqu'un camarade sollicite son aide ?",
+        "type": "qcm",
+        "userAnswer": "Expliquer son raisonnement, guider le questionnement et amener son pair à trouver lui-même la solution.",
+        "correctAnswer": "Expliquer son raisonnement, guider le questionnement et amener son pair à trouver lui-même la solution.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Faire à la place de l'autre empêche l'apprentissage : en explicitant sa méthode, celui qui aide consolide ses propres savoirs tout en rendant son pair autonome."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Quel changement fondamental de posture le modèle de l'École 42 illustre-t-il pour l'enseignement du numérique ?",
+        "type": "qcm",
+        "userAnswer": "Le déplacement de la question 'Que dois-je mémoriser ?' vers 'Quel problème dois-je résoudre et comment mobiliser les ressources collectives pour y parvenir ?'.",
+        "correctAnswer": "Le déplacement de la question 'Que dois-je mémoriser ?' vers 'Quel problème dois-je résoudre et comment mobiliser les ressources collectives pour y parvenir ?'.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le modèle 42 valorise l'autonomie, l'enquête collective, le droit à l'erreur et l'entraide mutuelle sans cours magistraux magistro-centrés."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Lorsque les élèves travaillent en résolution de problème coopérative (ex : défi hardware), quel est le rôle prioritaire de l'enseignant ?",
+        "type": "qcm",
+        "userAnswer": "Agir comme facilitateur et observateur bienveillant, veillant à la sécurité, régulant les dynamiques de groupe et n'intervenant en étayage que si les ressources des pairs sont épuisées.",
+        "correctAnswer": "Agir comme facilitateur et observateur bienveillant, veillant à la sécurité, régulant les dynamiques de groupe et n'intervenant en étayage que si les ressources des pairs sont épuisées.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'enseignant n'est plus le détenteur monopolistique des réponses : il crée le cadre, encourage l'exploration et aide à formaliser le bilan final."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Pourquoi la confrontation d'idées différentes au sein d'un groupe d'élèves face à une panne informatique est-elle didactiquement féconde ?",
+        "type": "qcm",
+        "userAnswer": "Parce que devoir argumenter et défendre ses hypothèses oblige chaque élève à restructurer ses connaissances, à prendre conscience de ses erreurs et à construire une solution plus robuste.",
+        "correctAnswer": "Parce que devoir argumenter et défendre ses hypothèses oblige chaque élève à restructurer ses connaissances, à prendre conscience de ses erreurs et à construire une solution plus robuste.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le conflit sociocognitif est le moteur de l'apprentissage entre pairs : la divergence oblige à expliciter, confronter les preuves et progresser ensemble."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "À partir de votre participation au Défi Hardware (démontage, identification des composants et remontage d'une unité centrale), quelle énigme technique ou difficulté de remontage avez-vous résolue grâce à l'aide d'un pair ou à l'expérimentation collective ? En quoi cette manipulation concrète a-t-elle modifié votre compréhension de l'ordinateur par rapport à un cours purement magistral ?",
+        "type": "open",
+        "userAnswer": "Non répondu",
+        "points": 0,
+        "maxPoints": 5,
+        "explanation": "Lors du Défi Hardware, notre groupe s'est heurté au branchement des connecteurs du panneau avant (bouton Power, LED, USB) sur la carte mère, ainsi qu'à l'insertion correcte des barrettes de RAM. Bloqués, nous avons sollicité un autre groupe qui nous a orientés vers les repères sérigraphiés de la carte mère et nous a expliqué le détrompeur de la RAM sans faire la manipulation à notre place. Cette expérience physique a transformé des concepts abstraits (carte mère, bus de données, pâte thermique) en réalités matérielles observables et tangibles, rendant l'architecture d'un PC compréhensible et démystifiée de manière bien plus pérenne qu'un schéma 2D sur transparent.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0616",
+    "userEmail": "e142155@student.hech.be",
+    "userName": "Maude Pierre",
+    "moduleId": "03-7",
+    "quizId": "03-7",
+    "moduleTitle": "3.7 L'enseignement à distance",
+    "score": 15,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 75,
+    "submittedAt": "2026-12-17 08:58",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Pourquoi concevoir un enseignement à distance ne peut-il pas se limiter à enregistrer son cours en amphi ou à déposer des documents PDF en ligne ?",
+        "type": "qcm",
+        "userAnswer": "Parce que l'absence de coprésence physique exige une scénarisation rigoureuse alternant ressources, activités guidées, temps d'interactions et rétroactions explicites.",
+        "correctAnswer": "Parce que l'absence de coprésence physique exige une scénarisation rigoureuse alternant ressources, activités guidées, temps d'interactions et rétroactions explicites.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "À distance, la simple mise à disposition de documents génère passivité et isolement : la scénarisation organise le rythme d'apprentissage et maintient l'engagement de l'étudiant."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Dans un dispositif de formation hybride ou à distance, quelle est la plus-value essentielle des séances synchrones (visioconférences en direct) ?",
+        "type": "qcm",
+        "userAnswer": "Privilégier les interactions dynamiques : répondre aux questions, débattre, résoudre des études de cas collaboratives et offrir des rétroactions formatives collectives.",
+        "correctAnswer": "Privilégier les interactions dynamiques : répondre aux questions, débattre, résoudre des études de cas collaboratives et offrir des rétroactions formatives collectives.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le temps synchrone est précieux : il doit être réservé aux échanges humains, à l'élucidation des incompréhensions et à la co-construction, les exposés pouvant être consultés en asynchrone."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Quelles sont les trois formes d'interactions indispensables à orchestrer pour rompre le sentiment d'isolement à distance ?",
+        "type": "qcm",
+        "userAnswer": "Interactions Étudiant ↔ Enseignant (étayage/feedback), Étudiant ↔ Étudiant (collaboration/pairs) et Étudiant ↔ Contenu (interactivité/tâches concrètes).",
+        "correctAnswer": "Interactions Étudiant ↔ Enseignant (étayage/feedback), Étudiant ↔ Étudiant (collaboration/pairs) et Étudiant ↔ Contenu (interactivité/tâches concrètes).",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'isolement ne provient pas de la distance géographique mais de la distance transactionnelle : nourrir ces 3 types d'interactions garantit la présence pédagogique."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Quelle est la cause majeure de décrochage d'un apprenant lors d'un travail autonome à distance ?",
+        "type": "qcm",
+        "userAnswer": "L'ambiguïté des consignes, l'absence de jalons temporels explicites et l'incertitude sur ce qui est attendu pour réussir la tâche.",
+        "correctAnswer": "L'ambiguïté des consignes, l'absence de jalons temporels explicites et l'incertitude sur ce qui est attendu pour réussir la tâche.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Sans enseignant à proximité pour reformuler oralement, une consigne floue génère anxiété et sentiment d'impuissance : les attentes doivent être chirurgicales et exemplifiées."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Pourquoi les rétroactions (feedbacks) régulières sont-elles encore plus cruciales à distance qu'en présentiel ?",
+        "type": "qcm",
+        "userAnswer": "Pour rassurer l'étudiant sur sa progression, corriger rapidement les représentations erronées et maintenir la motivation intrinsèque dans la durée.",
+        "correctAnswer": "Pour rassurer l'étudiant sur sa progression, corriger rapidement les représentations erronées et maintenir la motivation intrinsèque dans la durée.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le silence pédagogique est le pire ennemi du distanciel : un retour rapide et constructif donne à l'apprenant le sentiment d'exister et d'être accompagné."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "En analysant votre propre parcours sur cette plateforme numérique de Master 1 (arborescence des 6 catégories, modules progressifs, espace membre, quiz formatifs, fiches d'exercices avec documents Google Docs téléchargeables), évaluez comment les principes de scénarisation à distance ont été appliqués. Quels éléments ont facilité votre autonomie et quelle amélioration concrète proposeriez-vous pour enrichir votre apprentissage ?",
+        "type": "open",
+        "userAnswer": "Non répondu",
+        "points": 0,
+        "maxPoints": 5,
+        "explanation": "La plateforme applique plusieurs principes clés de l'enseignement à distance : 1° Une scénarisation modulaire claire avec jalons progressifs et balises visuelles uniformes, 2° Une autonomie soutenue par l'accès immédiat aux documents officiels Google Docs (mode consultation/copie) et aux attendus critériés, 3° Une rétroaction immédiate via les QuizBox interactives à correction explicative et le tableau de bord de l'Espace Membre. Pour enrichir le dispositif, on pourrait envisager l'intégration d'un espace d'échange synchrone ou asynchrone entre pairs (forum de discussion par atelier) pour favoriser le co-débriefing et l'entraide communautaire.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0617",
+    "userEmail": "e142155@student.hech.be",
+    "userName": "Maude Pierre",
+    "moduleId": "04-1",
+    "quizId": "04-1",
+    "moduleTitle": "4.1 Les éléments indispensables d'une préparation FMTTN",
+    "score": 6,
+    "totalPoints": 10,
+    "totalQuestions": 10,
+    "percentage": 60,
+    "submittedAt": "2026-12-17 08:58",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon le principe d'alignement constructif de Biggs appliqué à une leçon intégrant le numérique, que doit-on concevoir en premier ?",
+        "type": "qcm",
+        "userAnswer": "Les objectifs d'apprentissage visés et les critères d'évaluation de la maîtrise des élèves.",
+        "correctAnswer": "Les objectifs d'apprentissage visés et les critères d'évaluation de la maîtrise des élèves.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La technologie doit toujours découler de l'objectif pédagogique, jamais l'inverse. Choisir l'outil avant l'objectif est un écueil didactique fréquent."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Lors d'une évaluation sommative d'histoire ou de mathématiques, que risque-t-il d'arriver si l'outil numérique utilisé est totalement nouveau pour les élèves ?",
+        "type": "qcm",
+        "userAnswer": "On génère une surcharge cognitive et on risque d'évaluer la compétence technique sur l'outil plutôt que la compétence disciplinaire ciblée.",
+        "correctAnswer": "On génère une surcharge cognitive et on risque d'évaluer la compétence technique sur l'outil plutôt que la compétence disciplinaire ciblée.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'outil numérique ne doit pas constituer un obstacle instrumental parasite lors de l'évaluation d'un savoir disciplinaire."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Rédigez un objectif d'apprentissage opérationnel complet (avec verbe d'action observable, conditions et critères de réussite) intégrant une compétence numérique pour une classe de secondaire.",
+        "type": "open",
+        "userAnswer": "Non répondu",
+        "points": 0,
+        "maxPoints": 4,
+        "explanation": "Exemple : « À partir d'un corpus de 3 articles en ligne fournis sur un sujet scientifique, l'élève sera capable d'identifier au moins 2 arguments fiables et 1 fausse information en justifiant son choix par la vérification de la source et de la date de publication, avec un seuil de réussite de 100% sur la grille critériée. »",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0618",
+    "userEmail": "e142155@student.hech.be",
+    "userName": "Maude Pierre",
+    "moduleId": "05",
+    "quizId": "05",
+    "moduleTitle": "5. Évaluer un cours de numérique",
+    "score": 14,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 70,
+    "submittedAt": "2026-12-17 08:59",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Dans le cadre du référentiel FMTTN, à partir de quoi l'évaluation didactique doit-elle être prioritairement pensée ?",
+        "type": "qcm",
+        "userAnswer": "À partir de la vérification de l'atteinte des attendus (ce que l'élève doit apprendre, démontrer et mobiliser).",
+        "correctAnswer": "À partir de la vérification de l'atteinte des attendus (ce que l'élève doit apprendre, démontrer et mobiliser).",
+        "isCorrect": true,
+        "points": 2,
+        "maxPoints": 2,
+        "explanation": "L'évaluation se fonde sur les résultats d'apprentissage (attendus du référentiel) et non sur les outils techniques mobilisés ou une simple conformité cosmétique."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Pourquoi les savoir-faire et les compétences numériques doivent-ils être prioritairement évalués en situation complexe (projets, défis, manipulations) plutôt que par un quiz théorique isolé ?",
+        "type": "qcm",
+        "userAnswer": "Parce qu'une compétence implique la mobilisation et la combinaison en contexte de plusieurs ressources (cognitives, techniques, critiques), ce qu'un QCM théorique ne peut mesurer.",
+        "correctAnswer": "Parce qu'une compétence implique la mobilisation et la combinaison en contexte de plusieurs ressources (cognitives, techniques, critiques), ce qu'un QCM théorique ne peut mesurer.",
+        "isCorrect": true,
+        "points": 2,
+        "maxPoints": 2,
+        "explanation": "Connaître une règle (savoir) ne garantit pas la capacité à la mobiliser dans l'action : l'évaluation en situation permet d'observer la démarche authentique et l'adaptation de l'élève face à un problème concret."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Pourquoi est-il insuffisant de demander à un élève de définir ce qu'est une « fake news » ou la « désinformation » pour évaluer ses compétences en éducation aux médias ?",
+        "type": "qcm",
+        "userAnswer": "Parce que l'éducation aux médias relève du développement d'une posture (réflexivité, esprit critique, discernement) qui se manifeste dans la justification de choix réels et non dans la récitation d'une définition.",
+        "correctAnswer": "Parce que l'éducation aux médias relève du développement d'une posture (réflexivité, esprit critique, discernement) qui se manifeste dans la justification de choix réels et non dans la récitation d'une définition.",
+        "isCorrect": true,
+        "points": 2,
+        "maxPoints": 2,
+        "explanation": "L'esprit critique est une posture : l'élève doit démontrer sa démarche de doute méthodique, de recoupement de sources et d'argumentation face à un contenu réel (analyses de cas, débats, portfolios)."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Selon le syllabus, quel est l'un des bénéfices majeurs de l'évaluation par les pairs pour l'élève évaluateur ?",
+        "type": "qcm",
+        "userAnswer": "En analysant le travail d'un camarade à l'aide de critères explicites, l'élève développe sa réflexivité et porte un regard plus critique sur sa propre production.",
+        "correctAnswer": "En analysant le travail d'un camarade à l'aide de critères explicites, l'élève développe sa réflexivité et porte un regard plus critique sur sa propre production.",
+        "isCorrect": true,
+        "points": 2,
+        "maxPoints": 2,
+        "explanation": "Évaluer autrui avec une grille critériée oblige l'apprenant à s'approprier les critères de réussite, ce qui stimule directement sa propre métacognition et son autorégulation."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Pour qu'un retour d'évaluation par les pairs soit véritablement formateur et actionnable avant la remise finale, quelle formulation doit-on privilégier ?",
+        "type": "qcm",
+        "userAnswer": "Fournir un retour qualitatif structuré : identifier au moins une réussite, un point précis d'amélioration et une proposition concrète de modification.",
+        "correctAnswer": "Fournir un retour qualitatif structuré : identifier au moins une réussite, un point précis d'amélioration et une proposition concrète de modification.",
+        "isCorrect": true,
+        "points": 2,
+        "maxPoints": 2,
+        "explanation": "Le triptyque formatif (une réussite, un axe de progression, une recommandation concrète) permet à l'élève récepteur de comprendre exactement comment réviser son prototype."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "Dans une grille critériée, quelle est la distinction fondamentale entre un « critère » et un « indicateur » ?",
+        "type": "qcm",
+        "userAnswer": "Le critère désigne la dimension générale de l'apprentissage évaluée (ex. esprit critique), tandis que les indicateurs précisent les comportements et éléments concrets directement observables (ex. vérifie les sources, compare les dates, repère les biais).",
+        "correctAnswer": "Le critère désigne la dimension générale de l'apprentissage évaluée (ex. esprit critique), tandis que les indicateurs précisent les comportements et éléments concrets directement observables (ex. vérifie les sources, compare les dates, repère les biais).",
+        "isCorrect": true,
+        "points": 2,
+        "maxPoints": 2,
+        "explanation": "Le critère pose la dimension évaluée (ex. autonomie, esprit critique) ; les indicateurs fournissent les preuves observables qui attestent de sa maîtrise concrète."
+      },
+      {
+        "questionId": "q7",
+        "questionText": "Quel principe garantit la cohérence didactique d'un dispositif d'évaluation dans une leçon FMTTN ?",
+        "type": "qcm",
+        "userAnswer": "La chaîne de concordance : Attendu du référentiel ➔ Activité d'apprentissage ➔ Situation d'évaluation ➔ Critère ➔ Indicateur ➔ Niveau de maîtrise.",
+        "correctAnswer": "La chaîne de concordance : Attendu du référentiel ➔ Activité d'apprentissage ➔ Situation d'évaluation ➔ Critère ➔ Indicateur ➔ Niveau de maîtrise.",
+        "isCorrect": true,
+        "points": 2,
+        "maxPoints": 2,
+        "explanation": "Une évaluation valide aligne étroitement l'attendu institutionnel, la tâche vécue en classe, le critère d'observation et les descripteurs qualitatifs de progression."
+      },
+      {
+        "questionId": "q8",
+        "questionText": "Dans le cadre d'un projet de création d'une capsule vidéo explicative en FMTTN, choisissez le critère « Qualité de la communication » ou « Autonomie ». Définissez pour ce critère 2 indicateurs observables concrets, puis rédigez les descripteurs pour 3 niveaux de maîtrise distincts (À renforcer / En développement / Maîtrisé).",
+        "type": "open",
+        "userAnswer": "Non répondu",
+        "points": 0,
+        "maxPoints": 6,
+        "explanation": "Exemple pour le critère 'Qualité de la communication' :\\n- Indicateurs observables : 1. Clarté et intelligibilité de la prise de son (voix audible sans souffle ni saturation) ; 2. Pertinence du rythme et de la lisibilité des textes/schémas affichés à l'écran.\\n- Descripteurs par niveau :\\n  * À renforcer : Le son est inaudible ou saturé, le rythme trop rapide ou confus, les textes à l'écran sont illisibles ou absents.\\n  * En développement : Le son est compréhensible mais avec des bruits parasites ; les explications sont présentes mais le montage manque de fluidité ou les schémas restent surchargés.\\n  * Maîtrisé : Prise de son nette et articulée ; découpage dynamique et équilibré ; les incrustations visuelles complètent et renforcent efficacement le propos oral sans surcharge cognitive.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0619",
+    "userEmail": "e142155@student.hech.be",
+    "userName": "Maude Pierre",
+    "moduleId": "05-1",
+    "quizId": "05-1",
+    "moduleTitle": "6.1 Ludopédagogie & Édumédias",
+    "score": 15,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 75,
+    "submittedAt": "2026-12-17 09:00",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon le syllabus (notamment les travaux de l'Université de Bordeaux), qu'est-ce qui distingue une véritable démarche de ludopédagogie d'un simple habillage ludique ?",
+        "type": "qcm",
+        "userAnswer": "Les apprentissages doivent être construits à travers l'expérience de jeu elle-même, et non par un vernis superficiel plaqué sur un cours magistral.",
+        "correctAnswer": "Les apprentissages doivent être construits à travers l'expérience de jeu elle-même, et non par un vernis superficiel plaqué sur un cours magistral.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Pour qu'il y ait ludopédagogie, les savoirs et compétences doivent émerger organiquement des interactions et décisions requises par le jeu."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Dans Homo ludens (1938), quel principe fondamental Johan Huizinga met-il en évidence à propos de l'espace de jeu ?",
+        "type": "qcm",
+        "userAnswer": "Le jeu crée un espace-temps séparé de la vie ordinaire (« cercle magique »), régi par ses propres règles, où l'erreur est dédramatisée et permet d'expérimenter sans danger.",
+        "correctAnswer": "Le jeu crée un espace-temps séparé de la vie ordinaire (« cercle magique »), régi par ses propres règles, où l'erreur est dédramatisée et permet d'expérimenter sans danger.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le cercle magique suspend temporairement les conséquences du réel, autorisant l'essai, le tâtonnement et la liberté d'action."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Quelles sont les 4 grandes catégories d'attitudes ludiques définies par Roger Caillois ?",
+        "type": "qcm",
+        "userAnswer": "Agôn (compétition), Alea (hasard), Mimicry (simulation/rôle) et Ilinx (vertige/rupture de perception).",
+        "correctAnswer": "Agôn (compétition), Alea (hasard), Mimicry (simulation/rôle) et Ilinx (vertige/rupture de perception).",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Caillois distingue ces 4 attitudes et les articule entre Paidia (spontanéité libre) et Ludus (règles et discipline construite)."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Comment la situation de jeu favorise-t-elle le traitement positif de l'erreur dans l'apprentissage ?",
+        "type": "qcm",
+        "userAnswer": "En intégrant l'erreur comme une information utile au sein d'une boucle authentique : décision → conséquence immédiate → analyse → régulation.",
+        "correctAnswer": "En intégrant l'erreur comme une information utile au sein d'une boucle authentique : décision → conséquence immédiate → analyse → régulation.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Dans un jeu, perdre une manche n'est pas un stigmate d'incompétence : c'est un feedback immédiat qui pousse à comprendre le système."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Pourquoi le syllabus précise-t-il qu'il faut rejeter l'équation simpliste « jeu = motivation = meilleur apprentissage » ?",
+        "type": "qcm",
+        "userAnswer": "Parce que le jeu ne produit aucun effet d'apprentissage sans un alignement didactique rigoureux entre mécanismes, objectifs, consignes et phase de débriefing.",
+        "correctAnswer": "Parce que le jeu ne produit aucun effet d'apprentissage sans un alignement didactique rigoureux entre mécanismes, objectifs, consignes et phase de débriefing.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le jeu n'est pas magique en soi : sans ingénierie pédagogique pensée et sans débriefing réflexif formalisé, il reste une récréation vide de sens didactique."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "En vous appuyant sur les concepts de Huizinga (cercle magique) et de Caillois (Agôn, Alea, Mimicry, Ilinx), analysez comment vous envisagez de concevoir votre jeu sur l'éducation aux médias. Pourquoi placer l'étudiant dans la posture de créateur de jeu est-il pédagogiquement plus puissant que de simplement le faire jouer ?",
+        "type": "open",
+        "userAnswer": "Non répondu",
+        "points": 0,
+        "maxPoints": 5,
+        "explanation": "Passer de la posture de joueur à celle de créateur inverse le rapport au savoir : l'étudiant ne subit plus des règles préétablies, il doit modéliser la complexité d'un enjeu d'éducation aux médias (infox, algorithmes, bulles de filtres) sous forme de mécanismes interactifs cohérents. Par exemple, mobiliser l'Agôn (défi critique entre joueurs) ou la Mimicry (incarner un journaliste vs un propagateur de rumeurs) dans le cadre d'un cercle magique protégé force les concepteurs à décomposer les notions didactiques, à anticiper les incompréhensions d'autrui et à formaliser une ingénierie de règles rigoureuse.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0620",
+    "userEmail": "j.wasterlain@student.hech.be",
+    "userName": "Justin Wasterlain",
+    "moduleId": "09",
+    "quizId": "09",
+    "moduleTitle": "6.6 Concevoir les pions à l'imprimante 3D",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-11-19 15:00",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon le syllabus et les théories de Seymour Papert, quelle est la plus-value pédagogique centrale de l'introduction de l'impression 3D dans le cours de didactique du numérique (référentiel FMTTN) ?",
+        "type": "qcm",
+        "userAnswer": "Permettre aux élèves de passer du statut de simples consommateurs/utilisateurs à celui de concepteurs et fabricants, en confrontant leurs hypothèses à des objets physiques tangibles dans une démarche itérative.",
+        "correctAnswer": "Permettre aux élèves de passer du statut de simples consommateurs/utilisateurs à celui de concepteurs et fabricants, en confrontant leurs hypothèses à des objets physiques tangibles dans une démarche itérative.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'impression 3D concrétise le constructionnisme de Papert : fabriquer un objet réel force l'élève à analyser un besoin, décomposer le problème, tester un prototype et itérer sur ses erreurs."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Lors de la phase de conception du modèle de pion, quelles sont les caractéristiques distinctives entre la modélisation directe sous Tinkercad et la génération d'image via Gemini suivie d'une conversion 3D ?",
+        "type": "qcm",
+        "userAnswer": "Tinkercad permet de contrôler directement la géométrie exacte, les dimensions et les assemblages de formes élémentaires, tandis que Gemini favorise l'idéation rapide de formes organiques et cartoon mais nécessite une étape ultérieure de conversion 2D vers 3D.",
+        "correctAnswer": "Tinkercad permet de contrôler directement la géométrie exacte, les dimensions et les assemblages de formes élémentaires, tandis que Gemini favorise l'idéation rapide de formes organiques et cartoon mais nécessite une étape ultérieure de conversion 2D vers 3D.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Tinkercad offre une maîtrise volumétrique et dimensionnelle précise (formes solides, perçages), alors que l'IA générative apporte une richesse créative visuelle dont la faisabilité 3D reste à convertir et à vérifier."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Pourquoi un modèle 3D généré à partir d'une image 2D (via Studio 3D EduFog, Hunyuan3D ou Meshy) ne peut-il pas être envoyé aveuglément à l'impression sans inspection préalable ?",
+        "type": "qcm",
+        "userAnswer": "Parce qu'il faut impérativement distinguer la ressemblance visuelle, la qualité géométrique (continuité, absence de trous) et l'imprimabilité physique (parois fines, maillage étanche, surfaces planes d'appui).",
+        "correctAnswer": "Parce qu'il faut impérativement distinguer la ressemblance visuelle, la qualité géométrique (continuité, absence de trous) et l'imprimabilité physique (parois fines, maillage étanche, surfaces planes d'appui).",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Une IA estime ou devine les volumes non visibles. Le modèle virtuel peut paraître réussi à l'écran tout en présentant des défauts majeurs (coques ouvertes, parties flottantes, parois infimes) rendant l'impression impossible."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Quelle est la fonction exacte d'un logiciel de tranchage (tel que Bambu Studio au pôle TechnoP de la HECh, PrusaSlicer ou Cura) dans la chaîne de fabrication additive ?",
+        "type": "qcm",
+        "userAnswer": "Découper le modèle volumétrique (STL/3MF) en couches horizontales successives et calculer les trajectoires d'extrusion de matière (G-code), le remplissage et les supports pour la machine.",
+        "correctAnswer": "Découper le modèle volumétrique (STL/3MF) en couches horizontales successives et calculer les trajectoires d'extrusion de matière (G-code), le remplissage et les supports pour la machine.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le trancheur traduit la géométrie mathématique 3D en instructions concrètes pas-à-pas pour l'imprimante : trajectoires de la buse chauffante, vitesse, débit de fil, structure interne (infill) et supports d'accroche."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Pour réussir l'impression d'un pion de jeu de société en PLA avec un compromis optimal entre qualité, solidité et temps d'impression, quelle recommandation technique du syllabus devez-vous appliquer ?",
+        "type": "qcm",
+        "userAnswer": "Utiliser une hauteur de couche entre 0,12 et 0,20 mm, orienter une surface plane sur le plateau pour assurer l'adhérence et minimiser les supports, et surveiller attentivement le dépôt des premières couches.",
+        "correctAnswer": "Utiliser une hauteur de couche entre 0,12 et 0,20 mm, orienter une surface plane sur le plateau pour assurer l'adhérence et minimiser les supports, et surveiller attentivement le dépôt des premières couches.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Une hauteur de couche de 0,12-0,20 mm offre un excellent compromis détails/temps. Une base plane plaquée au plateau garantit la stabilité, évite les décollements (crucial lors des premières couches) et limite le gaspillage de supports."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "Dans le cadre de l'Exercice 13 (Réalisation des pions de votre jeu de société), analysez votre démarche de conception : quelle méthode avez-vous privilégiée (modélisation géométrique directe sous Tinkercad ou génération visuelle IA via Gemini puis conversion 3D) et pourquoi ? Quelles contraintes d'imprimabilité avez-vous dû anticiper ou rectifier (base plane, épaisseur des parois, surplombs, taille du pion adaptée au plateau) ? Enfin, comment transposeriez-vous cette activité dans une classe de secondaire en FMTTN en valorisant la démarche d'essais-erreurs et l'évaluation critériée ?",
+        "type": "open",
+        "userAnswer": "J'ai choisi Tinkercad, parce que je voulais contrôler précisément la taille du pion par rapport aux cases du plateau et obtenir une forme simple et solide. J'ai dû anticiper plusieurs contraintes : une base plane et assez large pour la stabilité et l'adhérence, des parois pas trop fines, et éviter les surplombs pour limiter les supports. Une première impression trop haute basculait facilement, j'ai donc réduit la hauteur. En secondaire, je proposerais un cahier des charges (taille, stabilité, lien avec le thème du jeu), une première version à tester sur le plateau, puis une version améliorée, évaluée avec une grille simple portant sur l'imprimabilité, la fonctionnalité et la démarche.",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Pour notre jeu de société, nous avons opté pour une approche hybride : nous avons d'abord généré un croquis de concept sous Gemini (petit robot avec chapeau), puis nous avons modélisé le pion directement dans Tinkercad afin de garantir une base circulaire stable de 25 mm et des parois suffisamment robustes sans porte-à-faux critique. Lors du tranchage sous Bambu Studio (hauteur de couche de 0,16 mm, remplissage 15%), nous avons vérifié que les bras ne nécessitaient pas de supports complexes susceptibles de dégrader la finition. En situation de classe en secondaire (FMTTN), cette activité permet d'inscrire les élèves dans une authentique démarche d'investigation : plutôt que d'attendre un objet parfait du premier coup, le premier prototype imprimé sert de révélateur des contraintes matérielles (solidité, équilibre, échelle par rapport aux cases du plateau). L'évaluation ne se focalise pas seulement sur l'esthétique du pion final, mais sur la grille critériée du syllabus : analyse du besoin, maîtrise du logiciel, rigueur des tests et capacité de l'élève à justifier ses choix d'amélioration technique et durable.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0621",
+    "userEmail": "j.wasterlain@student.hech.be",
+    "userName": "Justin Wasterlain",
+    "moduleId": "08",
+    "quizId": "08",
+    "moduleTitle": "6.4 Créer des cartes et supports de jeu avec l'IA",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-11-19 15:00",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon le syllabus, comment l'intelligence artificielle générative doit-elle être considérée lors de la création de supports pédagogiques et de jeux ?",
+        "type": "qcm",
+        "userAnswer": "Comme un outil d'assistance à la conception, l'enseignant devant conserver la maîtrise des objectifs, des contenus, de la progression et des choix didactiques.",
+        "correctAnswer": "Comme un outil d'assistance à la conception, l'enseignant devant conserver la maîtrise des objectifs, des contenus, de la progression et des choix didactiques.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'IA fournit une matière première brute ; l'enjeu didactique réside dans la maîtrise humaine des intentions pédagogiques et des arbitrages de contenu."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Pourquoi est-il fortement recommandé de « saucissonner la matière » plutôt que de demander à ChatGPT de générer l'ensemble des règles ou des cartes en un seul prompt ?",
+        "type": "qcm",
+        "userAnswer": "Pour conserver le contrôle cognitif sur le contenu, vérifier chaque unité séparément et éviter qu'une production massive ne devienne confuse ou sujette aux hallucinations.",
+        "correctAnswer": "Pour conserver le contrôle cognitif sur le contenu, vérifier chaque unité séparément et éviter qu'une production massive ne devienne confuse ou sujette aux hallucinations.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le découpage en unités identifiées permet d'ajuster précisément chaque bloc (objectifs, mécaniques, rédaction) avant d'harmoniser l'ensemble."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Dans le cadre de la création visuelle des cartes de jeu, que permet spécifiquement l'approche multimodale avec Google Gemini ?",
+        "type": "qcm",
+        "userAnswer": "Partir d'une image existante (croquis, photo, gabarit), en analyser les caractéristiques visuelles et demander des transformations, des variations stylistiques ou de nouvelles propositions ciblées.",
+        "correctAnswer": "Partir d'une image existante (croquis, photo, gabarit), en analyser les caractéristiques visuelles et demander des transformations, des variations stylistiques ou de nouvelles propositions ciblées.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le multimodal permet d'alimenter l'IA avec ses propres références visuelles pour orienter précisément le rendu graphique souhaité."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Pourquoi une image brute générée par IA ne constitue-t-elle que rarement un produit final directement exploitable pour un jeu de cartes ?",
+        "type": "qcm",
+        "userAnswer": "Parce que l'IA produit une matière première visuelle brute qui nécessite recadrage, détourage, hiérarchie typographique, harmonisation de la charte et gabarit d'impression.",
+        "correctAnswer": "Parce que l'IA produit une matière première visuelle brute qui nécessite recadrage, détourage, hiérarchie typographique, harmonisation de la charte et gabarit d'impression.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Canva assure la finalisation ergonomique et éditoriale : calibrage aux formats réels de cartes, contrastes, ajout de pictogrammes et lisibilité des textes."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Pour maintenir la cohérence visuelle d'un personnage de jeu à travers différentes cartes et postures, quelle démarche le syllabus préconise-t-il ?",
+        "type": "qcm",
+        "userAnswer": "Établir une fiche d'identité visuelle détaillée (physique, tenue, palette de couleurs, accessoires, style) et la réutiliser comme ancrage permanent, éventuellement via un agent dédié (Gem ou Mistral).",
+        "correctAnswer": "Établir une fiche d'identité visuelle détaillée (physique, tenue, palette de couleurs, accessoires, style) et la réutiliser comme ancrage permanent, éventuellement via un agent dédié (Gem ou Mistral).",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'ancrage d'une fiche d'identité descriptive et la conservation d'images de référence réduisent les dérives stylistiques inhérentes aux modèles génératifs."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "À partir de votre travail de conception des cartes, du logo et du manuel de règles de votre jeu (Exercice 11), quelles difficultés majeures avez-vous rencontrées dans l'interaction avec les outils d'IA (ex : hallucinations textuelles de ChatGPT, incohérences visuelles de Gemini, contraintes de cadrage dans Canva) ? Comment vos ajustements successifs de prompts et vos choix de mise en page ont-ils permis de transformer cette matière brute générée en supports ludo-pédagogiques rigoureux et jouables ?",
+        "type": "open",
+        "userAnswer": "La première difficulté a été les hallucinations de ChatGPT : certaines cartes contenaient des exemples inventés ou des définitions approximatives, que nous avons dû vérifier une par une. Avec Gemini, le personnage changeait d'apparence d'une image à l'autre. Nous avons alors travaillé carte par carte plutôt qu'en un seul prompt, et rédigé une fiche descriptive du personnage réutilisée dans chaque demande. Dans Canva, nous avons créé un gabarit unique (marges, police, zone de texte) pour harmoniser toutes les cartes. Ces ajustements ont transformé des contenus bruts en supports cohérents, lisibles et réellement jouables.",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Lors de la conception de notre jeu, nous avons d'abord été confrontés à des règles trop génériques produites par ChatGPT, qui omettait certaines conditions de victoire. Nous avons appliqué la méthode du saucissonnement en lui faisant rédiger chaque phase de tour isolément, puis en reformulant nous-mêmes les cas litigieux. Côté cartes, Gemini modifiait constamment le style de notre personnage enquêteur ; nous avons stabilisé une fiche d'identité visuelle (3D cartoon, veste jaune, loupe) et importé les fonds sous Canva pour harmoniser les bordures et les cartouches de texte. Ce processus a montré que l'IA ne remplace pas l'intention pédagogique : elle accélère la création graphique et textuelle mais exige un arbitrage critique permanent sur la jouabilité et la clarté des consignes.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0622",
+    "userEmail": "vanhee.anais.mail@gmail.com",
+    "userName": "Anaïs Vanhee",
+    "moduleId": "01-1",
+    "quizId": "01-1",
+    "moduleTitle": "1.1 Qu'est-ce qu'une compétence numérique ?",
+    "score": 9,
+    "totalPoints": 10,
+    "totalQuestions": 10,
+    "percentage": 90,
+    "submittedAt": "2026-12-17 08:59",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon le cadre européen DigComp 2.2, qu'est-ce qui distingue une véritable compétence numérique d'une simple habileté technique ?",
+        "type": "qcm",
+        "userAnswer": "La capacité à mobiliser de façon critique, réfléchie et responsable ses habiletés et connaissances pour répondre à une situation complexe.",
+        "correctAnswer": "La capacité à mobiliser de façon critique, réfléchie et responsable ses habiletés et connaissances pour répondre à une situation complexe.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "DigComp dépasse la simple habileté opératoire en exigeant le jugement critique, l'adaptation et la responsabilité éthique face aux technologies."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Pourquoi affirme-t-on en didactique que la compétence numérique est « située » ?",
+        "type": "qcm",
+        "userAnswer": "Parce qu'elle n'existe pas dans le vide : son efficacité s'évalue toujours en fonction d'un contexte, d'un public et d'une intention précise.",
+        "correctAnswer": "Parce qu'elle n'existe pas dans le vide : son efficacité s'évalue toujours en fonction d'un contexte, d'un public et d'une intention précise.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Une personne n'est pas compétente dans l'absolu : savoir créer un diaporama n'a de valeur didactique que si les contenus et choix visuels répondent aux besoins du public cible."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Dans votre classe, Sarah utilise quotidiennement ChatGPT pour rédiger ses travaux. Elle recopie les réponses sans vérifier les sources et déclare : « C'est l'IA qui l'a rédigé, donc c'est exact. » En vous appuyant sur la distinction entre outil, habileté et compétence, posez un diagnostic didactique et formulez une piste concrète de remédiation.",
+        "type": "open",
+        "userAnswer": "Sarah sait utiliser un outil, mais elle ne se pose aucun question elle ne réfléchit pas à la réponse, elle copie colle sans réfléchir. Sarah devrait prendre du recul et ne pas croire naïvement tout ce que l’IA dit. Elle doit relire vérifier et avoir cet œil critique. ",
+        "points": 3,
+        "maxPoints": 4,
+        "explanation": "Sarah possède une habileté instrumentale évidente (saisie de prompt, copie de texte), mais fait preuve d'une lacune majeure sur la dimension critique et la responsabilité épistémique (croyance en la véracité absolue de la machine). En tant qu'enseignant, la remédiation consiste à lui faire mener une activité de « fact-checking » : identifier des hallucinations de l'IA, remonter aux sources primaires sur Google Scholar ou dans des ouvrages physiques, et expliciter les limites probabilistes des modèles de langage.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0623",
+    "userEmail": "e142155@student.hech.be",
+    "userName": "Maude Pierre",
+    "moduleId": "07",
+    "quizId": "07",
+    "moduleTitle": "6.3 La photographie & composition visuelle",
+    "score": 15,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 75,
+    "submittedAt": "2026-12-17 09:00",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "En droit belge et européen (RGPD), dans quelle condition peut-on photographier et diffuser l'image d'une personne sans son autorisation écrite préalable ?",
+        "type": "qcm",
+        "userAnswer": "Lorsque la personne se trouve fortuitement dans une vue d'ensemble d'un lieu public lors d'un événement d'actualité ou d'une manifestation publique, sans être isolée ni visée au premier plan de façon préjudiciable.",
+        "correctAnswer": "Lorsque la personne se trouve fortuitement dans une vue d'ensemble d'un lieu public lors d'un événement d'actualité ou d'une manifestation publique, sans être isolée ni visée au premier plan de façon préjudiciable.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La jurisprudence reconnaît une exception pour le droit à l'information et les vues d'ensemble de foules, à condition que le cadrage n'individualise pas la personne de manière abusive."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Quel est le rôle technique et visuel de la règle des tiers dans la composition d'une image ?",
+        "type": "qcm",
+        "userAnswer": "Découper le cadre par deux lignes horizontales et deux lignes verticales pour positionner les points d'intérêt sur les lignes de force et dynamiser la lecture visuelle.",
+        "correctAnswer": "Découper le cadre par deux lignes horizontales et deux lignes verticales pour positionner les points d'intérêt sur les lignes de force et dynamiser la lecture visuelle.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La règle des tiers rompt avec la symétrie statique du centrage pour créer un parcours visuel dynamique guidant l'œil vers les points d'accroche."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "En quoi consiste le surcadrage et quel effet esthétique et sémiotique permet-il de produire ?",
+        "type": "qcm",
+        "userAnswer": "Utiliser un élément de l'environnement (embrasure de porte, arche, feuillage, fenêtre) pour encadrer le sujet à l'intérieur de l'image, créant de la profondeur et focalisant le regard.",
+        "correctAnswer": "Utiliser un élément de l'environnement (embrasure de porte, arche, feuillage, fenêtre) pour encadrer le sujet à l'intérieur de l'image, créant de la profondeur et focalisant le regard.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le surcadrage structure la composition en isolant le sujet et en créant une impression de tableau dans le tableau qui théâtralise la scène."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Que désigne la notion d'« instant prégnant » en photographie et en analyse d'image ?",
+        "type": "qcm",
+        "userAnswer": "Le moment unique où les éléments spatiaux, les gestes et la lumière s'alignent pour synthétiser et exprimer toute la tension et le sens de l'action.",
+        "correctAnswer": "Le moment unique où les éléments spatiaux, les gestes et la lumière s'alignent pour synthétiser et exprimer toute la tension et le sens de l'action.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Hérité de Lessing et magnifié par Cartier-Bresson, l'instant prégnant fige le moment décisif qui résume le passé et annonce le futur de la scène."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Selon la Gestalt-théorie présentée dans le syllabus, comment notre cerveau appréhende-t-il une image complexe ?",
+        "type": "qcm",
+        "userAnswer": "Le tout est perçu comme différent de la simple somme des parties : le cerveau comble les manques et reconstruit une structure globale dotée de sens.",
+        "correctAnswer": "Le tout est perçu comme différent de la simple somme des parties : le cerveau comble les manques et reconstruit une structure globale dotée de sens.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La théorie de la forme (Gestalt) démontre que notre perception organise spontanément les stimuli visuels en touts cohérents (comme le fusil reconstitué avec des ossements)."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "Dans le cadre de l'Exercice 10, parmi les 6 techniques de composition réalisées (surcadrage, tiers, regard, instant prégnant, opposition, analogie), choisissez celle qui a le plus renforcé votre message critique sur la société numérique. Décrivez votre cliché (mise en scène, sujet) et justifiez l'effet produit sur le spectateur.",
+        "type": "open",
+        "userAnswer": "Non répondu",
+        "points": 0,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Nous avons mobilisé l'opposition dans l'image et le jeu sur le regard pour dénoncer l'isolement provoqué par l'hyperconnexion. Au premier plan, un adolescent est absorbé par la lumière bleue de son smartphone dans une posture prostrée ; en arrière-plan flou mais identifiable, un groupe d'amis rit autour d'une table sans qu'il ne lève les yeux. L'opposition entre la lumière froide de l'écran et la chaleur du groupe crée un contraste émotionnel saisissant : le cadrage ne documente pas simplement un fait, il met en tension visuelle l'illusion de connexion numérique face à la rupture du lien social réel.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0624",
+    "userEmail": "e142155@student.hech.be",
+    "userName": "Maude Pierre",
+    "moduleId": "08",
+    "quizId": "08",
+    "moduleTitle": "6.4 Créer des cartes et supports de jeu avec l'IA",
+    "score": 15,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 75,
+    "submittedAt": "2026-12-17 09:01",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon le syllabus, comment l'intelligence artificielle générative doit-elle être considérée lors de la création de supports pédagogiques et de jeux ?",
+        "type": "qcm",
+        "userAnswer": "Comme un outil d'assistance à la conception, l'enseignant devant conserver la maîtrise des objectifs, des contenus, de la progression et des choix didactiques.",
+        "correctAnswer": "Comme un outil d'assistance à la conception, l'enseignant devant conserver la maîtrise des objectifs, des contenus, de la progression et des choix didactiques.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'IA fournit une matière première brute ; l'enjeu didactique réside dans la maîtrise humaine des intentions pédagogiques et des arbitrages de contenu."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Pourquoi est-il fortement recommandé de « saucissonner la matière » plutôt que de demander à ChatGPT de générer l'ensemble des règles ou des cartes en un seul prompt ?",
+        "type": "qcm",
+        "userAnswer": "Pour conserver le contrôle cognitif sur le contenu, vérifier chaque unité séparément et éviter qu'une production massive ne devienne confuse ou sujette aux hallucinations.",
+        "correctAnswer": "Pour conserver le contrôle cognitif sur le contenu, vérifier chaque unité séparément et éviter qu'une production massive ne devienne confuse ou sujette aux hallucinations.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le découpage en unités identifiées permet d'ajuster précisément chaque bloc (objectifs, mécaniques, rédaction) avant d'harmoniser l'ensemble."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Dans le cadre de la création visuelle des cartes de jeu, que permet spécifiquement l'approche multimodale avec Google Gemini ?",
+        "type": "qcm",
+        "userAnswer": "Partir d'une image existante (croquis, photo, gabarit), en analyser les caractéristiques visuelles et demander des transformations, des variations stylistiques ou de nouvelles propositions ciblées.",
+        "correctAnswer": "Partir d'une image existante (croquis, photo, gabarit), en analyser les caractéristiques visuelles et demander des transformations, des variations stylistiques ou de nouvelles propositions ciblées.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le multimodal permet d'alimenter l'IA avec ses propres références visuelles pour orienter précisément le rendu graphique souhaité."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Pourquoi une image brute générée par IA ne constitue-t-elle que rarement un produit final directement exploitable pour un jeu de cartes ?",
+        "type": "qcm",
+        "userAnswer": "Parce que l'IA produit une matière première visuelle brute qui nécessite recadrage, détourage, hiérarchie typographique, harmonisation de la charte et gabarit d'impression.",
+        "correctAnswer": "Parce que l'IA produit une matière première visuelle brute qui nécessite recadrage, détourage, hiérarchie typographique, harmonisation de la charte et gabarit d'impression.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Canva assure la finalisation ergonomique et éditoriale : calibrage aux formats réels de cartes, contrastes, ajout de pictogrammes et lisibilité des textes."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Pour maintenir la cohérence visuelle d'un personnage de jeu à travers différentes cartes et postures, quelle démarche le syllabus préconise-t-il ?",
+        "type": "qcm",
+        "userAnswer": "Établir une fiche d'identité visuelle détaillée (physique, tenue, palette de couleurs, accessoires, style) et la réutiliser comme ancrage permanent, éventuellement via un agent dédié (Gem ou Mistral).",
+        "correctAnswer": "Établir une fiche d'identité visuelle détaillée (physique, tenue, palette de couleurs, accessoires, style) et la réutiliser comme ancrage permanent, éventuellement via un agent dédié (Gem ou Mistral).",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'ancrage d'une fiche d'identité descriptive et la conservation d'images de référence réduisent les dérives stylistiques inhérentes aux modèles génératifs."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "À partir de votre travail de conception des cartes, du logo et du manuel de règles de votre jeu (Exercice 11), quelles difficultés majeures avez-vous rencontrées dans l'interaction avec les outils d'IA (ex : hallucinations textuelles de ChatGPT, incohérences visuelles de Gemini, contraintes de cadrage dans Canva) ? Comment vos ajustements successifs de prompts et vos choix de mise en page ont-ils permis de transformer cette matière brute générée en supports ludo-pédagogiques rigoureux et jouables ?",
+        "type": "open",
+        "userAnswer": "Non répondu",
+        "points": 0,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Lors de la conception de notre jeu, nous avons d'abord été confrontés à des règles trop génériques produites par ChatGPT, qui omettait certaines conditions de victoire. Nous avons appliqué la méthode du saucissonnement en lui faisant rédiger chaque phase de tour isolément, puis en reformulant nous-mêmes les cas litigieux. Côté cartes, Gemini modifiait constamment le style de notre personnage enquêteur ; nous avons stabilisé une fiche d'identité visuelle (3D cartoon, veste jaune, loupe) et importé les fonds sous Canva pour harmoniser les bordures et les cartouches de texte. Ce processus a montré que l'IA ne remplace pas l'intention pédagogique : elle accélère la création graphique et textuelle mais exige un arbitrage critique permanent sur la jouabilité et la clarté des consignes.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0625",
+    "userEmail": "e142155@student.hech.be",
+    "userName": "Maude Pierre",
+    "moduleId": "09-1",
+    "quizId": "09-1",
+    "moduleTitle": "6.5 Fabriquer le plateau de jeu avec la découpeuse laser",
+    "score": 15,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 75,
+    "submittedAt": "2026-12-17 09:02",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon le syllabus, pourquoi la découpeuse laser constitue-t-elle un outil particulièrement pertinent dans le cadre du cours de FMTTN (Formation Manuelle, Technique, Technologique et Numérique) ?",
+        "type": "qcm",
+        "userAnswer": "Parce qu'elle se situe précisément à l'intersection des dimensions manuelle, technique, technologique et numérique, transformant l'élève de simple consommateur en concepteur et producteur à travers une démarche de résolution de problème.",
+        "correctAnswer": "Parce qu'elle se situe précisément à l'intersection des dimensions manuelle, technique, technologique et numérique, transformant l'élève de simple consommateur en concepteur et producteur à travers une démarche de résolution de problème.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La découpeuse laser concrétise l'articulation FMTTN : l'élève part d'un besoin réel, conçoit numériquement, calibre des paramètres physiques et analyse le résultat tangible."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Pourquoi le syllabus préconise-t-il une étape de vectorisation dans VectorCraft (Suite ArtCraft) plutôt que d'envoyer directement l'image PNG exportée de Canva à la découpeuse laser ?",
+        "type": "qcm",
+        "userAnswer": "Parce qu'une image PNG matricielle est constituée d'une grille fixe de pixels, alors qu'une découpeuse laser travaille avec une précision géométrique optimale à partir de tracés vectoriels définis mathématiquement (chemins de découpe et contours).",
+        "correctAnswer": "Parce qu'une image PNG matricielle est constituée d'une grille fixe de pixels, alors qu'une découpeuse laser travaille avec une précision géométrique optimale à partir de tracés vectoriels définis mathématiquement (chemins de découpe et contours).",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le laser suit des coordonnées vectorielles continues (chemins) pour couper ou graver avec netteté, contrairement aux pixels d'une image matricielle qui créent des contours flous ou crénelés."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Dans le logiciel de pilotage LightBurn, quel procédé technique permet de signifier à la machine quels éléments doivent être découpés et lesquels doivent être gravés sur le plateau de jeu ?",
+        "type": "qcm",
+        "userAnswer": "L'assignation de calques de couleurs différentes (ex. Noir pour la gravure des textes/illustrations, Rouge pour la découpe du contour extérieur et Bleu pour les perçages).",
+        "correctAnswer": "L'assignation de calques de couleurs différentes (ex. Noir pour la gravure des textes/illustrations, Rouge pour la découpe du contour extérieur et Bleu pour les perçages).",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Dans LightBurn, chaque couleur de calque correspond à un mode d'opération distinct (Cut, Scan/Fill) avec ses propres réglages de vitesse, puissance et nombre de passages."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Pourquoi est-il impératif de paramétrer l'ordre des opérations pour effectuer la gravure des éléments graphiques AVANT la découpe du contour extérieur du plateau ?",
+        "type": "qcm",
+        "userAnswer": "Parce que si le plateau était découpé en premier, la pièce détachée risquerait de bouger, de vibrer ou de basculer sur le nid d'abeille, ruinant la précision des gravures ultérieures.",
+        "correctAnswer": "Parce que si le plateau était découpé en premier, la pièce détachée risquerait de bouger, de vibrer ou de basculer sur le nid d'abeille, ruinant la précision des gravures ultérieures.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La pièce doit rester solidaire de la plaque brute pour conserver une stabilité parfaite pendant que la tête laser exécute les gravures fines et les perçages intérieurs."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Quelle double précaution méthodologique le syllabus recommande-t-il avant de lancer la fabrication définitive d'un plateau A3 à la découpeuse laser ?",
+        "type": "qcm",
+        "userAnswer": "Utiliser la fonction Preview pour simuler les trajectoires et temps d'exécution, puis réaliser un test préliminaire sur une chute du même matériau pour valider le triplet vitesse/puissance/passes.",
+        "correctAnswer": "Utiliser la fonction Preview pour simuler les trajectoires et temps d'exécution, puis réaliser un test préliminaire sur une chute du même matériau pour valider le triplet vitesse/puissance/passes.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La simulation numérique (Preview) évite les erreurs de parcours et le test sur chute permet d'ajuster expérimentalement la gravure et la découpe en fonction des réactions réelles du matériau."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "Dans le cadre de l'Exercice 12 (Réalisation du plateau de jeu à la découpeuse laser), analysez votre démarche : comment avez-vous structuré votre plateau sous Canva pour qu'il fonctionne comme une interface lisible (cases, zones cartes, marges techniques) ? Quelles difficultés avez-vous rencontrées lors de la vectorisation sous VectorCraft ou du paramétrage sous LightBurn (calques découpe/gravure, gestion de l'échelle A3, essais sur chutes) ? Enfin, comment exploiteriez-vous cette situation d'apprentissage avec des élèves en valorisant la démarche d'essais-erreurs ?",
+        "type": "open",
+        "userAnswer": "Non répondu",
+        "points": 0,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Pour notre jeu, nous avons conçu un plateau A3 horizontal sous Canva en intégrant des marges de sécurité de 10 mm et des emplacements réservés pour les cartes de jeu. Lors du passage sous VectorCraft, la fonction Image Trace en mode noir et blanc a nécessité d'ajuster le seuil et le lissage pour épurer les détails pour éviter un crénelage excessif du bois. Dans LightBurn, nous avons séparé les éléments en deux calques : calque noir en mode remplissage (vitesse 300 mm/s, puissance 20%) pour graver le logo et le parcours, et calque rouge en mode ligne (vitesse 15 mm/s, puissance 80%, 2 passes) pour découper les contours extérieurs. Le test sur une chute de MDF 3 mm a révélé de légères traces de brûlure que nous avons atténuées en augmentant la vitesse. En classe de secondaire (FMTTN), cette démarche transforme l'erreur en levier pédagogique : tester sur chute permet aux élèves de confronter le modèle virtuel aux contraintes physiques réelles de la matière.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0626",
+    "userEmail": "e142155@student.hech.be",
+    "userName": "Maude Pierre",
+    "moduleId": "09",
+    "quizId": "09",
+    "moduleTitle": "6.6 Concevoir les pions à l'imprimante 3D",
+    "score": 15,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 75,
+    "submittedAt": "2026-12-17 09:02",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon le syllabus et les théories de Seymour Papert, quelle est la plus-value pédagogique centrale de l'introduction de l'impression 3D dans le cours de didactique du numérique (référentiel FMTTN) ?",
+        "type": "qcm",
+        "userAnswer": "Permettre aux élèves de passer du statut de simples consommateurs/utilisateurs à celui de concepteurs et fabricants, en confrontant leurs hypothèses à des objets physiques tangibles dans une démarche itérative.",
+        "correctAnswer": "Permettre aux élèves de passer du statut de simples consommateurs/utilisateurs à celui de concepteurs et fabricants, en confrontant leurs hypothèses à des objets physiques tangibles dans une démarche itérative.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'impression 3D concrétise le constructionnisme de Papert : fabriquer un objet réel force l'élève à analyser un besoin, décomposer le problème, tester un prototype et itérer sur ses erreurs."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Lors de la phase de conception du modèle de pion, quelles sont les caractéristiques distinctives entre la modélisation directe sous Tinkercad et la génération d'image via Gemini suivie d'une conversion 3D ?",
+        "type": "qcm",
+        "userAnswer": "Tinkercad permet de contrôler directement la géométrie exacte, les dimensions et les assemblages de formes élémentaires, tandis que Gemini favorise l'idéation rapide de formes organiques et cartoon mais nécessite une étape ultérieure de conversion 2D vers 3D.",
+        "correctAnswer": "Tinkercad permet de contrôler directement la géométrie exacte, les dimensions et les assemblages de formes élémentaires, tandis que Gemini favorise l'idéation rapide de formes organiques et cartoon mais nécessite une étape ultérieure de conversion 2D vers 3D.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Tinkercad offre une maîtrise volumétrique et dimensionnelle précise (formes solides, perçages), alors que l'IA générative apporte une richesse créative visuelle dont la faisabilité 3D reste à convertir et à vérifier."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Pourquoi un modèle 3D généré à partir d'une image 2D (via Studio 3D EduFog, Hunyuan3D ou Meshy) ne peut-il pas être envoyé aveuglément à l'impression sans inspection préalable ?",
+        "type": "qcm",
+        "userAnswer": "Parce qu'il faut impérativement distinguer la ressemblance visuelle, la qualité géométrique (continuité, absence de trous) et l'imprimabilité physique (parois fines, maillage étanche, surfaces planes d'appui).",
+        "correctAnswer": "Parce qu'il faut impérativement distinguer la ressemblance visuelle, la qualité géométrique (continuité, absence de trous) et l'imprimabilité physique (parois fines, maillage étanche, surfaces planes d'appui).",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Une IA estime ou devine les volumes non visibles. Le modèle virtuel peut paraître réussi à l'écran tout en présentant des défauts majeurs (coques ouvertes, parties flottantes, parois infimes) rendant l'impression impossible."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Quelle est la fonction exacte d'un logiciel de tranchage (tel que Bambu Studio au pôle TechnoP de la HECh, PrusaSlicer ou Cura) dans la chaîne de fabrication additive ?",
+        "type": "qcm",
+        "userAnswer": "Découper le modèle volumétrique (STL/3MF) en couches horizontales successives et calculer les trajectoires d'extrusion de matière (G-code), le remplissage et les supports pour la machine.",
+        "correctAnswer": "Découper le modèle volumétrique (STL/3MF) en couches horizontales successives et calculer les trajectoires d'extrusion de matière (G-code), le remplissage et les supports pour la machine.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le trancheur traduit la géométrie mathématique 3D en instructions concrètes pas-à-pas pour l'imprimante : trajectoires de la buse chauffante, vitesse, débit de fil, structure interne (infill) et supports d'accroche."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Pour réussir l'impression d'un pion de jeu de société en PLA avec un compromis optimal entre qualité, solidité et temps d'impression, quelle recommandation technique du syllabus devez-vous appliquer ?",
+        "type": "qcm",
+        "userAnswer": "Utiliser une hauteur de couche entre 0,12 et 0,20 mm, orienter une surface plane sur le plateau pour assurer l'adhérence et minimiser les supports, et surveiller attentivement le dépôt des premières couches.",
+        "correctAnswer": "Utiliser une hauteur de couche entre 0,12 et 0,20 mm, orienter une surface plane sur le plateau pour assurer l'adhérence et minimiser les supports, et surveiller attentivement le dépôt des premières couches.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Une hauteur de couche de 0,12-0,20 mm offre un excellent compromis détails/temps. Une base plane plaquée au plateau garantit la stabilité, évite les décollements (crucial lors des premières couches) et limite le gaspillage de supports."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "Dans le cadre de l'Exercice 13 (Réalisation des pions de votre jeu de société), analysez votre démarche de conception : quelle méthode avez-vous privilégiée (modélisation géométrique directe sous Tinkercad ou génération visuelle IA via Gemini puis conversion 3D) et pourquoi ? Quelles contraintes d'imprimabilité avez-vous dû anticiper ou rectifier (base plane, épaisseur des parois, surplombs, taille du pion adaptée au plateau) ? Enfin, comment transposeriez-vous cette activité dans une classe de secondaire en FMTTN en valorisant la démarche d'essais-erreurs et l'évaluation critériée ?",
+        "type": "open",
+        "userAnswer": "Non répondu",
+        "points": 0,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Pour notre jeu de société, nous avons opté pour une approche hybride : nous avons d'abord généré un croquis de concept sous Gemini (petit robot avec chapeau), puis nous avons modélisé le pion directement dans Tinkercad afin de garantir une base circulaire stable de 25 mm et des parois suffisamment robustes sans porte-à-faux critique. Lors du tranchage sous Bambu Studio (hauteur de couche de 0,16 mm, remplissage 15%), nous avons vérifié que les bras ne nécessitaient pas de supports complexes susceptibles de dégrader la finition. En situation de classe en secondaire (FMTTN), cette activité permet d'inscrire les élèves dans une authentique démarche d'investigation : plutôt que d'attendre un objet parfait du premier coup, le premier prototype imprimé sert de révélateur des contraintes matérielles (solidité, équilibre, échelle par rapport aux cases du plateau). L'évaluation ne se focalise pas seulement sur l'esthétique du pion final, mais sur la grille critériée du syllabus : analyse du besoin, maîtrise du logiciel, rigueur des tests et capacité de l'élève à justifier ses choix d'amélioration technique et durable.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0627",
+    "userEmail": "e142155@student.hech.be",
+    "userName": "Maude Pierre",
+    "moduleId": "10",
+    "quizId": "10",
+    "moduleTitle": "6.7 Concevoir une capsule vidéo",
+    "score": 15,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 75,
+    "submittedAt": "2026-12-17 09:03",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon les analyses de Jean-Louis Baudry reprises dans le cours, quel effet produit un niveau élevé de réalisme et d'immersion audiovisuelle ou interactive sur le spectateur ?",
+        "type": "qcm",
+        "userAnswer": "Il tend à masquer le dispositif technique de diffusion : le spectateur, absorbé par l'histoire, oublie qu'il regarde une construction orientée et risque d'être plus facilement manipulé.",
+        "correctAnswer": "Il tend à masquer le dispositif technique de diffusion : le spectateur, absorbé par l'histoire, oublie qu'il regarde une construction orientée et risque d'être plus facilement manipulé.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Plus le dispositif technique s'efface au profit d'un sentiment immersif de réel, moins le spectateur prend de recul critique sur la mise en scène et l'intention idéologique sous-jacente."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Dans la grammaire audiovisuelle, quelle est la spécificité du « plan américain » par rapport au « plan moyen » ou au « gros plan » ?",
+        "type": "qcm",
+        "userAnswer": "Il cadre le personnage de la tête jusqu'à mi-cuisse, historiquement créé dans le western pour laisser visibles les holsters et revolvers des comédiens.",
+        "correctAnswer": "Il cadre le personnage de la tête jusqu'à mi-cuisse, historiquement créé dans le western pour laisser visibles les holsters et revolvers des comédiens.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le plan américain coupe le personnage à mi-cuisse (au-dessus du genou), équilibrant l'expression corporelle et la visibilité des accessoires d'action (comme les armes dans les westerns)."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Associez correctement l'angle de prise de vue à son effet psychologique ou esthétique sur le sujet filmé :",
+        "type": "qcm",
+        "userAnswer": "La plongée (haut vers le bas) produit un effet d'écrasement ou de faiblesse, la contre-plongée (bas vers le haut) confère puissance et domination, et le plan Berkeley (vue zénithale à 90°) génère une mise à plat géométrique désindividualisante.",
+        "correctAnswer": "La plongée (haut vers le bas) produit un effet d'écrasement ou de faiblesse, la contre-plongée (bas vers le haut) confère puissance et domination, et le plan Berkeley (vue zénithale à 90°) génère une mise à plat géométrique désindividualisante.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La plongée écrase le sujet (faiblesse/isolement), la contre-plongée le magnifie ou l'impose (puissance), et la vue zénithale orthogonale (Berkeley) déshumanise en réduisant les êtres à des motifs géométriques (ex: La Servante écarlate)."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Lors du tournage d'une interaction ou d'une explication de jeu, comment applique-t-on la règle des 180° et la règle des 30° pour garantir la continuité visuelle ?",
+        "type": "qcm",
+        "userAnswer": "La règle des 180° interdit à la caméra de franchir l'axe imaginaire reliant les protagonistes sous peine d'inverser leurs regards (faux raccord) ; la règle des 30° impose un décalage angulaire minimal de 30° entre deux plans de même échelle pour éviter le jump cut.",
+        "correctAnswer": "La règle des 180° interdit à la caméra de franchir l'axe imaginaire reliant les protagonistes sous peine d'inverser leurs regards (faux raccord) ; la règle des 30° impose un décalage angulaire minimal de 30° entre deux plans de même échelle pour éviter le jump cut.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le respect de l'axe des 180° maintient la cohérence directionnelle (les regards se croisent au champ-contre-champ) ; l'écart d'au moins 30° entre deux plans successifs de même sujet évite l'impression de saut ou de saccade (jump cut)."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Dans une vidéo de présentation, quelle est la fonction du « contrepoint sonore » (comme dans Lord of War) et quel avantage pratique offre l'enregistrement d'une « voix-off » ?",
+        "type": "qcm",
+        "userAnswer": "Le contrepoint sonore crée un décalage émotionnel en opposant une ambiance musicale joyeuse/légère à une image dramatique ; la voix-off en post-production évite les aléas de prise de son directe et permet d'apporter un commentaire réflexif clair et maîtrisé.",
+        "correctAnswer": "Le contrepoint sonore crée un décalage émotionnel en opposant une ambiance musicale joyeuse/légère à une image dramatique ; la voix-off en post-production évite les aléas de prise de son directe et permet d'apporter un commentaire réflexif clair et maîtrisé.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le contrepoint suscite la dissonance cognitive et la réflexion critique chez le spectateur ; la voix-off enregistrée en studio/post-prod assure une clarté sonore optimale et un recul didactique sur les images du jeu."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "Analysez la capsule vidéo réalisée pour valoriser votre jeu de société : Quels choix de plans, d'angles et de rythme de montage avez-vous effectués pour rendre la présentation à la fois claire et stimulante ? Quels obstacles techniques avez-vous surmontés (prise de son, éclairage, raccords) et comment votre mise en scène sert-elle les apprentissages en éducation aux médias ?",
+        "type": "open",
+        "userAnswer": "Non répondu",
+        "points": 0,
+        "maxPoints": 5,
+        "explanation": "L'étudiant analyse de manière réflexive sa production vidéo : 1° Choix de découpage technique (plans larges pour situer le plateau, gros plans sur les cartes et pions pour expliciter les mécaniques, alternance d'angles respectant la règle des 30° pour dynamiser la démonstration). 2° Traitement du son (choix d'une voix-off posée en post-synchronisation pour garantir l'intelligibilité des règles, sélection d'une musique de fond non intrusive ou en contrepoint). 3° Difficultés réelles et solutions (gestion du faux raccord, réenregistrement audio pour éliminer l'écho de la classe, cadrage stable avec support ou trépied). 4° Dimension didactique et EAM (montrer le jeu en action, valoriser la posture de joueurs actifs et expliciter la problématique citoyenne/médiatique abordée par le jeu).",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0628",
+    "userEmail": "vanhee.anais.mail@gmail.com",
+    "userName": "Anaïs Vanhee",
+    "moduleId": "02-1",
+    "quizId": "02-1",
+    "moduleTitle": "2.1 Les quatre champs d'apprentissage du numérique",
+    "score": 9,
+    "totalPoints": 10,
+    "totalQuestions": 10,
+    "percentage": 90,
+    "submittedAt": "2026-12-17 13:18",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Quel champ du référentiel FMTTN prend spécifiquement en charge la décomposition de problèmes et la pensée algorithmique ?",
+        "type": "qcm",
+        "userAnswer": "Champ 3 : Programmation et pensée algorithmique",
+        "correctAnswer": "Champ 3 : Programmation et pensée algorithmique",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le champ 3 vise l'initiation aux concepts informatiques fondamentaux : séquences, boucles, conditions et raisonnement logique."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Pourquoi le tronc commun insiste-t-il sur l'intégration du numérique dans l'ensemble des disciplines ?",
+        "type": "qcm",
+        "userAnswer": "Parce que le numérique est à la fois un objet d'apprentissage propre et un levier transversal pour travailler les mathématiques, les sciences et les langues.",
+        "correctAnswer": "Parce que le numérique est à la fois un objet d'apprentissage propre et un levier transversal pour travailler les mathématiques, les sciences et les langues.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le numérique possède une double nature didactique : outil au service des savoirs disciplinaires ET objet d'apprentissage en soi."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Donnez un exemple d'activité de classe qui mobilise simultanément le Champ 2 (Médias & Communication) et le Champ 4 (Citoyenneté & Sécurité).",
+        "type": "open",
+        "userAnswer": "« Fake-News :peut-on croire tout ce qu’on voit sur internet » je propose deux publications des des réseaux sociaux : une info qui annonce une prétendue fermeture ds écoles à cause d’une nouvelle épidémie et une info officielle provenant du site du gouvernement. En travail de groupe, ils doivent analyser : auteur, source, date, info confirmé ailleurs , image authentique, risque du partage , ect production final : petit affiche à présenter avec 5 réflexes pour ne pas se faire piètre ",
+        "points": 3,
+        "maxPoints": 4,
+        "explanation": "Exemple : Création d'une campagne de sensibilisation vidéo ou d'une affiche Canva sur le cyberharcèlement et le droit à l'image. Les élèves travaillent la mise en page, le choix des médias et la rhétorique visuelle (Champ 2), tout en questionnant les aspects légaux, le consentement et les impacts psychosociaux (Champ 4).",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0629",
+    "userEmail": "vanhee.anais.mail@gmail.com",
+    "userName": "Anaïs Vanhee",
+    "moduleId": "02-2",
+    "quizId": "02-2",
+    "moduleTitle": "2.2 La progression des apprentissages numériques",
+    "score": 11,
+    "totalPoints": 12,
+    "totalQuestions": 12,
+    "percentage": 92,
+    "submittedAt": "2026-12-17 13:25",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon le référentiel FMTTN, comment les compétences numériques sont-elles construites tout au long du tronc commun (P1 à S3) ?",
+        "type": "qcm",
+        "userAnswer": "Elles sont travaillées de manière continue et progressive sur plusieurs années, en augmentant la complexité des situations et l'autonomie de l'élève.",
+        "correctAnswer": "Elles sont travaillées de manière continue et progressive sur plusieurs années, en augmentant la complexité des situations et l'autonomie de l'élève.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Une compétence numérique ne se valide pas en une seule fois : elle s'approfondit par étapes successives (guidage initial, transfert, autonomie croissante dans des situations complexes)."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Pourquoi un élève de 6e primaire n'est-il pas considéré comme compétent uniquement parce qu'il connaîtrait plus de logiciels qu'un élève de 3e primaire ?",
+        "type": "qcm",
+        "userAnswer": "Parce que la compétence réside dans la capacité à résoudre des problèmes complexes et à décider de manière autonome, et non dans le nombre d'outils mémorisés.",
+        "correctAnswer": "Parce que la compétence réside dans la capacité à résoudre des problèmes complexes et à décider de manière autonome, et non dans le nombre d'outils mémorisés.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Ce qui évolue entre les cycles n'est pas une simple addition de logiciels, mais la complexité des contextes de mobilisation et le niveau de prise de décision confié à l'apprenant."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Quelle trajectoire caractérise le passage de la dépendance à l'autonomie dans les apprentissages numériques ?",
+        "type": "qcm",
+        "userAnswer": "Une diminution progressive du guidage de l'enseignant : de la réalisation guidée d'une procédure vers le choix stratégique et la justification autonome.",
+        "correctAnswer": "Une diminution progressive du guidage de l'enseignant : de la réalisation guidée d'une procédure vers le choix stratégique et la justification autonome.",
+        "isCorrect": true,
+        "points": 2,
+        "maxPoints": 2,
+        "explanation": "L'enseignant débute par un étayage important (démonstration, procédure guidée), puis amène progressivement l'élève à choisir ses outils, tester des solutions et réguler son action."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Illustrez concrètement comment la compétence de recherche d'information peut progresser entre un élève de début de primaire (P1-P2) et un élève de fin de primaire (P5-P6) en précisant l'évolution de la tâche, des contraintes et du degré d'autonomie.",
+        "type": "open",
+        "userAnswer": "Imaginez une feuille de procédure avec les points sur lesquels les élèves doivent faire attention ainsi que comment les faire. Faire ces recherches avec le professeur en P1-P2.\nImaginer cette même feuille mais enlever l’aide du professeur en P3, en P4 enlever de cette feuille de procédure le « comment faire ». En P5 et P6 enlever progressivement cette feuille de procédure ",
+        "points": 3,
+        "maxPoints": 4,
+        "explanation": "En début de primaire (P1-P2), l'élève découvre l'environnement numérique dans un cadre fortement guidé : recherche sur un site présélectionné par l'enseignant avec des mots-clés imposés ou des icônes visuelles, l'enseignant accompagnant la manipulation. En fin de primaire (P5-P6), la tâche devient complexe et ouverte : l'élève formule lui-même sa requête avec des opérateurs, compare plusieurs sources contradictoires, identifie l'auteur et la date d'une publication, justifie la fiabilité de son choix et synthétise l'information de manière autonome.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0630",
+    "userEmail": "vanhee.anais.mail@gmail.com",
+    "userName": "Anaïs Vanhee",
+    "moduleId": "03-1",
+    "quizId": "03-1",
+    "moduleTitle": "3.1 La situation-problème et l'apprentissage par problème",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-12-17 13:38",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "En quoi la situation-problème constitue-t-elle une « inversion » par rapport à une démarche transmissive classique dans l'enseignement du numérique ?",
+        "type": "qcm",
+        "userAnswer": "Elle part d'un problème ou d'un besoin concret à résoudre pour donner du sens à l'apprentissage, au lieu de commencer par présenter un outil ou une suite de fonctionnalités logicielles.",
+        "correctAnswer": "Elle part d'un problème ou d'un besoin concret à résoudre pour donner du sens à l'apprentissage, au lieu de commencer par présenter un outil ou une suite de fonctionnalités logicielles.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Dans la situation-problème, le besoin et l'obstacle créent la nécessité d'apprendre : l'outil numérique n'est plus une fin en soi mais une réponse instrumentée à un problème réel."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Dans une situation-problème mobilisant le numérique, comment l'outil technique doit-il être considéré par les élèves ?",
+        "type": "qcm",
+        "userAnswer": "Comme une ressource d'investigation ou un levier de résolution sélectionné pour surmonter un obstacle précis.",
+        "correctAnswer": "Comme une ressource d'investigation ou un levier de résolution sélectionné pour surmonter un obstacle précis.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'apprentissage ne réside pas dans la récitation des fonctions de l'outil, mais dans la capacité à choisir et exploiter la solution numérique la plus adaptée à la situation."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Pendant que les élèves recherchent activement une solution à la situation-problème, quelle doit être la posture privilégiée de l'enseignant ?",
+        "type": "qcm",
+        "userAnswer": "Observer les stratégies, étayer par des relances sans donner la réponse, et encourager la formulation d'hypothèses.",
+        "correctAnswer": "Observer les stratégies, étayer par des relances sans donner la réponse, et encourager la formulation d'hypothèses.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'enseignant régule la tâche sans court-circuiter l'activité cognitive de l'élève : il questionne, guide le regard critique et soutient la persévérance."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Quel est le piège didactique majeur lors de la conception d'une situation-problème numérique ?",
+        "type": "qcm",
+        "userAnswer": "Confondre l'obstacle conceptuel (sur lequel porte l'apprentissage) avec un obstacle purement instrumental (panne, mot de passe perdu, bug d'interface) qui bloque inutilement la tâche.",
+        "correctAnswer": "Confondre l'obstacle conceptuel (sur lequel porte l'apprentissage) avec un obstacle purement instrumental (panne, mot de passe perdu, bug d'interface) qui bloque inutilement la tâche.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'obstacle doit être épistémique (faire progresser la réflexion, l'esprit critique ou la méthode) et non un obstacle parasite matériel qui décourage sans instruire."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Pourquoi la phase finale d'institutionnalisation (formalisation) est-elle indispensable après la résolution du problème ?",
+        "type": "qcm",
+        "userAnswer": "Pour décontextualiser les découvertes empiriques, formaliser les concepts et démarches transférables et donner aux savoirs un statut de connaissance partagée.",
+        "correctAnswer": "Pour décontextualiser les découvertes empiriques, formaliser les concepts et démarches transférables et donner aux savoirs un statut de connaissance partagée.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Sans institutionnalisation, l'expérience vécue reste une anecdote : la formalisation transforme la trouvaille empirique en savoir réutilisable dans d'autres contextes."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "À partir de votre réalisation de l'Exercice 02 (« Peut-on faire confiance à cette information ? » sur les écrans et le sommeil), analysez en quoi la confrontation à une affirmation virale séduisante a suscité un conflit cognitif chez l'apprenant. Comment la démarche d'enquête vers la source primaire a-t-elle transformé votre rapport à la preuve numérique, et quelle leçon didactique en tirez-vous pour vos élèves ?",
+        "type": "open",
+        "userAnswer": "Cet exercice m’a amenée à remettre en question une information qui semblait crédible parce qu’elle était partagée sur internet. Cela a créé un conflit cognitif et m’a poussée à vérifier les informations en remontant à leur source primaire. J’ai compris qu’une information populaire n’est pas nécessairement fiable et qu’il est essentiel de croiser les sources. En tant que prof, je retiens l’importance d’apprendre aux élèves à développer leur esprit critique à questionner les informations et à ne pas croire tout e qu’ils trouvent sur internet ",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "L'exercice place l'apprenant face à une affirmation pseudo-scientifique plausible qui heurte les préconceptions : la confrontation à la source primaire révèle que les conclusions initiales étaient déformées ou extrapolées. Ce conflit cognitif déstabilise la confiance naïve envers les chiffres partagés en ligne. Sur le plan didactique, cela montre que l'esprit critique ne se décrète pas par une mise en garde théorique : il doit être vécu à travers une enquête concrète qui outille l'élève (remonter à la source primaire, vérifier la méthodologie de l'étude, identifier les conflits d'intérêts et contextualiser la date de publication).",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0631",
+    "userEmail": "vanhee.anais.mail@gmail.com",
+    "userName": "Anaïs Vanhee",
+    "moduleId": "03-2",
+    "quizId": "03-2",
+    "moduleTitle": "3.2 L'apprentissage par projet",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-12-17 13:57",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Qu'est-ce qui caractérise fondamentalement la pédagogie de projet par rapport à des exercices d'application découpés ?",
+        "type": "qcm",
+        "userAnswer": "La réalisation d'une production concrète sur une temporalité longue, mobilisant des compétences transversales et destinée à un public ou usage authentique.",
+        "correctAnswer": "La réalisation d'une production concrète sur une temporalité longue, mobilisant des compétences transversales et destinée à un public ou usage authentique.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le projet engage l'élève dans la durée autour d'une œuvre concrète dont la finalité sociale donne du sens à tous les apprentissages intermédiaires."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Comment les connaissances et compétences techniques doivent-elles être introduites dans un projet numérique ?",
+        "type": "qcm",
+        "userAnswer": "Au fur et à mesure qu'elles s'avèrent nécessaires pour concevoir ou faire avancer la production collective.",
+        "correctAnswer": "Au fur et à mesure qu'elles s'avèrent nécessaires pour concevoir ou faire avancer la production collective.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'apprentissage en flux tendu ('just-in-time') confère une utilité immédiate et concrète aux savoirs théoriques et techniques mobilisés."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Pour éviter l'écueil classique où un seul élève technophile réalise tout le travail pendant que les autres restent passifs, que doit organiser l'enseignant ?",
+        "type": "qcm",
+        "userAnswer": "Définir des rôles complémentaires identifiés, des jalons d'étapes intermédiaires avec livrables individuels et collectifs, et des temps réguliers de régulation.",
+        "correctAnswer": "Définir des rôles complémentaires identifiés, des jalons d'étapes intermédiaires avec livrables individuels et collectifs, et des temps réguliers de régulation.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La coopération ne s'improvise pas : l'enseignant structure la division du travail, la responsabilité mutuelle et la traçabilité des contributions de chacun."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Dans une démarche de projet numérique, à quelle condition essentielle la réalisation d'une production concrète évite-t-elle de devenir une simple « activité occupationnelle » ?",
+        "type": "qcm",
+        "userAnswer": "À condition que la production réalisée soit explicitement au service d'objectifs d'apprentissage identifiés et conscientisés par les élèves.",
+        "correctAnswer": "À condition que la production réalisée soit explicitement au service d'objectifs d'apprentissage identifiés et conscientisés par les élèves.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le syllabus précise que l'enseignant veille à ce que le projet ne devienne pas une simple activité occupationnelle : la production concrète (guide, vidéo, jeu, site...) n'est qu'un levier et doit impérativement être au service d'apprentissages disciplinaires et méthodologiques explicitement identifiés."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Quel est l'intérêt d'évaluer des étapes intermédiaires (scénario, maquette, prototype) plutôt que d'attendre la remise finale ?",
+        "type": "qcm",
+        "userAnswer": "Permettre une rétroaction formative continue, réajuster les démarches en cours de route et valoriser le processus de conception plutôt que le seul résultat fini.",
+        "correctAnswer": "Permettre une rétroaction formative continue, réajuster les démarches en cours de route et valoriser le processus de conception plutôt que le seul résultat fini.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Les jalons intermédiaires permettent à l'enseignant d'orienter, d'encourager et de réguler les apprentissages au moment où l'élève peut encore transformer sa production."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "En analysant la réalisation de votre Guide numérique (Exercice 03), comment avez-vous arbitré entre la sophistication technique des outils et l'accessibilité réelle pour le public d'élèves visé ? Quels défis d'organisation et de coordination d'équipe avez-vous rencontrés, et quels dispositifs de régulation mettriez-vous en place dans votre propre classe ?",
+        "type": "open",
+        "userAnswer": "On a utilisé des outils numériques en privilégiant la simplicité et la facilité d’utilisation pour que les élèves puissent comprendre et utiliser le guide de manière autonome? Le travail en équipe a demandé de la coordination, une bonne répartition des tâches en fonction de nos capacités et de la communication. Dans ma classe, je prévoirais des consignes claires, une répartition des rôles et un accompagnement des élèves qui rencontrent des difficultés afin que chacun puisse participer à son rythme ",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "Dans la conception d'un guide pour élèves, l'écueil fréquent est de multiplier les effets graphiques au détriment de l'ergonomie cognitive. L'arbitrage exige de privilégier la sobriété, la lisibilité typographique et la clarté des chemins d'accès (FAQ, arborescence simple, visuels commentés). Concernant la dynamique de groupe, les tensions portent souvent sur l'alignement éditorial et le rythme de travail. En classe, la remédiation repose sur un carnet de bord de projet, une grille critériée partagée dès le départ et des séances de relecture croisée entre groupes pour tester l'intelligibilité des contenus.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0632",
+    "userEmail": "vanhee.anais.mail@gmail.com",
+    "userName": "Anaïs Vanhee",
+    "moduleId": "03-3",
+    "quizId": "03-3",
+    "moduleTitle": "3.3 L'apprentissage par investigation & enquête",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-12-17 14:30",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Quelle posture l'apprentissage par investigation vise-t-il à développer en priorité chez les élèves ?",
+        "type": "qcm",
+        "userAnswer": "Une posture de chercheur/enquêteur qui questionne le fonctionnement des technologies, émet des hypothèses, expérimente et argumente ses conclusions.",
+        "correctAnswer": "Une posture de chercheur/enquêteur qui questionne le fonctionnement des technologies, émet des hypothèses, expérimente et argumente ses conclusions.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'investigation place l'apprenant au cœur de la démarche scientifique appliquée au numérique : questionner, chercher des indices, tester et valider par la preuve."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Dans un Escape Game pédagogique tel que la cyber-enquête FMTTN, quel est le véritable rôle de la scénarisation ludique ?",
+        "type": "qcm",
+        "userAnswer": "Servir de moteur narratif et motivationnel stimulant pour placer l'élève en situation de résoudre des problèmes et mobiliser des compétences numériques authentiques.",
+        "correctAnswer": "Servir de moteur narratif et motivationnel stimulant pour placer l'élève en situation de résoudre des problèmes et mobiliser des compétences numériques authentiques.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La mécanique ludique crée un contexte immersif engageant qui dédramatise la difficulté et incite à la collaboration et au raisonnement rigoureux."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Dans une démarche d'enquête numérique, comment l'exploration d'une fausse piste ou d'une erreur d'hypothèse doit-elle être traitée didactiquement ?",
+        "type": "qcm",
+        "userAnswer": "Comme une donnée informative précieuse qui permet de réfuter une hypothèse, d'analyser les causes de l'erreur et de réorienter la recherche.",
+        "correctAnswer": "Comme une donnée informative précieuse qui permet de réfuter une hypothèse, d'analyser les causes de l'erreur et de réorienter la recherche.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'erreur fait partie intégrante de l'enquête : comprendre pourquoi une piste est infructueuse constitue un acte cognitif aussi formateur que trouver la bonne solution."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Quel est le risque didactique majeur d'une activité d'enquête ludifiée si l'enseignant omet d'organiser un temps de synthèse ?",
+        "type": "qcm",
+        "userAnswer": "Les élèves retiennent l'amusement et la mécanique du jeu sans conscientiser ni formaliser les savoirs et compétences numériques sous-jacents.",
+        "correctAnswer": "Les élèves retiennent l'amusement et la mécanique du jeu sans conscientiser ni formaliser les savoirs et compétences numériques sous-jacents.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le jeu n'est qu'un vecteur : sans débriefing, l'apprentissage reste invisible et l'élève ne transfère pas les notions travaillées vers d'autres contextes."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Quel est l'objectif premier de la phase de débriefing après un Escape Game ou une investigation numérique ?",
+        "type": "qcm",
+        "userAnswer": "Expliciter les démarches de pensée, analyser les stratégies de résolution d'énigmes et relier chaque défi aux attendus curriculaires du référentiel FMTTN.",
+        "correctAnswer": "Expliciter les démarches de pensée, analyser les stratégies de résolution d'énigmes et relier chaque défi aux attendus curriculaires du référentiel FMTTN.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le débriefing est le moment clé de l'institutionnalisation : on y décortique les mécanismes techniques, les biais cognitifs et les savoirs mobilisés."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "À l'issue de votre participation à l'Escape Game FMTTN (Exercice 04), analysez la balance entre l'engagement ludique et l'apprentissage didactique. Quels savoirs ou compétences spécifiques du référentiel avez-vous mobilisés au cours de l'enquête ? Comment mèneriez-vous le débriefing avec vos élèves pour vous assurer que les concepts numériques sont durablement acquis ?",
+        "type": "open",
+        "userAnswer": "L’escape game permet de motiver et de favoriser leur engagement grâce au côté ludique. Cependant, le jeu doit rester au service des apprentissages et ne pas devenir une simple activité amusante. Après le jeu, je prévoirais un débriefing collectif pour revenir sur les énigmes expliquer les raisonnements et les notions mobilisées. Cela permettrait de vérifier la compréhension de chacun et de fixer les apprentissages ",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "L'Escape Game suscite une forte adhésion grâce à la tension narrative et aux énigmes progressives. Cependant, le rythme intense peut masquer l'apprentissage si on ne prend pas le temps de déconstruire l'activité. Les compétences mobilisées touchent aux 4 champs du FMTTN : décryptage d'indices, raisonnement logique, sensibilisation à la cybersécurité et esprit critique. Pour le débriefing, j'organiserais un tableau collectif en 3 colonnes : 'Ce que nous avons fait (le jeu)' ➔ 'Le principe informatique ou sociétal sous-jacent' ➔ 'La règle transférable dans la vie quotidienne', garantissant ainsi une véritable cristallisation des acquis.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0633",
+    "userEmail": "vanhee.anais.mail@gmail.com",
+    "userName": "Anaïs Vanhee",
+    "moduleId": "03-4",
+    "quizId": "03-4",
+    "moduleTitle": "3.4 Le défi pédagogique",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-12-17 14:34",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Quel est l'effet didactique premier de l'introduction d'une contrainte temporelle forte (ex : 20 minutes chrono) dans un défi d'apprentissage ?",
+        "type": "qcm",
+        "userAnswer": "Pousser l'élève à dépasser le perfectionnisme inhibiteur, à hiérarchiser immédiatement l'essentiel et à s'engager activement dans l'expérimentation sans procrastiner.",
+        "correctAnswer": "Pousser l'élève à dépasser le perfectionnisme inhibiteur, à hiérarchiser immédiatement l'essentiel et à s'engager activement dans l'expérimentation sans procrastiner.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La brièveté du temps imparti focalise l'attention sur l'objectif central : l'élève teste, fait des compromis rapides et entre d'emblée dans la démarche de production."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Pourquoi imposer des limites strictes (ex : maximum 30 mots, 3 éléments visuels sur Canva) améliore-t-il la qualité didactique d'une production ?",
+        "type": "qcm",
+        "userAnswer": "Parce que la contrainte oblige à faire des choix éditoriaux rigoureux, à éliminer le superflu et à concentrer la puissance communicative sur le message essentiel.",
+        "correctAnswer": "Parce que la contrainte oblige à faire des choix éditoriaux rigoureux, à éliminer le superflu et à concentrer la puissance communicative sur le message essentiel.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'abondance de choix paralyse souvent l'élève : restreindre drastiquement les ressources oblige à concevoir une rhétorique visuelle et textuelle percutante."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Quel est le but pédagogique de demander un pitch de 1 minute à chaque groupe à l'issue du défi express ?",
+        "type": "qcm",
+        "userAnswer": "Développer la capacité à expliciter, assumer et justifier oralement ses choix graphiques et didactiques devant ses pairs en un temps limité.",
+        "correctAnswer": "Développer la capacité à expliciter, assumer et justifier oralement ses choix graphiques et didactiques devant ses pairs en un temps limité.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'explicitation orale oblige l'élève à conscientiser sa démarche : il ne montre pas seulement ce qu'il a fait, il justifie pourquoi il l'a fait."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Quelle condition pédagogique est impérative pour que la contrainte temporelle d'un défi reste stimulante et non anxiogène ?",
+        "type": "qcm",
+        "userAnswer": "Instaurer un climat bienveillant où l'inachevé et l'erreur sont pleinement acceptés, la valeur résidant dans la réflexion engagée et les choix testés.",
+        "correctAnswer": "Instaurer un climat bienveillant où l'inachevé et l'erreur sont pleinement acceptés, la valeur résidant dans la réflexion engagée et les choix testés.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le défi est un laboratoire d'audace : si la note sanctionne l'inabouti, l'élève se réfugie dans la prudence banale et perd tout élan créatif."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Dans quel type d'activités du référentiel FMTTN le défi express est-il particulièrement indiqué ?",
+        "type": "qcm",
+        "userAnswer": "Pour des activités de communication visuelle, de prototypage rapide d'affiches, de détection d'erreurs de code (débogage flash) ou de synthèse d'idées.",
+        "correctAnswer": "Pour des activités de communication visuelle, de prototypage rapide d'affiches, de détection d'erreurs de code (débogage flash) ou de synthèse d'idées.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le défi express est idéal pour dynamiser des séances, réactiver des notions ou éprouver la clarté d'un message communicatif sous contrainte."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "À partir de votre expérience lors de l'Exercice 05 (concevoir et réaliser en 50 minutes chrono une vidéo verticale de 30s à 1min destinée aux réseaux sociaux sur un enjeu d'éducation aux médias), analysez comment ces contraintes fortes (temps limité, format court 9:16, cible scolaire) ont orienté vos choix didactiques et scénaristiques. Quel message unique avez-vous privilégié, quels éléments secondaires avez-vous dû sacrifier, et qu'avez-vous appris sur l'accroche et la médiatisation d'un savoir ?",
+        "type": "open",
+        "userAnswer": "Pour pouvoir faire notre vidéo avec si peu de temps, nous avons du faire des choix. Nous avons choisis de plutôt faire un choix scénarisai quels plutôt que didactique. Nous avons utilisé une vidéo faite par IA déjà toute faite sur les réseaux et amener des conseils pour ne pas se faire pièges et croire qu’elle est vraie. Du coup notre vidéo n’est pas la plus belle mais elle apprends tout de même à quels points d’attention les élèves doivent regarder pour voir si c’est une vidéo faite par IA ou pas ",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "La contrainte des 50 minutes et du format très court (30 à 60 secondes en 9:16) impose d'éliminer immédiatement les discours théoriques abstraits : il a fallu identifier un angle d'accroche immédiat dès les 3 premières secondes (ex. une mise en situation frappante d'une fake news ou d'un deepfake) et se focaliser sur un seul réflexe opérationnel vérifiable pour l'élève. Le travail d'équipe a nécessité une répartition claire et rapide des rôles (écriture du script, captation/voix, montage/habillage express sur CapCut ou Canva). Cette expérience prouve qu'en didactique des médias, capter l'attention d'un public jeune exige de synthétiser l'information sans la dénaturer, en adoptant les codes visuels et narratifs de leur écosystème numérique.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0634",
+    "userEmail": "vanhee.anais.mail@gmail.com",
+    "userName": "Anaïs Vanhee",
+    "moduleId": "03-5",
+    "quizId": "03-5",
+    "moduleTitle": "3.5 La démarche de conception itérative",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-12-17 14:35",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Quel principe essentiel caractérise la démarche de conception itérative dans le domaine des technologies numériques ?",
+        "type": "qcm",
+        "userAnswer": "Une première production n'est jamais définitive : elle constitue un prototype destiné à être testé auprès de véritables utilisateurs, analysé et progressivement amélioré.",
+        "correctAnswer": "Une première production n'est jamais définitive : elle constitue un prototype destiné à être testé auprès de véritables utilisateurs, analysé et progressivement amélioré.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'itération repose sur l'humilité du concepteur : c'est la confrontation au réel et l'observation des usages qui révèlent les forces et les faiblesses d'un produit."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Pourquoi les créateurs d'un jeu ou d'un site sont-ils généralement de mauvais évaluateurs de leur propre production ?",
+        "type": "qcm",
+        "userAnswer": "Parce qu'ils connaissent déjà la logique de leur création et ne perçoivent plus les incohérences, manques d'ergonomie ou consignes implicites qui bloquent un utilisateur candide.",
+        "correctAnswer": "Parce qu'ils connaissent déjà la logique de leur création et ne perçoivent plus les incohérences, manques d'ergonomie ou consignes implicites qui bloquent un utilisateur candide.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'œil du créateur compense inconsciemment les défauts : seul un utilisateur découvrant l'interface pour la première fois permet d'identifier les vrais obstacles."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Pourquoi est-il crucial d'outiller le recueil de données par un questionnaire structuré (ex : Google Forms) plutôt que de demander un simple « Qu'en pensez-vous ? » ?",
+        "type": "qcm",
+        "userAnswer": "Pour transformer des avis vagues ou de la politesse en données objectives critériées (compréhension, fluidité, pertinence) permettant d'arbitrer rationnellement les correctifs.",
+        "correctAnswer": "Pour transformer des avis vagues ou de la politesse en données objectives critériées (compréhension, fluidité, pertinence) permettant d'arbitrer rationnellement les correctifs.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Un questionnaire structuré permet de poser des questions fermées (échelles d'utilisabilité) et ouvertes précises pour hiérarchiser les priorités d'amélioration de la V2."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Quels niveaux élevés de la taxonomie de Bloom révisée sont mobilisés lorsqu'un groupe analyse les retours d'un test pour créer la version 2 de son projet ?",
+        "type": "qcm",
+        "userAnswer": "Les niveaux Analyser (décomposer les retours et déceler les causes), Évaluer (juger l'efficacité des solutions) et Créer (concevoir une version optimisée).",
+        "correctAnswer": "Les niveaux Analyser (décomposer les retours et déceler les causes), Évaluer (juger l'efficacité des solutions) et Créer (concevoir une version optimisée).",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'itération est un entraînement cognitif d'excellence : l'apprenant doit faire preuve de discernement critique et de créativité pour réinventer sa solution."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Dans la boucle itérative « Concevoir ➔ Tester ➔ Analyser ➔ Améliorer », quel est le statut accordé à l'erreur ou au bug ?",
+        "type": "qcm",
+        "userAnswer": "Un signal précieux et constructif qui fournit la matière première indispensable au perfectionnement de la production.",
+        "correctAnswer": "Un signal précieux et constructif qui fournit la matière première indispensable au perfectionnement de la production.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'erreur devient un levier d'apprentissage : chaque difficulté rencontrée par le joueur renseigne sur ce qui doit être clarifié dans les règles ou l'interface."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "En vous fondant sur l'Exercice 06 que vous avez mené (création du prototype Genially, test Google Forms par les pairs, analyse et version 2), quelles difficultés imprévues ont été mises en lumière par les testeurs ? Comment avez-vous sélectionné et appliqué les 3 améliorations majeures de la V2, et qu'avez-vous appris sur la posture d'écoute de l'utilisateur ?",
+        "type": "open",
+        "userAnswer": "Malheureusement je n’ai pas eu le temps de faire ce travail ",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "Lors du test de notre prototype Genially sur le tri des déchets, les retours des testeurs ont révélé que certaines consignes écrites étaient ignorées et que la zone de glisser-déposer manquait de visibilité. En tant que concepteurs, nous pensions que le jeu était limpide, mais l'analyse du Google Forms a objectivé ces incompréhensions. Pour la V2, nous avons retenu 3 améliorations : 1° Ajout d'une consigne audio courte, 2° Renforcement des contrastes visuels des poubelles de tri, 3° Feedback immédiat sonifié en cas d'erreur. Cette démarche apprend l'humilité didactique : enseigner et concevoir avec le numérique exige d'adapter en continu son dispositif en fonction des réactions effectives des apprenants.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0635",
+    "userEmail": "vanhee.anais.mail@gmail.com",
+    "userName": "Anaïs Vanhee",
+    "moduleId": "03-6",
+    "quizId": "03-6",
+    "moduleTitle": "3.6 Apprentissage expérientiel et peer learning",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-12-17 14:39",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon le cycle d'apprentissage expérientiel de David Kolb, quelle étape doit impérativement succéder à l'expérience concrète pour qu'il y ait véritable apprentissage ?",
+        "type": "qcm",
+        "userAnswer": "L'observation réflexive suivie de la conceptualisation abstraite, permettant de donner du sens à ce qui a été vécu et de formuler des règles générales.",
+        "correctAnswer": "L'observation réflexive suivie de la conceptualisation abstraite, permettant de donner du sens à ce qui a été vécu et de formuler des règles générales.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'action seule ne suffit pas : c'est le temps de recul réflexif ('Qu'avons-nous fait ? Pourquoi ?') qui transforme une manipulation en connaissance transférable."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Dans une classe fonctionnant en apprentissage entre pairs, quelle attitude doit adopter un étudiant lorsqu'un camarade sollicite son aide ?",
+        "type": "qcm",
+        "userAnswer": "Expliquer son raisonnement, guider le questionnement et amener son pair à trouver lui-même la solution.",
+        "correctAnswer": "Expliquer son raisonnement, guider le questionnement et amener son pair à trouver lui-même la solution.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Faire à la place de l'autre empêche l'apprentissage : en explicitant sa méthode, celui qui aide consolide ses propres savoirs tout en rendant son pair autonome."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Quel changement fondamental de posture le modèle de l'École 42 illustre-t-il pour l'enseignement du numérique ?",
+        "type": "qcm",
+        "userAnswer": "Le déplacement de la question 'Que dois-je mémoriser ?' vers 'Quel problème dois-je résoudre et comment mobiliser les ressources collectives pour y parvenir ?'.",
+        "correctAnswer": "Le déplacement de la question 'Que dois-je mémoriser ?' vers 'Quel problème dois-je résoudre et comment mobiliser les ressources collectives pour y parvenir ?'.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le modèle 42 valorise l'autonomie, l'enquête collective, le droit à l'erreur et l'entraide mutuelle sans cours magistraux magistro-centrés."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Lorsque les élèves travaillent en résolution de problème coopérative (ex : défi hardware), quel est le rôle prioritaire de l'enseignant ?",
+        "type": "qcm",
+        "userAnswer": "Agir comme facilitateur et observateur bienveillant, veillant à la sécurité, régulant les dynamiques de groupe et n'intervenant en étayage que si les ressources des pairs sont épuisées.",
+        "correctAnswer": "Agir comme facilitateur et observateur bienveillant, veillant à la sécurité, régulant les dynamiques de groupe et n'intervenant en étayage que si les ressources des pairs sont épuisées.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'enseignant n'est plus le détenteur monopolistique des réponses : il crée le cadre, encourage l'exploration et aide à formaliser le bilan final."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Pourquoi la confrontation d'idées différentes au sein d'un groupe d'élèves face à une panne informatique est-elle didactiquement féconde ?",
+        "type": "qcm",
+        "userAnswer": "Parce que devoir argumenter et défendre ses hypothèses oblige chaque élève à restructurer ses connaissances, à prendre conscience de ses erreurs et à construire une solution plus robuste.",
+        "correctAnswer": "Parce que devoir argumenter et défendre ses hypothèses oblige chaque élève à restructurer ses connaissances, à prendre conscience de ses erreurs et à construire une solution plus robuste.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le conflit sociocognitif est le moteur de l'apprentissage entre pairs : la divergence oblige à expliciter, confronter les preuves et progresser ensemble."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "À partir de votre participation au Défi Hardware (démontage, identification des composants et remontage d'une unité centrale), quelle énigme technique ou difficulté de remontage avez-vous résolue grâce à l'aide d'un pair ou à l'expérimentation collective ? En quoi cette manipulation concrète a-t-elle modifié votre compréhension de l'ordinateur par rapport à un cours purement magistral ?",
+        "type": "open",
+        "userAnswer": "Je ne connais strictement rien aux ordinateurs et encore moins aux vocabulaires qui sont associées. J’ai été très bien guidé par mes collègues qui m’ont littéralement tout expliqué. J’ai appris énormément de choses avec eux. Je ne dirais pas que je serais capable de redémonter un ordinateur et le remonter seule mais j’aurais plus de connaissances et je ne partirais pas de nul part. Le fait que ce soit une manipulation plutôt qu’un cours magistral m’a permis sans aucun doute de retenir plus de choses",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "Lors du Défi Hardware, notre groupe s'est heurté au branchement des connecteurs du panneau avant (bouton Power, LED, USB) sur la carte mère, ainsi qu'à l'insertion correcte des barrettes de RAM. Bloqués, nous avons sollicité un autre groupe qui nous a orientés vers les repères sérigraphiés de la carte mère et nous a expliqué le détrompeur de la RAM sans faire la manipulation à notre place. Cette expérience physique a transformé des concepts abstraits (carte mère, bus de données, pâte thermique) en réalités matérielles observables et tangibles, rendant l'architecture d'un PC compréhensible et démystifiée de manière bien plus pérenne qu'un schéma 2D sur transparent.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0636",
+    "userEmail": "vanhee.anais.mail@gmail.com",
+    "userName": "Anaïs Vanhee",
+    "moduleId": "03-7",
+    "quizId": "03-7",
+    "moduleTitle": "3.7 L'enseignement à distance",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-12-17 14:44",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Pourquoi concevoir un enseignement à distance ne peut-il pas se limiter à enregistrer son cours en amphi ou à déposer des documents PDF en ligne ?",
+        "type": "qcm",
+        "userAnswer": "Parce que l'absence de coprésence physique exige une scénarisation rigoureuse alternant ressources, activités guidées, temps d'interactions et rétroactions explicites.",
+        "correctAnswer": "Parce que l'absence de coprésence physique exige une scénarisation rigoureuse alternant ressources, activités guidées, temps d'interactions et rétroactions explicites.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "À distance, la simple mise à disposition de documents génère passivité et isolement : la scénarisation organise le rythme d'apprentissage et maintient l'engagement de l'étudiant."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Dans un dispositif de formation hybride ou à distance, quelle est la plus-value essentielle des séances synchrones (visioconférences en direct) ?",
+        "type": "qcm",
+        "userAnswer": "Privilégier les interactions dynamiques : répondre aux questions, débattre, résoudre des études de cas collaboratives et offrir des rétroactions formatives collectives.",
+        "correctAnswer": "Privilégier les interactions dynamiques : répondre aux questions, débattre, résoudre des études de cas collaboratives et offrir des rétroactions formatives collectives.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le temps synchrone est précieux : il doit être réservé aux échanges humains, à l'élucidation des incompréhensions et à la co-construction, les exposés pouvant être consultés en asynchrone."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Quelles sont les trois formes d'interactions indispensables à orchestrer pour rompre le sentiment d'isolement à distance ?",
+        "type": "qcm",
+        "userAnswer": "Interactions Étudiant ↔ Enseignant (étayage/feedback), Étudiant ↔ Étudiant (collaboration/pairs) et Étudiant ↔ Contenu (interactivité/tâches concrètes).",
+        "correctAnswer": "Interactions Étudiant ↔ Enseignant (étayage/feedback), Étudiant ↔ Étudiant (collaboration/pairs) et Étudiant ↔ Contenu (interactivité/tâches concrètes).",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'isolement ne provient pas de la distance géographique mais de la distance transactionnelle : nourrir ces 3 types d'interactions garantit la présence pédagogique."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Quelle est la cause majeure de décrochage d'un apprenant lors d'un travail autonome à distance ?",
+        "type": "qcm",
+        "userAnswer": "L'ambiguïté des consignes, l'absence de jalons temporels explicites et l'incertitude sur ce qui est attendu pour réussir la tâche.",
+        "correctAnswer": "L'ambiguïté des consignes, l'absence de jalons temporels explicites et l'incertitude sur ce qui est attendu pour réussir la tâche.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Sans enseignant à proximité pour reformuler oralement, une consigne floue génère anxiété et sentiment d'impuissance : les attentes doivent être chirurgicales et exemplifiées."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Pourquoi les rétroactions (feedbacks) régulières sont-elles encore plus cruciales à distance qu'en présentiel ?",
+        "type": "qcm",
+        "userAnswer": "Pour rassurer l'étudiant sur sa progression, corriger rapidement les représentations erronées et maintenir la motivation intrinsèque dans la durée.",
+        "correctAnswer": "Pour rassurer l'étudiant sur sa progression, corriger rapidement les représentations erronées et maintenir la motivation intrinsèque dans la durée.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le silence pédagogique est le pire ennemi du distanciel : un retour rapide et constructif donne à l'apprenant le sentiment d'exister et d'être accompagné."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "En analysant votre propre parcours sur cette plateforme numérique de Master 1 (arborescence des 6 catégories, modules progressifs, espace membre, quiz formatifs, fiches d'exercices avec documents Google Docs téléchargeables), évaluez comment les principes de scénarisation à distance ont été appliqués. Quels éléments ont facilité votre autonomie et quelle amélioration concrète proposeriez-vous pour enrichir votre apprentissage ?",
+        "type": "open",
+        "userAnswer": "La plateforme en soit est vraiment bien faite, seule tu peux connaître tout et suivre le cours sans soucis. Par comprendre j’ai du faire pleins de choses même si j’avais participer au cours ce qui m’a demandé beaucoup d’heures de travail supplémentaires et un travail non remis car je n’ai pas eu le temps de le faire, étant article 75 je trouvais cela dommage que j’ai du repasser des tests en plus de mes heures en classes. Pourquoi pas une syncrhnisation du site entre le site et la présence aux cours? Et dernière chose à changer absolument sont les réponses du QCM elles sont beaucoup trop simples. Mais globalement le site est vraiment bien fait. Merci ",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "La plateforme applique plusieurs principes clés de l'enseignement à distance : 1° Une scénarisation modulaire claire avec jalons progressifs et balises visuelles uniformes, 2° Une autonomie soutenue par l'accès immédiat aux documents officiels Google Docs (mode consultation/copie) et aux attendus critériés, 3° Une rétroaction immédiate via les QuizBox interactives à correction explicative et le tableau de bord de l'Espace Membre. Pour enrichir le dispositif, on pourrait envisager l'intégration d'un espace d'échange synchrone ou asynchrone entre pairs (forum de discussion par atelier) pour favoriser le co-débriefing et l'entraide communautaire.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0637",
+    "userEmail": "vanhee.anais.mail@gmail.com",
+    "userName": "Anaïs Vanhee",
+    "moduleId": "04-1",
+    "quizId": "04-1",
+    "moduleTitle": "4.1 Les éléments indispensables d'une préparation FMTTN",
+    "score": 9,
+    "totalPoints": 10,
+    "totalQuestions": 10,
+    "percentage": 90,
+    "submittedAt": "2026-12-17 14:52",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon le principe d'alignement constructif de Biggs appliqué à une leçon intégrant le numérique, que doit-on concevoir en premier ?",
+        "type": "qcm",
+        "userAnswer": "Les objectifs d'apprentissage visés et les critères d'évaluation de la maîtrise des élèves.",
+        "correctAnswer": "Les objectifs d'apprentissage visés et les critères d'évaluation de la maîtrise des élèves.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La technologie doit toujours découler de l'objectif pédagogique, jamais l'inverse. Choisir l'outil avant l'objectif est un écueil didactique fréquent."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Lors d'une évaluation sommative d'histoire ou de mathématiques, que risque-t-il d'arriver si l'outil numérique utilisé est totalement nouveau pour les élèves ?",
+        "type": "qcm",
+        "userAnswer": "On génère une surcharge cognitive et on risque d'évaluer la compétence technique sur l'outil plutôt que la compétence disciplinaire ciblée.",
+        "correctAnswer": "On génère une surcharge cognitive et on risque d'évaluer la compétence technique sur l'outil plutôt que la compétence disciplinaire ciblée.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'outil numérique ne doit pas constituer un obstacle instrumental parasite lors de l'évaluation d'un savoir disciplinaire."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Rédigez un objectif d'apprentissage opérationnel complet (avec verbe d'action observable, conditions et critères de réussite) intégrant une compétence numérique pour une classe de secondaire.",
+        "type": "open",
+        "userAnswer": "A la fin de l’activité, à l’aide d’un ordinateur et d’un moteur de recherche, l’élève sera capable de rechercher et de vérifier la fiabilité de trois informations sur internet en identifiant leur sources, avec au moins deux sources fiables correctement identifiées sur trois ",
+        "points": 3,
+        "maxPoints": 4,
+        "explanation": "Exemple : « À partir d'un corpus de 3 articles en ligne fournis sur un sujet scientifique, l'élève sera capable d'identifier au moins 2 arguments fiables et 1 fausse information en justifiant son choix par la vérification de la source et de la date de publication, avec un seuil de réussite de 100% sur la grille critériée. »",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0638",
+    "userEmail": "vanhee.anais.mail@gmail.com",
+    "userName": "Anaïs Vanhee",
+    "moduleId": "05",
+    "quizId": "05",
+    "moduleTitle": "5. Évaluer un cours de numérique",
+    "score": 14,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 70,
+    "submittedAt": "2026-12-17 14:54",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Dans le cadre du référentiel FMTTN, à partir de quoi l'évaluation didactique doit-elle être prioritairement pensée ?",
+        "type": "qcm",
+        "userAnswer": "À partir de la vérification de l'atteinte des attendus (ce que l'élève doit apprendre, démontrer et mobiliser).",
+        "correctAnswer": "À partir de la vérification de l'atteinte des attendus (ce que l'élève doit apprendre, démontrer et mobiliser).",
+        "isCorrect": true,
+        "points": 2,
+        "maxPoints": 2,
+        "explanation": "L'évaluation se fonde sur les résultats d'apprentissage (attendus du référentiel) et non sur les outils techniques mobilisés ou une simple conformité cosmétique."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Pourquoi les savoir-faire et les compétences numériques doivent-ils être prioritairement évalués en situation complexe (projets, défis, manipulations) plutôt que par un quiz théorique isolé ?",
+        "type": "qcm",
+        "userAnswer": "Parce qu'une compétence implique la mobilisation et la combinaison en contexte de plusieurs ressources (cognitives, techniques, critiques), ce qu'un QCM théorique ne peut mesurer.",
+        "correctAnswer": "Parce qu'une compétence implique la mobilisation et la combinaison en contexte de plusieurs ressources (cognitives, techniques, critiques), ce qu'un QCM théorique ne peut mesurer.",
+        "isCorrect": true,
+        "points": 2,
+        "maxPoints": 2,
+        "explanation": "Connaître une règle (savoir) ne garantit pas la capacité à la mobiliser dans l'action : l'évaluation en situation permet d'observer la démarche authentique et l'adaptation de l'élève face à un problème concret."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Pourquoi est-il insuffisant de demander à un élève de définir ce qu'est une « fake news » ou la « désinformation » pour évaluer ses compétences en éducation aux médias ?",
+        "type": "qcm",
+        "userAnswer": "Parce que l'éducation aux médias relève du développement d'une posture (réflexivité, esprit critique, discernement) qui se manifeste dans la justification de choix réels et non dans la récitation d'une définition.",
+        "correctAnswer": "Parce que l'éducation aux médias relève du développement d'une posture (réflexivité, esprit critique, discernement) qui se manifeste dans la justification de choix réels et non dans la récitation d'une définition.",
+        "isCorrect": true,
+        "points": 2,
+        "maxPoints": 2,
+        "explanation": "L'esprit critique est une posture : l'élève doit démontrer sa démarche de doute méthodique, de recoupement de sources et d'argumentation face à un contenu réel (analyses de cas, débats, portfolios)."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Selon le syllabus, quel est l'un des bénéfices majeurs de l'évaluation par les pairs pour l'élève évaluateur ?",
+        "type": "qcm",
+        "userAnswer": "En analysant le travail d'un camarade à l'aide de critères explicites, l'élève développe sa réflexivité et porte un regard plus critique sur sa propre production.",
+        "correctAnswer": "En analysant le travail d'un camarade à l'aide de critères explicites, l'élève développe sa réflexivité et porte un regard plus critique sur sa propre production.",
+        "isCorrect": true,
+        "points": 2,
+        "maxPoints": 2,
+        "explanation": "Évaluer autrui avec une grille critériée oblige l'apprenant à s'approprier les critères de réussite, ce qui stimule directement sa propre métacognition et son autorégulation."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Pour qu'un retour d'évaluation par les pairs soit véritablement formateur et actionnable avant la remise finale, quelle formulation doit-on privilégier ?",
+        "type": "qcm",
+        "userAnswer": "Fournir un retour qualitatif structuré : identifier au moins une réussite, un point précis d'amélioration et une proposition concrète de modification.",
+        "correctAnswer": "Fournir un retour qualitatif structuré : identifier au moins une réussite, un point précis d'amélioration et une proposition concrète de modification.",
+        "isCorrect": true,
+        "points": 2,
+        "maxPoints": 2,
+        "explanation": "Le triptyque formatif (une réussite, un axe de progression, une recommandation concrète) permet à l'élève récepteur de comprendre exactement comment réviser son prototype."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "Dans une grille critériée, quelle est la distinction fondamentale entre un « critère » et un « indicateur » ?",
+        "type": "qcm",
+        "userAnswer": "Le critère désigne la dimension générale de l'apprentissage évaluée (ex. esprit critique), tandis que les indicateurs précisent les comportements et éléments concrets directement observables (ex. vérifie les sources, compare les dates, repère les biais).",
+        "correctAnswer": "Le critère désigne la dimension générale de l'apprentissage évaluée (ex. esprit critique), tandis que les indicateurs précisent les comportements et éléments concrets directement observables (ex. vérifie les sources, compare les dates, repère les biais).",
+        "isCorrect": true,
+        "points": 2,
+        "maxPoints": 2,
+        "explanation": "Le critère pose la dimension évaluée (ex. autonomie, esprit critique) ; les indicateurs fournissent les preuves observables qui attestent de sa maîtrise concrète."
+      },
+      {
+        "questionId": "q7",
+        "questionText": "Quel principe garantit la cohérence didactique d'un dispositif d'évaluation dans une leçon FMTTN ?",
+        "type": "qcm",
+        "userAnswer": "La chaîne de concordance : Attendu du référentiel ➔ Activité d'apprentissage ➔ Situation d'évaluation ➔ Critère ➔ Indicateur ➔ Niveau de maîtrise.",
+        "correctAnswer": "La chaîne de concordance : Attendu du référentiel ➔ Activité d'apprentissage ➔ Situation d'évaluation ➔ Critère ➔ Indicateur ➔ Niveau de maîtrise.",
+        "isCorrect": true,
+        "points": 2,
+        "maxPoints": 2,
+        "explanation": "Une évaluation valide aligne étroitement l'attendu institutionnel, la tâche vécue en classe, le critère d'observation et les descripteurs qualitatifs de progression."
+      },
+      {
+        "questionId": "q8",
+        "questionText": "Dans le cadre d'un projet de création d'une capsule vidéo explicative en FMTTN, choisissez le critère « Qualité de la communication » ou « Autonomie ». Définissez pour ce critère 2 indicateurs observables concrets, puis rédigez les descripteurs pour 3 niveaux de maîtrise distincts (À renforcer / En développement / Maîtrisé).",
+        "type": "open",
+        "userAnswer": "Non répondu",
+        "points": 0,
+        "maxPoints": 6,
+        "explanation": "Exemple pour le critère 'Qualité de la communication' :\\n- Indicateurs observables : 1. Clarté et intelligibilité de la prise de son (voix audible sans souffle ni saturation) ; 2. Pertinence du rythme et de la lisibilité des textes/schémas affichés à l'écran.\\n- Descripteurs par niveau :\\n  * À renforcer : Le son est inaudible ou saturé, le rythme trop rapide ou confus, les textes à l'écran sont illisibles ou absents.\\n  * En développement : Le son est compréhensible mais avec des bruits parasites ; les explications sont présentes mais le montage manque de fluidité ou les schémas restent surchargés.\\n  * Maîtrisé : Prise de son nette et articulée ; découpage dynamique et équilibré ; les incrustations visuelles complètent et renforcent efficacement le propos oral sans surcharge cognitive.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0639",
+    "userEmail": "vanhee.anais.mail@gmail.com",
+    "userName": "Anaïs Vanhee",
+    "moduleId": "05-1",
+    "quizId": "05-1",
+    "moduleTitle": "6.1 Ludopédagogie & Édumédias",
+    "score": 15,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 75,
+    "submittedAt": "2026-12-17 14:56",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon le syllabus (notamment les travaux de l'Université de Bordeaux), qu'est-ce qui distingue une véritable démarche de ludopédagogie d'un simple habillage ludique ?",
+        "type": "qcm",
+        "userAnswer": "Les apprentissages doivent être construits à travers l'expérience de jeu elle-même, et non par un vernis superficiel plaqué sur un cours magistral.",
+        "correctAnswer": "Les apprentissages doivent être construits à travers l'expérience de jeu elle-même, et non par un vernis superficiel plaqué sur un cours magistral.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Pour qu'il y ait ludopédagogie, les savoirs et compétences doivent émerger organiquement des interactions et décisions requises par le jeu."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Dans Homo ludens (1938), quel principe fondamental Johan Huizinga met-il en évidence à propos de l'espace de jeu ?",
+        "type": "qcm",
+        "userAnswer": "Le jeu crée un espace-temps séparé de la vie ordinaire (« cercle magique »), régi par ses propres règles, où l'erreur est dédramatisée et permet d'expérimenter sans danger.",
+        "correctAnswer": "Le jeu crée un espace-temps séparé de la vie ordinaire (« cercle magique »), régi par ses propres règles, où l'erreur est dédramatisée et permet d'expérimenter sans danger.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le cercle magique suspend temporairement les conséquences du réel, autorisant l'essai, le tâtonnement et la liberté d'action."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Quelles sont les 4 grandes catégories d'attitudes ludiques définies par Roger Caillois ?",
+        "type": "qcm",
+        "userAnswer": "Agôn (compétition), Alea (hasard), Mimicry (simulation/rôle) et Ilinx (vertige/rupture de perception).",
+        "correctAnswer": "Agôn (compétition), Alea (hasard), Mimicry (simulation/rôle) et Ilinx (vertige/rupture de perception).",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Caillois distingue ces 4 attitudes et les articule entre Paidia (spontanéité libre) et Ludus (règles et discipline construite)."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Comment la situation de jeu favorise-t-elle le traitement positif de l'erreur dans l'apprentissage ?",
+        "type": "qcm",
+        "userAnswer": "En intégrant l'erreur comme une information utile au sein d'une boucle authentique : décision → conséquence immédiate → analyse → régulation.",
+        "correctAnswer": "En intégrant l'erreur comme une information utile au sein d'une boucle authentique : décision → conséquence immédiate → analyse → régulation.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Dans un jeu, perdre une manche n'est pas un stigmate d'incompétence : c'est un feedback immédiat qui pousse à comprendre le système."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Pourquoi le syllabus précise-t-il qu'il faut rejeter l'équation simpliste « jeu = motivation = meilleur apprentissage » ?",
+        "type": "qcm",
+        "userAnswer": "Parce que le jeu ne produit aucun effet d'apprentissage sans un alignement didactique rigoureux entre mécanismes, objectifs, consignes et phase de débriefing.",
+        "correctAnswer": "Parce que le jeu ne produit aucun effet d'apprentissage sans un alignement didactique rigoureux entre mécanismes, objectifs, consignes et phase de débriefing.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le jeu n'est pas magique en soi : sans ingénierie pédagogique pensée et sans débriefing réflexif formalisé, il reste une récréation vide de sens didactique."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "En vous appuyant sur les concepts de Huizinga (cercle magique) et de Caillois (Agôn, Alea, Mimicry, Ilinx), analysez comment vous envisagez de concevoir votre jeu sur l'éducation aux médias. Pourquoi placer l'étudiant dans la posture de créateur de jeu est-il pédagogiquement plus puissant que de simplement le faire jouer ?",
+        "type": "open",
+        "userAnswer": "Non répondu",
+        "points": 0,
+        "maxPoints": 5,
+        "explanation": "Passer de la posture de joueur à celle de créateur inverse le rapport au savoir : l'étudiant ne subit plus des règles préétablies, il doit modéliser la complexité d'un enjeu d'éducation aux médias (infox, algorithmes, bulles de filtres) sous forme de mécanismes interactifs cohérents. Par exemple, mobiliser l'Agôn (défi critique entre joueurs) ou la Mimicry (incarner un journaliste vs un propagateur de rumeurs) dans le cadre d'un cercle magique protégé force les concepteurs à décomposer les notions didactiques, à anticiper les incompréhensions d'autrui et à formaliser une ingénierie de règles rigoureuse.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0640",
+    "userEmail": "vanhee.anais.mail@gmail.com",
+    "userName": "Anaïs Vanhee",
+    "moduleId": "07",
+    "quizId": "07",
+    "moduleTitle": "6.3 La photographie & composition visuelle",
+    "score": 15,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 75,
+    "submittedAt": "2026-12-17 14:57",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "En droit belge et européen (RGPD), dans quelle condition peut-on photographier et diffuser l'image d'une personne sans son autorisation écrite préalable ?",
+        "type": "qcm",
+        "userAnswer": "Lorsque la personne se trouve fortuitement dans une vue d'ensemble d'un lieu public lors d'un événement d'actualité ou d'une manifestation publique, sans être isolée ni visée au premier plan de façon préjudiciable.",
+        "correctAnswer": "Lorsque la personne se trouve fortuitement dans une vue d'ensemble d'un lieu public lors d'un événement d'actualité ou d'une manifestation publique, sans être isolée ni visée au premier plan de façon préjudiciable.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La jurisprudence reconnaît une exception pour le droit à l'information et les vues d'ensemble de foules, à condition que le cadrage n'individualise pas la personne de manière abusive."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Quel est le rôle technique et visuel de la règle des tiers dans la composition d'une image ?",
+        "type": "qcm",
+        "userAnswer": "Découper le cadre par deux lignes horizontales et deux lignes verticales pour positionner les points d'intérêt sur les lignes de force et dynamiser la lecture visuelle.",
+        "correctAnswer": "Découper le cadre par deux lignes horizontales et deux lignes verticales pour positionner les points d'intérêt sur les lignes de force et dynamiser la lecture visuelle.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La règle des tiers rompt avec la symétrie statique du centrage pour créer un parcours visuel dynamique guidant l'œil vers les points d'accroche."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "En quoi consiste le surcadrage et quel effet esthétique et sémiotique permet-il de produire ?",
+        "type": "qcm",
+        "userAnswer": "Utiliser un élément de l'environnement (embrasure de porte, arche, feuillage, fenêtre) pour encadrer le sujet à l'intérieur de l'image, créant de la profondeur et focalisant le regard.",
+        "correctAnswer": "Utiliser un élément de l'environnement (embrasure de porte, arche, feuillage, fenêtre) pour encadrer le sujet à l'intérieur de l'image, créant de la profondeur et focalisant le regard.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le surcadrage structure la composition en isolant le sujet et en créant une impression de tableau dans le tableau qui théâtralise la scène."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Que désigne la notion d'« instant prégnant » en photographie et en analyse d'image ?",
+        "type": "qcm",
+        "userAnswer": "Le moment unique où les éléments spatiaux, les gestes et la lumière s'alignent pour synthétiser et exprimer toute la tension et le sens de l'action.",
+        "correctAnswer": "Le moment unique où les éléments spatiaux, les gestes et la lumière s'alignent pour synthétiser et exprimer toute la tension et le sens de l'action.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Hérité de Lessing et magnifié par Cartier-Bresson, l'instant prégnant fige le moment décisif qui résume le passé et annonce le futur de la scène."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Selon la Gestalt-théorie présentée dans le syllabus, comment notre cerveau appréhende-t-il une image complexe ?",
+        "type": "qcm",
+        "userAnswer": "Le tout est perçu comme différent de la simple somme des parties : le cerveau comble les manques et reconstruit une structure globale dotée de sens.",
+        "correctAnswer": "Le tout est perçu comme différent de la simple somme des parties : le cerveau comble les manques et reconstruit une structure globale dotée de sens.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La théorie de la forme (Gestalt) démontre que notre perception organise spontanément les stimuli visuels en touts cohérents (comme le fusil reconstitué avec des ossements)."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "Dans le cadre de l'Exercice 10, parmi les 6 techniques de composition réalisées (surcadrage, tiers, regard, instant prégnant, opposition, analogie), choisissez celle qui a le plus renforcé votre message critique sur la société numérique. Décrivez votre cliché (mise en scène, sujet) et justifiez l'effet produit sur le spectateur.",
+        "type": "open",
+        "userAnswer": "Non répondu",
+        "points": 0,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Nous avons mobilisé l'opposition dans l'image et le jeu sur le regard pour dénoncer l'isolement provoqué par l'hyperconnexion. Au premier plan, un adolescent est absorbé par la lumière bleue de son smartphone dans une posture prostrée ; en arrière-plan flou mais identifiable, un groupe d'amis rit autour d'une table sans qu'il ne lève les yeux. L'opposition entre la lumière froide de l'écran et la chaleur du groupe crée un contraste émotionnel saisissant : le cadrage ne documente pas simplement un fait, il met en tension visuelle l'illusion de connexion numérique face à la rupture du lien social réel.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0641",
+    "userEmail": "e2304953@student.hech.be",
+    "userName": "Adrienne David",
+    "moduleId": "07",
+    "quizId": "07",
+    "moduleTitle": "6.3 La photographie & composition visuelle",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-11-26 21:57",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "En droit belge et européen (RGPD), dans quelle condition peut-on photographier et diffuser l'image d'une personne sans son autorisation écrite préalable ?",
+        "type": "qcm",
+        "userAnswer": "Lorsque la personne se trouve fortuitement dans une vue d'ensemble d'un lieu public lors d'un événement d'actualité ou d'une manifestation publique, sans être isolée ni visée au premier plan de façon préjudiciable.",
+        "correctAnswer": "Lorsque la personne se trouve fortuitement dans une vue d'ensemble d'un lieu public lors d'un événement d'actualité ou d'une manifestation publique, sans être isolée ni visée au premier plan de façon préjudiciable.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La jurisprudence reconnaît une exception pour le droit à l'information et les vues d'ensemble de foules, à condition que le cadrage n'individualise pas la personne de manière abusive."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Quel est le rôle technique et visuel de la règle des tiers dans la composition d'une image ?",
+        "type": "qcm",
+        "userAnswer": "Découper le cadre par deux lignes horizontales et deux lignes verticales pour positionner les points d'intérêt sur les lignes de force et dynamiser la lecture visuelle.",
+        "correctAnswer": "Découper le cadre par deux lignes horizontales et deux lignes verticales pour positionner les points d'intérêt sur les lignes de force et dynamiser la lecture visuelle.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La règle des tiers rompt avec la symétrie statique du centrage pour créer un parcours visuel dynamique guidant l'œil vers les points d'accroche."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "En quoi consiste le surcadrage et quel effet esthétique et sémiotique permet-il de produire ?",
+        "type": "qcm",
+        "userAnswer": "Utiliser un élément de l'environnement (embrasure de porte, arche, feuillage, fenêtre) pour encadrer le sujet à l'intérieur de l'image, créant de la profondeur et focalisant le regard.",
+        "correctAnswer": "Utiliser un élément de l'environnement (embrasure de porte, arche, feuillage, fenêtre) pour encadrer le sujet à l'intérieur de l'image, créant de la profondeur et focalisant le regard.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le surcadrage structure la composition en isolant le sujet et en créant une impression de tableau dans le tableau qui théâtralise la scène."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Que désigne la notion d'« instant prégnant » en photographie et en analyse d'image ?",
+        "type": "qcm",
+        "userAnswer": "Le moment unique où les éléments spatiaux, les gestes et la lumière s'alignent pour synthétiser et exprimer toute la tension et le sens de l'action.",
+        "correctAnswer": "Le moment unique où les éléments spatiaux, les gestes et la lumière s'alignent pour synthétiser et exprimer toute la tension et le sens de l'action.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Hérité de Lessing et magnifié par Cartier-Bresson, l'instant prégnant fige le moment décisif qui résume le passé et annonce le futur de la scène."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Selon la Gestalt-théorie présentée dans le syllabus, comment notre cerveau appréhende-t-il une image complexe ?",
+        "type": "qcm",
+        "userAnswer": "Le tout est perçu comme différent de la simple somme des parties : le cerveau comble les manques et reconstruit une structure globale dotée de sens.",
+        "correctAnswer": "Le tout est perçu comme différent de la simple somme des parties : le cerveau comble les manques et reconstruit une structure globale dotée de sens.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "La théorie de la forme (Gestalt) démontre que notre perception organise spontanément les stimuli visuels en touts cohérents (comme le fusil reconstitué avec des ossements)."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "Dans le cadre de l'Exercice 10, parmi les 6 techniques de composition réalisées (surcadrage, tiers, regard, instant prégnant, opposition, analogie), choisissez celle qui a le plus renforcé votre message critique sur la société numérique. Décrivez votre cliché (mise en scène, sujet) et justifiez l'effet produit sur le spectateur.",
+        "type": "open",
+        "userAnswer": "Mon groupe m'a informé qu'il ne fallait pas réaliser les exercices séparément, mais que nous allions créer un document qui reprendrait tout. ",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Nous avons mobilisé l'opposition dans l'image et le jeu sur le regard pour dénoncer l'isolement provoqué par l'hyperconnexion. Au premier plan, un adolescent est absorbé par la lumière bleue de son smartphone dans une posture prostrée ; en arrière-plan flou mais identifiable, un groupe d'amis rit autour d'une table sans qu'il ne lève les yeux. L'opposition entre la lumière froide de l'écran et la chaleur du groupe crée un contraste émotionnel saisissant : le cadrage ne documente pas simplement un fait, il met en tension visuelle l'illusion de connexion numérique face à la rupture du lien social réel.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0642",
+    "userEmail": "e2304953@student.hech.be",
+    "userName": "Adrienne David",
+    "moduleId": "08",
+    "quizId": "08",
+    "moduleTitle": "6.4 Créer des cartes et supports de jeu avec l'IA",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-11-26 22:00",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon le syllabus, comment l'intelligence artificielle générative doit-elle être considérée lors de la création de supports pédagogiques et de jeux ?",
+        "type": "qcm",
+        "userAnswer": "Comme un outil d'assistance à la conception, l'enseignant devant conserver la maîtrise des objectifs, des contenus, de la progression et des choix didactiques.",
+        "correctAnswer": "Comme un outil d'assistance à la conception, l'enseignant devant conserver la maîtrise des objectifs, des contenus, de la progression et des choix didactiques.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'IA fournit une matière première brute ; l'enjeu didactique réside dans la maîtrise humaine des intentions pédagogiques et des arbitrages de contenu."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Pourquoi est-il fortement recommandé de « saucissonner la matière » plutôt que de demander à ChatGPT de générer l'ensemble des règles ou des cartes en un seul prompt ?",
+        "type": "qcm",
+        "userAnswer": "Pour conserver le contrôle cognitif sur le contenu, vérifier chaque unité séparément et éviter qu'une production massive ne devienne confuse ou sujette aux hallucinations.",
+        "correctAnswer": "Pour conserver le contrôle cognitif sur le contenu, vérifier chaque unité séparément et éviter qu'une production massive ne devienne confuse ou sujette aux hallucinations.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le découpage en unités identifiées permet d'ajuster précisément chaque bloc (objectifs, mécaniques, rédaction) avant d'harmoniser l'ensemble."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Dans le cadre de la création visuelle des cartes de jeu, que permet spécifiquement l'approche multimodale avec Google Gemini ?",
+        "type": "qcm",
+        "userAnswer": "Partir d'une image existante (croquis, photo, gabarit), en analyser les caractéristiques visuelles et demander des transformations, des variations stylistiques ou de nouvelles propositions ciblées.",
+        "correctAnswer": "Partir d'une image existante (croquis, photo, gabarit), en analyser les caractéristiques visuelles et demander des transformations, des variations stylistiques ou de nouvelles propositions ciblées.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le multimodal permet d'alimenter l'IA avec ses propres références visuelles pour orienter précisément le rendu graphique souhaité."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Pourquoi une image brute générée par IA ne constitue-t-elle que rarement un produit final directement exploitable pour un jeu de cartes ?",
+        "type": "qcm",
+        "userAnswer": "Parce que l'IA produit une matière première visuelle brute qui nécessite recadrage, détourage, hiérarchie typographique, harmonisation de la charte et gabarit d'impression.",
+        "correctAnswer": "Parce que l'IA produit une matière première visuelle brute qui nécessite recadrage, détourage, hiérarchie typographique, harmonisation de la charte et gabarit d'impression.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Canva assure la finalisation ergonomique et éditoriale : calibrage aux formats réels de cartes, contrastes, ajout de pictogrammes et lisibilité des textes."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Pour maintenir la cohérence visuelle d'un personnage de jeu à travers différentes cartes et postures, quelle démarche le syllabus préconise-t-il ?",
+        "type": "qcm",
+        "userAnswer": "Établir une fiche d'identité visuelle détaillée (physique, tenue, palette de couleurs, accessoires, style) et la réutiliser comme ancrage permanent, éventuellement via un agent dédié (Gem ou Mistral).",
+        "correctAnswer": "Établir une fiche d'identité visuelle détaillée (physique, tenue, palette de couleurs, accessoires, style) et la réutiliser comme ancrage permanent, éventuellement via un agent dédié (Gem ou Mistral).",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'ancrage d'une fiche d'identité descriptive et la conservation d'images de référence réduisent les dérives stylistiques inhérentes aux modèles génératifs."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "À partir de votre travail de conception des cartes, du logo et du manuel de règles de votre jeu (Exercice 11), quelles difficultés majeures avez-vous rencontrées dans l'interaction avec les outils d'IA (ex : hallucinations textuelles de ChatGPT, incohérences visuelles de Gemini, contraintes de cadrage dans Canva) ? Comment vos ajustements successifs de prompts et vos choix de mise en page ont-ils permis de transformer cette matière brute générée en supports ludo-pédagogiques rigoureux et jouables ?",
+        "type": "open",
+        "userAnswer": "Mes coéquipiers m'ayant informé qu'il ne fallait pas réaliser les différents exercices séparément, nous n'avons pas effectué l'exercice 11. Cependant, ayant déjà utilisé l'IA dans la conception d'outils, il faut un prompt précis sur ce  qu'on désire. Dans le cas d'une erreur, il faut détailler avec soin l'erreur et l'amélioration autant de fois que possible afin d'avoir ce que nous désirons.",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Lors de la conception de notre jeu, nous avons d'abord été confrontés à des règles trop génériques produites par ChatGPT, qui omettait certaines conditions de victoire. Nous avons appliqué la méthode du saucissonnement en lui faisant rédiger chaque phase de tour isolément, puis en reformulant nous-mêmes les cas litigieux. Côté cartes, Gemini modifiait constamment le style de notre personnage enquêteur ; nous avons stabilisé une fiche d'identité visuelle (3D cartoon, veste jaune, loupe) et importé les fonds sous Canva pour harmoniser les bordures et les cartouches de texte. Ce processus a montré que l'IA ne remplace pas l'intention pédagogique : elle accélère la création graphique et textuelle mais exige un arbitrage critique permanent sur la jouabilité et la clarté des consignes.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0643",
+    "userEmail": "e2304953@student.hech.be",
+    "userName": "Adrienne David",
+    "moduleId": "09",
+    "quizId": "09",
+    "moduleTitle": "6.6 Concevoir les pions à l'imprimante 3D",
+    "score": 18.8,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 94,
+    "submittedAt": "2026-11-26 22:08",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon le syllabus et les théories de Seymour Papert, quelle est la plus-value pédagogique centrale de l'introduction de l'impression 3D dans le cours de didactique du numérique (référentiel FMTTN) ?",
+        "type": "qcm",
+        "userAnswer": "Permettre aux élèves de passer du statut de simples consommateurs/utilisateurs à celui de concepteurs et fabricants, en confrontant leurs hypothèses à des objets physiques tangibles dans une démarche itérative.",
+        "correctAnswer": "Permettre aux élèves de passer du statut de simples consommateurs/utilisateurs à celui de concepteurs et fabricants, en confrontant leurs hypothèses à des objets physiques tangibles dans une démarche itérative.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'impression 3D concrétise le constructionnisme de Papert : fabriquer un objet réel force l'élève à analyser un besoin, décomposer le problème, tester un prototype et itérer sur ses erreurs."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Lors de la phase de conception du modèle de pion, quelles sont les caractéristiques distinctives entre la modélisation directe sous Tinkercad et la génération d'image via Gemini suivie d'une conversion 3D ?",
+        "type": "qcm",
+        "userAnswer": "Tinkercad permet de contrôler directement la géométrie exacte, les dimensions et les assemblages de formes élémentaires, tandis que Gemini favorise l'idéation rapide de formes organiques et cartoon mais nécessite une étape ultérieure de conversion 2D vers 3D.",
+        "correctAnswer": "Tinkercad permet de contrôler directement la géométrie exacte, les dimensions et les assemblages de formes élémentaires, tandis que Gemini favorise l'idéation rapide de formes organiques et cartoon mais nécessite une étape ultérieure de conversion 2D vers 3D.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Tinkercad offre une maîtrise volumétrique et dimensionnelle précise (formes solides, perçages), alors que l'IA générative apporte une richesse créative visuelle dont la faisabilité 3D reste à convertir et à vérifier."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Pourquoi un modèle 3D généré à partir d'une image 2D (via Studio 3D EduFog, Hunyuan3D ou Meshy) ne peut-il pas être envoyé aveuglément à l'impression sans inspection préalable ?",
+        "type": "qcm",
+        "userAnswer": "Parce qu'il faut impérativement distinguer la ressemblance visuelle, la qualité géométrique (continuité, absence de trous) et l'imprimabilité physique (parois fines, maillage étanche, surfaces planes d'appui).",
+        "correctAnswer": "Parce qu'il faut impérativement distinguer la ressemblance visuelle, la qualité géométrique (continuité, absence de trous) et l'imprimabilité physique (parois fines, maillage étanche, surfaces planes d'appui).",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Une IA estime ou devine les volumes non visibles. Le modèle virtuel peut paraître réussi à l'écran tout en présentant des défauts majeurs (coques ouvertes, parties flottantes, parois infimes) rendant l'impression impossible."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Quelle est la fonction exacte d'un logiciel de tranchage (tel que Bambu Studio au pôle TechnoP de la HECh, PrusaSlicer ou Cura) dans la chaîne de fabrication additive ?",
+        "type": "qcm",
+        "userAnswer": "Découper le modèle volumétrique (STL/3MF) en couches horizontales successives et calculer les trajectoires d'extrusion de matière (G-code), le remplissage et les supports pour la machine.",
+        "correctAnswer": "Découper le modèle volumétrique (STL/3MF) en couches horizontales successives et calculer les trajectoires d'extrusion de matière (G-code), le remplissage et les supports pour la machine.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le trancheur traduit la géométrie mathématique 3D en instructions concrètes pas-à-pas pour l'imprimante : trajectoires de la buse chauffante, vitesse, débit de fil, structure interne (infill) et supports d'accroche."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Pour réussir l'impression d'un pion de jeu de société en PLA avec un compromis optimal entre qualité, solidité et temps d'impression, quelle recommandation technique du syllabus devez-vous appliquer ?",
+        "type": "qcm",
+        "userAnswer": "Utiliser une hauteur de couche entre 0,12 et 0,20 mm, orienter une surface plane sur le plateau pour assurer l'adhérence et minimiser les supports, et surveiller attentivement le dépôt des premières couches.",
+        "correctAnswer": "Utiliser une hauteur de couche entre 0,12 et 0,20 mm, orienter une surface plane sur le plateau pour assurer l'adhérence et minimiser les supports, et surveiller attentivement le dépôt des premières couches.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Une hauteur de couche de 0,12-0,20 mm offre un excellent compromis détails/temps. Une base plane plaquée au plateau garantit la stabilité, évite les décollements (crucial lors des premières couches) et limite le gaspillage de supports."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "Dans le cadre de l'Exercice 13 (Réalisation des pions de votre jeu de société), analysez votre démarche de conception : quelle méthode avez-vous privilégiée (modélisation géométrique directe sous Tinkercad ou génération visuelle IA via Gemini puis conversion 3D) et pourquoi ? Quelles contraintes d'imprimabilité avez-vous dû anticiper ou rectifier (base plane, épaisseur des parois, surplombs, taille du pion adaptée au plateau) ? Enfin, comment transposeriez-vous cette activité dans une classe de secondaire en FMTTN en valorisant la démarche d'essais-erreurs et l'évaluation critériée ?",
+        "type": "open",
+        "userAnswer": "N'ayant pas aidé à la conception des pions, il m'est difficile de répondre à cette question",
+        "points": 3.75,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Pour notre jeu de société, nous avons opté pour une approche hybride : nous avons d'abord généré un croquis de concept sous Gemini (petit robot avec chapeau), puis nous avons modélisé le pion directement dans Tinkercad afin de garantir une base circulaire stable de 25 mm et des parois suffisamment robustes sans porte-à-faux critique. Lors du tranchage sous Bambu Studio (hauteur de couche de 0,16 mm, remplissage 15%), nous avons vérifié que les bras ne nécessitaient pas de supports complexes susceptibles de dégrader la finition. En situation de classe en secondaire (FMTTN), cette activité permet d'inscrire les élèves dans une authentique démarche d'investigation : plutôt que d'attendre un objet parfait du premier coup, le premier prototype imprimé sert de révélateur des contraintes matérielles (solidité, équilibre, échelle par rapport aux cases du plateau). L'évaluation ne se focalise pas seulement sur l'esthétique du pion final, mais sur la grille critériée du syllabus : analyse du besoin, maîtrise du logiciel, rigueur des tests et capacité de l'élève à justifier ses choix d'amélioration technique et durable.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0644",
+    "userEmail": "audrey.vanceulebroeck@student.hech.be",
+    "userName": "Audrey Van Ceulebroeck",
+    "moduleId": "08",
+    "quizId": "08",
+    "moduleTitle": "6.4 Créer des cartes et supports de jeu avec l'IA",
+    "score": 15,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 75,
+    "submittedAt": "2026-12-01 19:40",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon le syllabus, comment l'intelligence artificielle générative doit-elle être considérée lors de la création de supports pédagogiques et de jeux ?",
+        "type": "qcm",
+        "userAnswer": "Comme un outil d'assistance à la conception, l'enseignant devant conserver la maîtrise des objectifs, des contenus, de la progression et des choix didactiques.",
+        "correctAnswer": "Comme un outil d'assistance à la conception, l'enseignant devant conserver la maîtrise des objectifs, des contenus, de la progression et des choix didactiques.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'IA fournit une matière première brute ; l'enjeu didactique réside dans la maîtrise humaine des intentions pédagogiques et des arbitrages de contenu."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Pourquoi est-il fortement recommandé de « saucissonner la matière » plutôt que de demander à ChatGPT de générer l'ensemble des règles ou des cartes en un seul prompt ?",
+        "type": "qcm",
+        "userAnswer": "Pour conserver le contrôle cognitif sur le contenu, vérifier chaque unité séparément et éviter qu'une production massive ne devienne confuse ou sujette aux hallucinations.",
+        "correctAnswer": "Pour conserver le contrôle cognitif sur le contenu, vérifier chaque unité séparément et éviter qu'une production massive ne devienne confuse ou sujette aux hallucinations.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le découpage en unités identifiées permet d'ajuster précisément chaque bloc (objectifs, mécaniques, rédaction) avant d'harmoniser l'ensemble."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Dans le cadre de la création visuelle des cartes de jeu, que permet spécifiquement l'approche multimodale avec Google Gemini ?",
+        "type": "qcm",
+        "userAnswer": "Partir d'une image existante (croquis, photo, gabarit), en analyser les caractéristiques visuelles et demander des transformations, des variations stylistiques ou de nouvelles propositions ciblées.",
+        "correctAnswer": "Partir d'une image existante (croquis, photo, gabarit), en analyser les caractéristiques visuelles et demander des transformations, des variations stylistiques ou de nouvelles propositions ciblées.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le multimodal permet d'alimenter l'IA avec ses propres références visuelles pour orienter précisément le rendu graphique souhaité."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Pourquoi une image brute générée par IA ne constitue-t-elle que rarement un produit final directement exploitable pour un jeu de cartes ?",
+        "type": "qcm",
+        "userAnswer": "Parce que l'IA produit une matière première visuelle brute qui nécessite recadrage, détourage, hiérarchie typographique, harmonisation de la charte et gabarit d'impression.",
+        "correctAnswer": "Parce que l'IA produit une matière première visuelle brute qui nécessite recadrage, détourage, hiérarchie typographique, harmonisation de la charte et gabarit d'impression.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Canva assure la finalisation ergonomique et éditoriale : calibrage aux formats réels de cartes, contrastes, ajout de pictogrammes et lisibilité des textes."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Pour maintenir la cohérence visuelle d'un personnage de jeu à travers différentes cartes et postures, quelle démarche le syllabus préconise-t-il ?",
+        "type": "qcm",
+        "userAnswer": "Établir une fiche d'identité visuelle détaillée (physique, tenue, palette de couleurs, accessoires, style) et la réutiliser comme ancrage permanent, éventuellement via un agent dédié (Gem ou Mistral).",
+        "correctAnswer": "Établir une fiche d'identité visuelle détaillée (physique, tenue, palette de couleurs, accessoires, style) et la réutiliser comme ancrage permanent, éventuellement via un agent dédié (Gem ou Mistral).",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'ancrage d'une fiche d'identité descriptive et la conservation d'images de référence réduisent les dérives stylistiques inhérentes aux modèles génératifs."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "À partir de votre travail de conception des cartes, du logo et du manuel de règles de votre jeu (Exercice 11), quelles difficultés majeures avez-vous rencontrées dans l'interaction avec les outils d'IA (ex : hallucinations textuelles de ChatGPT, incohérences visuelles de Gemini, contraintes de cadrage dans Canva) ? Comment vos ajustements successifs de prompts et vos choix de mise en page ont-ils permis de transformer cette matière brute générée en supports ludo-pédagogiques rigoureux et jouables ?",
+        "type": "open",
+        "userAnswer": "Non répondu",
+        "points": 0,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Lors de la conception de notre jeu, nous avons d'abord été confrontés à des règles trop génériques produites par ChatGPT, qui omettait certaines conditions de victoire. Nous avons appliqué la méthode du saucissonnement en lui faisant rédiger chaque phase de tour isolément, puis en reformulant nous-mêmes les cas litigieux. Côté cartes, Gemini modifiait constamment le style de notre personnage enquêteur ; nous avons stabilisé une fiche d'identité visuelle (3D cartoon, veste jaune, loupe) et importé les fonds sous Canva pour harmoniser les bordures et les cartouches de texte. Ce processus a montré que l'IA ne remplace pas l'intention pédagogique : elle accélère la création graphique et textuelle mais exige un arbitrage critique permanent sur la jouabilité et la clarté des consignes.",
+        "openFeedback": "Auto-évaluation sur base des critères du syllabus."
+      }
+    ],
+    "evaluationType": "diagnostic"
+  },
+  {
+    "id": "quiz-real-0645",
+    "userEmail": "audrey.vanceulebroeck@student.hech.be",
+    "userName": "Audrey Van Ceulebroeck",
+    "moduleId": "09",
+    "quizId": "09",
+    "moduleTitle": "6.6 Concevoir les pions à l'imprimante 3D",
+    "score": 15,
+    "totalPoints": 20,
+    "totalQuestions": 20,
+    "percentage": 75,
+    "submittedAt": "2026-12-01 19:44",
+    "answers": [
+      {
+        "questionId": "q1",
+        "questionText": "Selon le syllabus et les théories de Seymour Papert, quelle est la plus-value pédagogique centrale de l'introduction de l'impression 3D dans le cours de didactique du numérique (référentiel FMTTN) ?",
+        "type": "qcm",
+        "userAnswer": "Permettre aux élèves de passer du statut de simples consommateurs/utilisateurs à celui de concepteurs et fabricants, en confrontant leurs hypothèses à des objets physiques tangibles dans une démarche itérative.",
+        "correctAnswer": "Permettre aux élèves de passer du statut de simples consommateurs/utilisateurs à celui de concepteurs et fabricants, en confrontant leurs hypothèses à des objets physiques tangibles dans une démarche itérative.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "L'impression 3D concrétise le constructionnisme de Papert : fabriquer un objet réel force l'élève à analyser un besoin, décomposer le problème, tester un prototype et itérer sur ses erreurs."
+      },
+      {
+        "questionId": "q2",
+        "questionText": "Lors de la phase de conception du modèle de pion, quelles sont les caractéristiques distinctives entre la modélisation directe sous Tinkercad et la génération d'image via Gemini suivie d'une conversion 3D ?",
+        "type": "qcm",
+        "userAnswer": "Tinkercad permet de contrôler directement la géométrie exacte, les dimensions et les assemblages de formes élémentaires, tandis que Gemini favorise l'idéation rapide de formes organiques et cartoon mais nécessite une étape ultérieure de conversion 2D vers 3D.",
+        "correctAnswer": "Tinkercad permet de contrôler directement la géométrie exacte, les dimensions et les assemblages de formes élémentaires, tandis que Gemini favorise l'idéation rapide de formes organiques et cartoon mais nécessite une étape ultérieure de conversion 2D vers 3D.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Tinkercad offre une maîtrise volumétrique et dimensionnelle précise (formes solides, perçages), alors que l'IA générative apporte une richesse créative visuelle dont la faisabilité 3D reste à convertir et à vérifier."
+      },
+      {
+        "questionId": "q3",
+        "questionText": "Pourquoi un modèle 3D généré à partir d'une image 2D (via Studio 3D EduFog, Hunyuan3D ou Meshy) ne peut-il pas être envoyé aveuglément à l'impression sans inspection préalable ?",
+        "type": "qcm",
+        "userAnswer": "Parce qu'il faut impérativement distinguer la ressemblance visuelle, la qualité géométrique (continuité, absence de trous) et l'imprimabilité physique (parois fines, maillage étanche, surfaces planes d'appui).",
+        "correctAnswer": "Parce qu'il faut impérativement distinguer la ressemblance visuelle, la qualité géométrique (continuité, absence de trous) et l'imprimabilité physique (parois fines, maillage étanche, surfaces planes d'appui).",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Une IA estime ou devine les volumes non visibles. Le modèle virtuel peut paraître réussi à l'écran tout en présentant des défauts majeurs (coques ouvertes, parties flottantes, parois infimes) rendant l'impression impossible."
+      },
+      {
+        "questionId": "q4",
+        "questionText": "Quelle est la fonction exacte d'un logiciel de tranchage (tel que Bambu Studio au pôle TechnoP de la HECh, PrusaSlicer ou Cura) dans la chaîne de fabrication additive ?",
+        "type": "qcm",
+        "userAnswer": "Découper le modèle volumétrique (STL/3MF) en couches horizontales successives et calculer les trajectoires d'extrusion de matière (G-code), le remplissage et les supports pour la machine.",
+        "correctAnswer": "Découper le modèle volumétrique (STL/3MF) en couches horizontales successives et calculer les trajectoires d'extrusion de matière (G-code), le remplissage et les supports pour la machine.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Le trancheur traduit la géométrie mathématique 3D en instructions concrètes pas-à-pas pour l'imprimante : trajectoires de la buse chauffante, vitesse, débit de fil, structure interne (infill) et supports d'accroche."
+      },
+      {
+        "questionId": "q5",
+        "questionText": "Pour réussir l'impression d'un pion de jeu de société en PLA avec un compromis optimal entre qualité, solidité et temps d'impression, quelle recommandation technique du syllabus devez-vous appliquer ?",
+        "type": "qcm",
+        "userAnswer": "Utiliser une hauteur de couche entre 0,12 et 0,20 mm, orienter une surface plane sur le plateau pour assurer l'adhérence et minimiser les supports, et surveiller attentivement le dépôt des premières couches.",
+        "correctAnswer": "Utiliser une hauteur de couche entre 0,12 et 0,20 mm, orienter une surface plane sur le plateau pour assurer l'adhérence et minimiser les supports, et surveiller attentivement le dépôt des premières couches.",
+        "isCorrect": true,
+        "points": 3,
+        "maxPoints": 3,
+        "explanation": "Une hauteur de couche de 0,12-0,20 mm offre un excellent compromis détails/temps. Une base plane plaquée au plateau garantit la stabilité, évite les décollements (crucial lors des premières couches) et limite le gaspillage de supports."
+      },
+      {
+        "questionId": "q6",
+        "questionText": "Dans le cadre de l'Exercice 13 (Réalisation des pions de votre jeu de société), analysez votre démarche de conception : quelle méthode avez-vous privilégiée (modélisation géométrique directe sous Tinkercad ou génération visuelle IA via Gemini puis conversion 3D) et pourquoi ? Quelles contraintes d'imprimabilité avez-vous dû anticiper ou rectifier (base plane, épaisseur des parois, surplombs, taille du pion adaptée au plateau) ? Enfin, comment transposeriez-vous cette activité dans une classe de secondaire en FMTTN en valorisant la démarche d'essais-erreurs et l'évaluation critériée ?",
+        "type": "open",
+        "userAnswer": "Non répondu",
+        "points": 0,
+        "maxPoints": 5,
+        "explanation": "Exemple de retour réflexif : Pour notre jeu de société, nous avons opté pour une approche hybride : nous avons d'abord généré un croquis de concept sous Gemini (petit robot avec chapeau), puis nous avons modélisé le pion directement dans Tinkercad afin de garantir une base circulaire stable de 25 mm et des parois suffisamment robustes sans porte-à-faux critique. Lors du tranchage sous Bambu Studio (hauteur de couche de 0,16 mm, remplissage 15%), nous avons vérifié que les bras ne nécessitaient pas de supports complexes susceptibles de dégrader la finition. En situation de classe en secondaire (FMTTN), cette activité permet d'inscrire les élèves dans une authentique démarche d'investigation : plutôt que d'attendre un objet parfait du premier coup, le premier prototype imprimé sert de révélateur des contraintes matérielles (solidité, équilibre, échelle par rapport aux cases du plateau). L'évaluation ne se focalise pas seulement sur l'esthétique du pion final, mais sur la grille critériée du syllabus : analyse du besoin, maîtrise du logiciel, rigueur des tests et capacité de l'élève à justifier ses choix d'amélioration technique et durable.",
         "openFeedback": "Auto-évaluation sur base des critères du syllabus."
       }
     ],

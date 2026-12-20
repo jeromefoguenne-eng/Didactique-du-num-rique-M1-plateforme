@@ -1489,6 +1489,17 @@ function getAdminDocumentPublicUrl(file) {
   return withBase(encodedPath.startsWith('/') ? encodedPath : '/' + encodedPath)
 }
 
+function getAdminDriveEmbedUrl(driveUrl) {
+  if (!driveUrl || typeof driveUrl !== 'string') return ''
+  const m = driveUrl.match(/\/d\/([a-zA-Z0-9_-]+)/)
+  if (!m) return ''
+  const id = m[1]
+  if (driveUrl.includes('docs.google.com/document')) {
+    return `https://docs.google.com/document/d/${id}/preview`
+  }
+  return `https://drive.google.com/file/d/${id}/preview`
+}
+
 async function toggleDocumentPreview(file) {
   if (!file) return
   if (activeDocPreview.value && activeDocPreview.value.fileId === file.id) {
@@ -1501,20 +1512,20 @@ async function toggleDocumentPreview(file) {
   let fileDataUrl = file.dataUrl || ''
   let fileExtractedText = file.extractedText || ''
   let fileUrl = getAdminDocumentPublicUrl(file)
+  let driveUrl = file.driveUrl || ''
 
-  if (!fileDataUrl || fileDataUrl.length < 50) {
-    const realMatch = INITIAL_REAL_FILES.find((rf) => 
-      rf.id === file.id || 
-      ((rf.userEmail || '').toLowerCase().trim() === (file.userEmail || '').toLowerCase().trim() && rf.exerciseId === file.exerciseId) ||
-      (rf.formattedFileName && file.formattedFileName && rf.formattedFileName === file.formattedFileName)
-    )
-    if (realMatch) {
-      if (realMatch.dataUrl) fileDataUrl = realMatch.dataUrl
-      if (realMatch.extractedText) fileExtractedText = realMatch.extractedText
-      if (!fileUrl && realMatch.fileUrl) fileUrl = getAdminDocumentPublicUrl(realMatch)
-      file.dataUrl = fileDataUrl
-      if (!file.fileSize && realMatch.fileSize) file.fileSize = realMatch.fileSize
-    }
+  const realMatch = INITIAL_REAL_FILES.find((rf) => 
+    rf.id === file.id || 
+    ((rf.userEmail || '').toLowerCase().trim() === (file.userEmail || '').toLowerCase().trim() && rf.exerciseId === file.exerciseId) ||
+    (rf.formattedFileName && file.formattedFileName && rf.formattedFileName === file.formattedFileName)
+  )
+  if (realMatch) {
+    if ((!fileDataUrl || fileDataUrl.length < 50) && realMatch.dataUrl) fileDataUrl = realMatch.dataUrl
+    if (!fileExtractedText && realMatch.extractedText) fileExtractedText = realMatch.extractedText
+    if (realMatch.fileUrl) fileUrl = getAdminDocumentPublicUrl(realMatch)
+    if (!driveUrl && realMatch.driveUrl) driveUrl = realMatch.driveUrl
+    if (fileDataUrl) file.dataUrl = fileDataUrl
+    if (!file.fileSize && realMatch.fileSize) file.fileSize = realMatch.fileSize
   }
 
   // Tenter de récupérer depuis IndexedDB si manquant
@@ -1524,7 +1535,7 @@ async function toggleDocumentPreview(file) {
       if (fromDb && fromDb.dataUrl) {
         fileDataUrl = fromDb.dataUrl
         file.dataUrl = fileDataUrl
-        if (fromDb.extractedText) fileExtractedText = fromDb.extractedText
+        if (!fileExtractedText && fromDb.extractedText) fileExtractedText = fromDb.extractedText
       }
     } catch (e) {}
   }
@@ -1564,19 +1575,35 @@ async function toggleDocumentPreview(file) {
     }
   }
 
+  // Vérifier que le fichier statique existe réellement sur le serveur (évite toute page 404 dans l'iframe)
+  if (fileUrl && !fileUrl.startsWith('http') && !fileUrl.startsWith('blob:') && !fileUrl.startsWith('data:')) {
+    try {
+      const headResp = await fetch(fileUrl, { method: 'HEAD' })
+      if (!headResp.ok) {
+        fileUrl = ''
+      }
+    } catch (e) {
+      fileUrl = ''
+    }
+  }
+
+  const driveEmbedUrl = getAdminDriveEmbedUrl(driveUrl)
+  const hasPdfSource = !!(fileUrl || blobUrl || fileDataUrl || driveEmbedUrl)
+
   activeDocPreview.value = {
     fileId: file.id,
     fileName,
     type: isPdf ? 'pdf' : (isDocx ? 'docx' : 'other'),
     fileUrl,
+    driveUrl,
+    driveEmbedUrl,
     dataUrl: fileDataUrl,
     blobUrl,
     extractedText: fileExtractedText,
-    viewMode: (isPdf && (fileDataUrl || fileUrl)) ? 'pdf' : ((isDocx && (fileDataUrl || fileUrl)) ? 'docx' : 'text'),
+    viewMode: (isPdf && hasPdfSource) ? 'pdf' : ((isDocx && (fileDataUrl || fileUrl || driveEmbedUrl)) ? 'docx' : 'text'),
     htmlContent: '',
     loading: isDocx && (!!fileDataUrl || !!fileUrl),
-    error: '',
-    driveUrl: file.driveUrl || ''
+    error: (isPdf && !hasPdfSource && !fileExtractedText) ? "Document PDF non disponible en ligne (fichier non archivé sur le serveur ou Google Drive)." : ''
   }
 
   if (isDocx) {
@@ -1610,6 +1637,9 @@ async function toggleDocumentPreview(file) {
         const res = await mammoth.convertToHtml({ arrayBuffer })
         activeDocPreview.value.htmlContent = userStore.sanitizeDocxHtml(res.value || '')
         activeDocPreview.value.loading = false
+      } else if (driveEmbedUrl) {
+        activeDocPreview.value.viewMode = 'drive'
+        activeDocPreview.value.loading = false
       } else {
         if (fileExtractedText) {
           activeDocPreview.value.viewMode = 'text'
@@ -1621,7 +1651,9 @@ async function toggleDocumentPreview(file) {
       }
     } catch (e) {
       console.warn('Erreur conversion Word:', e)
-      if (fileExtractedText) {
+      if (driveEmbedUrl) {
+        activeDocPreview.value.viewMode = 'drive'
+      } else if (fileExtractedText) {
         activeDocPreview.value.viewMode = 'text'
       } else {
         activeDocPreview.value.error = "Impossible de convertir ce document Word en aperçu web. Veuillez le télécharger pour le lire dans Microsoft Word."
@@ -4156,8 +4188,8 @@ function toggleQuizExpand(id) {
                                 {{ activeDocPreview.viewMode === 'text' ? '📄 Page Originale' : '📝 Texte Intégral' }}
                               </button>
                               <a 
-                                v-if="activeDocPreview.fileUrl" 
-                                :href="activeDocPreview.fileUrl" 
+                                v-if="activeDocPreview.fileUrl || activeDocPreview.driveUrl" 
+                                :href="activeDocPreview.fileUrl || activeDocPreview.driveUrl" 
                                 target="_blank" 
                                 rel="noopener noreferrer" 
                                 class="idv-mode-btn"
@@ -4198,10 +4230,19 @@ function toggleQuizExpand(id) {
                             </div>
                           </div>
 
-                          <!-- Aperçu PDF natif via iframe avec fileUrl ou Blob URL -->
-                          <div v-else-if="activeDocPreview.type === 'pdf'" class="idv-pdf-box">
+                          <!-- Aperçu Google Drive intégré (fallback si non présent en local) -->
+                          <div v-else-if="activeDocPreview.viewMode === 'drive' && activeDocPreview.driveEmbedUrl" class="idv-pdf-box">
                             <iframe 
-                              :src="activeDocPreview.fileUrl || activeDocPreview.blobUrl || activeDocPreview.dataUrl" 
+                              :src="activeDocPreview.driveEmbedUrl" 
+                              class="dossier-pdf-frame" 
+                              title="Lecteur Google Drive intégré"
+                            ></iframe>
+                          </div>
+
+                          <!-- Aperçu PDF natif via iframe avec fileUrl, Blob URL ou Google Drive Embed -->
+                          <div v-else-if="activeDocPreview.type === 'pdf' && (activeDocPreview.fileUrl || activeDocPreview.blobUrl || activeDocPreview.dataUrl || activeDocPreview.driveEmbedUrl)" class="idv-pdf-box">
+                            <iframe 
+                              :src="activeDocPreview.fileUrl || activeDocPreview.blobUrl || activeDocPreview.dataUrl || activeDocPreview.driveEmbedUrl" 
                               class="dossier-pdf-frame" 
                               title="Lecteur PDF intégré"
                             ></iframe>

@@ -4106,7 +4106,7 @@ function toggleQuizExpand(id) {
                   </div>
 
                   <!-- CAS 2 : EXERCICES 1 À 16 & PROJET JEU -->
-                  <div v-else class="dic-work-section">
+                  <div v-else :class="['dic-work-section', { 'split-screen-active': !!(activeDocPreview?.fileId && activeDocPreview.fileId === item.file?.id) }]">
                     <!-- 1. TRAVAIL DÉPOSÉ (TEXTE OU FICHIER) -->
                     <div class="dic-student-work-box">
                       <div class="dsw-title-bar">
@@ -4274,6 +4274,8 @@ function toggleQuizExpand(id) {
                       </div>
                     </div>
 
+                    <!-- COLONNE DROITE (STICKY EN MODE SPLIT-SCREEN) : IA + ÉVALUATION ENSEIGNANT -->
+                    <div class="dic-grading-column">
                     <!-- 2. FEEDBACK INSCRIT PAR L'IA -->
                     <div class="dic-ai-feedback-box">
                       <div class="dafb-header">
@@ -4398,6 +4400,7 @@ function toggleQuizExpand(id) {
                         </div>
                       </div>
                     </div>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -4423,6 +4426,59 @@ function toggleQuizExpand(id) {
 </template>
 
 <style scoped>
+/* SPLIT-SCREEN AUTOMATIQUE LORS DE L'OUVERTURE D'UN DOCUMENT */
+.dic-grading-column {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.dic-work-section.split-screen-active {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(350px, 1fr);
+  gap: 1.25rem;
+  align-items: start;
+}
+
+.dic-work-section.split-screen-active .dic-student-work-box {
+  min-width: 0;
+}
+
+.dic-work-section.split-screen-active .dic-grading-column {
+  position: sticky;
+  top: 1rem;
+  max-height: calc(100vh - 2rem);
+  overflow-y: auto;
+  padding-right: 0.25rem;
+}
+
+.dic-work-section.split-screen-active .dtgb-input-row {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.75rem;
+}
+
+.dic-work-section.split-screen-active .dossier-pdf-frame {
+  height: 76vh;
+  min-height: 600px;
+}
+
+.dic-work-section.split-screen-active .docx-paper-sheet {
+  max-height: 76vh;
+  overflow-y: auto;
+}
+
+@media (max-width: 1024px) {
+  .dic-work-section.split-screen-active {
+    grid-template-columns: 1fr;
+  }
+  .dic-work-section.split-screen-active .dic-grading-column {
+    position: static;
+    max-height: none;
+    overflow-y: visible;
+  }
+}
 .admin-container {
   max-width: 1100px;
   margin: 1.5rem auto 4rem auto;

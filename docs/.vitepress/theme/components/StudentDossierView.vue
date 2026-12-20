@@ -403,7 +403,7 @@ function formatSize(bytes) {
 </script>
 
 <template>
-  <div class="sdv-container">
+  <div :class="['sdv-container', { 'split-expanded': !!activeDocPreview }]">
     <!-- ÉCRAN DE DÉVERROUILLAGE ADMIN SI NON CONNECTÉ -->
     <div v-if="!isAuthenticated" class="sdv-auth-card">
       <div class="sdv-auth-icon">🔒</div>
@@ -612,7 +612,7 @@ function formatSize(bytes) {
             </div>
 
             <!-- CONTENU EXERCICE / ATELIER / PROJET -->
-            <div v-else class="sic-work-content">
+            <div v-else :class="['sic-work-content', { 'split-screen-active': !!(activeDocPreview?.fileId && activeDocPreview.fileId === item.file?.id) }]">
               <!-- 1. TRAVAIL DÉPOSÉ (TEXTE OU FICHIER) -->
               <div class="sic-student-work">
                 <div class="ssw-header">
@@ -754,6 +754,8 @@ function formatSize(bytes) {
                 </div>
               </div>
 
+              <!-- COLONNE DROITE (STICKY EN MODE SPLIT-SCREEN) : IA + ÉVALUATION ENSEIGNANT -->
+              <div class="sic-grading-column">
               <!-- 2. BOÎTE DE FEEDBACK IA -->
               <div class="sic-ai-feedback-box">
                 <div class="saf-header">
@@ -871,6 +873,7 @@ function formatSize(bytes) {
                   </div>
                 </div>
               </div>
+              </div>
             </div>
           </div>
         </div>
@@ -884,6 +887,57 @@ function formatSize(bytes) {
   max-width: 1200px;
   margin: 0 auto;
   padding: 1.5rem 1rem;
+  transition: max-width 0.2s ease;
+}
+
+.sdv-container.split-expanded {
+  max-width: 96vw;
+}
+
+.sic-grading-column {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.sic-work-content.split-screen-active {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(360px, 1fr);
+  gap: 1.25rem;
+  align-items: start;
+}
+
+.sic-work-content.split-screen-active .sic-student-work {
+  min-width: 0;
+}
+
+.sic-work-content.split-screen-active .sic-grading-column {
+  position: sticky;
+  top: 1rem;
+  max-height: calc(100vh - 2rem);
+  overflow-y: auto;
+  padding-right: 0.2rem;
+}
+
+.sic-work-content.split-screen-active .svc-pdf-frame {
+  height: 74vh;
+  min-height: 580px;
+}
+
+.sic-work-content.split-screen-active .svc-docx-sheet {
+  max-height: 74vh;
+  overflow-y: auto;
+}
+
+@media (max-width: 1024px) {
+  .sic-work-content.split-screen-active {
+    grid-template-columns: 1fr;
+  }
+  .sic-work-content.split-screen-active .sic-grading-column {
+    position: static;
+    max-height: none;
+    overflow-y: visible;
+  }
 }
 
 /* CARTE DE DÉVERROUILLAGE */

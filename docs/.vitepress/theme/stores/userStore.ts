@@ -2346,7 +2346,63 @@ export function normalizeQuizModuleId(raw: any): { id: string; title: string } {
   return { id: str, title: `Module ${str}` }
 }
 
+export interface DuplicateFileMatch {
+  fileId: string
+  userEmail: string
+  userName: string
+  formattedFileName: string
+  fileSize: number
+  submittedAt: string
+  reason: 'exact-size' | 'same-text' | 'both'
+  teacherScore?: number
+  maxScore: number
+  feedback?: string
+  hasTeacherGrade: boolean
+}
+
 export const userStore = {
+  getDuplicateFilesFor(file: SubmittedFile | null | undefined): DuplicateFileMatch[] {
+    if (!file || !file.exerciseId || !file.userEmail) return []
+    const myEmail = file.userEmail.trim().toLowerCase()
+    const mySize = Number(file.fileSize) || 0
+    const myNormText = (file.extractedText || '').toLowerCase().replace(/\s+/g, ' ').trim().slice(0, 300)
+    const def = OFFICIAL_EVALUATION_ITEMS.find(i => i.id === file.exerciseId)
+    const itemMax = def ? def.maxPoints : 10
+
+    const seenEmails = new Set<string>([myEmail])
+    const matches: DuplicateFileMatch[] = []
+
+    for (const other of state.submittedFiles) {
+      if (!other || !other.userEmail || other.exerciseId !== file.exerciseId) continue
+      const otherEmail = other.userEmail.trim().toLowerCase()
+      if (seenEmails.has(otherEmail)) continue
+
+      const otherSize = Number(other.fileSize) || 0
+      const sameSize = mySize > 10000 && otherSize === mySize
+      const otherNormText = (other.extractedText || '').toLowerCase().replace(/\s+/g, ' ').trim().slice(0, 300)
+      const sameText = myNormText.length > 200 && otherNormText.length > 200 && myNormText === otherNormText
+
+      if (!sameSize && !sameText) continue
+      seenEmails.add(otherEmail)
+
+      const fb = this.getExerciseFeedback(other.exerciseId, otherEmail)
+      const hasGrade = !!(fb && (fb.score !== undefined || fb.feedback)) || !!(other.teacherGrade && other.teacherGrade.status === 'graded')
+      matches.push({
+        fileId: other.id,
+        userEmail: otherEmail,
+        userName: other.userName || otherEmail,
+        formattedFileName: other.formattedFileName || other.originalFileName || 'Document',
+        fileSize: otherSize,
+        submittedAt: other.submittedAt || '',
+        reason: (sameSize && sameText) ? 'both' : (sameSize ? 'exact-size' : 'same-text'),
+        teacherScore: fb?.score ?? other.teacherGrade?.score,
+        maxScore: fb?.maxScore ?? other.teacherGrade?.maxScore ?? itemMax,
+        feedback: fb?.feedback || other.teacherGrade?.feedback || '',
+        hasTeacherGrade: hasGrade
+      })
+    }
+    return matches
+  },
   get currentUser() {
     return state.currentUser
   },

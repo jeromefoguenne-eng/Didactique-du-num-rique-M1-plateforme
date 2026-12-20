@@ -368,6 +368,27 @@ async function runAiAnalysis(fileId) {
 }
 
 // Copier l'évaluation IA dans les champs de notation enseignant
+function getDuplicatesForFile(file) {
+  if (!file || !userStore.getDuplicateFilesFor) return []
+  return userStore.getDuplicateFilesFor(file)
+}
+
+function duplicateReasonLabel(reason) {
+  if (reason === 'both') return 'Fichier et texte identiques'
+  if (reason === 'exact-size') return 'Fichier identique (même taille exacte)'
+  return 'Contenu textuel identique'
+}
+
+function copyDuplicateGrade(item, dup) {
+  if (dup.teacherScore !== undefined && dup.teacherScore !== null) {
+    item.teacherScore = dup.teacherScore
+  }
+  if (dup.feedback) {
+    item.feedback = dup.feedback
+  }
+  saveGrade(item)
+}
+
 function adoptAiFeedback(item) {
   if (item.aiScore !== null && item.aiScore !== undefined) {
     item.teacherScore = item.aiScore
@@ -663,6 +684,45 @@ function formatSize(bytes) {
                   </div>
                 </div>
 
+                <!-- ALERTE DOUBLON / BINÔME DÉTECTÉ -->
+                <div v-if="item.file && getDuplicatesForFile(item.file).length > 0" class="duplicate-alert-banner">
+                  <div class="dab-header">
+                    <strong>👥 Doublon / Travail de groupe détecté ({{ getDuplicatesForFile(item.file).length }} autre(s) étudiant(s))</strong>
+                  </div>
+                  <div class="dab-list">
+                    <div v-for="dup in getDuplicatesForFile(item.file)" :key="dup.fileId" class="dab-row">
+                      <div class="dab-info">
+                        <strong>{{ dup.userName }}</strong>
+                        <span class="dab-email">({{ dup.userEmail }})</span>
+                        <span class="dab-meta">• {{ duplicateReasonLabel(dup.reason) }} • Déposé le {{ dup.submittedAt }}</span>
+                        <span v-if="dup.hasTeacherGrade && dup.teacherScore !== undefined" class="dab-grade-badge">
+                          ✅ Noté : {{ dup.teacherScore }} / {{ dup.maxScore }}
+                        </span>
+                        <span v-else class="dab-grade-badge ungraded">⏳ Pas encore noté</span>
+                      </div>
+                      <div class="dab-actions">
+                        <button
+                          v-if="dup.hasTeacherGrade"
+                          type="button"
+                          class="dab-btn copy"
+                          @click="copyDuplicateGrade(item, dup)"
+                          title="Copier et enregistrer la même note et le même commentaire pour cet étudiant"
+                        >
+                          📋 Copier sa note
+                        </button>
+                        <a
+                          :href="withBase('/dossier-etudiant?email=' + encodeURIComponent(dup.userEmail))"
+                          class="dab-btn open"
+                          style="text-decoration: none;"
+                          title="Ouvrir le dossier de cet étudiant"
+                        >
+                          ↗ Voir dossier
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
                 <!-- VISUALISEUR INTÉGRÉ WORD / PDF DIRECT -->
                 <div v-if="activeDocPreview?.fileId === item.file?.id" class="sdv-viewer-container">
                   <div class="svc-header">
@@ -883,6 +943,84 @@ function formatSize(bytes) {
 </template>
 
 <style scoped>
+.duplicate-alert-banner {
+  margin: 0.65rem 0;
+  background: #fffbeb;
+  border: 1px solid #f59e0b;
+  border-left: 4px solid #d97706;
+  border-radius: 8px;
+  padding: 0.7rem 0.9rem;
+  font-size: 0.85rem;
+  color: #78350f;
+}
+.dab-header {
+  margin-bottom: 0.45rem;
+  font-size: 0.88rem;
+}
+.dab-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+.dab-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  background: #ffffff;
+  border: 1px solid #fde68a;
+  border-radius: 6px;
+  padding: 0.45rem 0.65rem;
+}
+.dab-info {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+  color: #1e293b;
+}
+.dab-email {
+  color: #64748b;
+  font-size: 0.8rem;
+}
+.dab-meta {
+  color: #92400e;
+  font-size: 0.8rem;
+}
+.dab-grade-badge {
+  background: #dcfce7;
+  color: #166534;
+  border-radius: 999px;
+  padding: 0.1rem 0.5rem;
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+.dab-grade-badge.ungraded {
+  background: #fef3c7;
+  color: #92400e;
+}
+.dab-actions {
+  display: flex;
+  gap: 0.4rem;
+}
+.dab-btn {
+  border: none;
+  border-radius: 6px;
+  padding: 0.25rem 0.6rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.dab-btn.copy {
+  background: #2563eb;
+  color: #fff;
+}
+.dab-btn.open {
+  background: #e2e8f0;
+  color: #1e293b;
+}
+
 .sdv-container {
   max-width: 1200px;
   margin: 0 auto;

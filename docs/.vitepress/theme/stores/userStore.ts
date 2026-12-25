@@ -2360,31 +2360,95 @@ export interface DuplicateFileMatch {
   hasTeacherGrade: boolean
 }
 
+let filesStorageTimer: any = null
+function scheduleFilesStorageWrite() {
+  if (typeof window === 'undefined') return
+  if (filesStorageTimer) clearTimeout(filesStorageTimer)
+  filesStorageTimer = setTimeout(() => {
+    filesStorageTimer = null
+    setStorage(STORAGE_KEY_FILES, state.submittedFiles)
+  }, 450)
+}
+
+// Cache indexé O(1) pour la détection des doublons / binômes (évite de re-scanner tous les fichiers à chaque frappe)
+let dupIndexVersion = -1
+let dupIndexBySize = new Map<string, SubmittedFile[]>()
+let dupIndexByText = new Map<string, SubmittedFile[]>()
+let dupTextNormCache = new WeakMap<SubmittedFile, string>()
+
+function getNormalizedPrefix(f: SubmittedFile): string {
+  const cached = dupTextNormCache.get(f)
+  if (cached !== undefined) return cached
+  const norm = (f.extractedText || '').toLowerCase().replace(/\s+/g, ' ').trim().slice(0, 300)
+  dupTextNormCache.set(f, norm)
+  return norm
+}
+
+function ensureDuplicateIndex() {
+  const len = state.submittedFiles.length
+  if (dupIndexVersion === len) return
+  dupIndexVersion = len
+  dupIndexBySize = new Map()
+  dupIndexByText = new Map()
+  for (const f of state.submittedFiles) {
+    if (!f || !f.exerciseId || !f.userEmail) continue
+    const size = Number(f.fileSize) || 0
+    if (size > 10000) {
+      const sk = `${f.exerciseId}::${size}`
+      const arr = dupIndexBySize.get(sk)
+      if (arr) arr.push(f)
+      else dupIndexBySize.set(sk, [f])
+    }
+    const norm = getNormalizedPrefix(f)
+    if (norm.length > 200) {
+      const tk = `${f.exerciseId}::${norm}`
+      const arr = dupIndexByText.get(tk)
+      if (arr) arr.push(f)
+      else dupIndexByText.set(tk, [f])
+    }
+  }
+}
+
 export const userStore = {
   getDuplicateFilesFor(file: SubmittedFile | null | undefined): DuplicateFileMatch[] {
     if (!file || !file.exerciseId || !file.userEmail) return []
+    ensureDuplicateIndex()
     const myEmail = file.userEmail.trim().toLowerCase()
     const mySize = Number(file.fileSize) || 0
-    const myNormText = (file.extractedText || '').toLowerCase().replace(/\s+/g, ' ').trim().slice(0, 300)
+    const myNormText = getNormalizedPrefix(file)
     const def = OFFICIAL_EVALUATION_ITEMS.find(i => i.id === file.exerciseId)
     const itemMax = def ? def.maxPoints : 10
 
-    const seenEmails = new Set<string>([myEmail])
+    const candidates = new Map<string, { other: SubmittedFile; sameSize: boolean; sameText: boolean }>()
+
+    if (mySize > 10000) {
+      const sizeGroup = dupIndexBySize.get(`${file.exerciseId}::${mySize}`)
+      if (sizeGroup) {
+        for (const other of sizeGroup) {
+          const otherEmail = other.userEmail.trim().toLowerCase()
+          if (otherEmail === myEmail) continue
+          candidates.set(otherEmail, { other, sameSize: true, sameText: false })
+        }
+      }
+    }
+
+    if (myNormText.length > 200) {
+      const textGroup = dupIndexByText.get(`${file.exerciseId}::${myNormText}`)
+      if (textGroup) {
+        for (const other of textGroup) {
+          const otherEmail = other.userEmail.trim().toLowerCase()
+          if (otherEmail === myEmail) continue
+          const prev = candidates.get(otherEmail)
+          if (prev) prev.sameText = true
+          else candidates.set(otherEmail, { other, sameSize: false, sameText: true })
+        }
+      }
+    }
+
+    if (candidates.size === 0) return []
+
     const matches: DuplicateFileMatch[] = []
-
-    for (const other of state.submittedFiles) {
-      if (!other || !other.userEmail || other.exerciseId !== file.exerciseId) continue
-      const otherEmail = other.userEmail.trim().toLowerCase()
-      if (seenEmails.has(otherEmail)) continue
-
-      const otherSize = Number(other.fileSize) || 0
-      const sameSize = mySize > 10000 && otherSize === mySize
-      const otherNormText = (other.extractedText || '').toLowerCase().replace(/\s+/g, ' ').trim().slice(0, 300)
-      const sameText = myNormText.length > 200 && otherNormText.length > 200 && myNormText === otherNormText
-
-      if (!sameSize && !sameText) continue
-      seenEmails.add(otherEmail)
-
+    candidates.forEach(({ other, sameSize, sameText }, otherEmail) => {
       const fb = this.getExerciseFeedback(other.exerciseId, otherEmail)
       const hasGrade = !!(fb && (fb.score !== undefined || fb.feedback)) || !!(other.teacherGrade && other.teacherGrade.status === 'graded')
       matches.push({
@@ -2392,7 +2456,7 @@ export const userStore = {
         userEmail: otherEmail,
         userName: other.userName || otherEmail,
         formattedFileName: other.formattedFileName || other.originalFileName || 'Document',
-        fileSize: otherSize,
+        fileSize: Number(other.fileSize) || 0,
         submittedAt: other.submittedAt || '',
         reason: (sameSize && sameText) ? 'both' : (sameSize ? 'exact-size' : 'same-text'),
         teacherScore: fb?.score ?? other.teacherGrade?.score,
@@ -2400,7 +2464,7 @@ export const userStore = {
         feedback: fb?.feedback || other.teacherGrade?.feedback || '',
         hasTeacherGrade: hasGrade
       })
-    }
+    })
     return matches
   },
   get currentUser() {
@@ -3600,7 +3664,7 @@ Réponds STRICTEMENT par un objet JSON valide sans balises markdown superflues a
       status: 'graded'
     }
 
-    setStorage(STORAGE_KEY_FILES, state.submittedFiles)
+    scheduleFilesStorageWrite()
     setStorage(STORAGE_KEY_EXERCISE_FEEDBACKS, state.exerciseFeedbacks)
     try {
       cloudSync.pushExerciseFeedback(state.exerciseFeedbacks[fbKey]).catch(() => {})
@@ -3660,7 +3724,7 @@ Réponds STRICTEMENT par un objet JSON valide sans balises markdown superflues a
         gradedAt: now,
         status: 'graded'
       }
-      setStorage(STORAGE_KEY_FILES, state.submittedFiles)
+      scheduleFilesStorageWrite()
     }
 
     // Persistance dans le stockage local + Cloud

@@ -1098,21 +1098,25 @@ function mergeAndSyncAll(incomingState) {
     });
   }
 
-  // Fusion des feedbacks enseignant par exercice
+  // Fusion des feedbacks enseignant par exercice (mise à jour si nouveau ou plus récent)
   if (incomingState.exerciseFeedbacks && typeof incomingState.exerciseFeedbacks === 'object') {
     Object.keys(incomingState.exerciseFeedbacks).forEach(function(fbKey) {
       var fb = incomingState.exerciseFeedbacks[fbKey];
-      if (fb && fb.userEmail && fb.exerciseId && (!remote.exerciseFeedbacks || !remote.exerciseFeedbacks[fbKey])) {
+      if (!fb || !fb.userEmail || !fb.exerciseId) return;
+      var remFb = remote.exerciseFeedbacks ? remote.exerciseFeedbacks[fbKey] : null;
+      if (!remFb || (fb.gradedAt && (!remFb.gradedAt || String(fb.gradedAt) > String(remFb.gradedAt)))) {
         saveExerciseFeedbackToSheet(fb);
       }
     });
   }
 
-  // Fusion des évaluations globales
+  // Fusion des évaluations globales (mise à jour si nouvelle ou encodage plus récent)
   if (incomingState.evaluations && typeof incomingState.evaluations === 'object') {
     Object.keys(incomingState.evaluations).forEach(function(evEmail) {
       var ev = incomingState.evaluations[evEmail];
-      if (ev && (!remote.evaluations || !remote.evaluations[evEmail])) {
+      if (!ev) return;
+      var remEv = remote.evaluations ? remote.evaluations[evEmail] : null;
+      if (!remEv || (ev.encodedAt && (!remEv.encodedAt || String(ev.encodedAt) > String(remEv.encodedAt)))) {
         saveEvaluationToSheet(evEmail, ev);
       }
     });

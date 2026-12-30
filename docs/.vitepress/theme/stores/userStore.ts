@@ -2362,6 +2362,14 @@ export interface DuplicateFileMatch {
 }
 
 let filesStorageTimer: any = null
+function flushFilesStorageWrite() {
+  if (typeof window === 'undefined') return
+  if (filesStorageTimer) {
+    clearTimeout(filesStorageTimer)
+    filesStorageTimer = null
+  }
+  setStorage(STORAGE_KEY_FILES, state.submittedFiles)
+}
 function scheduleFilesStorageWrite() {
   if (typeof window === 'undefined') return
   if (filesStorageTimer) clearTimeout(filesStorageTimer)
@@ -2369,6 +2377,11 @@ function scheduleFilesStorageWrite() {
     filesStorageTimer = null
     setStorage(STORAGE_KEY_FILES, state.submittedFiles)
   }, 450)
+}
+if (typeof window !== 'undefined') {
+  window.addEventListener('beforeunload', () => {
+    if (filesStorageTimer) flushFilesStorageWrite()
+  })
 }
 
 // Cache indexé O(1) pour la détection des doublons / binômes (évite de re-scanner tous les fichiers à chaque frappe)
@@ -5035,14 +5048,36 @@ const file = state.submittedFiles.find(f => f && f.userEmail && allowedEmails.ha
       }
     }
 
-    // 4. Fusion des évaluations
+    // 4. Fusion des évaluations (protection absolue : ne jamais écraser un encodage plus récent ou une note locale valide)
     if (data.evaluations && typeof data.evaluations === 'object') {
       Object.keys(data.evaluations).forEach(email => {
         const remEval = data.evaluations[email]
         const cleanEvalEmail = String(email).trim().toLowerCase()
         if (state.deletedUsers && state.deletedUsers.includes(cleanEvalEmail)) return
         if (remEval && email) {
-          state.evaluations[cleanEvalEmail] = remEval
+          const localEval = state.evaluations[cleanEvalEmail]
+          if (!localEval) {
+            state.evaluations[cleanEvalEmail] = remEval
+          } else {
+            const remEnc = parseDateSafe(remEval.encodedAt)
+            const localEnc = parseDateSafe(localEval.encodedAt)
+            if (remEnc > localEnc) {
+              state.evaluations[cleanEvalEmail] = {
+                ...localEval,
+                ...remEval,
+                teacherFeedback: remEval.teacherFeedback || localEval.teacherFeedback || '',
+                encodedAt: remEval.encodedAt || localEval.encodedAt
+              }
+            } else {
+              // Conserver les données locales plus récentes et compléter uniquement les champs vides
+              state.evaluations[cleanEvalEmail] = {
+                ...remEval,
+                ...localEval,
+                teacherFeedback: localEval.teacherFeedback || remEval.teacherFeedback || '',
+                encodedAt: localEval.encodedAt || remEval.encodedAt
+              }
+            }
+          }
         }
       })
       setStorage(STORAGE_KEY_EVALUATIONS, state.evaluations)
@@ -5186,6 +5221,12 @@ const file = state.submittedFiles.find(f => f && f.userEmail && allowedEmails.ha
             if (!(newSubmitted as any).extractedText && (local as any).extractedText) {
               (newSubmitted as any).extractedText = (local as any).extractedText
             }
+            if (!newSubmitted.teacherGrade && local.teacherGrade && local.teacherGrade.status === 'graded') {
+              newSubmitted.teacherGrade = local.teacherGrade
+            }
+            if (!newSubmitted.aiCorrection && local.aiCorrection) {
+              newSubmitted.aiCorrection = local.aiCorrection
+            }
             state.submittedFiles[existingIdx] = newSubmitted
           } else {
             if (remFile.driveUrl && !local.driveUrl) {
@@ -5212,6 +5253,10 @@ const file = state.submittedFiles.find(f => f && f.userEmail && allowedEmails.ha
           if (!newest.dataUrl && prev.dataUrl) newest.dataUrl = prev.dataUrl
           if (!newest.extractedText && prev.extractedText) newest.extractedText = prev.extractedText
           if (!newest.driveUrl && prev.driveUrl) newest.driveUrl = prev.driveUrl
+          if (!newest.aiCorrection && prev.aiCorrection) newest.aiCorrection = prev.aiCorrection
+          if (prev.teacherGrade && prev.teacherGrade.status === 'graded' && (!newest.teacherGrade || newest.teacherGrade.status !== 'graded')) {
+            newest.teacherGrade = prev.teacherGrade
+          }
           dedupFilesMap.set(key, newest)
         }
       }

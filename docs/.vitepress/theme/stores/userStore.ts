@@ -3633,19 +3633,20 @@ Réponds STRICTEMENT par un objet JSON valide sans balises markdown superflues a
     }
   },
 
-  saveTeacherGrade(fileId: string, score: number, feedback: string = '') {
+  saveTeacherGrade(fileId: string, score: number, feedback: string = '', propagateDuplicates: boolean = true) {
     const file = state.submittedFiles.find(f => f.id === fileId)
     if (!file) return { success: false, message: "Document non trouvé." }
 
     const def = OFFICIAL_EVALUATION_ITEMS.find(i => i.id === file.exerciseId)
     const itemMax = def ? def.maxPoints : 10
     const numScore = Math.max(0, Math.min(itemMax, Number(score) || 0))
+    const cleanFeedback = feedback.trim()
     const now = new Date().toISOString().replace('T', ' ').substring(0, 16)
     
     file.teacherGrade = {
       score: numScore,
       maxScore: itemMax,
-      feedback: feedback.trim(),
+      feedback: cleanFeedback,
       gradedAt: now,
       status: 'graded'
     }
@@ -3659,9 +3660,42 @@ Réponds STRICTEMENT par un objet JSON valide sans balises markdown superflues a
       exerciseTitle: file.exerciseTitle,
       score: numScore,
       maxScore: itemMax,
-      feedback: feedback.trim(),
+      feedback: cleanFeedback,
       gradedAt: now,
       status: 'graded'
+    }
+
+    // Propagation automatique aux travaux identiques (binômes / groupes)
+    const propagatedNames: string[] = []
+    if (propagateDuplicates) {
+      const dups = this.getDuplicateFilesFor(file)
+      for (const dup of dups) {
+        const dupFile = state.submittedFiles.find(f => f.id === dup.fileId)
+        if (!dupFile) continue
+        dupFile.teacherGrade = {
+          score: numScore,
+          maxScore: itemMax,
+          feedback: cleanFeedback,
+          gradedAt: now,
+          status: 'graded'
+        }
+        const dupFbKey = `${dup.userEmail.toLowerCase()}_${dupFile.exerciseId}`
+        state.exerciseFeedbacks[dupFbKey] = {
+          userEmail: dup.userEmail.toLowerCase(),
+          userName: dupFile.userName,
+          exerciseId: dupFile.exerciseId,
+          exerciseTitle: dupFile.exerciseTitle,
+          score: numScore,
+          maxScore: itemMax,
+          feedback: cleanFeedback,
+          gradedAt: now,
+          status: 'graded'
+        }
+        propagatedNames.push(dupFile.userName)
+        try {
+          cloudSync.pushExerciseFeedback(state.exerciseFeedbacks[dupFbKey]).catch(() => {})
+        } catch (e) {}
+      }
     }
 
     scheduleFilesStorageWrite()
@@ -3669,10 +3703,13 @@ Réponds STRICTEMENT par un objet JSON valide sans balises markdown superflues a
     try {
       cloudSync.pushExerciseFeedback(state.exerciseFeedbacks[fbKey]).catch(() => {})
     } catch (e) {}
+    const dupSuffix = propagatedNames.length > 0 ? ` (+ ${propagatedNames.length} doublon(s) : ${propagatedNames.join(', ')})` : ''
     return { 
       success: true, 
       file,
-      message: `Évaluation enseignant enregistrée : ${numScore}/${itemMax} pour ${file.userName}` 
+      propagatedCount: propagatedNames.length,
+      propagatedNames,
+      message: `Évaluation enseignant enregistrée : ${numScore}/${itemMax} pour ${file.userName}${dupSuffix}` 
     }
   },
 
@@ -3681,8 +3718,9 @@ Réponds STRICTEMENT par un objet JSON valide sans balises markdown superflues a
     exerciseId: string, 
     feedback: string, 
     score?: number, 
-    exerciseTitle?: string
-  ): { success: boolean; message: string; feedbackRecord: ExerciseTeacherFeedback } {
+    exerciseTitle?: string,
+    propagateDuplicates: boolean = true
+  ): { success: boolean; message: string; feedbackRecord: ExerciseTeacherFeedback; propagatedCount?: number; propagatedNames?: string[] } {
     const cleanEmail = (userEmail || '').trim().toLowerCase()
     if (!cleanEmail) {
       return { success: false, message: "Email étudiant manquant.", feedbackRecord: null as any }
@@ -3696,6 +3734,7 @@ Réponds STRICTEMENT par un objet JSON valide sans balises markdown superflues a
     const numScore = (score !== undefined && score !== null && !isNaN(Number(score))) 
       ? Math.max(0, Math.min(itemMax, Number(score))) 
       : undefined
+    const cleanFeedback = sanitizeText(feedback || '', 10000)
 
     const fbKey = `${cleanEmail}_${exerciseId}`
     const record: ExerciseTeacherFeedback = {
@@ -3705,7 +3744,7 @@ Réponds STRICTEMENT par un objet JSON valide sans balises markdown superflues a
       exerciseTitle: exerciseTitle || def?.title || `Exercice ${exerciseId}`,
       score: numScore,
       maxScore: itemMax,
-      feedback: sanitizeText(feedback || '', 10000),
+      feedback: cleanFeedback,
       gradedAt: now,
       status: 'graded'
     }
@@ -3716,14 +3755,49 @@ Réponds STRICTEMENT par un objet JSON valide sans balises markdown superflues a
     const file = state.submittedFiles.find(
       f => f.userEmail.toLowerCase() === cleanEmail && f.exerciseId === exerciseId
     )
+    const propagatedNames: string[] = []
     if (file) {
       file.teacherGrade = {
         score: numScore ?? file.teacherGrade?.score ?? 0,
         maxScore: itemMax,
-        feedback: (feedback || '').trim(),
+        feedback: cleanFeedback,
         gradedAt: now,
         status: 'graded'
       }
+
+      // Propagation automatique aux travaux identiques (binômes / groupes)
+      if (propagateDuplicates && numScore !== undefined) {
+        const dups = this.getDuplicateFilesFor(file)
+        for (const dup of dups) {
+          const dupFile = state.submittedFiles.find(f => f.id === dup.fileId)
+          if (!dupFile) continue
+          dupFile.teacherGrade = {
+            score: numScore,
+            maxScore: itemMax,
+            feedback: cleanFeedback,
+            gradedAt: now,
+            status: 'graded'
+          }
+          const dupFbKey = `${dup.userEmail.toLowerCase()}_${dupFile.exerciseId}`
+          const dupRecord: ExerciseTeacherFeedback = {
+            userEmail: dup.userEmail.toLowerCase(),
+            userName: dupFile.userName,
+            exerciseId: dupFile.exerciseId,
+            exerciseTitle: dupFile.exerciseTitle,
+            score: numScore,
+            maxScore: itemMax,
+            feedback: cleanFeedback,
+            gradedAt: now,
+            status: 'graded'
+          }
+          state.exerciseFeedbacks[dupFbKey] = dupRecord
+          propagatedNames.push(dupFile.userName)
+          try {
+            cloudSync.pushExerciseFeedback(dupRecord).catch(() => {})
+          } catch (e) {}
+        }
+      }
+
       scheduleFilesStorageWrite()
     }
 
@@ -3733,9 +3807,12 @@ Réponds STRICTEMENT par un objet JSON valide sans balises markdown superflues a
       cloudSync.pushExerciseFeedback(record).catch(() => {})
     } catch (e) {}
 
+    const dupSuffix = propagatedNames.length > 0 ? ` (+ ${propagatedNames.length} doublon(s) : ${propagatedNames.join(', ')})` : ''
     return {
       success: true,
-      message: `Commentaire et note enregistrés instantanément pour ${userName} !`,
+      propagatedCount: propagatedNames.length,
+      propagatedNames,
+      message: `Commentaire et note enregistrés instantanément pour ${userName}${dupSuffix} !`,
       feedbackRecord: record
     }
   },

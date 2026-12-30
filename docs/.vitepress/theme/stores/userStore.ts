@@ -135,7 +135,17 @@ const STORAGE_KEY_QUIZZES = 'hech_didac_quiz_attempts'
 const STORAGE_KEY_EVALUATIONS = 'hech_didac_evaluations_200'
 const STORAGE_KEY_EXERCISE_FEEDBACKS = 'hech_didac_exercise_feedbacks'
 const STORAGE_KEY_DEADLINES = 'hech_didac_deadlines_v2'
+const STORAGE_KEY_WORK_GROUPS = 'hech_didac_work_groups'
 export const STORAGE_KEY_DELETED_USERS = 'hech_didac_deleted_users'
+
+const DEFAULT_WORK_GROUPS: Record<string, string[][]> = {
+  'projet-jeu': [
+    ['victor.weishaupt@student.hech.be', 'daphne.depuis@gmail.com']
+  ],
+  'exercice-05': [
+    ['e161029@student.hech.be', 'daphne.depuis@gmail.com']
+  ]
+}
 
 export interface EvaluationRecord {
   userEmail: string
@@ -1978,6 +1988,7 @@ const state = reactive({
   adminPinHash: initAdminPinHash(),
   quizAttempts: getStorage<QuizAttempt[]>(STORAGE_KEY_QUIZZES, DEFAULT_QUIZZES),
   evaluations: getStorage<Record<string, EvaluationRecord>>(STORAGE_KEY_EVALUATIONS, DEFAULT_EVALUATIONS),
+  workGroups: getStorage<Record<string, string[][]>>(STORAGE_KEY_WORK_GROUPS, DEFAULT_WORK_GROUPS),
   deadlines: initInitialDeadlines()
 })
 
@@ -2480,6 +2491,97 @@ export const userStore = {
       })
     })
     return matches
+  },
+
+  getLinkedTeammates(exerciseId: string, email: string): Array<{ email: string; name: string; source: 'manual' | 'duplicate' }> {
+    const cleanEmail = (email || '').trim().toLowerCase()
+    if (!cleanEmail || !exerciseId) return []
+    const canonical = findUserByQuery(cleanEmail)
+    const selfEmail = canonical ? canonical.email.toLowerCase() : cleanEmail
+
+    const resultMap = new Map<string, { email: string; name: string; source: 'manual' | 'duplicate' }>()
+
+    // 1. Groupes manuels (persistés dans state.workGroups / DEFAULT_WORK_GROUPS)
+    const groups = (state.workGroups && Array.isArray(state.workGroups[exerciseId])) ? state.workGroups[exerciseId] : []
+    for (const grp of groups) {
+      if (!Array.isArray(grp)) continue
+      const normalizedGrp = grp.map(e => {
+        const u = findUserByQuery(String(e || '').trim().toLowerCase())
+        return u ? u.email.toLowerCase() : String(e || '').trim().toLowerCase()
+      })
+      if (normalizedGrp.includes(selfEmail)) {
+        for (const memberEmail of normalizedGrp) {
+          if (!memberEmail || memberEmail === selfEmail) continue
+          const u = findUserByQuery(memberEmail)
+          resultMap.set(memberEmail, {
+            email: memberEmail,
+            name: u ? `${u.firstName} ${u.lastName}` : memberEmail,
+            source: 'manual'
+          })
+        }
+      }
+    }
+
+    // 2. Doublons automatiques (même fichier / même texte)
+    const myFile = state.submittedFiles.find(f => f && f.exerciseId === exerciseId && (f.userEmail || '').trim().toLowerCase() === selfEmail)
+    if (myFile) {
+      const dups = this.getDuplicateFilesFor(myFile)
+      for (const dup of dups) {
+        const dEmail = dup.userEmail.trim().toLowerCase()
+        if (dEmail === selfEmail || resultMap.has(dEmail)) continue
+        resultMap.set(dEmail, {
+          email: dEmail,
+          name: dup.userName || dEmail,
+          source: 'duplicate'
+        })
+      }
+    }
+
+    return Array.from(resultMap.values())
+  },
+
+  linkStudentsForExercise(exerciseId: string, emailA: string, emailB: string) {
+    const uA = findUserByQuery((emailA || '').trim().toLowerCase())
+    const uB = findUserByQuery((emailB || '').trim().toLowerCase())
+    const cleanA = (uA ? uA.email : emailA).trim().toLowerCase()
+    const cleanB = (uB ? uB.email : emailB).trim().toLowerCase()
+    if (!exerciseId || !cleanA || !cleanB || cleanA === cleanB) return { success: false }
+
+    if (!state.workGroups) state.workGroups = {}
+    if (!Array.isArray(state.workGroups[exerciseId])) state.workGroups[exerciseId] = []
+
+    const groups = state.workGroups[exerciseId]
+    let targetGroup = groups.find(g => g.includes(cleanA) || g.includes(cleanB))
+    if (targetGroup) {
+      if (!targetGroup.includes(cleanA)) targetGroup.push(cleanA)
+      if (!targetGroup.includes(cleanB)) targetGroup.push(cleanB)
+    } else {
+      targetGroup = [cleanA, cleanB]
+      groups.push(targetGroup)
+    }
+    setStorage(STORAGE_KEY_WORK_GROUPS, state.workGroups)
+
+    // Synchroniser immédiatement la note existante si l'un des deux est déjà noté
+    const fbA = this.getExerciseFeedback(exerciseId, cleanA)
+    if (fbA && fbA.score !== undefined) {
+      this.saveExerciseFeedback(cleanA, exerciseId, fbA.feedback || '', fbA.score, fbA.exerciseTitle, true)
+    } else {
+      const fbB = this.getExerciseFeedback(exerciseId, cleanB)
+      if (fbB && fbB.score !== undefined) {
+        this.saveExerciseFeedback(cleanB, exerciseId, fbB.feedback || '', fbB.score, fbB.exerciseTitle, true)
+      }
+    }
+    return { success: true }
+  },
+
+  unlinkStudentFromExercise(exerciseId: string, email: string) {
+    const u = findUserByQuery((email || '').trim().toLowerCase())
+    const cleanEmail = (u ? u.email : email).trim().toLowerCase()
+    if (!state.workGroups || !Array.isArray(state.workGroups[exerciseId])) return
+    state.workGroups[exerciseId] = state.workGroups[exerciseId]
+      .map(g => g.filter(e => e.trim().toLowerCase() !== cleanEmail))
+      .filter(g => g.length >= 2)
+    setStorage(STORAGE_KEY_WORK_GROUPS, state.workGroups)
   },
   get currentUser() {
     return state.currentUser
@@ -3679,35 +3781,37 @@ Réponds STRICTEMENT par un objet JSON valide sans balises markdown superflues a
       status: 'graded'
     }
 
-    // Propagation automatique aux travaux identiques (binômes / groupes)
+    // Propagation automatique à tous les membres du groupe (manuels + doublons automatiques)
     const propagatedNames: string[] = []
     if (propagateDuplicates) {
-      const dups = this.getDuplicateFilesFor(file)
-      for (const dup of dups) {
-        const dupFile = state.submittedFiles.find(f => f.id === dup.fileId)
-        if (!dupFile) continue
-        dupFile.teacherGrade = {
+      const teammates = this.getLinkedTeammates(file.exerciseId, file.userEmail)
+      for (const mate of teammates) {
+        const mateEmail = mate.email.toLowerCase()
+        const mateFile = state.submittedFiles.find(f => f && f.exerciseId === file.exerciseId && (f.userEmail || '').trim().toLowerCase() === mateEmail)
+        if (mateFile) {
+          mateFile.teacherGrade = {
+            score: numScore,
+            maxScore: itemMax,
+            feedback: cleanFeedback,
+            gradedAt: now,
+            status: 'graded'
+          }
+        }
+        const mateFbKey = `${mateEmail}_${file.exerciseId}`
+        state.exerciseFeedbacks[mateFbKey] = {
+          userEmail: mateEmail,
+          userName: mate.name,
+          exerciseId: file.exerciseId,
+          exerciseTitle: file.exerciseTitle,
           score: numScore,
           maxScore: itemMax,
           feedback: cleanFeedback,
           gradedAt: now,
           status: 'graded'
         }
-        const dupFbKey = `${dup.userEmail.toLowerCase()}_${dupFile.exerciseId}`
-        state.exerciseFeedbacks[dupFbKey] = {
-          userEmail: dup.userEmail.toLowerCase(),
-          userName: dupFile.userName,
-          exerciseId: dupFile.exerciseId,
-          exerciseTitle: dupFile.exerciseTitle,
-          score: numScore,
-          maxScore: itemMax,
-          feedback: cleanFeedback,
-          gradedAt: now,
-          status: 'graded'
-        }
-        propagatedNames.push(dupFile.userName)
+        propagatedNames.push(mate.name)
         try {
-          cloudSync.pushExerciseFeedback(state.exerciseFeedbacks[dupFbKey]).catch(() => {})
+          cloudSync.pushExerciseFeedback(state.exerciseFeedbacks[mateFbKey]).catch(() => {})
         } catch (e) {}
       }
     }
@@ -3778,41 +3882,44 @@ Réponds STRICTEMENT par un objet JSON valide sans balises markdown superflues a
         gradedAt: now,
         status: 'graded'
       }
-
-      // Propagation automatique aux travaux identiques (binômes / groupes)
-      if (propagateDuplicates && numScore !== undefined) {
-        const dups = this.getDuplicateFilesFor(file)
-        for (const dup of dups) {
-          const dupFile = state.submittedFiles.find(f => f.id === dup.fileId)
-          if (!dupFile) continue
-          dupFile.teacherGrade = {
-            score: numScore,
-            maxScore: itemMax,
-            feedback: cleanFeedback,
-            gradedAt: now,
-            status: 'graded'
-          }
-          const dupFbKey = `${dup.userEmail.toLowerCase()}_${dupFile.exerciseId}`
-          const dupRecord: ExerciseTeacherFeedback = {
-            userEmail: dup.userEmail.toLowerCase(),
-            userName: dupFile.userName,
-            exerciseId: dupFile.exerciseId,
-            exerciseTitle: dupFile.exerciseTitle,
-            score: numScore,
-            maxScore: itemMax,
-            feedback: cleanFeedback,
-            gradedAt: now,
-            status: 'graded'
-          }
-          state.exerciseFeedbacks[dupFbKey] = dupRecord
-          propagatedNames.push(dupFile.userName)
-          try {
-            cloudSync.pushExerciseFeedback(dupRecord).catch(() => {})
-          } catch (e) {}
-        }
-      }
-
       scheduleFilesStorageWrite()
+    }
+
+    // Propagation automatique à tous les membres du groupe (manuels + doublons automatiques),
+    // même si un coéquipier n'a pas déposé de fichier ou a déposé un fichier différent
+    if (propagateDuplicates && numScore !== undefined) {
+      const teammates = this.getLinkedTeammates(exerciseId, cleanEmail)
+      for (const mate of teammates) {
+        const mateEmail = mate.email.toLowerCase()
+        const mateFile = state.submittedFiles.find(f => f && f.exerciseId === exerciseId && (f.userEmail || '').trim().toLowerCase() === mateEmail)
+        if (mateFile) {
+          mateFile.teacherGrade = {
+            score: numScore,
+            maxScore: itemMax,
+            feedback: cleanFeedback,
+            gradedAt: now,
+            status: 'graded'
+          }
+          scheduleFilesStorageWrite()
+        }
+        const mateFbKey = `${mateEmail}_${exerciseId}`
+        const mateRecord: ExerciseTeacherFeedback = {
+          userEmail: mateEmail,
+          userName: mate.name,
+          exerciseId,
+          exerciseTitle: exerciseTitle || def?.title || `Exercice ${exerciseId}`,
+          score: numScore,
+          maxScore: itemMax,
+          feedback: cleanFeedback,
+          gradedAt: now,
+          status: 'graded'
+        }
+        state.exerciseFeedbacks[mateFbKey] = mateRecord
+        propagatedNames.push(mate.name)
+        try {
+          cloudSync.pushExerciseFeedback(mateRecord).catch(() => {})
+        } catch (e) {}
+      }
     }
 
     // Persistance dans le stockage local + Cloud

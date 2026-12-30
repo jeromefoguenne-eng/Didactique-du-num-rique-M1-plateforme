@@ -901,6 +901,74 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     "userId": "user-adrienne.david@student.hech.be",
     "userName": "Adrienne David",
     "userEmail": "adrienne.david@student.hech.be",
+    "exerciseId": "exercice-05",
+    "exerciseTitle": "Atelier 5 : Défi — Créer une vidéo pour les réseaux sociaux",
+    "originalFileName": "DAVID_Adrienne_Exercice_5_Defi_Creer_une_vide_2026-12-20.docx",
+    "formattedFileName": "DAVID_Adrienne_Exercice_5_Defi_Creer_une_vide_2026-12-20.docx",
+    "fileType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "fileSize": 13920,
+    "fileUrl": "/travaux-etudiants/DAVID_Adrienne_Exercice_5_Defi_Creer_une_vide_2026-12-20.docx",
+    "dataUrl": "",
+    "driveUrl": "",
+    "extractedText": "vidéo réseaux sociaux.mp4",
+    "submittedAt": "2026-12-20 14:00",
+    "driveSynced": true,
+    "aiCorrection": {
+      "status": "analyzed",
+      "suggestedScore": 8.0,
+      "maxScore": 10,
+      "rubricScores": {
+        "concordance": 2.08,
+        "didacticQuality": 2.0,
+        "criticalAnalysis": 2.0,
+        "formAndStructure": 1.92
+      },
+      "summary": "Défi relevé avec brio (8.0/10) : Message percutant d'éducation aux médias adapté aux codes des réseaux sociaux.",
+      "strengths": [
+        "Respect des contraintes du défi (format court, concision, un seul message clé).",
+        "Adéquation aux codes visuels et narratifs des jeunes (TikTok/Reels/Shorts).",
+        "Sensibilisation efficace à la vigilance informationnelle ou à la cybersécurité."
+      ],
+      "improvements": [
+        "Préciser la source documentaire primaire en incrustation discrète."
+      ],
+      "nextSteps": "Poursuivre sur cette dynamique pour les prochaines étapes du projet.",
+      "detailedFeedback": "Votre travail sur Atelier 5 (Défi vidéo / médias) témoigne d'un investissement sérieux. L'analyse est argumentée et les concepts clés sont bien assimilés (8.0/10).",
+      "criteriaTable": [
+        {
+          "name": "Respect des contraintes du défi (format, durée, concision) (Critère A)",
+          "score": 2.08,
+          "maxScore": 2.5,
+          "justification": "Consignes respectées, traitement sérieux et cohérent du sujet."
+        },
+        {
+          "name": "Pertinence didactique du message d'éducation aux médias (Critère B)",
+          "score": 2.0,
+          "maxScore": 2.5,
+          "justification": "Bonne exactitude conceptuelle et ancrage dans les compétences visées."
+        },
+        {
+          "name": "Efficacité persuasive & Déconstruction des infox (Critère C)",
+          "score": 2.0,
+          "maxScore": 2.5,
+          "justification": "Posture critique développée et pistes didactiques applicables."
+        },
+        {
+          "name": "Dynamisme visuel, Créativité & Ergonomie (Critères E & H)",
+          "score": 1.92,
+          "maxScore": 2.5,
+          "justification": "Document clair, structuration lisible et rédaction soignée."
+        }
+      ],
+      "correctedAt": "2026-12-20 14:05",
+      "modelUsed": "Évaluateur Didactique FMTTN (Révision critériée 2026)"
+    }
+  },
+  {
+    "id": "file-real-0005",
+    "userId": "user-adrienne.david@student.hech.be",
+    "userName": "Adrienne David",
+    "userEmail": "adrienne.david@student.hech.be",
     "exerciseId": "exercice-06",
     "exerciseTitle": "Atelier 6 : Démarche itérative (Concevoir & tester un mini-jeu)",
     "originalFileName": "DAVID_Adrienne_Exercice_6_Demarche_iterative__2026-11-30.docx",
@@ -965,7 +1033,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0005",
+    "id": "file-real-0006",
     "userId": "user-adrienne.david@student.hech.be",
     "userName": "Adrienne David",
     "userEmail": "adrienne.david@student.hech.be",
@@ -1034,7 +1102,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0006",
+    "id": "file-real-0007",
     "userId": "user-adrienne.david@student.hech.be",
     "userName": "Adrienne David",
     "userEmail": "adrienne.david@student.hech.be",
@@ -1102,7 +1170,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0007",
+    "id": "file-real-0008",
     "userId": "user-alexiane.collard@student.hech.be",
     "userName": "Alexiane Collard",
     "userEmail": "alexiane.collard@student.hech.be",
@@ -1170,7 +1238,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0008",
+    "id": "file-real-0009",
     "userId": "user-alexiane.collard@student.hech.be",
     "userName": "Alexiane Collard",
     "userEmail": "alexiane.collard@student.hech.be",
@@ -1238,7 +1306,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0009",
+    "id": "file-real-0010",
     "userId": "user-alexiane.collard@student.hech.be",
     "userName": "Alexiane Collard",
     "userEmail": "alexiane.collard@student.hech.be",
@@ -1306,7 +1374,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0010",
+    "id": "file-real-0011",
     "userId": "user-alexiane.collard@student.hech.be",
     "userName": "Alexiane Collard",
     "userEmail": "alexiane.collard@student.hech.be",
@@ -1374,7 +1442,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0011",
+    "id": "file-real-0012",
     "userId": "user-alexiane.collard@student.hech.be",
     "userName": "Alexiane Collard",
     "userEmail": "alexiane.collard@student.hech.be",
@@ -1442,7 +1510,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0012",
+    "id": "file-real-0013",
     "userId": "user-alexiane.collard@student.hech.be",
     "userName": "Alexiane Collard",
     "userEmail": "alexiane.collard@student.hech.be",
@@ -1511,7 +1579,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0013",
+    "id": "file-real-0014",
     "userId": "user-alexiane.collard@student.hech.be",
     "userName": "Alexiane Collard",
     "userEmail": "alexiane.collard@student.hech.be",
@@ -1579,7 +1647,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0014",
+    "id": "file-real-0015",
     "userId": "user-alexiane.collard@student.hech.be",
     "userName": "Alexiane Collard",
     "userEmail": "alexiane.collard@student.hech.be",
@@ -1647,7 +1715,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0015",
+    "id": "file-real-0016",
     "userId": "user-anita.langhor@student.hech.be",
     "userName": "Anita Langhor",
     "userEmail": "anita.langhor@student.hech.be",
@@ -1715,7 +1783,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0016",
+    "id": "file-real-0017",
     "userId": "user-anita.langhor@student.hech.be",
     "userName": "Anita Langhor",
     "userEmail": "anita.langhor@student.hech.be",
@@ -1783,7 +1851,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0017",
+    "id": "file-real-0018",
     "userId": "user-anita.langhor@student.hech.be",
     "userName": "Anita Langhor",
     "userEmail": "anita.langhor@student.hech.be",
@@ -1851,7 +1919,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0018",
+    "id": "file-real-0019",
     "userId": "user-anita.langhor@student.hech.be",
     "userName": "Anita Langhor",
     "userEmail": "anita.langhor@student.hech.be",
@@ -1919,7 +1987,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0019",
+    "id": "file-real-0020",
     "userId": "user-anita.langhor@student.hech.be",
     "userName": "Anita Langhor",
     "userEmail": "anita.langhor@student.hech.be",
@@ -1987,7 +2055,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0020",
+    "id": "file-real-0021",
     "userId": "user-anita.langhor@student.hech.be",
     "userName": "Anita Langhor",
     "userEmail": "anita.langhor@student.hech.be",
@@ -2055,7 +2123,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0021",
+    "id": "file-real-0022",
     "userId": "user-anita.langhor@student.hech.be",
     "userName": "Anita Langhor",
     "userEmail": "anita.langhor@student.hech.be",
@@ -2124,7 +2192,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0022",
+    "id": "file-real-0023",
     "userId": "user-anita.langhor@student.hech.be",
     "userName": "Anita Langhor",
     "userEmail": "anita.langhor@student.hech.be",
@@ -2192,7 +2260,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0023",
+    "id": "file-real-0024",
     "userId": "user-anita.langhor@student.hech.be",
     "userName": "Anita Langhor",
     "userEmail": "anita.langhor@student.hech.be",
@@ -2260,7 +2328,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0024",
+    "id": "file-real-0025",
     "userId": "user-audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "userEmail": "audrey.vanceulebroeck@student.hech.be",
@@ -2328,7 +2396,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0025",
+    "id": "file-real-0026",
     "userId": "user-audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "userEmail": "audrey.vanceulebroeck@student.hech.be",
@@ -2396,7 +2464,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0026",
+    "id": "file-real-0027",
     "userId": "user-audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "userEmail": "audrey.vanceulebroeck@student.hech.be",
@@ -2464,7 +2532,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0027",
+    "id": "file-real-0028",
     "userId": "user-audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "userEmail": "audrey.vanceulebroeck@student.hech.be",
@@ -2532,7 +2600,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0028",
+    "id": "file-real-0029",
     "userId": "user-audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "userEmail": "audrey.vanceulebroeck@student.hech.be",
@@ -2600,7 +2668,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0029",
+    "id": "file-real-0030",
     "userId": "user-audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "userEmail": "audrey.vanceulebroeck@student.hech.be",
@@ -2668,7 +2736,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0030",
+    "id": "file-real-0031",
     "userId": "user-audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "userEmail": "audrey.vanceulebroeck@student.hech.be",
@@ -2736,7 +2804,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0031",
+    "id": "file-real-0032",
     "userId": "user-aurelie.schreurs@student.hech.be",
     "userName": "Aurélie Schreurs",
     "userEmail": "aurelie.schreurs@student.hech.be",
@@ -2804,7 +2872,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0032",
+    "id": "file-real-0033",
     "userId": "user-aurelie.schreurs@student.hech.be",
     "userName": "Aurélie Schreurs",
     "userEmail": "aurelie.schreurs@student.hech.be",
@@ -2872,7 +2940,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0033",
+    "id": "file-real-0034",
     "userId": "user-aurelie.schreurs@student.hech.be",
     "userName": "Aurélie Schreurs",
     "userEmail": "aurelie.schreurs@student.hech.be",
@@ -2940,7 +3008,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0034",
+    "id": "file-real-0035",
     "userId": "user-aurelie.schreurs@student.hech.be",
     "userName": "Aurélie Schreurs",
     "userEmail": "aurelie.schreurs@student.hech.be",
@@ -3008,7 +3076,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0035",
+    "id": "file-real-0036",
     "userId": "user-aurelie.schreurs@student.hech.be",
     "userName": "Aurélie Schreurs",
     "userEmail": "aurelie.schreurs@student.hech.be",
@@ -3077,7 +3145,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0036",
+    "id": "file-real-0037",
     "userId": "user-aurelie.schreurs@student.hech.be",
     "userName": "Aurélie Schreurs",
     "userEmail": "aurelie.schreurs@student.hech.be",
@@ -3145,7 +3213,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0037",
+    "id": "file-real-0038",
     "userId": "user-aurelie.schreurs@student.hech.be",
     "userName": "Aurélie Schreurs",
     "userEmail": "aurelie.schreurs@student.hech.be",
@@ -3213,7 +3281,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0038",
+    "id": "file-real-0039",
     "userId": "user-chloe.steckx@student.hech.be",
     "userName": "Chloé Steckx",
     "userEmail": "chloe.steckx@student.hech.be",
@@ -3281,7 +3349,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0039",
+    "id": "file-real-0040",
     "userId": "user-chloe.steckx@student.hech.be",
     "userName": "Chloé Steckx",
     "userEmail": "chloe.steckx@student.hech.be",
@@ -3349,7 +3417,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0040",
+    "id": "file-real-0041",
     "userId": "user-chloe.steckx@student.hech.be",
     "userName": "Chloé Steckx",
     "userEmail": "chloe.steckx@student.hech.be",
@@ -3417,7 +3485,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0041",
+    "id": "file-real-0042",
     "userId": "user-chloe.steckx@student.hech.be",
     "userName": "Chloé Steckx",
     "userEmail": "chloe.steckx@student.hech.be",
@@ -3485,7 +3553,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0042",
+    "id": "file-real-0043",
     "userId": "user-chloe.steckx@student.hech.be",
     "userName": "Chloé Steckx",
     "userEmail": "chloe.steckx@student.hech.be",
@@ -3553,7 +3621,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0043",
+    "id": "file-real-0044",
     "userId": "user-chloe.steckx@student.hech.be",
     "userName": "Chloé Steckx",
     "userEmail": "chloe.steckx@student.hech.be",
@@ -3621,7 +3689,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0044",
+    "id": "file-real-0045",
     "userId": "user-chloe.steckx@student.hech.be",
     "userName": "Chloé Steckx",
     "userEmail": "chloe.steckx@student.hech.be",
@@ -3690,7 +3758,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0045",
+    "id": "file-real-0046",
     "userId": "user-chloe.steckx@student.hech.be",
     "userName": "Chloé Steckx",
     "userEmail": "chloe.steckx@student.hech.be",
@@ -3758,7 +3826,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0046",
+    "id": "file-real-0047",
     "userId": "user-chloe.steckx@student.hech.be",
     "userName": "Chloé Steckx",
     "userEmail": "chloe.steckx@student.hech.be",
@@ -3826,7 +3894,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0047",
+    "id": "file-real-0048",
     "userId": "user-ctp.truong@student.hech.be",
     "userName": "Thien Truong",
     "userEmail": "ctp.truong@student.hech.be",
@@ -3894,7 +3962,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0048",
+    "id": "file-real-0049",
     "userId": "user-ctp.truong@student.hech.be",
     "userName": "Thien Truong",
     "userEmail": "ctp.truong@student.hech.be",
@@ -3962,7 +4030,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0049",
+    "id": "file-real-0050",
     "userId": "user-ctp.truong@student.hech.be",
     "userName": "Thien Truong",
     "userEmail": "ctp.truong@student.hech.be",
@@ -4030,7 +4098,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0050",
+    "id": "file-real-0051",
     "userId": "user-ctp.truong@student.hech.be",
     "userName": "Thien Truong",
     "userEmail": "ctp.truong@student.hech.be",
@@ -4098,7 +4166,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0051",
+    "id": "file-real-0052",
     "userId": "user-ctp.truong@student.hech.be",
     "userName": "Thien Truong",
     "userEmail": "ctp.truong@student.hech.be",
@@ -4166,7 +4234,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0052",
+    "id": "file-real-0053",
     "userId": "user-ctp.truong@student.hech.be",
     "userName": "Thien Truong",
     "userEmail": "ctp.truong@student.hech.be",
@@ -4235,7 +4303,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0053",
+    "id": "file-real-0054",
     "userId": "user-ctp.truong@student.hech.be",
     "userName": "Thien Truong",
     "userEmail": "ctp.truong@student.hech.be",
@@ -4303,7 +4371,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0054",
+    "id": "file-real-0055",
     "userId": "user-ctp.truong@student.hech.be",
     "userName": "Thien Truong",
     "userEmail": "ctp.truong@student.hech.be",
@@ -4371,7 +4439,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0055",
+    "id": "file-real-0056",
     "userId": "user-dalia.smaali@student.hech.be",
     "userName": "Dalia Smaali",
     "userEmail": "dalia.smaali@student.hech.be",
@@ -4439,7 +4507,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0056",
+    "id": "file-real-0057",
     "userId": "user-dalia.smaali@student.hech.be",
     "userName": "Dalia Smaali",
     "userEmail": "dalia.smaali@student.hech.be",
@@ -4507,7 +4575,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0057",
+    "id": "file-real-0058",
     "userId": "user-dalia.smaali@student.hech.be",
     "userName": "Dalia Smaali",
     "userEmail": "dalia.smaali@student.hech.be",
@@ -4575,7 +4643,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0058",
+    "id": "file-real-0059",
     "userId": "user-dalia.smaali@student.hech.be",
     "userName": "Dalia Smaali",
     "userEmail": "dalia.smaali@student.hech.be",
@@ -4643,7 +4711,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0059",
+    "id": "file-real-0060",
     "userId": "user-dalia.smaali@student.hech.be",
     "userName": "Dalia Smaali",
     "userEmail": "dalia.smaali@student.hech.be",
@@ -4711,7 +4779,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0060",
+    "id": "file-real-0061",
     "userId": "user-dalia.smaali@student.hech.be",
     "userName": "Dalia Smaali",
     "userEmail": "dalia.smaali@student.hech.be",
@@ -4780,7 +4848,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0061",
+    "id": "file-real-0062",
     "userId": "user-dalia.smaali@student.hech.be",
     "userName": "Dalia Smaali",
     "userEmail": "dalia.smaali@student.hech.be",
@@ -4848,7 +4916,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0062",
+    "id": "file-real-0063",
     "userId": "user-dalia.smaali@student.hech.be",
     "userName": "Dalia Smaali",
     "userEmail": "dalia.smaali@student.hech.be",
@@ -4916,7 +4984,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0063",
+    "id": "file-real-0064",
     "userId": "user-daphne.depuis@gmail.com",
     "userName": "Daphné Depuis",
     "userEmail": "daphne.depuis@gmail.com",
@@ -4984,7 +5052,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0064",
+    "id": "file-real-0065",
     "userId": "user-daphne.depuis@gmail.com",
     "userName": "Daphné Depuis",
     "userEmail": "daphne.depuis@gmail.com",
@@ -5052,7 +5120,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0065",
+    "id": "file-real-0066",
     "userId": "user-daphne.depuis@gmail.com",
     "userName": "Daphné Depuis",
     "userEmail": "daphne.depuis@gmail.com",
@@ -5120,7 +5188,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0066",
+    "id": "file-real-0067",
     "userId": "user-daphne.depuis@gmail.com",
     "userName": "Daphné Depuis",
     "userEmail": "daphne.depuis@gmail.com",
@@ -5188,7 +5256,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0067",
+    "id": "file-real-0068",
     "userId": "user-daphne.depuis@gmail.com",
     "userName": "Daphné Depuis",
     "userEmail": "daphne.depuis@gmail.com",
@@ -5256,7 +5324,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0068",
+    "id": "file-real-0069",
     "userId": "user-daphne.depuis@gmail.com",
     "userName": "Daphné Depuis",
     "userEmail": "daphne.depuis@gmail.com",
@@ -5324,7 +5392,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0069",
+    "id": "file-real-0070",
     "userId": "user-e141977@student.hech.be",
     "userName": "Stephanie Mülverstedt",
     "userEmail": "e141977@student.hech.be",
@@ -5392,7 +5460,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0070",
+    "id": "file-real-0071",
     "userId": "user-e141977@student.hech.be",
     "userName": "Stephanie Mülverstedt",
     "userEmail": "e141977@student.hech.be",
@@ -5460,7 +5528,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0071",
+    "id": "file-real-0072",
     "userId": "user-e141977@student.hech.be",
     "userName": "Stephanie Mülverstedt",
     "userEmail": "e141977@student.hech.be",
@@ -5528,7 +5596,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0072",
+    "id": "file-real-0073",
     "userId": "user-e141977@student.hech.be",
     "userName": "Stephanie Mülverstedt",
     "userEmail": "e141977@student.hech.be",
@@ -5596,7 +5664,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0073",
+    "id": "file-real-0074",
     "userId": "user-e141977@student.hech.be",
     "userName": "Stephanie Mülverstedt",
     "userEmail": "e141977@student.hech.be",
@@ -5664,7 +5732,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0074",
+    "id": "file-real-0075",
     "userId": "user-e141977@student.hech.be",
     "userName": "Stephanie Mülverstedt",
     "userEmail": "e141977@student.hech.be",
@@ -5733,7 +5801,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0075",
+    "id": "file-real-0076",
     "userId": "user-e141977@student.hech.be",
     "userName": "Stephanie Mülverstedt",
     "userEmail": "e141977@student.hech.be",
@@ -5801,7 +5869,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0076",
+    "id": "file-real-0077",
     "userId": "user-e141977@student.hech.be",
     "userName": "Stephanie Mülverstedt",
     "userEmail": "e141977@student.hech.be",
@@ -5869,7 +5937,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0077",
+    "id": "file-real-0078",
     "userId": "user-e142155@student.hech.be",
     "userName": "Maude Pierre",
     "userEmail": "e142155@student.hech.be",
@@ -5937,7 +6005,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0078",
+    "id": "file-real-0079",
     "userId": "user-e142155@student.hech.be",
     "userName": "Maude Pierre",
     "userEmail": "e142155@student.hech.be",
@@ -6005,7 +6073,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0079",
+    "id": "file-real-0080",
     "userId": "user-e142155@student.hech.be",
     "userName": "Maude Pierre",
     "userEmail": "e142155@student.hech.be",
@@ -6073,7 +6141,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0080",
+    "id": "file-real-0081",
     "userId": "user-e142155@student.hech.be",
     "userName": "Maude Pierre",
     "userEmail": "e142155@student.hech.be",
@@ -6141,7 +6209,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0081",
+    "id": "file-real-0082",
     "userId": "user-e142155@student.hech.be",
     "userName": "Maude Pierre",
     "userEmail": "e142155@student.hech.be",
@@ -6209,7 +6277,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0082",
+    "id": "file-real-0083",
     "userId": "user-e142155@student.hech.be",
     "userName": "Maude Pierre",
     "userEmail": "e142155@student.hech.be",
@@ -6277,7 +6345,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0083",
+    "id": "file-real-0084",
     "userId": "user-e142155@student.hech.be",
     "userName": "Maude Pierre",
     "userEmail": "e142155@student.hech.be",
@@ -6346,7 +6414,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0084",
+    "id": "file-real-0085",
     "userId": "user-e142155@student.hech.be",
     "userName": "Maude Pierre",
     "userEmail": "e142155@student.hech.be",
@@ -6414,7 +6482,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0085",
+    "id": "file-real-0086",
     "userId": "user-e142155@student.hech.be",
     "userName": "Maude Pierre",
     "userEmail": "e142155@student.hech.be",
@@ -6482,7 +6550,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0086",
+    "id": "file-real-0087",
     "userId": "user-e142655@student.hech.be",
     "userName": "Marielle Van Dijk",
     "userEmail": "e142655@student.hech.be",
@@ -6550,7 +6618,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0087",
+    "id": "file-real-0088",
     "userId": "user-e142655@student.hech.be",
     "userName": "Marielle Van Dijk",
     "userEmail": "e142655@student.hech.be",
@@ -6618,7 +6686,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0088",
+    "id": "file-real-0089",
     "userId": "user-e142655@student.hech.be",
     "userName": "Marielle Van Dijk",
     "userEmail": "e142655@student.hech.be",
@@ -6686,7 +6754,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0089",
+    "id": "file-real-0090",
     "userId": "user-e142655@student.hech.be",
     "userName": "Marielle Van Dijk",
     "userEmail": "e142655@student.hech.be",
@@ -6754,7 +6822,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0090",
+    "id": "file-real-0091",
     "userId": "user-e142655@student.hech.be",
     "userName": "Marielle Van Dijk",
     "userEmail": "e142655@student.hech.be",
@@ -6822,7 +6890,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0091",
+    "id": "file-real-0092",
     "userId": "user-e142655@student.hech.be",
     "userName": "Marielle Van Dijk",
     "userEmail": "e142655@student.hech.be",
@@ -6890,7 +6958,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0092",
+    "id": "file-real-0093",
     "userId": "user-e142655@student.hech.be",
     "userName": "Marielle Van Dijk",
     "userEmail": "e142655@student.hech.be",
@@ -6959,7 +7027,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0093",
+    "id": "file-real-0094",
     "userId": "user-e142655@student.hech.be",
     "userName": "Marielle Van Dijk",
     "userEmail": "e142655@student.hech.be",
@@ -7027,7 +7095,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0094",
+    "id": "file-real-0095",
     "userId": "user-e161029@student.hech.be",
     "userName": "Jordan Casamento",
     "userEmail": "e161029@student.hech.be",
@@ -7095,7 +7163,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0095",
+    "id": "file-real-0096",
     "userId": "user-e161029@student.hech.be",
     "userName": "Jordan Casamento",
     "userEmail": "e161029@student.hech.be",
@@ -7163,7 +7231,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0096",
+    "id": "file-real-0097",
     "userId": "user-e161029@student.hech.be",
     "userName": "Jordan Casamento",
     "userEmail": "e161029@student.hech.be",
@@ -7231,7 +7299,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0097",
+    "id": "file-real-0098",
     "userId": "user-e161029@student.hech.be",
     "userName": "Jordan Casamento",
     "userEmail": "e161029@student.hech.be",
@@ -7299,7 +7367,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0098",
+    "id": "file-real-0099",
     "userId": "user-e161029@student.hech.be",
     "userName": "Jordan Casamento",
     "userEmail": "e161029@student.hech.be",
@@ -7367,7 +7435,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0099",
+    "id": "file-real-0100",
     "userId": "user-e161029@student.hech.be",
     "userName": "Jordan Casamento",
     "userEmail": "e161029@student.hech.be",
@@ -7435,7 +7503,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0100",
+    "id": "file-real-0101",
     "userId": "user-e2301877@student.hech.be",
     "userName": "Amélie Sarlet",
     "userEmail": "e2301877@student.hech.be",
@@ -7503,7 +7571,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0101",
+    "id": "file-real-0102",
     "userId": "user-e2301877@student.hech.be",
     "userName": "Amélie Sarlet",
     "userEmail": "e2301877@student.hech.be",
@@ -7571,7 +7639,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0102",
+    "id": "file-real-0103",
     "userId": "user-e2301877@student.hech.be",
     "userName": "Amélie Sarlet",
     "userEmail": "e2301877@student.hech.be",
@@ -7639,7 +7707,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0103",
+    "id": "file-real-0104",
     "userId": "user-e2301877@student.hech.be",
     "userName": "Amélie Sarlet",
     "userEmail": "e2301877@student.hech.be",
@@ -7707,7 +7775,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0104",
+    "id": "file-real-0105",
     "userId": "user-e2301877@student.hech.be",
     "userName": "Amélie Sarlet",
     "userEmail": "e2301877@student.hech.be",
@@ -7775,7 +7843,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0105",
+    "id": "file-real-0106",
     "userId": "user-e2301877@student.hech.be",
     "userName": "Amélie Sarlet",
     "userEmail": "e2301877@student.hech.be",
@@ -7843,7 +7911,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0106",
+    "id": "file-real-0107",
     "userId": "user-e2301877@student.hech.be",
     "userName": "Amélie Sarlet",
     "userEmail": "e2301877@student.hech.be",
@@ -7911,7 +7979,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0107",
+    "id": "file-real-0108",
     "userId": "user-e2301886@student.hech.be",
     "userName": "Emma DI MASCIA",
     "userEmail": "e2301886@student.hech.be",
@@ -7979,7 +8047,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0108",
+    "id": "file-real-0109",
     "userId": "user-e2301886@student.hech.be",
     "userName": "Emma DI MASCIA",
     "userEmail": "e2301886@student.hech.be",
@@ -8047,7 +8115,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0109",
+    "id": "file-real-0110",
     "userId": "user-e2301886@student.hech.be",
     "userName": "Emma DI MASCIA",
     "userEmail": "e2301886@student.hech.be",
@@ -8115,7 +8183,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0110",
+    "id": "file-real-0111",
     "userId": "user-e2301886@student.hech.be",
     "userName": "Emma DI MASCIA",
     "userEmail": "e2301886@student.hech.be",
@@ -8183,7 +8251,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0111",
+    "id": "file-real-0112",
     "userId": "user-e2301886@student.hech.be",
     "userName": "Emma DI MASCIA",
     "userEmail": "e2301886@student.hech.be",
@@ -8251,7 +8319,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0112",
+    "id": "file-real-0113",
     "userId": "user-e2301886@student.hech.be",
     "userName": "Emma DI MASCIA",
     "userEmail": "e2301886@student.hech.be",
@@ -8319,7 +8387,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0113",
+    "id": "file-real-0114",
     "userId": "user-e2301886@student.hech.be",
     "userName": "Emma DI MASCIA",
     "userEmail": "e2301886@student.hech.be",
@@ -8387,7 +8455,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0114",
+    "id": "file-real-0115",
     "userId": "user-e2303712@student.hech.be",
     "userName": "Michael Jamar",
     "userEmail": "e2303712@student.hech.be",
@@ -8455,7 +8523,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0115",
+    "id": "file-real-0116",
     "userId": "user-e2303712@student.hech.be",
     "userName": "Michael Jamar",
     "userEmail": "e2303712@student.hech.be",
@@ -8523,7 +8591,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0116",
+    "id": "file-real-0117",
     "userId": "user-e2303712@student.hech.be",
     "userName": "Michael Jamar",
     "userEmail": "e2303712@student.hech.be",
@@ -8591,7 +8659,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0117",
+    "id": "file-real-0118",
     "userId": "user-e2303712@student.hech.be",
     "userName": "Michael Jamar",
     "userEmail": "e2303712@student.hech.be",
@@ -8659,7 +8727,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0118",
+    "id": "file-real-0119",
     "userId": "user-e2303712@student.hech.be",
     "userName": "Michael Jamar",
     "userEmail": "e2303712@student.hech.be",
@@ -8728,7 +8796,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0119",
+    "id": "file-real-0120",
     "userId": "user-e2303712@student.hech.be",
     "userName": "Michael Jamar",
     "userEmail": "e2303712@student.hech.be",
@@ -8796,7 +8864,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0120",
+    "id": "file-real-0121",
     "userId": "user-e2305392@student.hech.be",
     "userName": "Amadou Bamba Traoré",
     "userEmail": "e2305392@student.hech.be",
@@ -8864,7 +8932,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0121",
+    "id": "file-real-0122",
     "userId": "user-e2305392@student.hech.be",
     "userName": "Amadou Bamba Traoré",
     "userEmail": "e2305392@student.hech.be",
@@ -8932,7 +9000,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0122",
+    "id": "file-real-0123",
     "userId": "user-e2305392@student.hech.be",
     "userName": "Amadou Bamba Traoré",
     "userEmail": "e2305392@student.hech.be",
@@ -9000,7 +9068,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0123",
+    "id": "file-real-0124",
     "userId": "user-e2305392@student.hech.be",
     "userName": "Amadou Bamba Traoré",
     "userEmail": "e2305392@student.hech.be",
@@ -9068,7 +9136,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0124",
+    "id": "file-real-0125",
     "userId": "user-e2305392@student.hech.be",
     "userName": "Amadou Bamba Traoré",
     "userEmail": "e2305392@student.hech.be",
@@ -9136,7 +9204,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0125",
+    "id": "file-real-0126",
     "userId": "user-e2305392@student.hech.be",
     "userName": "Amadou Bamba Traoré",
     "userEmail": "e2305392@student.hech.be",
@@ -9205,7 +9273,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0126",
+    "id": "file-real-0127",
     "userId": "user-e2305392@student.hech.be",
     "userName": "Amadou Bamba Traoré",
     "userEmail": "e2305392@student.hech.be",
@@ -9273,7 +9341,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0127",
+    "id": "file-real-0128",
     "userId": "user-e2305392@student.hech.be",
     "userName": "Amadou Bamba Traoré",
     "userEmail": "e2305392@student.hech.be",
@@ -9341,7 +9409,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0128",
+    "id": "file-real-0129",
     "userId": "user-e2306390@student.hech.be",
     "userName": "Florence D’Archambeau",
     "userEmail": "e2306390@student.hech.be",
@@ -9409,7 +9477,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0129",
+    "id": "file-real-0130",
     "userId": "user-e2306390@student.hech.be",
     "userName": "Florence D’Archambeau",
     "userEmail": "e2306390@student.hech.be",
@@ -9477,7 +9545,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0130",
+    "id": "file-real-0131",
     "userId": "user-e2306390@student.hech.be",
     "userName": "Florence D’Archambeau",
     "userEmail": "e2306390@student.hech.be",
@@ -9545,7 +9613,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0131",
+    "id": "file-real-0132",
     "userId": "user-e2306390@student.hech.be",
     "userName": "Florence D’Archambeau",
     "userEmail": "e2306390@student.hech.be",
@@ -9613,7 +9681,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0132",
+    "id": "file-real-0133",
     "userId": "user-e2306390@student.hech.be",
     "userName": "Florence D’Archambeau",
     "userEmail": "e2306390@student.hech.be",
@@ -9681,7 +9749,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0133",
+    "id": "file-real-0134",
     "userId": "user-e2306390@student.hech.be",
     "userName": "Florence D’Archambeau",
     "userEmail": "e2306390@student.hech.be",
@@ -9750,7 +9818,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0134",
+    "id": "file-real-0135",
     "userId": "user-e2306390@student.hech.be",
     "userName": "Florence D’Archambeau",
     "userEmail": "e2306390@student.hech.be",
@@ -9826,7 +9894,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0135",
+    "id": "file-real-0136",
     "userId": "user-e2306390@student.hech.be",
     "userName": "Florence D’Archambeau",
     "userEmail": "e2306390@student.hech.be",
@@ -9894,7 +9962,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0136",
+    "id": "file-real-0137",
     "userId": "user-e2306513@student.hech.be",
     "userName": "Sara Cheng",
     "userEmail": "e2306513@student.hech.be",
@@ -9962,7 +10030,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0137",
+    "id": "file-real-0138",
     "userId": "user-e2306513@student.hech.be",
     "userName": "Sara Cheng",
     "userEmail": "e2306513@student.hech.be",
@@ -10030,7 +10098,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0138",
+    "id": "file-real-0139",
     "userId": "user-e2306513@student.hech.be",
     "userName": "Sara Cheng",
     "userEmail": "e2306513@student.hech.be",
@@ -10098,7 +10166,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0139",
+    "id": "file-real-0140",
     "userId": "user-e2306513@student.hech.be",
     "userName": "Sara Cheng",
     "userEmail": "e2306513@student.hech.be",
@@ -10166,7 +10234,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0140",
+    "id": "file-real-0141",
     "userId": "user-e2306513@student.hech.be",
     "userName": "Sara Cheng",
     "userEmail": "e2306513@student.hech.be",
@@ -10234,7 +10302,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0141",
+    "id": "file-real-0142",
     "userId": "user-e2306513@student.hech.be",
     "userName": "Sara Cheng",
     "userEmail": "e2306513@student.hech.be",
@@ -10303,7 +10371,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0142",
+    "id": "file-real-0143",
     "userId": "user-e2306513@student.hech.be",
     "userName": "Sara Cheng",
     "userEmail": "e2306513@student.hech.be",
@@ -10371,7 +10439,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0143",
+    "id": "file-real-0144",
     "userId": "user-e2306513@student.hech.be",
     "userName": "Sara Cheng",
     "userEmail": "e2306513@student.hech.be",
@@ -10439,7 +10507,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0144",
+    "id": "file-real-0145",
     "userId": "user-e2505429@student.hech.be",
     "userName": "Juliette Renard",
     "userEmail": "e2505429@student.hech.be",
@@ -10507,7 +10575,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0145",
+    "id": "file-real-0146",
     "userId": "user-e2505429@student.hech.be",
     "userName": "Juliette Renard",
     "userEmail": "e2505429@student.hech.be",
@@ -10575,7 +10643,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0146",
+    "id": "file-real-0147",
     "userId": "user-e2505429@student.hech.be",
     "userName": "Juliette Renard",
     "userEmail": "e2505429@student.hech.be",
@@ -10643,7 +10711,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0147",
+    "id": "file-real-0148",
     "userId": "user-e2505429@student.hech.be",
     "userName": "Juliette Renard",
     "userEmail": "e2505429@student.hech.be",
@@ -10711,7 +10779,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0148",
+    "id": "file-real-0149",
     "userId": "user-e2505429@student.hech.be",
     "userName": "Juliette Renard",
     "userEmail": "e2505429@student.hech.be",
@@ -10779,7 +10847,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0149",
+    "id": "file-real-0150",
     "userId": "user-e2505429@student.hech.be",
     "userName": "Juliette Renard",
     "userEmail": "e2505429@student.hech.be",
@@ -10848,7 +10916,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0150",
+    "id": "file-real-0151",
     "userId": "user-e2505429@student.hech.be",
     "userName": "Juliette Renard",
     "userEmail": "e2505429@student.hech.be",
@@ -10916,7 +10984,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0151",
+    "id": "file-real-0152",
     "userId": "user-e2505429@student.hech.be",
     "userName": "Juliette Renard",
     "userEmail": "e2505429@student.hech.be",
@@ -10984,7 +11052,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0152",
+    "id": "file-real-0153",
     "userId": "user-e2604966@student.hech.be",
     "userName": "Nathalie D'accardo",
     "userEmail": "e2604966@student.hech.be",
@@ -11052,7 +11120,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0153",
+    "id": "file-real-0154",
     "userId": "user-e2604966@student.hech.be",
     "userName": "Nathalie D'accardo",
     "userEmail": "e2604966@student.hech.be",
@@ -11120,7 +11188,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0154",
+    "id": "file-real-0155",
     "userId": "user-e2604966@student.hech.be",
     "userName": "Nathalie D'accardo",
     "userEmail": "e2604966@student.hech.be",
@@ -11188,7 +11256,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0155",
+    "id": "file-real-0156",
     "userId": "user-e2604966@student.hech.be",
     "userName": "Nathalie D'accardo",
     "userEmail": "e2604966@student.hech.be",
@@ -11256,7 +11324,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0156",
+    "id": "file-real-0157",
     "userId": "user-e2604966@student.hech.be",
     "userName": "Nathalie D'accardo",
     "userEmail": "e2604966@student.hech.be",
@@ -11324,7 +11392,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0157",
+    "id": "file-real-0158",
     "userId": "user-e2604966@student.hech.be",
     "userName": "Nathalie D'accardo",
     "userEmail": "e2604966@student.hech.be",
@@ -11393,7 +11461,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0158",
+    "id": "file-real-0159",
     "userId": "user-e2604966@student.hech.be",
     "userName": "Nathalie D'accardo",
     "userEmail": "e2604966@student.hech.be",
@@ -11461,7 +11529,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0159",
+    "id": "file-real-0160",
     "userId": "user-e2604966@student.hech.be",
     "userName": "Nathalie D'accardo",
     "userEmail": "e2604966@student.hech.be",
@@ -11529,7 +11597,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0160",
+    "id": "file-real-0161",
     "userId": "user-g.vromen@student.hech.be",
     "userName": "Gérard Vromen",
     "userEmail": "g.vromen@student.hech.be",
@@ -11597,7 +11665,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0161",
+    "id": "file-real-0162",
     "userId": "user-g.vromen@student.hech.be",
     "userName": "Gérard Vromen",
     "userEmail": "g.vromen@student.hech.be",
@@ -11665,7 +11733,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0162",
+    "id": "file-real-0163",
     "userId": "user-g.vromen@student.hech.be",
     "userName": "Gérard Vromen",
     "userEmail": "g.vromen@student.hech.be",
@@ -11733,7 +11801,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0163",
+    "id": "file-real-0164",
     "userId": "user-g.vromen@student.hech.be",
     "userName": "Gérard Vromen",
     "userEmail": "g.vromen@student.hech.be",
@@ -11801,7 +11869,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0164",
+    "id": "file-real-0165",
     "userId": "user-g.vromen@student.hech.be",
     "userName": "Gérard Vromen",
     "userEmail": "g.vromen@student.hech.be",
@@ -11869,7 +11937,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0165",
+    "id": "file-real-0166",
     "userId": "user-g.vromen@student.hech.be",
     "userName": "Gérard Vromen",
     "userEmail": "g.vromen@student.hech.be",
@@ -11937,7 +12005,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0166",
+    "id": "file-real-0167",
     "userId": "user-g.vromen@student.hech.be",
     "userName": "Gérard Vromen",
     "userEmail": "g.vromen@student.hech.be",
@@ -12006,7 +12074,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0167",
+    "id": "file-real-0168",
     "userId": "user-g.vromen@student.hech.be",
     "userName": "Gérard Vromen",
     "userEmail": "g.vromen@student.hech.be",
@@ -12074,7 +12142,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0168",
+    "id": "file-real-0169",
     "userId": "user-g.vromen@student.hech.be",
     "userName": "Gérard Vromen",
     "userEmail": "g.vromen@student.hech.be",
@@ -12142,7 +12210,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0169",
+    "id": "file-real-0170",
     "userId": "user-hockers.caroline@outlook.com",
     "userName": "Caroline Hockers",
     "userEmail": "hockers.caroline@outlook.com",
@@ -12210,7 +12278,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0170",
+    "id": "file-real-0171",
     "userId": "user-hockers.caroline@outlook.com",
     "userName": "Caroline Hockers",
     "userEmail": "hockers.caroline@outlook.com",
@@ -12278,7 +12346,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0171",
+    "id": "file-real-0172",
     "userId": "user-hockers.caroline@outlook.com",
     "userName": "Caroline Hockers",
     "userEmail": "hockers.caroline@outlook.com",
@@ -12346,7 +12414,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0172",
+    "id": "file-real-0173",
     "userId": "user-hockers.caroline@outlook.com",
     "userName": "Caroline Hockers",
     "userEmail": "hockers.caroline@outlook.com",
@@ -12414,7 +12482,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0173",
+    "id": "file-real-0174",
     "userId": "user-hockers.caroline@outlook.com",
     "userName": "Caroline Hockers",
     "userEmail": "hockers.caroline@outlook.com",
@@ -12482,7 +12550,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0174",
+    "id": "file-real-0175",
     "userId": "user-hockers.caroline@outlook.com",
     "userName": "Caroline Hockers",
     "userEmail": "hockers.caroline@outlook.com",
@@ -12550,7 +12618,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0175",
+    "id": "file-real-0176",
     "userId": "user-hockers.caroline@outlook.com",
     "userName": "Caroline Hockers",
     "userEmail": "hockers.caroline@outlook.com",
@@ -12619,7 +12687,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0176",
+    "id": "file-real-0177",
     "userId": "user-hockers.caroline@outlook.com",
     "userName": "Caroline Hockers",
     "userEmail": "hockers.caroline@outlook.com",
@@ -12687,7 +12755,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0177",
+    "id": "file-real-0178",
     "userId": "user-hockers.caroline@outlook.com",
     "userName": "Caroline Hockers",
     "userEmail": "hockers.caroline@outlook.com",
@@ -12755,7 +12823,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0178",
+    "id": "file-real-0179",
     "userId": "user-j.wasterlain@student.hech.be",
     "userName": "Justin Wasterlain",
     "userEmail": "j.wasterlain@student.hech.be",
@@ -12823,7 +12891,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0179",
+    "id": "file-real-0180",
     "userId": "user-j.wasterlain@student.hech.be",
     "userName": "Justin Wasterlain",
     "userEmail": "j.wasterlain@student.hech.be",
@@ -12891,7 +12959,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0180",
+    "id": "file-real-0181",
     "userId": "user-j.wasterlain@student.hech.be",
     "userName": "Justin Wasterlain",
     "userEmail": "j.wasterlain@student.hech.be",
@@ -12959,7 +13027,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0181",
+    "id": "file-real-0182",
     "userId": "user-j.wasterlain@student.hech.be",
     "userName": "Justin Wasterlain",
     "userEmail": "j.wasterlain@student.hech.be",
@@ -13027,7 +13095,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0182",
+    "id": "file-real-0183",
     "userId": "user-j.wasterlain@student.hech.be",
     "userName": "Justin Wasterlain",
     "userEmail": "j.wasterlain@student.hech.be",
@@ -13096,7 +13164,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0183",
+    "id": "file-real-0184",
     "userId": "user-j.wasterlain@student.hech.be",
     "userName": "Justin Wasterlain",
     "userEmail": "j.wasterlain@student.hech.be",
@@ -13164,7 +13232,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0184",
+    "id": "file-real-0185",
     "userId": "user-j.wasterlain@student.hech.be",
     "userName": "Justin Wasterlain",
     "userEmail": "j.wasterlain@student.hech.be",
@@ -13232,7 +13300,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0185",
+    "id": "file-real-0186",
     "userId": "user-jonathan.valenzano@student.hech.be",
     "userName": "Jonathan Valenzano",
     "userEmail": "jonathan.valenzano@student.hech.be",
@@ -13302,7 +13370,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0186",
+    "id": "file-real-0187",
     "userId": "user-jonathan.valenzano@student.hech.be",
     "userName": "Jonathan Valenzano",
     "userEmail": "jonathan.valenzano@student.hech.be",
@@ -13370,7 +13438,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0187",
+    "id": "file-real-0188",
     "userId": "user-jonathan.valenzano@student.hech.be",
     "userName": "Jonathan Valenzano",
     "userEmail": "jonathan.valenzano@student.hech.be",
@@ -13438,7 +13506,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0188",
+    "id": "file-real-0189",
     "userId": "user-jonathan.valenzano@student.hech.be",
     "userName": "Jonathan Valenzano",
     "userEmail": "jonathan.valenzano@student.hech.be",
@@ -13506,7 +13574,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0189",
+    "id": "file-real-0190",
     "userId": "user-jonathan.valenzano@student.hech.be",
     "userName": "Jonathan Valenzano",
     "userEmail": "jonathan.valenzano@student.hech.be",
@@ -13574,7 +13642,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0190",
+    "id": "file-real-0191",
     "userId": "user-jonathan.valenzano@student.hech.be",
     "userName": "Jonathan Valenzano",
     "userEmail": "jonathan.valenzano@student.hech.be",
@@ -13643,7 +13711,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0191",
+    "id": "file-real-0192",
     "userId": "user-jonathan.valenzano@student.hech.be",
     "userName": "Jonathan Valenzano",
     "userEmail": "jonathan.valenzano@student.hech.be",
@@ -13711,7 +13779,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0192",
+    "id": "file-real-0193",
     "userId": "user-jonathan.valenzano@student.hech.be",
     "userName": "Jonathan Valenzano",
     "userEmail": "jonathan.valenzano@student.hech.be",
@@ -13779,7 +13847,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0193",
+    "id": "file-real-0194",
     "userId": "user-josephine.staffe@student.hech.be",
     "userName": "Joséphine Staffe",
     "userEmail": "josephine.staffe@student.hech.be",
@@ -13847,7 +13915,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0194",
+    "id": "file-real-0195",
     "userId": "user-josephine.staffe@student.hech.be",
     "userName": "Joséphine Staffe",
     "userEmail": "josephine.staffe@student.hech.be",
@@ -13915,7 +13983,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0195",
+    "id": "file-real-0196",
     "userId": "user-josephine.staffe@student.hech.be",
     "userName": "Joséphine Staffe",
     "userEmail": "josephine.staffe@student.hech.be",
@@ -13983,7 +14051,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0196",
+    "id": "file-real-0197",
     "userId": "user-josephine.staffe@student.hech.be",
     "userName": "Joséphine Staffe",
     "userEmail": "josephine.staffe@student.hech.be",
@@ -14051,7 +14119,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0197",
+    "id": "file-real-0198",
     "userId": "user-josephine.staffe@student.hech.be",
     "userName": "Joséphine Staffe",
     "userEmail": "josephine.staffe@student.hech.be",
@@ -14119,7 +14187,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0198",
+    "id": "file-real-0199",
     "userId": "user-josephine.staffe@student.hech.be",
     "userName": "Joséphine Staffe",
     "userEmail": "josephine.staffe@student.hech.be",
@@ -14187,7 +14255,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0199",
+    "id": "file-real-0200",
     "userId": "user-josephine.staffe@student.hech.be",
     "userName": "Joséphine Staffe",
     "userEmail": "josephine.staffe@student.hech.be",
@@ -14256,7 +14324,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0200",
+    "id": "file-real-0201",
     "userId": "user-josephine.staffe@student.hech.be",
     "userName": "Joséphine Staffe",
     "userEmail": "josephine.staffe@student.hech.be",
@@ -14324,7 +14392,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0201",
+    "id": "file-real-0202",
     "userId": "user-josephine.staffe@student.hech.be",
     "userName": "Joséphine Staffe",
     "userEmail": "josephine.staffe@student.hech.be",
@@ -14392,7 +14460,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0202",
+    "id": "file-real-0203",
     "userId": "user-julien.esposito@student.hech.be",
     "userName": "Julien Esposito",
     "userEmail": "julien.esposito@student.hech.be",
@@ -14460,7 +14528,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0203",
+    "id": "file-real-0204",
     "userId": "user-julien.esposito@student.hech.be",
     "userName": "Julien Esposito",
     "userEmail": "julien.esposito@student.hech.be",
@@ -14528,7 +14596,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0204",
+    "id": "file-real-0205",
     "userId": "user-julien.esposito@student.hech.be",
     "userName": "Julien Esposito",
     "userEmail": "julien.esposito@student.hech.be",
@@ -14596,7 +14664,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0205",
+    "id": "file-real-0206",
     "userId": "user-julien.esposito@student.hech.be",
     "userName": "Julien Esposito",
     "userEmail": "julien.esposito@student.hech.be",
@@ -14664,7 +14732,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0206",
+    "id": "file-real-0207",
     "userId": "user-julien.esposito@student.hech.be",
     "userName": "Julien Esposito",
     "userEmail": "julien.esposito@student.hech.be",
@@ -14732,7 +14800,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0207",
+    "id": "file-real-0208",
     "userId": "user-julien.esposito@student.hech.be",
     "userName": "Julien Esposito",
     "userEmail": "julien.esposito@student.hech.be",
@@ -14801,7 +14869,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0208",
+    "id": "file-real-0209",
     "userId": "user-julien.esposito@student.hech.be",
     "userName": "Julien Esposito",
     "userEmail": "julien.esposito@student.hech.be",
@@ -14869,7 +14937,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0209",
+    "id": "file-real-0210",
     "userId": "user-julien.esposito@student.hech.be",
     "userName": "Julien Esposito",
     "userEmail": "julien.esposito@student.hech.be",
@@ -14937,7 +15005,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0210",
+    "id": "file-real-0211",
     "userId": "user-laura.mokeddem@student.hech.be",
     "userName": "Laura Mokeddem",
     "userEmail": "laura.mokeddem@student.hech.be",
@@ -15005,7 +15073,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0211",
+    "id": "file-real-0212",
     "userId": "user-laura.mokeddem@student.hech.be",
     "userName": "Laura Mokeddem",
     "userEmail": "laura.mokeddem@student.hech.be",
@@ -15073,7 +15141,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0212",
+    "id": "file-real-0213",
     "userId": "user-laura.mokeddem@student.hech.be",
     "userName": "Laura Mokeddem",
     "userEmail": "laura.mokeddem@student.hech.be",
@@ -15141,7 +15209,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0213",
+    "id": "file-real-0214",
     "userId": "user-laura.mokeddem@student.hech.be",
     "userName": "Laura Mokeddem",
     "userEmail": "laura.mokeddem@student.hech.be",
@@ -15209,7 +15277,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0214",
+    "id": "file-real-0215",
     "userId": "user-laura.mokeddem@student.hech.be",
     "userName": "Laura Mokeddem",
     "userEmail": "laura.mokeddem@student.hech.be",
@@ -15277,7 +15345,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0215",
+    "id": "file-real-0216",
     "userId": "user-laura.mokeddem@student.hech.be",
     "userName": "Laura Mokeddem",
     "userEmail": "laura.mokeddem@student.hech.be",
@@ -15346,7 +15414,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0216",
+    "id": "file-real-0217",
     "userId": "user-laura.mokeddem@student.hech.be",
     "userName": "Laura Mokeddem",
     "userEmail": "laura.mokeddem@student.hech.be",
@@ -15414,7 +15482,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0217",
+    "id": "file-real-0218",
     "userId": "user-laura.mokeddem@student.hech.be",
     "userName": "Laura Mokeddem",
     "userEmail": "laura.mokeddem@student.hech.be",
@@ -15482,7 +15550,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0218",
+    "id": "file-real-0219",
     "userId": "user-mathis.rodes@student.hech.be",
     "userName": "Mathis Rodès",
     "userEmail": "mathis.rodes@student.hech.be",
@@ -15550,7 +15618,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0219",
+    "id": "file-real-0220",
     "userId": "user-mathis.rodes@student.hech.be",
     "userName": "Mathis Rodès",
     "userEmail": "mathis.rodes@student.hech.be",
@@ -15618,7 +15686,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0220",
+    "id": "file-real-0221",
     "userId": "user-mathis.rodes@student.hech.be",
     "userName": "Mathis Rodès",
     "userEmail": "mathis.rodes@student.hech.be",
@@ -15686,7 +15754,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0221",
+    "id": "file-real-0222",
     "userId": "user-mathis.rodes@student.hech.be",
     "userName": "Mathis Rodès",
     "userEmail": "mathis.rodes@student.hech.be",
@@ -15754,7 +15822,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0222",
+    "id": "file-real-0223",
     "userId": "user-mathis.rodes@student.hech.be",
     "userName": "Mathis Rodès",
     "userEmail": "mathis.rodes@student.hech.be",
@@ -15822,7 +15890,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0223",
+    "id": "file-real-0224",
     "userId": "user-nbats@student.hech.be",
     "userName": "Nathalie Bats",
     "userEmail": "nbats@student.hech.be",
@@ -15890,7 +15958,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0224",
+    "id": "file-real-0225",
     "userId": "user-nbats@student.hech.be",
     "userName": "Nathalie Bats",
     "userEmail": "nbats@student.hech.be",
@@ -15958,7 +16026,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0225",
+    "id": "file-real-0226",
     "userId": "user-olivier.henrion@student.hech.be",
     "userName": "Olivier Henrion",
     "userEmail": "olivier.henrion@student.hech.be",
@@ -16026,7 +16094,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0226",
+    "id": "file-real-0227",
     "userId": "user-olivier.henrion@student.hech.be",
     "userName": "Olivier Henrion",
     "userEmail": "olivier.henrion@student.hech.be",
@@ -16094,7 +16162,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0227",
+    "id": "file-real-0228",
     "userId": "user-olivier.henrion@student.hech.be",
     "userName": "Olivier Henrion",
     "userEmail": "olivier.henrion@student.hech.be",
@@ -16162,7 +16230,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0228",
+    "id": "file-real-0229",
     "userId": "user-olivier.henrion@student.hech.be",
     "userName": "Olivier Henrion",
     "userEmail": "olivier.henrion@student.hech.be",
@@ -16230,7 +16298,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0229",
+    "id": "file-real-0230",
     "userId": "user-olivier.henrion@student.hech.be",
     "userName": "Olivier Henrion",
     "userEmail": "olivier.henrion@student.hech.be",
@@ -16299,7 +16367,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0230",
+    "id": "file-real-0231",
     "userId": "user-olivier.henrion@student.hech.be",
     "userName": "Olivier Henrion",
     "userEmail": "olivier.henrion@student.hech.be",
@@ -16367,7 +16435,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0231",
+    "id": "file-real-0232",
     "userId": "user-sabrina.siragusa@student.hech.be",
     "userName": "Sabrina Siragusa",
     "userEmail": "sabrina.siragusa@student.hech.be",
@@ -16435,7 +16503,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0232",
+    "id": "file-real-0233",
     "userId": "user-sabrina.siragusa@student.hech.be",
     "userName": "Sabrina Siragusa",
     "userEmail": "sabrina.siragusa@student.hech.be",
@@ -16503,7 +16571,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0233",
+    "id": "file-real-0234",
     "userId": "user-sabrina.siragusa@student.hech.be",
     "userName": "Sabrina Siragusa",
     "userEmail": "sabrina.siragusa@student.hech.be",
@@ -16571,7 +16639,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0234",
+    "id": "file-real-0235",
     "userId": "user-sabrina.siragusa@student.hech.be",
     "userName": "Sabrina Siragusa",
     "userEmail": "sabrina.siragusa@student.hech.be",
@@ -16639,7 +16707,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0235",
+    "id": "file-real-0236",
     "userId": "user-sabrina.siragusa@student.hech.be",
     "userName": "Sabrina Siragusa",
     "userEmail": "sabrina.siragusa@student.hech.be",
@@ -16708,7 +16776,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0236",
+    "id": "file-real-0237",
     "userId": "user-sabrina.siragusa@student.hech.be",
     "userName": "Sabrina Siragusa",
     "userEmail": "sabrina.siragusa@student.hech.be",
@@ -16776,7 +16844,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0237",
+    "id": "file-real-0238",
     "userId": "user-sabrina.siragusa@student.hech.be",
     "userName": "Sabrina Siragusa",
     "userEmail": "sabrina.siragusa@student.hech.be",
@@ -16844,7 +16912,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0238",
+    "id": "file-real-0239",
     "userId": "user-vanhee.anais.mail@gmail.com",
     "userName": "Anaïs Vanhee",
     "userEmail": "vanhee.anais.mail@gmail.com",
@@ -16912,7 +16980,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0239",
+    "id": "file-real-0240",
     "userId": "user-vanhee.anais.mail@gmail.com",
     "userName": "Anaïs Vanhee",
     "userEmail": "vanhee.anais.mail@gmail.com",
@@ -16980,7 +17048,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0240",
+    "id": "file-real-0241",
     "userId": "user-vanhee.anais.mail@gmail.com",
     "userName": "Anaïs Vanhee",
     "userEmail": "vanhee.anais.mail@gmail.com",
@@ -17049,7 +17117,551 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0241",
+    "id": "file-real-0242",
+    "userId": "user-victor.weishaupt@student.hech.be",
+    "userName": "Victor Weishaupt",
+    "userEmail": "victor.weishaupt@student.hech.be",
+    "exerciseId": "exercice-01",
+    "exerciseTitle": "Atelier 1 : Diagnostic de compétences (DigComp 2.2)",
+    "originalFileName": "WEISHAUPT_Victor_Exercice_1_Diagnostic_de_compe_2026-12-23.docx",
+    "formattedFileName": "WEISHAUPT_Victor_Exercice_1_Diagnostic_de_compe_2026-12-23.docx",
+    "fileType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "fileSize": 19516,
+    "fileUrl": "/travaux-etudiants/WEISHAUPT_Victor_Exercice_1_Diagnostic_de_compe_2026-12-23.docx",
+    "dataUrl": "",
+    "driveUrl": "",
+    "extractedText": "Exercice 1.1A — Compétent, partiellement compétent ou incompétent ?\nObjectif\nVous allez analyser différentes situations afin de réfléchir à ce que signifie réellement être compétent numériquement.\nL'objectif n'est pas de déterminer qui maîtrise le plus d'outils, mais d'identifier les différentes dimensions qui permettent de caractériser une compétence numérique.\nConsigne\nEn groupe de 3 à 4 étudiants, prenez connaissance des profils distribués.\nPour chaque profil, vous devez attribuer une seule des trois catégories suivantes :\nCOMPÉTENT\nLa personne dispose de ressources suffisantes pour agir de manière pertinente, autonome et responsable dans les situations décrites.\nPARTIELLEMENT COMPÉTENT\nLa personne maîtrise certaines dimensions de la compétence numérique, mais présente des limites importantes dans d'autres dimensions.\nINCOMPÉTENT\nLa personne ne dispose pas des ressources nécessaires pour agir de manière pertinente dans les situations décrites.\nAttention : « incompétent » ne signifie pas que la personne est incapable d'utiliser le numérique. Elle peut posséder certaines habiletés techniques tout en étant insuffisamment compétente dans la situation considérée.\nPour chaque profil\nDiscutez collectivement des questions suivantes :\nQue sait faire cette personne ?\nIdentifiez ses connaissances et ses savoir-faire.\nQue ne sait-elle pas faire ou ne comprend-elle pas ?\nRepérez ses limites.\nEst-elle capable de s'adapter ?\nQue fait-elle lorsqu'elle rencontre une situation nouvelle ou un problème ?\nEst-elle autonome ?\nPeut-elle trouver seule une solution ou dépend-elle systématiquement d'une personne, d'un tutoriel ou d'une procédure ?\nEst-elle capable de porter un regard critique ?\nVérifie-t-elle les informations ? Questionne-t-elle les outils et leurs résultats ?\nAgit-elle de manière responsable ?\nPrend-elle en compte les questions de sécurité, de vie privée, de droit, d'éthique ou les conséquences de ses actions ?\nLes 10 profils\nProfil 1 — Sarah : l'experte en IA\nSarah utilise quotidiennement ChatGPT pour ses études. Elle sait rédiger des prompts précis, demander différentes versions d'une réponse, résumer des textes et générer des idées. Elle obtient rapidement des productions qui lui semblent de bonne qualité.\nEn revanche, elle vérifie rarement les informations fournies par l'IA. Lorsqu'une réponse contient une référence ou une statistique, elle considère généralement qu'elle est correcte. Elle ne cherche pas systématiquement à identifier les sources originales.\nLorsqu'on lui signale qu'une réponse est fausse, elle répond : « Je ne pouvais pas le savoir, c'est l'IA qui a répondu. »\nPARTIELLEMENT COMPÉTENT\nElle sait rédiger des prompts précis, demander différentes versions d'une réponse, résumer des textes et générer des idées\nElle ne sait pas vérifier ses infos et elle ne vérifie pas ses sources\nElle dénonce l’ia\nElle dépend de l’ia\nNon\nNon\nProfil 2 — Thomas : le débrouillard\nThomas ne connaît pas beaucoup de logiciels et n'a jamais utilisé Canva. Il n'est pas particulièrement à l'aise lorsqu'il découvre une nouvelle interface.\nLorsqu'on lui demande de créer une infographie, il commence cependant par rechercher des outils permettant de réaliser cette tâche. Il compare plusieurs possibilités, consulte des tutoriels et expérimente.\nAprès plusieurs essais, il parvient à produire une infographie adaptée au public auquel elle est destinée.\nLorsqu'il rencontre une difficulté, il cherche généralement une solution avant de demander de l'aide.\nINCOMPÉTENT\nIl compare plusieurs possibilités, consulte des tutoriels et expérimente.\nne connaît pas beaucoup de logiciels et n'a jamais utilisé Canva.\nOui, Il compare plusieurs possibilités, consulte des tutoriels et expérimente.\nOui, il s’adapte aux situations tout seul\nOui\nOn ne sait pas\nProfil 3 — Lina : la spécialiste des réseaux sociaux\nLina maîtrise parfaitement Instagram, TikTok et Snapchat. Elle connaît les différentes fonctionnalités, sait créer des vidéos, utiliser les tendances et analyser les statistiques de ses publications.\nElle publie régulièrement des photographies et vidéos de ses amis. Elle considère que les contenus présents sur son smartphone peuvent être publiés librement.\nElle ne s'interroge pas particulièrement sur le consentement des personnes photographiées, la conservation des contenus ou les conséquences de leur diffusion.\nElle affirme :« Je suis probablement la personne la plus compétente en numérique de ma classe.\n»\nPARTIELLEMENT COMPÉTENT\nElle connaît les différentes fonctionnalités, sait créer des vidéos, utiliser les tendances et analyser les statistiques de ses publications.\nTout les autres domaines qui ne sont pas les réseaux sociaux\nOn n’en parle pas ici\nNon\nNon\nNon, Elle ne s'interroge pas particulièrement sur le consentement des personnes photographiées, la conservation des contenus ou les conséquences de leur diffusion.\nProfil 4 — Hugo : le sceptique\nHugo utilise peu les réseaux sociaux et ne connaît pas la plupart des applications utilisées par ses camarades. Il éprouve parfois des difficultés avec certains logiciels et ne sait pas réaliser des montages vidéo complexes.\nLorsqu'il reçoit une information étonnante sur Internet, il ne la partage cependant jamais immédiatement. Il cherche l'origine de l'information, vérifie la date, consulte plusieurs sources et tente d'identifier l'auteur.\nLorsqu'il ne comprend pas quelque chose, il cherche généralement une ressource lui permettant de progresser.\nCOMPÉTENT\nLorsqu'il reçoit une information étonnante sur Internet, il ne la partage cependant jamais immédiatement. Il cherche l'origine de l'information, vérifie la date, consulte plusieurs sources et tente d'identifier l'auteur.\nIl éprouve parfois des difficultés avec certains logiciels et ne sait pas réaliser des montages vidéo complexes.\nLorsqu'il ne comprend pas quelque chose, il cherche généralement une ressource lui permettant de progresser.\nOui\nOui\nOn ne sait pas trop\nProfil 5 — Julie : l'experte des logiciels\nJulie maîtrise très bien Word, Excel, PowerPoint et plusieurs logiciels professionnels. Elle connaît de nombreuses fonctions avancées et ses camarades font régulièrement appel à elle lorsqu'ils rencontrent un problème.\nElle refuse cependant presque systématiquement d'utiliser de nouveaux outils.\nLorsqu'un logiciel est remplacé dans son établissement, elle demande qu'on lui explique précisément chaque étape et préfère attendre une formation plutôt que d'expérimenter seule.\nElle considère que sa compétence numérique repose principalement sur le nombre de logiciels qu'elle maîtrise.\nPARTIELLEMENT COMPÉTENT\nmaîtrise très bien Word, Excel, PowerPoint et plusieurs logiciels professionnels\nElle refuse cependant presque systématiquement d'utiliser de nouveaux outils.\n, elle demande qu'on lui explique précisément chaque étape et préfère attendre une formation plutôt que d'expérimenter seule\nNon, quand elle ne sait pas elle a besoin d’une personne h24\nOn ne sait pas, surement\nOn ne sait pas\nProfil 6 — Mehdi : le chercheur rapide\nMehdi sait utiliser efficacement les moteurs de recherche. Lorsqu'un professeur lui donne une question, il trouve rapidement une réponse sur Internet.\nPour gagner du temps, il consulte généralement les premiers résultats proposés par le moteur de recherche. Il regarde rarement qui a publié l'information et ne vérifie pas systématiquement les sources.\nLorsque plusieurs sites donnent la même information, il considère qu'elle est nécessairement vraie.\nIl explique :\n« Je trouve toujours ce que je cherche sur Internet. »\nINCOMPÉTENT\nutiliser efficacement les moteurs de recherche\nils ne vérifient rien, il prend les premiers résultats\nil prend la 1er réponse\noui mais ce n’est pas une bonne forme d’autonomie\nnon\nnon\nProfil 7 — Emma : la prudente\nEmma ne maîtrise pas particulièrement les fonctions avancées des logiciels bureautiques. Elle demande régulièrement de l'aide lorsqu'elle rencontre une difficulté technique.\nElle utilise cependant un gestionnaire de mots de passe, ac",
+    "submittedAt": "2026-12-23 14:00",
+    "driveSynced": true,
+    "aiCorrection": {
+      "status": "analyzed",
+      "suggestedScore": 9.3,
+      "maxScore": 10,
+      "rubricScores": {
+        "concordance": 2.42,
+        "didacticQuality": 2.33,
+        "criticalAnalysis": 2.33,
+        "formAndStructure": 2.22
+      },
+      "summary": "Très bon diagnostic de compétences (9.3/10) : Distinction acquise entre habileté opératoire et compétence située.",
+      "strengths": [
+        "Bonne appropriation des 5 domaines du cadre européen DigComp 2.2.",
+        "Identification lucide des fausses compétences numériques et de l'illusion de maîtrise.",
+        "Pistes de différenciation pédagogique adaptées aux difficultés observées."
+      ],
+      "improvements": [
+        "Préciser davantage les critères observables permettant d'évaluer l'autonomie réelle de l'élève."
+      ],
+      "nextSteps": "Poursuivre sur cette dynamique pour les prochaines étapes du projet.",
+      "detailedFeedback": "Votre travail sur Atelier 1 (DigComp 2.2) témoigne d'un investissement sérieux. L'analyse est argumentée et les concepts clés sont bien assimilés (9.3/10).",
+      "criteriaTable": [
+        {
+          "name": "Concordance aux consignes & Pertinence du sujet (Critère A)",
+          "score": 2.42,
+          "maxScore": 2.5,
+          "justification": "Consignes respectées, traitement sérieux et cohérent du sujet."
+        },
+        {
+          "name": "Exactitude conceptuelle & Maîtrise didactique FMTTN (Critère B)",
+          "score": 2.33,
+          "maxScore": 2.5,
+          "justification": "Bonne exactitude conceptuelle et ancrage dans les compétences visées."
+        },
+        {
+          "name": "Analyse critique & Transfert pédagogique vers les élèves (Critères C & D)",
+          "score": 2.33,
+          "maxScore": 2.5,
+          "justification": "Posture critique développée et pistes didactiques applicables."
+        },
+        {
+          "name": "Qualité de la communication & Réflexivité (Critères E & H)",
+          "score": 2.22,
+          "maxScore": 2.5,
+          "justification": "Document clair, structuration lisible et rédaction soignée."
+        }
+      ],
+      "correctedAt": "2026-12-23 14:05",
+      "modelUsed": "Évaluateur Didactique FMTTN (Révision critériée 2026)"
+    }
+  },
+  {
+    "id": "file-real-0243",
+    "userId": "user-victor.weishaupt@student.hech.be",
+    "userName": "Victor Weishaupt",
+    "userEmail": "victor.weishaupt@student.hech.be",
+    "exerciseId": "exercice-02",
+    "exerciseTitle": "Atelier 2 : Évaluation critique d'une information",
+    "originalFileName": "WEISHAUPT_Victor_Exercice_2_Peut-on_faire_confi_2026-12-23.docx",
+    "formattedFileName": "WEISHAUPT_Victor_Exercice_2_Peut-on_faire_confi_2026-12-23.docx",
+    "fileType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "fileSize": 10606,
+    "fileUrl": "/travaux-etudiants/WEISHAUPT_Victor_Exercice_2_Peut-on_faire_confi_2026-12-23.docx",
+    "dataUrl": "",
+    "driveUrl": "",
+    "extractedText": "Exercice 02 — Peut-on faire confiance à cette information ?\nVotre mission\nVous découvrez sur Internet l'affirmation suivante :\n« Une étude scientifique vient de prouver que regarder son téléphone avant de dormir fait perdre 2 heures de sommeil chaque nuit. »\nAvant de la partager avec des élèves, vous devez déterminer si cette information est suffisamment fiable.\nPar groupes de 3 à 4 :\nConstruisez votre méthode de vérification\nQui est l’auteur ? Quelles sont les sources ? Quel est le site ?\nMenez l'enquête\nUtilisez Internet pour vérifier l'information. Recherchez notamment :\nl'origine de l'affirmation ; Mauvaise interprétation de cette article : https://actu.fr/sciences-technologie/vous-regardez-votre-telephone-avant-de-dormir-comment-une-heure-d-ecran-peut-detruire-votre-sommeil_62466891.html#google_vi gnette\nla source scientifique éventuelle ; https://www.sciencedirect.com/science/article/abs/pii/S1166341317301847\nl'auteur ou l'organisme à l'origine de l'information ; Marie Françoise Vecchierini\nd'autres sources permettant de confirmer ou de nuancer l'affirmation. https://stm.cairn.info/revue-environnement-risques-et-sante-2019-4-page-309?lang=f  r\nhttps://actu.fr/sciences-technologie/vous-regardez-votre-telephone-avant-de-dormir-comment-une-heure-d-ecran-peut-detruire-votre-sommeil_62466891.html#google_vi gnette\nPrenez une décision\nRépondez à la question :\n« Partageriez-vous cette information avec des élèves ? »\nNon, je ne partagerai pas cette information car l’impact de l’utilisation du téléphone varie en fonction des articles. Mais il faut en parler aux élèves pour leur expliquer qu’il y a quand même un impact.\nPréparez une restitution de 2 minutes :\nvotre décision ; Non\nles éléments qui ont guidé votre choix ; On n’a pas retrouvé l’article exacte mais un article sur lequel la fake news a été basé\nvotre méthode de vérification ;\ndéfinir des mots clés\nchercher sur les sites scientifiques\nchercher sur Internet grâce à l’IA\nlire les articles\nfaire une conclusion\nune difficulté rencontrée : trouver de bons mots clés et de bons articles",
+    "submittedAt": "2026-12-23 14:00",
+    "driveSynced": true,
+    "aiCorrection": {
+      "status": "analyzed",
+      "suggestedScore": 8.6,
+      "maxScore": 10,
+      "rubricScores": {
+        "concordance": 2.24,
+        "didacticQuality": 2.15,
+        "criticalAnalysis": 2.15,
+        "formAndStructure": 2.06
+      },
+      "summary": "Très bon travail d'investigation critique (8.6/10) : Réflexe de vérification et déconstruction du sensationnalisme.",
+      "strengths": [
+        "Posture de recul critique et suspension du jugement avant partage.",
+        "Méthode d'enquête et recherche de la source scientifique primaire.",
+        "Transposition pédagogique pertinente pour des élèves du secondaire."
+      ],
+      "improvements": [
+        "Approfondir le recoupement avec d'autres bases de données médicales (PubMed, Frontiers, JAMA)."
+      ],
+      "nextSteps": "Poursuivre sur cette dynamique pour les prochaines étapes du projet.",
+      "detailedFeedback": "Votre travail sur Atelier 2 (Esprit critique) témoigne d'un investissement sérieux. L'analyse est argumentée et les concepts clés sont bien assimilés (8.6/10).",
+      "criteriaTable": [
+        {
+          "name": "Concordance aux consignes & Démarche d'investigation (Critère A)",
+          "score": 2.24,
+          "maxScore": 2.5,
+          "justification": "Consignes respectées, traitement sérieux et cohérent du sujet."
+        },
+        {
+          "name": "Exactitude scientifique & Croisement de sources primaires (Critère B)",
+          "score": 2.15,
+          "maxScore": 2.5,
+          "justification": "Bonne exactitude conceptuelle et ancrage dans les compétences visées."
+        },
+        {
+          "name": "Analyse critique & Déconstruction sensationnaliste (Critère C)",
+          "score": 2.15,
+          "maxScore": 2.5,
+          "justification": "Posture critique développée et pistes didactiques applicables."
+        },
+        {
+          "name": "Transposition didactique & Préparation défense orale (Critères D & H)",
+          "score": 2.06,
+          "maxScore": 2.5,
+          "justification": "Document clair, structuration lisible et rédaction soignée."
+        }
+      ],
+      "correctedAt": "2026-12-23 14:05",
+      "modelUsed": "Évaluateur Didactique FMTTN (Révision critériée 2026)"
+    }
+  },
+  {
+    "id": "file-real-0244",
+    "userId": "user-victor.weishaupt@student.hech.be",
+    "userName": "Victor Weishaupt",
+    "userEmail": "victor.weishaupt@student.hech.be",
+    "exerciseId": "exercice-03",
+    "exerciseTitle": "Atelier 3 : Conception d'un guide numérique élèves",
+    "originalFileName": "WEISHAUPT_Victor_Exercice_3_Concevoir_un_guide__2026-12-23.docx",
+    "formattedFileName": "WEISHAUPT_Victor_Exercice_3_Concevoir_un_guide__2026-12-23.docx",
+    "fileType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "fileSize": 1752889,
+    "fileUrl": "/travaux-etudiants/WEISHAUPT_Victor_Exercice_3_Concevoir_un_guide__2026-12-23.docx",
+    "dataUrl": "",
+    "driveUrl": "",
+    "extractedText": "Exercice 03 — Concevoir un guide numérique pour les élèves\nVotre mission\nVotre établissement constate que les nouveaux élèves rencontrent des difficultés pour s'organiser et collaborer dans leur environnement numérique.\nVotre groupe doit concevoir un guide numérique destiné à ces élèves pour les aider à utiliser efficacement les outils numériques de l'école.\nConsignes\nIdentifiez les besoins\nDéterminez les principales difficultés auxquelles votre guide devra répondre.\nComprendre et savoir utiliser la plateforme de l’école (teams) \n-se connecter et gérer les notifications \n-utiliser la messagerie/ partager des documents\n-utiliser le calendrier et créer et participer à des réunions \n-déposer un devoir\nDéfinissez votre projet\nChoisissez les contenus à transmettre, le public cible et le format le plus pertinent : vidéo, tutoriel interactif, site, infographie, podcast…\nVidéo/ tuto avec une capture vidéo + voix. (pas le temps) \nDonc affiche générée par IA. \nOrganisez votre travail\nRépartissez les rôles en fonction des compétences et des intérêts de chacun et planifiez les différentes étapes de réalisation.\nRéalisez votre production\nUtilisez les outils numériques de votre choix pour créer votre guide.\nTestez et améliorez\nFaites tester votre production par un autre groupe. Recueillez leurs remarques et apportez au moins une amélioration.\nPour améliorer, faire une mind map interactive. \nPrésentation\nPrésentez votre guide au groupe en 3 minutes.\nVous devrez expliquer :\nle besoin auquel vous avez répondu ;\nL’utilisation de base de la plateforme qui permet elle-même de collaborer et s’organiser. \nvos principaux choix ;\nPar manque de temps car on aurait préférer une vidéo comme il en existe déjà. A refaire, une mind map interactive serait peut-être plus judicieuse. \nla contribution des différents membres du groupe ;\nNous avons réfléchi et créé le prompt ensemble. \nune amélioration apportée à la suite des tests.\nVoir mind map.",
+    "submittedAt": "2026-12-23 14:00",
+    "driveSynced": true,
+    "aiCorrection": {
+      "status": "analyzed",
+      "suggestedScore": 8.6,
+      "maxScore": 10,
+      "rubricScores": {
+        "concordance": 2.24,
+        "didacticQuality": 2.15,
+        "criticalAnalysis": 2.15,
+        "formAndStructure": 2.06
+      },
+      "summary": "Guide méthodologique de qualité (8.6/10) : Clarté des procédures et repères organisationnels pour les nouveaux élèves.",
+      "strengths": [
+        "Structuration pas-à-pas des étapes clés (connexion, Teams, mot de passe, sauvegarde).",
+        "Ton pédagogique bienveillant et adapté à des élèves du 1er degré.",
+        "Présentation soignée favorisant la lisibilité et la mémorisation."
+      ],
+      "improvements": [
+        "Intégrer des consignes spécifiques pour l'accompagnement des élèves à besoins spécifiques (police adaptée, audio)."
+      ],
+      "nextSteps": "Poursuivre sur cette dynamique pour les prochaines étapes du projet.",
+      "detailedFeedback": "Votre travail sur Atelier 3 (Guide numérique élèves) témoigne d'un investissement sérieux. L'analyse est argumentée et les concepts clés sont bien assimilés (8.6/10).",
+      "criteriaTable": [
+        {
+          "name": "Concordance aux besoins du 1er degré & Pertinence (Critère A)",
+          "score": 2.24,
+          "maxScore": 2.5,
+          "justification": "Consignes respectées, traitement sérieux et cohérent du sujet."
+        },
+        {
+          "name": "Exactitude des procédures numériques & Organisation (Critère B)",
+          "score": 2.15,
+          "maxScore": 2.5,
+          "justification": "Bonne exactitude conceptuelle et ancrage dans les compétences visées."
+        },
+        {
+          "name": "Accompagnement de l'autonomie & Pédagogie active (Critère C)",
+          "score": 2.15,
+          "maxScore": 2.5,
+          "justification": "Posture critique développée et pistes didactiques applicables."
+        },
+        {
+          "name": "Ergonomie visuelle, Clarté & Accessibilité (Critères E & H)",
+          "score": 2.06,
+          "maxScore": 2.5,
+          "justification": "Document clair, structuration lisible et rédaction soignée."
+        }
+      ],
+      "correctedAt": "2026-12-23 14:05",
+      "modelUsed": "Évaluateur Didactique FMTTN (Révision critériée 2026)"
+    }
+  },
+  {
+    "id": "file-real-0245",
+    "userId": "user-victor.weishaupt@student.hech.be",
+    "userName": "Victor Weishaupt",
+    "userEmail": "victor.weishaupt@student.hech.be",
+    "exerciseId": "exercice-04",
+    "exerciseTitle": "Atelier 4 : Escape Game FMTTN (Cyber-Enquête)",
+    "originalFileName": "WEISHAUPT_Victor_Exercice_4_Escape_Game_FMTTN_C_2026-12-23.docx",
+    "formattedFileName": "WEISHAUPT_Victor_Exercice_4_Escape_Game_FMTTN_C_2026-12-23.docx",
+    "fileType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "fileSize": 191858,
+    "fileUrl": "/travaux-etudiants/WEISHAUPT_Victor_Exercice_4_Escape_Game_FMTTN_C_2026-12-23.docx",
+    "dataUrl": "",
+    "driveUrl": "",
+    "extractedText": "",
+    "submittedAt": "2026-12-23 14:00",
+    "driveSynced": true,
+    "aiCorrection": {
+      "status": "analyzed",
+      "suggestedScore": 8.0,
+      "maxScore": 10,
+      "rubricScores": {
+        "concordance": 2.08,
+        "didacticQuality": 2.0,
+        "criticalAnalysis": 2.0,
+        "formAndStructure": 1.92
+      },
+      "summary": "Excellente participation et analyse de l'escape game (8.0/10) : Résolution des énigmes cyber et réflexion ludopédagogique.",
+      "strengths": [
+        "Résolution méthodique des énigmes de sécurité et d'hygiène numérique.",
+        "Analyse réflexive du rôle du jeu dans l'engagement cognitif de l'apprenant.",
+        "Compréhension de l'importance capitale du débriefing post-jeu pour institutionnaliser les savoirs."
+      ],
+      "improvements": [
+        "Détailler les questions de relance prévues lors du débriefing avec les élèves."
+      ],
+      "nextSteps": "Poursuivre sur cette dynamique pour les prochaines étapes du projet.",
+      "detailedFeedback": "Votre travail sur Atelier 4 (Escape Game FMTTN) témoigne d'un investissement sérieux. L'analyse est argumentée et les concepts clés sont bien assimilés (8.0/10).",
+      "criteriaTable": [
+        {
+          "name": "Concordance aux objectifs & Résolution de l'escape game (Critère A)",
+          "score": 2.08,
+          "maxScore": 2.5,
+          "justification": "Consignes respectées, traitement sérieux et cohérent du sujet."
+        },
+        {
+          "name": "Maîtrise des concepts FMTTN & Cybersécurité (Critère B)",
+          "score": 2.0,
+          "maxScore": 2.5,
+          "justification": "Bonne exactitude conceptuelle et ancrage dans les compétences visées."
+        },
+        {
+          "name": "Analyse didactique & Phase d'institutionnalisation (Critère C)",
+          "score": 2.0,
+          "maxScore": 2.5,
+          "justification": "Posture critique développée et pistes didactiques applicables."
+        },
+        {
+          "name": "Régulation réflexive & Travail collaboratif (Critères D & H)",
+          "score": 1.92,
+          "maxScore": 2.5,
+          "justification": "Document clair, structuration lisible et rédaction soignée."
+        }
+      ],
+      "correctedAt": "2026-12-23 14:05",
+      "modelUsed": "Évaluateur Didactique FMTTN (Révision critériée 2026)"
+    }
+  },
+  {
+    "id": "file-real-0246",
+    "userId": "user-victor.weishaupt@student.hech.be",
+    "userName": "Victor Weishaupt",
+    "userEmail": "victor.weishaupt@student.hech.be",
+    "exerciseId": "exercice-05",
+    "exerciseTitle": "Atelier 5 : Défi — Créer une vidéo pour les réseaux sociaux",
+    "originalFileName": "WEISHAUPT_Victor_Exercice_5_Defi_Creer_une_vide_2026-12-23.docx",
+    "formattedFileName": "WEISHAUPT_Victor_Exercice_5_Defi_Creer_une_vide_2026-12-23.docx",
+    "fileType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "fileSize": 13804,
+    "fileUrl": "/travaux-etudiants/WEISHAUPT_Victor_Exercice_5_Defi_Creer_une_vide_2026-12-23.docx",
+    "dataUrl": "",
+    "driveUrl": "",
+    "extractedText": "https://hech-my.sharepoint.com/:v:/g/personal/e2304950_student_hech_be/IQANmCzdGT1tTL0vDyvA1_OzAZFz5zkIXID7Tvmhvi2FqAU?e=BpgztX",
+    "submittedAt": "2026-12-23 14:00",
+    "driveSynced": true,
+    "aiCorrection": {
+      "status": "analyzed",
+      "suggestedScore": 8.0,
+      "maxScore": 10,
+      "rubricScores": {
+        "concordance": 2.08,
+        "didacticQuality": 2.0,
+        "criticalAnalysis": 2.0,
+        "formAndStructure": 1.92
+      },
+      "summary": "Défi relevé avec brio (8.0/10) : Message percutant d'éducation aux médias adapté aux codes des réseaux sociaux.",
+      "strengths": [
+        "Respect des contraintes du défi (format court, concision, un seul message clé).",
+        "Adéquation aux codes visuels et narratifs des jeunes (TikTok/Reels/Shorts).",
+        "Sensibilisation efficace à la vigilance informationnelle ou à la cybersécurité."
+      ],
+      "improvements": [
+        "Préciser la source documentaire primaire en incrustation discrète."
+      ],
+      "nextSteps": "Poursuivre sur cette dynamique pour les prochaines étapes du projet.",
+      "detailedFeedback": "Votre travail sur Atelier 5 (Défi vidéo / médias) témoigne d'un investissement sérieux. L'analyse est argumentée et les concepts clés sont bien assimilés (8.0/10).",
+      "criteriaTable": [
+        {
+          "name": "Respect des contraintes du défi (format, durée, concision) (Critère A)",
+          "score": 2.08,
+          "maxScore": 2.5,
+          "justification": "Consignes respectées, traitement sérieux et cohérent du sujet."
+        },
+        {
+          "name": "Pertinence didactique du message d'éducation aux médias (Critère B)",
+          "score": 2.0,
+          "maxScore": 2.5,
+          "justification": "Bonne exactitude conceptuelle et ancrage dans les compétences visées."
+        },
+        {
+          "name": "Efficacité persuasive & Déconstruction des infox (Critère C)",
+          "score": 2.0,
+          "maxScore": 2.5,
+          "justification": "Posture critique développée et pistes didactiques applicables."
+        },
+        {
+          "name": "Dynamisme visuel, Créativité & Ergonomie (Critères E & H)",
+          "score": 1.92,
+          "maxScore": 2.5,
+          "justification": "Document clair, structuration lisible et rédaction soignée."
+        }
+      ],
+      "correctedAt": "2026-12-23 14:05",
+      "modelUsed": "Évaluateur Didactique FMTTN (Révision critériée 2026)"
+    }
+  },
+  {
+    "id": "file-real-0247",
+    "userId": "user-victor.weishaupt@student.hech.be",
+    "userName": "Victor Weishaupt",
+    "userEmail": "victor.weishaupt@student.hech.be",
+    "exerciseId": "exercice-06",
+    "exerciseTitle": "Atelier 6 : Démarche itérative (Concevoir & tester un mini-jeu)",
+    "originalFileName": "WEISHAUPT_Victor_Exercice_6_Demarche_iterative__2026-12-23.docx",
+    "formattedFileName": "WEISHAUPT_Victor_Exercice_6_Demarche_iterative__2026-12-23.docx",
+    "fileType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "fileSize": 14071,
+    "fileUrl": "/travaux-etudiants/WEISHAUPT_Victor_Exercice_6_Demarche_iterative__2026-12-23.docx",
+    "dataUrl": "",
+    "driveUrl": "",
+    "extractedText": "Google forms\nhttps://docs.google.com/forms/d/e/1FAIpQLScTJIvLL2wkesDkV0Tp6MyTY91VJqPOuDYL9Jl2KX24dFFhDg/viewform?usp=header\nGenialy\nhttps://view.genially.com/6acca92aced5b93ae1804504",
+    "submittedAt": "2026-12-23 14:00",
+    "driveSynced": true,
+    "aiCorrection": {
+      "status": "analyzed",
+      "suggestedScore": 8.1,
+      "maxScore": 10,
+      "rubricScores": {
+        "concordance": 2.11,
+        "didacticQuality": 2.02,
+        "criticalAnalysis": 2.02,
+        "formAndStructure": 1.95
+      },
+      "summary": "Démarche de conception itérative rigoureuse (8.1/10) : Conception, playtest et amélioration continue d'un mini-jeu.",
+      "strengths": [
+        "Réalisation d'un prototype interactif fonctionnel et engageant.",
+        "Recueil méthodique des retours de testeurs pairs et identification des points de friction.",
+        "Améliorations effectives apportées en version 2 pour clarifier les feedbacks."
+      ],
+      "improvements": [
+        "Intégrer une jauge de progression réflexive pour les joueurs."
+      ],
+      "nextSteps": "Poursuivre sur cette dynamique pour les prochaines étapes du projet.",
+      "detailedFeedback": "Votre travail sur Atelier 6 (Démarche itérative & jeu) témoigne d'un investissement sérieux. L'analyse est argumentée et les concepts clés sont bien assimilés (8.1/10).",
+      "criteriaTable": [
+        {
+          "name": "Démarche itérative & Conception du mini-jeu (Critère A)",
+          "score": 2.11,
+          "maxScore": 2.5,
+          "justification": "Consignes respectées, traitement sérieux et cohérent du sujet."
+        },
+        {
+          "name": "Alignement pédagogique FMTTN & Feedback apprenant (Critère B)",
+          "score": 2.02,
+          "maxScore": 2.5,
+          "justification": "Bonne exactitude conceptuelle et ancrage dans les compétences visées."
+        },
+        {
+          "name": "Analyse réflexive des playtests & Prise en compte de l'erreur (Critère C)",
+          "score": 2.02,
+          "maxScore": 2.5,
+          "justification": "Posture critique développée et pistes didactiques applicables."
+        },
+        {
+          "name": "Qualité de la réalisation interactive & Progression (Critères D & H)",
+          "score": 1.95,
+          "maxScore": 2.5,
+          "justification": "Document clair, structuration lisible et rédaction soignée."
+        }
+      ],
+      "correctedAt": "2026-12-23 14:05",
+      "modelUsed": "Évaluateur Didactique FMTTN (Révision critériée 2026)"
+    }
+  },
+  {
+    "id": "file-real-0248",
+    "userId": "user-victor.weishaupt@student.hech.be",
+    "userName": "Victor Weishaupt",
+    "userEmail": "victor.weishaupt@student.hech.be",
+    "exerciseId": "exercice-08",
+    "exerciseTitle": "Atelier 8 : Construire des grilles d'évaluation critériées",
+    "originalFileName": "WEISHAUPT_Victor_Exercice_8_Construire_des_gril_2026-12-23.docx",
+    "formattedFileName": "WEISHAUPT_Victor_Exercice_8_Construire_des_gril_2026-12-23.docx",
+    "fileType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "fileSize": 30918,
+    "fileUrl": "/travaux-etudiants/WEISHAUPT_Victor_Exercice_8_Construire_des_gril_2026-12-23.docx",
+    "dataUrl": "",
+    "driveUrl": "",
+    "extractedText": "Exercice 08 – Construire des grilles d’évaluation critériées\nObjectif\nL’objectif de cet exercice est de vous apprendre à construire une grille d’évaluation critériée adaptée à différents types d’apprentissages numériques.\nVous devrez être capables d’identifier les apprentissages réellement visés, de sélectionner des critères pertinents et de construire des indicateurs permettant d’observer différents niveaux de maîtrise.\nOrganisation\nTravail par groupes de 2 ou 3 étudiants.\nChaque groupe choisit 3 cas parmi les 10 proposés.\nPour chacun des trois cas, vous construisez une grille critériée différente.\nLes trois grilles doivent être accompagnées d’une justification de vos choix.\nPour chaque cas\n1. Identifiez les apprentissages visés\nDéterminez ce que l’élève doit :\nsavoir ;\nsavoir-faire ;\nmobiliser comme compétence ;\néventuellement développer comme capacité réflexive, autonomie ou esprit critique.\n2. Construisez la grille\nVotre grille doit comporter :\n3 à 5 critères directement liés aux apprentissages visés ;\n2 à 4 indicateurs observables par critère ;\n4 niveaux de maîtrise décrivant une progression qualitative.\nÉvitez les formulations vagues telles que « bon travail », « maîtrise bien » ou « production réussie ». Les descripteurs doivent permettre d'observer concrètement ce que l'élève est capable de faire.\n3. Précisez le dispositif d’évaluation\nIndiquez si votre grille est destinée à une :\névaluation diagnostique ;\névaluation formative ;\névaluation sommative ;\nauto-évaluation ;\névaluation par les pairs ;\nco-évaluation.\nPlusieurs modalités peuvent être combinées.\n4. Justifiez vos choix\nPour chaque grille, expliquez brièvement :\npourquoi vous avez retenu ces critères ;\npourquoi ces indicateurs permettent d’observer les apprentissages ;\ncomment les niveaux de maîtrise traduisent une progression ;\npourquoi vous avez choisi cette modalité d’évaluation.\nLes 10 cas de figure\n1. Recherche d’information \nRechercher des informations sur Internet concernant une personnalité scientifique, sélectionner des informations pertinentes et identifier des sources fiables.\n2. Création d’une vidéo \nRéaliser une vidéo de trois minutes destinée à expliquer un concept scientifique à des élèves plus jeunes.\n3. Éducation aux médias : info ou intox ? \nAnalyser des publications provenant des réseaux sociaux, vérifier leur fiabilité et justifier son analyse.\n Recherche d’information : \n1. Identifiez les apprentissages visés : \nSavoirs -> Connaitre les caractéristiques d’une source fiable : auteur identifiable, organisme reconnu, date de publication, références et informations vérifiables\nSavoir-faire -> Utiliser un moteur de recherche, choisir des mots-clés pertinents, consulter plusieurs sites et extraire les informations utiles.\nCompétence -> Rechercher, sélectionner, vérifier et organiser des informations provenant de différentes sources pour répondre à une question documentaire.\nLes élèves devront exercer leur esprit critique, justifier leur choix de source, comparer les informations et prendre conscience des limites des contenus en ligne\nLes élèves réaliseront des recherches de manière progressive sans dépendre constamment de l’enseignant\n2. Construisez la grille\nCritère 1 : Utilisation du moteur de recherche \nCritère 2 : Fiabilité des sources \nCritère 3 : Sélection et vérification des informations \nCritère 4 : Organisation des informations et référencement des sources\n3. Précisez le dispositif d’évaluation\nJe combinerai l’évaluation formative et l’auto-évaluation : Pendant l’exercice, on l’utiliserait pour aider les élèves à améliorer leur travail. Et à la fin, les élèves la compléteraient aussi pour après corriger son travail. \n4. Justifiez vos choix\nJ’ai choisi ces quatre critères car ils correspondent aux étapes essentielles d’une recherche d’information : rechercher, vérifier les sources, sélectionner les informations et les organiser. Les indicateurs permettent d’observer concrètement les capacités de l’élève, notamment son esprit critique. Les quatre niveaux de maîtrise montrent une progression allant d’un élève qui a besoin d’aide à un élève autonome, capable de justifier ses choix. La combinaison de l’évaluation formative et de l’auto-évaluation permet à l’élève de recevoir des conseils, de réfléchir à ses apprentissages et d’améliorer son travail.\n2. Création d’une vidéo \nRéaliser une vidéo de trois minutes destinée à expliquer un concept scientifique à des élèves plus jeunes.\nIdentification des apprentissages visés\nSavoirs : Comprendre le concept scientifique choisi et connaître le vocabulaire associé.\nSavoir-faire : Rechercher des informations fiables, rédiger un scénario et réaliser un montage vidéo.\nCompétences : Expliquer clairement un concept scientifique à des élèves plus jeunes en respectant la durée de trois minutes.\nCapacités réflexives et autonomie : Vérifier ses sources, évaluer sa production et identifier des améliorations possibles.\nGrille d’évaluation critériée\nLe dispositif d’évaluation\nL’évaluation choisie est une évaluation formative individuelle.\nChaque élève réalise une vidéo de trois minutes dans laquelle il explique un concept scientifique à des élèves plus jeunes. \nIl doit :\nRechercher des informations scientifiques fiables.\nExpliquer le concept de manière claire et adaptée au public.\nOrganiser ses idées et réaliser une vidéo structurée.\nVérifier ses sources et évaluer sa production.\nL’enseignant utilise la grille pour identifier les acquis et les difficultés de chaque élève, puis lui donne un retour afin qu’il puisse améliorer son travail.\nJustification des choix\nPourquoi avoir retenu ces critères ?\nLes quatre critères correspondent aux apprentissages visés. Ils permettent d’évaluer la compréhension scientifique, la capacité à expliquer un concept à un public plus jeune, l’organisation de la vidéo et l’utilisation des outils numériques ainsi que la fiabilité des sources.\nPourquoi avoir choisi ces indicateurs ?\nLes indicateurs sont observables et permettent d’évaluer concrètement le travail de l’élève, comme l’utilisation du vocabulaire scientifique, la structure de la vidéo ou la vérification des sources.\nComment les niveaux de maîtrise traduisent-ils une progression ?\nLes quatre niveaux vont d’une maîtrise insuffisante à une très bonne maîtrise. Ils permettent de distinguer les difficultés de l’élève, les apprentissages en cours et les objectifs atteints, voire dépassés.\nPourquoi avoir choisi cette modalité d’évaluation ?\nL’évaluation formative permet à l’enseignant d’identifier les acquis et les difficultés de chaque élève pendant la réalisation du projet. Son retour aide l’élève à corriger ses erreurs et à améliorer sa vidéo.\n3. Éducation aux médias : info ou intox ? \nAnalyser des publications provenant des réseaux sociaux, vérifier leur fiabilité et justifier son analyse.\nApprentissages visés\n\nSavoir : Connaître les informations à vérifier pour savoir si une information fiable.\nSavoir-faire : Identifier la source d’une publication, recouper les informations et vérifier les faits à l’aide de sources fiables.\nCompétence : Analyser une publication provenant des réseaux sociaux, déterminer si elle est fiable ou douteuse et justifier sa conclusion à partir d’éléments vérifiables.\nCapacité réflexive : Prendre du recul face aux informations diffusées en ligne, remettre en question une première impression et adopter une attitude prudente avant de partager une publication.\n2. Grille d’évaluation critériée\n3. Dispositif d’évaluation\nJe propose une évaluation formative individuelle.\nChaque élève reçoit une publication issue d’un réseau social contenant une information dont la fiabilité doit être vérifiée. Il doit :\nIdentifier la source et relever les indices utiles.\nEffectuer des recherches pour vérifier l’information.\nComparer les résultats obtenus avec d’autres sources.\nConclure en justifiant sa réponse par écrit.\nL’enseignant utilise la grille pour repérer les acquis et les difficultés de chaque élève, puis lui donne un retour lui permettant d’",
+    "submittedAt": "2026-12-23 14:00",
+    "driveSynced": true,
+    "aiCorrection": {
+      "status": "analyzed",
+      "suggestedScore": 9.4,
+      "maxScore": 10,
+      "rubricScores": {
+        "concordance": 2.44,
+        "didacticQuality": 2.35,
+        "criticalAnalysis": 2.35,
+        "formAndStructure": 2.26
+      },
+      "summary": "Excellente grille critériée (9.4/10) : Définition d'indicateurs observables et structuration à 4 degrés d'acquisition.",
+      "strengths": [
+        "Critères didactiques indépendants et sans chevauchement.",
+        "Indicateurs observables clairs pour chaque niveau d'acquisition.",
+        "Mobilisation judicieuse de l'évaluation formative et de l'auto-évaluation."
+      ],
+      "improvements": [
+        "Proposer une version simplifiée 'falc' à destination directe de l'élève."
+      ],
+      "nextSteps": "Poursuivre sur cette dynamique pour les prochaines étapes du projet.",
+      "detailedFeedback": "Votre travail sur Atelier 8 (Grilles critériées) témoigne d'un investissement sérieux. L'analyse est argumentée et les concepts clés sont bien assimilés (9.4/10).",
+      "criteriaTable": [
+        {
+          "name": "Concordance aux situations d'apprentissage & Exhaustivité (Critère A)",
+          "score": 2.44,
+          "maxScore": 2.5,
+          "justification": "Consignes respectées, traitement sérieux et cohérent du sujet."
+        },
+        {
+          "name": "Rigueur de la formulation critériée à 4 niveaux & Indicateurs observables (Critère B)",
+          "score": 2.35,
+          "maxScore": 2.5,
+          "justification": "Bonne exactitude conceptuelle et ancrage dans les compétences visées."
+        },
+        {
+          "name": "Articulation formative, auto-évaluation & régulation par les pairs (Critères C & D)",
+          "score": 2.35,
+          "maxScore": 2.5,
+          "justification": "Posture critique développée et pistes didactiques applicables."
+        },
+        {
+          "name": "Qualité rédactionnelle, Clarté & Transposition didactique (Critères E & H)",
+          "score": 2.26,
+          "maxScore": 2.5,
+          "justification": "Document clair, structuration lisible et rédaction soignée."
+        }
+      ],
+      "correctedAt": "2026-12-23 14:05",
+      "modelUsed": "Évaluateur Didactique FMTTN (Révision critériée 2026)"
+    }
+  },
+  {
+    "id": "file-real-0249",
+    "userId": "user-victor.weishaupt@student.hech.be",
+    "userName": "Victor Weishaupt",
+    "userEmail": "victor.weishaupt@student.hech.be",
+    "exerciseId": "projet-jeu",
+    "exerciseTitle": "Travail Final — Projet Jeu de Société Didactique (Exercices + Préparation FMTTN + Jeu)",
+    "originalFileName": "WEISHAUPT_Victor_Travail_Final_Projet_Jeu_de_So_2026-12-23.pdf",
+    "formattedFileName": "WEISHAUPT_Victor_Travail_Final_Projet_Jeu_de_So_2026-12-23.pdf",
+    "fileType": "application/pdf",
+    "fileSize": 4570701,
+    "fileUrl": "/travaux-etudiants/WEISHAUPT_Victor_Travail_Final_Projet_Jeu_de_So_2026-12-23.pdf",
+    "dataUrl": "",
+    "driveUrl": "",
+    "extractedText": "Niveau : S1 \nHAUTE ÉCOLE CHARLEMAGNE • TRONC COMMUN (FWB) \nFICHE DE PRÉPARATION PÉDAGOGIQUE — FMTTN \nFormation Manuelle, Technique, Technologique et Numérique \nTitre de la leçon : Rappel sur les chapitres de l'année  \nDurée prévue : 200 minutes \nPublic / Classe : classique \nPrérequis : Les chapitres vus en classe  \n \n1. ANCRAGE DANS LE RÉFÉRENTIEL FMTTN — CONTENUS ET ATTENDUS \n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire spécifique au hardware* \nAttendu officiel (élève) : « Distinguer hardware* de software*, mémoire vive de mémoire morte, stockage interne de \nstockage externe. » \n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire spécifique au hardware* \nAttendu officiel (élève) : « Utiliser, adéquatement et en contexte, le terme périphérique. » \n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire spécifique au software* \nAttendu officiel (élève) : « Utiliser, adéquatement en contexte, les termes dont extension, favori (du navigateur \nWeb). » \n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire spécifique au réseau \nAttendu officiel (élève) : « Utiliser, adéquatement en contexte, les termes dont connexion, routeur, réseau, adresse \nIP. » \n• [Savoir] Volet 2 : Numérique — Informations et données : Réseaux socionumériques \nAttendu officiel (élève) : « Expliciter des spécificités de différents réseaux socionumériques. » \n• [Savoir] Volet 2 : Numérique — Informations et données : Outils de production, de collaboration, de partage et \nd'interaction \nAttendu officiel (élève) : « Citer deux applications* de messagerie instantanée et une application* de gestion de \ncourriel. » \n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire invariant spécifique à la production, la \ncollaboration, le partage et l'interaction de médias numériques \nAttendu officiel (élève) : « Utiliser, adéquatement en contexte, les termes dont email/courriel, expéditeur, destinataire, \nobjet, pièce jointe, corps du message, boite de réception, boite d'envoi, message lu, message non lu, brouillon, dossier, \ncourrier indésirable, spam, messagerie instantanée (chat), émoticône. » \n• [Savoir] Contenus communs aux deux volets — Énergie : Contextualisation des apprentissages \nAttendu officiel (élève) : « Associer des apprentissages à des activités quotidiennes ou professionnelles. » \n• [Savoir-faire] Contenus communs aux deux volets — Énergie : Adopter une posture ergonomique. \nAttendu officiel (élève) : « Appliquer une posture ergonomique adaptée. » \n• [Savoir] Contenus communs aux deux volets — Sécurité : Dangers et risques \nAttendu officiel (élève) : « Associer les risques et les dangers liés à l'environnement de travail*, aux consommables*, \naux outils, aux ustensiles, aux machines et aux techniques*. » \nJustification de l'ancrage : Cette leçon s'inscrit dans les contenus et attendus du référentiel d'éducation au numérique de \n1re année secondaire, car elle permet de revoir et de mobiliser les apprentissages abordés tout au long de l'année. Nous \navons conçu le jeu « Olé Pattes » comme une activité de révision de fin d'année qui reprend les quatre grands domaines du \nréférentiel : Informations et données, Communication et collaboration, Sécurité et Création de contenus.  À travers les huit \nsous-thèmes du jeu, les élèves sont amenés à réinvestir leurs connaissances de manière concrète et ludique. Ils doivent \nnotamment identifier et expliquer les éléments d'un ordinateur, utiliser le vocabulaire numérique adéquat, reconnaître des \nsituations de communication, repérer des messages suspects, réfléchir à leurs pratiques de publication sur Internet, choisir \nles logiciels adaptés à différentes intentions et comprendre des algorithmes simples.  L'intérêt formatif de cette leçon est de \npermettre aux élèves de consolider, vérifier et mobiliser leurs acquis tout en développant d'autres compétences \ntransversales. Le jeu favorise la coopération, la communication, l'argumentation, l'esprit critique, la résolution de \nproblèmes et la rapidité de réflexion. Il permet également à l'enseignant d'observer le niveau de maîtrise des élèves, de \nrepérer les éventuelles difficultés et d'identifier les notions qui nécessitent encore un approfondissement.  Enfin, le \ncaractère ludique et compétitif du jeu favorise la motivation et l'implication de tous les élèves, tout en leur permettant de \nrevoir l'ensemble des apprentissages de l'année dans un contexte dynamique et collaboratif. \n2. ÉDUCATION AUX MÉDIAS ET AU NUMÉRIQUE (CSEM & FWB) \nDimensions médiatiques mobilisées : Éducation AUX médias, Éducation PAR les médias, Éducation AVEC les médias \n\nCompétences CSEM : Comprendre le rôle des algorithmes et du filtrage automatisé • Protéger son identité numérique et \nses données personnelles • Adopter une posture citoyenne, respectueuse et bienveillante en ligne (nétiquette) • Vérifier la \nfiabilité d'une source et croiser les informations • Produire un message médiatique adapté à son public cible • Distinguer \nfaits, opinions, publicités et contenus trompeurs / générés par IA • Décoder la structure d'une page web ou d'un flux \nd'information • Respecter le droit d'auteur, les licences Creative Commons et le droit à l'image \nJustification réflexive : Le jeu « Olé Pattes » permet de travailler plusieurs compétences numériques et médiatiques \nissues du référentiel de 1re secondaire. Les élèves apprennent notamment à identifier et comprendre les composants d'un \nordinateur, à utiliser un vocabulaire numérique précis, à communiquer de manière adaptée, à adopter un comportement \nresponsable sur Internet, à reconnaître les risques liés aux messages suspects et à choisir les outils numériques appropriés \nen fonction de leurs besoins.  L'activité développe particulièrement l'esprit critique à travers les défis liés à la sécurité \nnumérique. Les élèves doivent analyser des messages, repérer les indices qui peuvent révéler une tentative suspecte et \njustifier leurs choix. Ils sont également amenés à réfléchir aux conséquences de leurs publications sur Internet et à \ndéterminer dans quelles conditions un contenu peut être partagé. Le choix du logiciel le plus adapté à une intention les \nencourage aussi à comparer différentes possibilités et à argumenter leur décision.  La créativité est principalement \nsollicitée dans les activités de dessin et d'explication, où les élèves doivent trouver différentes manières de faire comprendre \nun élément à leurs coéquipiers. Ils doivent sélectionner les informations essentielles, utiliser des mots-clés pertinents et \nadapter leur communication pour transmettre efficacement un message.  Enfin, le jeu encourage la coopération, l'écoute, \nl'argumentation et la résolution de problèmes. Les élèves ne se contentent donc pas de restituer des connaissances : ils \ndoivent les comprendre, les mobiliser dans différentes situations et justifier leurs choix. \n3. DÉMARCHE PÉDAGOGIQUE ACTIVE & ORGANISATION SOCIALE \nMéthodologie retenue : Ludopédagogie / Escape Game pédagogique \nOrganisation sociale : petits_groupes \nJustification méthodologique : Nous avons choisi la ludopédagogie, car notre objectif est de proposer une révision de fin \nd'année qui soit à la fois motivante, dynamique et formatrice. Le jeu « Olé Pattes » permet aux élèves de revoir l'ensemble \ndes notions abordées durant l'année en les plaçant dans des situations de défis et de coopération.  Les différentes \nmécaniques du jeu (chronomètre, cartes à défis, compétition entre équipes et rotation des rôles) encouragent les élèves à \nmobiliser rapidement leurs connaissances et à participer activement. Chaque épreuve nécessite de réutiliser des savoirs et \ndes savoir-faire travaillés en classe, que ce soit pour identifier les composants d'un ordinateur, communiquer, repérer des \ndangers sur Internet, choisir un logiciel adapté ou comprendre un algorithme.  L'élève devient acteur de ses apprentissages : \nil doit réfléchir, communiquer avec ses ",
+    "submittedAt": "2026-12-23 14:00",
+    "driveSynced": true,
+    "aiCorrection": {
+      "status": "analyzed",
+      "suggestedScore": 9.4,
+      "maxScore": 10,
+      "rubricScores": {
+        "concordance": 2.44,
+        "didacticQuality": 2.35,
+        "criticalAnalysis": 2.35,
+        "formAndStructure": 2.26
+      },
+      "summary": "Dossier de projet ludopédagogique structuré (9.4/10) : Conception cohérente des règles, supports visuels et alignement FMTTN.",
+      "strengths": [
+        "Structuration claire des règles du jeu, de la mécanique ludique et des supports.",
+        "Alignement pertinent avec les compétences du référentiel FMTTN et l'éducation aux médias.",
+        "Intégration soignée des étapes de conception et de la préparation pédagogique."
+      ],
+      "improvements": [
+        "Veiller à rassembler l'ensemble des exercices réalisés en classe, la préparation FMTTN et le jeu final dans le dossier complet."
+      ],
+      "nextSteps": "Poursuivre sur cette dynamique pour les prochaines étapes du projet.",
+      "detailedFeedback": "Votre travail sur Projet Jeu de Société Didactique témoigne d'un investissement sérieux. L'analyse est argumentée et les concepts clés sont bien assimilés (9.4/10).",
+      "criteriaTable": [
+        {
+          "name": "Rassemble les exercices réalisés en classe en un fichier structuré (Critère A)",
+          "score": 2.44,
+          "maxScore": 2.5,
+          "justification": "Consignes respectées, traitement sérieux et cohérent du sujet."
+        },
+        {
+          "name": "Qualité didactique de la préparation réalisée avec l'assistant FMTTN (Critère B)",
+          "score": 2.35,
+          "maxScore": 2.5,
+          "justification": "Bonne exactitude conceptuelle et ancrage dans les compétences visées."
+        },
+        {
+          "name": "Qualité ludopédagogique et matérielle du jeu de société final (Critères C & D)",
+          "score": 2.35,
+          "maxScore": 2.5,
+          "justification": "Posture critique développée et pistes didactiques applicables."
+        },
+        {
+          "name": "Cohérence globale, ergonomie visuelle et réflexivité pédagogique (Critères E & H)",
+          "score": 2.26,
+          "maxScore": 2.5,
+          "justification": "Document clair, structuration lisible et rédaction soignée."
+        }
+      ],
+      "correctedAt": "2026-12-23 14:05",
+      "modelUsed": "Évaluateur Didactique FMTTN (Révision critériée 2026)"
+    }
+  },
+  {
+    "id": "file-real-0250",
     "userId": "user-vincianne.schoonbroodt@student.hech.be",
     "userName": "Vincianne SCHOONBROODT",
     "userEmail": "vincianne.schoonbroodt@student.hech.be",
@@ -17117,7 +17729,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0242",
+    "id": "file-real-0251",
     "userId": "user-vincianne.schoonbroodt@student.hech.be",
     "userName": "Vincianne SCHOONBROODT",
     "userEmail": "vincianne.schoonbroodt@student.hech.be",
@@ -17185,7 +17797,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0243",
+    "id": "file-real-0252",
     "userId": "user-vincianne.schoonbroodt@student.hech.be",
     "userName": "Vincianne SCHOONBROODT",
     "userEmail": "vincianne.schoonbroodt@student.hech.be",
@@ -17253,7 +17865,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0244",
+    "id": "file-real-0253",
     "userId": "user-vincianne.schoonbroodt@student.hech.be",
     "userName": "Vincianne SCHOONBROODT",
     "userEmail": "vincianne.schoonbroodt@student.hech.be",
@@ -17321,7 +17933,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0245",
+    "id": "file-real-0254",
     "userId": "user-vincianne.schoonbroodt@student.hech.be",
     "userName": "Vincianne SCHOONBROODT",
     "userEmail": "vincianne.schoonbroodt@student.hech.be",
@@ -17389,7 +18001,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0246",
+    "id": "file-real-0255",
     "userId": "user-vincianne.schoonbroodt@student.hech.be",
     "userName": "Vincianne SCHOONBROODT",
     "userEmail": "vincianne.schoonbroodt@student.hech.be",
@@ -17457,7 +18069,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0247",
+    "id": "file-real-0256",
     "userId": "user-vincianne.schoonbroodt@student.hech.be",
     "userName": "Vincianne SCHOONBROODT",
     "userEmail": "vincianne.schoonbroodt@student.hech.be",
@@ -17526,7 +18138,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0248",
+    "id": "file-real-0257",
     "userId": "user-vincianne.schoonbroodt@student.hech.be",
     "userName": "Vincianne SCHOONBROODT",
     "userEmail": "vincianne.schoonbroodt@student.hech.be",
@@ -17594,7 +18206,7 @@ export const INITIAL_REAL_FILES: SubmittedFile[] = [
     }
   },
   {
-    "id": "file-real-0249",
+    "id": "file-real-0258",
     "userId": "user-vincianne.schoonbroodt@student.hech.be",
     "userName": "Vincianne SCHOONBROODT",
     "userEmail": "vincianne.schoonbroodt@student.hech.be",
@@ -17702,6 +18314,17 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "userId": "user-adrienne.david@student.hech.be",
     "userName": "Adrienne David",
     "userEmail": "adrienne.david@student.hech.be",
+    "exerciseId": "exercice-05",
+    "exerciseTitle": "Atelier 5 : Défi — Créer une vidéo pour les réseaux sociaux",
+    "answer": "vidéo réseaux sociaux.mp4",
+    "fileUrl": "/travaux-etudiants/DAVID_Adrienne_Exercice_5_Defi_Creer_une_vide_2026-12-20.docx",
+    "submittedAt": "2026-12-20 14:00"
+  },
+  {
+    "id": "sub-real-0005",
+    "userId": "user-adrienne.david@student.hech.be",
+    "userName": "Adrienne David",
+    "userEmail": "adrienne.david@student.hech.be",
     "exerciseId": "exercice-06",
     "exerciseTitle": "Atelier 6 : Démarche itérative (Concevoir & tester un mini-jeu)",
     "answer": "Bonjour Monsieur Foguenne, \nVoici le lien vers mon Genially : https://view.genially.com/6b0de031e647841fdcb75498\nBonne fin de journée, \nAdrienne DAVID",
@@ -17709,7 +18332,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-30 14:00"
   },
   {
-    "id": "sub-real-0005",
+    "id": "sub-real-0006",
     "userId": "user-adrienne.david@student.hech.be",
     "userName": "Adrienne David",
     "userEmail": "adrienne.david@student.hech.be",
@@ -17720,7 +18343,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-12-17 14:00"
   },
   {
-    "id": "sub-real-0006",
+    "id": "sub-real-0007",
     "userId": "user-adrienne.david@student.hech.be",
     "userName": "Adrienne David",
     "userEmail": "adrienne.david@student.hech.be",
@@ -17731,7 +18354,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-12-09 14:00"
   },
   {
-    "id": "sub-real-0007",
+    "id": "sub-real-0008",
     "userId": "user-alexiane.collard@student.hech.be",
     "userName": "Alexiane Collard",
     "userEmail": "alexiane.collard@student.hech.be",
@@ -17742,7 +18365,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-04 14:00"
   },
   {
-    "id": "sub-real-0008",
+    "id": "sub-real-0009",
     "userId": "user-alexiane.collard@student.hech.be",
     "userName": "Alexiane Collard",
     "userEmail": "alexiane.collard@student.hech.be",
@@ -17753,7 +18376,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-04 14:00"
   },
   {
-    "id": "sub-real-0009",
+    "id": "sub-real-0010",
     "userId": "user-alexiane.collard@student.hech.be",
     "userName": "Alexiane Collard",
     "userEmail": "alexiane.collard@student.hech.be",
@@ -17764,7 +18387,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-23 14:00"
   },
   {
-    "id": "sub-real-0010",
+    "id": "sub-real-0011",
     "userId": "user-alexiane.collard@student.hech.be",
     "userName": "Alexiane Collard",
     "userEmail": "alexiane.collard@student.hech.be",
@@ -17775,7 +18398,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-11 14:00"
   },
   {
-    "id": "sub-real-0011",
+    "id": "sub-real-0012",
     "userId": "user-alexiane.collard@student.hech.be",
     "userName": "Alexiane Collard",
     "userEmail": "alexiane.collard@student.hech.be",
@@ -17786,7 +18409,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-11 14:00"
   },
   {
-    "id": "sub-real-0012",
+    "id": "sub-real-0013",
     "userId": "user-alexiane.collard@student.hech.be",
     "userName": "Alexiane Collard",
     "userEmail": "alexiane.collard@student.hech.be",
@@ -17797,7 +18420,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-11 14:00"
   },
   {
-    "id": "sub-real-0013",
+    "id": "sub-real-0014",
     "userId": "user-alexiane.collard@student.hech.be",
     "userName": "Alexiane Collard",
     "userEmail": "alexiane.collard@student.hech.be",
@@ -17808,7 +18431,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-11 14:00"
   },
   {
-    "id": "sub-real-0014",
+    "id": "sub-real-0015",
     "userId": "user-alexiane.collard@student.hech.be",
     "userName": "Alexiane Collard",
     "userEmail": "alexiane.collard@student.hech.be",
@@ -17819,7 +18442,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-24 14:00"
   },
   {
-    "id": "sub-real-0015",
+    "id": "sub-real-0016",
     "userId": "user-anita.langhor@student.hech.be",
     "userName": "Anita Langhor",
     "userEmail": "anita.langhor@student.hech.be",
@@ -17830,7 +18453,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-12-05 14:00"
   },
   {
-    "id": "sub-real-0016",
+    "id": "sub-real-0017",
     "userId": "user-anita.langhor@student.hech.be",
     "userName": "Anita Langhor",
     "userEmail": "anita.langhor@student.hech.be",
@@ -17841,7 +18464,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-12-05 14:00"
   },
   {
-    "id": "sub-real-0017",
+    "id": "sub-real-0018",
     "userId": "user-anita.langhor@student.hech.be",
     "userName": "Anita Langhor",
     "userEmail": "anita.langhor@student.hech.be",
@@ -17852,7 +18475,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-12-05 14:00"
   },
   {
-    "id": "sub-real-0018",
+    "id": "sub-real-0019",
     "userId": "user-anita.langhor@student.hech.be",
     "userName": "Anita Langhor",
     "userEmail": "anita.langhor@student.hech.be",
@@ -17863,7 +18486,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-23 14:00"
   },
   {
-    "id": "sub-real-0019",
+    "id": "sub-real-0020",
     "userId": "user-anita.langhor@student.hech.be",
     "userName": "Anita Langhor",
     "userEmail": "anita.langhor@student.hech.be",
@@ -17874,7 +18497,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-23 14:00"
   },
   {
-    "id": "sub-real-0020",
+    "id": "sub-real-0021",
     "userId": "user-anita.langhor@student.hech.be",
     "userName": "Anita Langhor",
     "userEmail": "anita.langhor@student.hech.be",
@@ -17885,7 +18508,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-28 14:00"
   },
   {
-    "id": "sub-real-0021",
+    "id": "sub-real-0022",
     "userId": "user-anita.langhor@student.hech.be",
     "userName": "Anita Langhor",
     "userEmail": "anita.langhor@student.hech.be",
@@ -17896,7 +18519,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-28 14:00"
   },
   {
-    "id": "sub-real-0022",
+    "id": "sub-real-0023",
     "userId": "user-anita.langhor@student.hech.be",
     "userName": "Anita Langhor",
     "userEmail": "anita.langhor@student.hech.be",
@@ -17907,7 +18530,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-28 14:00"
   },
   {
-    "id": "sub-real-0023",
+    "id": "sub-real-0024",
     "userId": "user-anita.langhor@student.hech.be",
     "userName": "Anita Langhor",
     "userEmail": "anita.langhor@student.hech.be",
@@ -17918,7 +18541,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-28 14:00"
   },
   {
-    "id": "sub-real-0024",
+    "id": "sub-real-0025",
     "userId": "user-audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "userEmail": "audrey.vanceulebroeck@student.hech.be",
@@ -17929,7 +18552,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-11 14:00"
   },
   {
-    "id": "sub-real-0025",
+    "id": "sub-real-0026",
     "userId": "user-audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "userEmail": "audrey.vanceulebroeck@student.hech.be",
@@ -17940,7 +18563,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-11 14:00"
   },
   {
-    "id": "sub-real-0026",
+    "id": "sub-real-0027",
     "userId": "user-audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "userEmail": "audrey.vanceulebroeck@student.hech.be",
@@ -17951,7 +18574,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-18 14:00"
   },
   {
-    "id": "sub-real-0027",
+    "id": "sub-real-0028",
     "userId": "user-audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "userEmail": "audrey.vanceulebroeck@student.hech.be",
@@ -17962,7 +18585,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-18 14:00"
   },
   {
-    "id": "sub-real-0028",
+    "id": "sub-real-0029",
     "userId": "user-audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "userEmail": "audrey.vanceulebroeck@student.hech.be",
@@ -17973,7 +18596,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-18 14:00"
   },
   {
-    "id": "sub-real-0029",
+    "id": "sub-real-0030",
     "userId": "user-audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "userEmail": "audrey.vanceulebroeck@student.hech.be",
@@ -17984,7 +18607,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-30 14:00"
   },
   {
-    "id": "sub-real-0030",
+    "id": "sub-real-0031",
     "userId": "user-audrey.vanceulebroeck@student.hech.be",
     "userName": "Audrey Van Ceulebroeck",
     "userEmail": "audrey.vanceulebroeck@student.hech.be",
@@ -17995,7 +18618,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-12-01 14:00"
   },
   {
-    "id": "sub-real-0031",
+    "id": "sub-real-0032",
     "userId": "user-aurelie.schreurs@student.hech.be",
     "userName": "Aurélie Schreurs",
     "userEmail": "aurelie.schreurs@student.hech.be",
@@ -18006,7 +18629,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0032",
+    "id": "sub-real-0033",
     "userId": "user-aurelie.schreurs@student.hech.be",
     "userName": "Aurélie Schreurs",
     "userEmail": "aurelie.schreurs@student.hech.be",
@@ -18017,7 +18640,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-24 14:00"
   },
   {
-    "id": "sub-real-0033",
+    "id": "sub-real-0034",
     "userId": "user-aurelie.schreurs@student.hech.be",
     "userName": "Aurélie Schreurs",
     "userEmail": "aurelie.schreurs@student.hech.be",
@@ -18028,7 +18651,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-20 14:00"
   },
   {
-    "id": "sub-real-0034",
+    "id": "sub-real-0035",
     "userId": "user-aurelie.schreurs@student.hech.be",
     "userName": "Aurélie Schreurs",
     "userEmail": "aurelie.schreurs@student.hech.be",
@@ -18039,7 +18662,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-14 14:00"
   },
   {
-    "id": "sub-real-0035",
+    "id": "sub-real-0036",
     "userId": "user-aurelie.schreurs@student.hech.be",
     "userName": "Aurélie Schreurs",
     "userEmail": "aurelie.schreurs@student.hech.be",
@@ -18050,7 +18673,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-06 14:00"
   },
   {
-    "id": "sub-real-0036",
+    "id": "sub-real-0037",
     "userId": "user-aurelie.schreurs@student.hech.be",
     "userName": "Aurélie Schreurs",
     "userEmail": "aurelie.schreurs@student.hech.be",
@@ -18061,7 +18684,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-20 14:00"
   },
   {
-    "id": "sub-real-0037",
+    "id": "sub-real-0038",
     "userId": "user-aurelie.schreurs@student.hech.be",
     "userName": "Aurélie Schreurs",
     "userEmail": "aurelie.schreurs@student.hech.be",
@@ -18072,7 +18695,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-24 14:00"
   },
   {
-    "id": "sub-real-0038",
+    "id": "sub-real-0039",
     "userId": "user-chloe.steckx@student.hech.be",
     "userName": "Chloé Steckx",
     "userEmail": "chloe.steckx@student.hech.be",
@@ -18083,7 +18706,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-21 14:00"
   },
   {
-    "id": "sub-real-0039",
+    "id": "sub-real-0040",
     "userId": "user-chloe.steckx@student.hech.be",
     "userName": "Chloé Steckx",
     "userEmail": "chloe.steckx@student.hech.be",
@@ -18094,7 +18717,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-01 14:00"
   },
   {
-    "id": "sub-real-0040",
+    "id": "sub-real-0041",
     "userId": "user-chloe.steckx@student.hech.be",
     "userName": "Chloé Steckx",
     "userEmail": "chloe.steckx@student.hech.be",
@@ -18105,7 +18728,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-12 14:00"
   },
   {
-    "id": "sub-real-0041",
+    "id": "sub-real-0042",
     "userId": "user-chloe.steckx@student.hech.be",
     "userName": "Chloé Steckx",
     "userEmail": "chloe.steckx@student.hech.be",
@@ -18116,7 +18739,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-12 14:00"
   },
   {
-    "id": "sub-real-0042",
+    "id": "sub-real-0043",
     "userId": "user-chloe.steckx@student.hech.be",
     "userName": "Chloé Steckx",
     "userEmail": "chloe.steckx@student.hech.be",
@@ -18127,7 +18750,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-21 14:00"
   },
   {
-    "id": "sub-real-0043",
+    "id": "sub-real-0044",
     "userId": "user-chloe.steckx@student.hech.be",
     "userName": "Chloé Steckx",
     "userEmail": "chloe.steckx@student.hech.be",
@@ -18138,7 +18761,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-07 14:00"
   },
   {
-    "id": "sub-real-0044",
+    "id": "sub-real-0045",
     "userId": "user-chloe.steckx@student.hech.be",
     "userName": "Chloé Steckx",
     "userEmail": "chloe.steckx@student.hech.be",
@@ -18149,7 +18772,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-09 14:00"
   },
   {
-    "id": "sub-real-0045",
+    "id": "sub-real-0046",
     "userId": "user-chloe.steckx@student.hech.be",
     "userName": "Chloé Steckx",
     "userEmail": "chloe.steckx@student.hech.be",
@@ -18160,7 +18783,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-09 14:00"
   },
   {
-    "id": "sub-real-0046",
+    "id": "sub-real-0047",
     "userId": "user-chloe.steckx@student.hech.be",
     "userName": "Chloé Steckx",
     "userEmail": "chloe.steckx@student.hech.be",
@@ -18171,7 +18794,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-12-02 14:00"
   },
   {
-    "id": "sub-real-0047",
+    "id": "sub-real-0048",
     "userId": "user-ctp.truong@student.hech.be",
     "userName": "Thien Truong",
     "userEmail": "ctp.truong@student.hech.be",
@@ -18182,7 +18805,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0048",
+    "id": "sub-real-0049",
     "userId": "user-ctp.truong@student.hech.be",
     "userName": "Thien Truong",
     "userEmail": "ctp.truong@student.hech.be",
@@ -18193,7 +18816,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-08 14:00"
   },
   {
-    "id": "sub-real-0049",
+    "id": "sub-real-0050",
     "userId": "user-ctp.truong@student.hech.be",
     "userName": "Thien Truong",
     "userEmail": "ctp.truong@student.hech.be",
@@ -18204,7 +18827,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-07 14:00"
   },
   {
-    "id": "sub-real-0050",
+    "id": "sub-real-0051",
     "userId": "user-ctp.truong@student.hech.be",
     "userName": "Thien Truong",
     "userEmail": "ctp.truong@student.hech.be",
@@ -18215,7 +18838,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-17 14:00"
   },
   {
-    "id": "sub-real-0051",
+    "id": "sub-real-0052",
     "userId": "user-ctp.truong@student.hech.be",
     "userName": "Thien Truong",
     "userEmail": "ctp.truong@student.hech.be",
@@ -18226,7 +18849,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-20 14:00"
   },
   {
-    "id": "sub-real-0052",
+    "id": "sub-real-0053",
     "userId": "user-ctp.truong@student.hech.be",
     "userName": "Thien Truong",
     "userEmail": "ctp.truong@student.hech.be",
@@ -18237,7 +18860,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-20 14:00"
   },
   {
-    "id": "sub-real-0053",
+    "id": "sub-real-0054",
     "userId": "user-ctp.truong@student.hech.be",
     "userName": "Thien Truong",
     "userEmail": "ctp.truong@student.hech.be",
@@ -18248,7 +18871,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-20 14:00"
   },
   {
-    "id": "sub-real-0054",
+    "id": "sub-real-0055",
     "userId": "user-ctp.truong@student.hech.be",
     "userName": "Thien Truong",
     "userEmail": "ctp.truong@student.hech.be",
@@ -18259,7 +18882,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-12-17 14:00"
   },
   {
-    "id": "sub-real-0055",
+    "id": "sub-real-0056",
     "userId": "user-dalia.smaali@student.hech.be",
     "userName": "Dalia Smaali",
     "userEmail": "dalia.smaali@student.hech.be",
@@ -18270,7 +18893,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-04 14:00"
   },
   {
-    "id": "sub-real-0056",
+    "id": "sub-real-0057",
     "userId": "user-dalia.smaali@student.hech.be",
     "userName": "Dalia Smaali",
     "userEmail": "dalia.smaali@student.hech.be",
@@ -18281,7 +18904,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-11 14:00"
   },
   {
-    "id": "sub-real-0057",
+    "id": "sub-real-0058",
     "userId": "user-dalia.smaali@student.hech.be",
     "userName": "Dalia Smaali",
     "userEmail": "dalia.smaali@student.hech.be",
@@ -18292,7 +18915,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-15 14:00"
   },
   {
-    "id": "sub-real-0058",
+    "id": "sub-real-0059",
     "userId": "user-dalia.smaali@student.hech.be",
     "userName": "Dalia Smaali",
     "userEmail": "dalia.smaali@student.hech.be",
@@ -18303,7 +18926,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-15 14:00"
   },
   {
-    "id": "sub-real-0059",
+    "id": "sub-real-0060",
     "userId": "user-dalia.smaali@student.hech.be",
     "userName": "Dalia Smaali",
     "userEmail": "dalia.smaali@student.hech.be",
@@ -18314,7 +18937,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-10 14:00"
   },
   {
-    "id": "sub-real-0060",
+    "id": "sub-real-0061",
     "userId": "user-dalia.smaali@student.hech.be",
     "userName": "Dalia Smaali",
     "userEmail": "dalia.smaali@student.hech.be",
@@ -18325,7 +18948,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-09 14:00"
   },
   {
-    "id": "sub-real-0061",
+    "id": "sub-real-0062",
     "userId": "user-dalia.smaali@student.hech.be",
     "userName": "Dalia Smaali",
     "userEmail": "dalia.smaali@student.hech.be",
@@ -18336,7 +18959,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-09 14:00"
   },
   {
-    "id": "sub-real-0062",
+    "id": "sub-real-0063",
     "userId": "user-dalia.smaali@student.hech.be",
     "userName": "Dalia Smaali",
     "userEmail": "dalia.smaali@student.hech.be",
@@ -18347,7 +18970,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-12-02 14:00"
   },
   {
-    "id": "sub-real-0063",
+    "id": "sub-real-0064",
     "userId": "user-daphne.depuis@gmail.com",
     "userName": "Daphné Depuis",
     "userEmail": "daphne.depuis@gmail.com",
@@ -18358,7 +18981,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-06 14:00"
   },
   {
-    "id": "sub-real-0064",
+    "id": "sub-real-0065",
     "userId": "user-daphne.depuis@gmail.com",
     "userName": "Daphné Depuis",
     "userEmail": "daphne.depuis@gmail.com",
@@ -18369,7 +18992,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-06 14:00"
   },
   {
-    "id": "sub-real-0065",
+    "id": "sub-real-0066",
     "userId": "user-daphne.depuis@gmail.com",
     "userName": "Daphné Depuis",
     "userEmail": "daphne.depuis@gmail.com",
@@ -18380,7 +19003,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-07 14:00"
   },
   {
-    "id": "sub-real-0066",
+    "id": "sub-real-0067",
     "userId": "user-daphne.depuis@gmail.com",
     "userName": "Daphné Depuis",
     "userEmail": "daphne.depuis@gmail.com",
@@ -18391,7 +19014,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-13 14:00"
   },
   {
-    "id": "sub-real-0067",
+    "id": "sub-real-0068",
     "userId": "user-daphne.depuis@gmail.com",
     "userName": "Daphné Depuis",
     "userEmail": "daphne.depuis@gmail.com",
@@ -18402,7 +19025,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-19 14:00"
   },
   {
-    "id": "sub-real-0068",
+    "id": "sub-real-0069",
     "userId": "user-daphne.depuis@gmail.com",
     "userName": "Daphné Depuis",
     "userEmail": "daphne.depuis@gmail.com",
@@ -18413,7 +19036,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-12-18 14:00"
   },
   {
-    "id": "sub-real-0069",
+    "id": "sub-real-0070",
     "userId": "user-e141977@student.hech.be",
     "userName": "Stephanie Mülverstedt",
     "userEmail": "e141977@student.hech.be",
@@ -18424,7 +19047,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-02 14:00"
   },
   {
-    "id": "sub-real-0070",
+    "id": "sub-real-0071",
     "userId": "user-e141977@student.hech.be",
     "userName": "Stephanie Mülverstedt",
     "userEmail": "e141977@student.hech.be",
@@ -18435,7 +19058,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-02 14:00"
   },
   {
-    "id": "sub-real-0071",
+    "id": "sub-real-0072",
     "userId": "user-e141977@student.hech.be",
     "userName": "Stephanie Mülverstedt",
     "userEmail": "e141977@student.hech.be",
@@ -18446,7 +19069,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-07 14:00"
   },
   {
-    "id": "sub-real-0072",
+    "id": "sub-real-0073",
     "userId": "user-e141977@student.hech.be",
     "userName": "Stephanie Mülverstedt",
     "userEmail": "e141977@student.hech.be",
@@ -18457,7 +19080,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-12 14:00"
   },
   {
-    "id": "sub-real-0073",
+    "id": "sub-real-0074",
     "userId": "user-e141977@student.hech.be",
     "userName": "Stephanie Mülverstedt",
     "userEmail": "e141977@student.hech.be",
@@ -18468,7 +19091,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-04 14:00"
   },
   {
-    "id": "sub-real-0074",
+    "id": "sub-real-0075",
     "userId": "user-e141977@student.hech.be",
     "userName": "Stephanie Mülverstedt",
     "userEmail": "e141977@student.hech.be",
@@ -18479,7 +19102,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-13 14:00"
   },
   {
-    "id": "sub-real-0075",
+    "id": "sub-real-0076",
     "userId": "user-e141977@student.hech.be",
     "userName": "Stephanie Mülverstedt",
     "userEmail": "e141977@student.hech.be",
@@ -18490,7 +19113,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-12-13 14:00"
   },
   {
-    "id": "sub-real-0076",
+    "id": "sub-real-0077",
     "userId": "user-e141977@student.hech.be",
     "userName": "Stephanie Mülverstedt",
     "userEmail": "e141977@student.hech.be",
@@ -18501,7 +19124,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-12-18 14:00"
   },
   {
-    "id": "sub-real-0077",
+    "id": "sub-real-0078",
     "userId": "user-e142155@student.hech.be",
     "userName": "Maude Pierre",
     "userEmail": "e142155@student.hech.be",
@@ -18512,7 +19135,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-19 14:00"
   },
   {
-    "id": "sub-real-0078",
+    "id": "sub-real-0079",
     "userId": "user-e142155@student.hech.be",
     "userName": "Maude Pierre",
     "userEmail": "e142155@student.hech.be",
@@ -18523,7 +19146,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-19 14:00"
   },
   {
-    "id": "sub-real-0079",
+    "id": "sub-real-0080",
     "userId": "user-e142155@student.hech.be",
     "userName": "Maude Pierre",
     "userEmail": "e142155@student.hech.be",
@@ -18534,7 +19157,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-19 14:00"
   },
   {
-    "id": "sub-real-0080",
+    "id": "sub-real-0081",
     "userId": "user-e142155@student.hech.be",
     "userName": "Maude Pierre",
     "userEmail": "e142155@student.hech.be",
@@ -18545,7 +19168,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-19 14:00"
   },
   {
-    "id": "sub-real-0081",
+    "id": "sub-real-0082",
     "userId": "user-e142155@student.hech.be",
     "userName": "Maude Pierre",
     "userEmail": "e142155@student.hech.be",
@@ -18556,7 +19179,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-19 14:00"
   },
   {
-    "id": "sub-real-0082",
+    "id": "sub-real-0083",
     "userId": "user-e142155@student.hech.be",
     "userName": "Maude Pierre",
     "userEmail": "e142155@student.hech.be",
@@ -18567,7 +19190,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-13 14:00"
   },
   {
-    "id": "sub-real-0083",
+    "id": "sub-real-0084",
     "userId": "user-e142155@student.hech.be",
     "userName": "Maude Pierre",
     "userEmail": "e142155@student.hech.be",
@@ -18578,7 +19201,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-13 14:00"
   },
   {
-    "id": "sub-real-0084",
+    "id": "sub-real-0085",
     "userId": "user-e142155@student.hech.be",
     "userName": "Maude Pierre",
     "userEmail": "e142155@student.hech.be",
@@ -18589,7 +19212,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-12-17 14:00"
   },
   {
-    "id": "sub-real-0085",
+    "id": "sub-real-0086",
     "userId": "user-e142155@student.hech.be",
     "userName": "Maude Pierre",
     "userEmail": "e142155@student.hech.be",
@@ -18600,7 +19223,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-12-18 14:00"
   },
   {
-    "id": "sub-real-0086",
+    "id": "sub-real-0087",
     "userId": "user-e142655@student.hech.be",
     "userName": "Marielle Van Dijk",
     "userEmail": "e142655@student.hech.be",
@@ -18611,7 +19234,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-01 14:00"
   },
   {
-    "id": "sub-real-0087",
+    "id": "sub-real-0088",
     "userId": "user-e142655@student.hech.be",
     "userName": "Marielle Van Dijk",
     "userEmail": "e142655@student.hech.be",
@@ -18622,7 +19245,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-21 14:00"
   },
   {
-    "id": "sub-real-0088",
+    "id": "sub-real-0089",
     "userId": "user-e142655@student.hech.be",
     "userName": "Marielle Van Dijk",
     "userEmail": "e142655@student.hech.be",
@@ -18633,7 +19256,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-07 14:00"
   },
   {
-    "id": "sub-real-0089",
+    "id": "sub-real-0090",
     "userId": "user-e142655@student.hech.be",
     "userName": "Marielle Van Dijk",
     "userEmail": "e142655@student.hech.be",
@@ -18644,7 +19267,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-07 14:00"
   },
   {
-    "id": "sub-real-0090",
+    "id": "sub-real-0091",
     "userId": "user-e142655@student.hech.be",
     "userName": "Marielle Van Dijk",
     "userEmail": "e142655@student.hech.be",
@@ -18655,7 +19278,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-19 14:00"
   },
   {
-    "id": "sub-real-0091",
+    "id": "sub-real-0092",
     "userId": "user-e142655@student.hech.be",
     "userName": "Marielle Van Dijk",
     "userEmail": "e142655@student.hech.be",
@@ -18666,7 +19289,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-21 14:00"
   },
   {
-    "id": "sub-real-0092",
+    "id": "sub-real-0093",
     "userId": "user-e142655@student.hech.be",
     "userName": "Marielle Van Dijk",
     "userEmail": "e142655@student.hech.be",
@@ -18677,7 +19300,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-06 14:00"
   },
   {
-    "id": "sub-real-0093",
+    "id": "sub-real-0094",
     "userId": "user-e142655@student.hech.be",
     "userName": "Marielle Van Dijk",
     "userEmail": "e142655@student.hech.be",
@@ -18688,7 +19311,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-21 14:00"
   },
   {
-    "id": "sub-real-0094",
+    "id": "sub-real-0095",
     "userId": "user-e161029@student.hech.be",
     "userName": "Jordan Casamento",
     "userEmail": "e161029@student.hech.be",
@@ -18699,7 +19322,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0095",
+    "id": "sub-real-0096",
     "userId": "user-e161029@student.hech.be",
     "userName": "Jordan Casamento",
     "userEmail": "e161029@student.hech.be",
@@ -18710,7 +19333,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0096",
+    "id": "sub-real-0097",
     "userId": "user-e161029@student.hech.be",
     "userName": "Jordan Casamento",
     "userEmail": "e161029@student.hech.be",
@@ -18721,7 +19344,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0097",
+    "id": "sub-real-0098",
     "userId": "user-e161029@student.hech.be",
     "userName": "Jordan Casamento",
     "userEmail": "e161029@student.hech.be",
@@ -18732,7 +19355,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-19 14:00"
   },
   {
-    "id": "sub-real-0098",
+    "id": "sub-real-0099",
     "userId": "user-e161029@student.hech.be",
     "userName": "Jordan Casamento",
     "userEmail": "e161029@student.hech.be",
@@ -18743,7 +19366,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-22 14:00"
   },
   {
-    "id": "sub-real-0099",
+    "id": "sub-real-0100",
     "userId": "user-e161029@student.hech.be",
     "userName": "Jordan Casamento",
     "userEmail": "e161029@student.hech.be",
@@ -18754,7 +19377,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-12-17 14:00"
   },
   {
-    "id": "sub-real-0100",
+    "id": "sub-real-0101",
     "userId": "user-e2301877@student.hech.be",
     "userName": "Amélie Sarlet",
     "userEmail": "e2301877@student.hech.be",
@@ -18765,7 +19388,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0101",
+    "id": "sub-real-0102",
     "userId": "user-e2301877@student.hech.be",
     "userName": "Amélie Sarlet",
     "userEmail": "e2301877@student.hech.be",
@@ -18776,7 +19399,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0102",
+    "id": "sub-real-0103",
     "userId": "user-e2301877@student.hech.be",
     "userName": "Amélie Sarlet",
     "userEmail": "e2301877@student.hech.be",
@@ -18787,7 +19410,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-04 14:00"
   },
   {
-    "id": "sub-real-0103",
+    "id": "sub-real-0104",
     "userId": "user-e2301877@student.hech.be",
     "userName": "Amélie Sarlet",
     "userEmail": "e2301877@student.hech.be",
@@ -18798,7 +19421,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-14 14:00"
   },
   {
-    "id": "sub-real-0104",
+    "id": "sub-real-0105",
     "userId": "user-e2301877@student.hech.be",
     "userName": "Amélie Sarlet",
     "userEmail": "e2301877@student.hech.be",
@@ -18809,7 +19432,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-12 14:00"
   },
   {
-    "id": "sub-real-0105",
+    "id": "sub-real-0106",
     "userId": "user-e2301877@student.hech.be",
     "userName": "Amélie Sarlet",
     "userEmail": "e2301877@student.hech.be",
@@ -18820,7 +19443,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-21 14:00"
   },
   {
-    "id": "sub-real-0106",
+    "id": "sub-real-0107",
     "userId": "user-e2301877@student.hech.be",
     "userName": "Amélie Sarlet",
     "userEmail": "e2301877@student.hech.be",
@@ -18831,7 +19454,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-12-08 14:00"
   },
   {
-    "id": "sub-real-0107",
+    "id": "sub-real-0108",
     "userId": "user-e2301886@student.hech.be",
     "userName": "Emma DI MASCIA",
     "userEmail": "e2301886@student.hech.be",
@@ -18842,7 +19465,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0108",
+    "id": "sub-real-0109",
     "userId": "user-e2301886@student.hech.be",
     "userName": "Emma DI MASCIA",
     "userEmail": "e2301886@student.hech.be",
@@ -18853,7 +19476,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0109",
+    "id": "sub-real-0110",
     "userId": "user-e2301886@student.hech.be",
     "userName": "Emma DI MASCIA",
     "userEmail": "e2301886@student.hech.be",
@@ -18864,7 +19487,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-06 14:00"
   },
   {
-    "id": "sub-real-0110",
+    "id": "sub-real-0111",
     "userId": "user-e2301886@student.hech.be",
     "userName": "Emma DI MASCIA",
     "userEmail": "e2301886@student.hech.be",
@@ -18875,7 +19498,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-12 14:00"
   },
   {
-    "id": "sub-real-0111",
+    "id": "sub-real-0112",
     "userId": "user-e2301886@student.hech.be",
     "userName": "Emma DI MASCIA",
     "userEmail": "e2301886@student.hech.be",
@@ -18886,7 +19509,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-12 14:00"
   },
   {
-    "id": "sub-real-0112",
+    "id": "sub-real-0113",
     "userId": "user-e2301886@student.hech.be",
     "userName": "Emma DI MASCIA",
     "userEmail": "e2301886@student.hech.be",
@@ -18897,7 +19520,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-22 14:00"
   },
   {
-    "id": "sub-real-0113",
+    "id": "sub-real-0114",
     "userId": "user-e2301886@student.hech.be",
     "userName": "Emma DI MASCIA",
     "userEmail": "e2301886@student.hech.be",
@@ -18908,7 +19531,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-27 14:00"
   },
   {
-    "id": "sub-real-0114",
+    "id": "sub-real-0115",
     "userId": "user-e2303712@student.hech.be",
     "userName": "Michael Jamar",
     "userEmail": "e2303712@student.hech.be",
@@ -18919,7 +19542,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0115",
+    "id": "sub-real-0116",
     "userId": "user-e2303712@student.hech.be",
     "userName": "Michael Jamar",
     "userEmail": "e2303712@student.hech.be",
@@ -18930,7 +19553,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0116",
+    "id": "sub-real-0117",
     "userId": "user-e2303712@student.hech.be",
     "userName": "Michael Jamar",
     "userEmail": "e2303712@student.hech.be",
@@ -18941,7 +19564,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-18 14:00"
   },
   {
-    "id": "sub-real-0117",
+    "id": "sub-real-0118",
     "userId": "user-e2303712@student.hech.be",
     "userName": "Michael Jamar",
     "userEmail": "e2303712@student.hech.be",
@@ -18952,7 +19575,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-23 14:00"
   },
   {
-    "id": "sub-real-0118",
+    "id": "sub-real-0119",
     "userId": "user-e2303712@student.hech.be",
     "userName": "Michael Jamar",
     "userEmail": "e2303712@student.hech.be",
@@ -18963,7 +19586,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-18 14:00"
   },
   {
-    "id": "sub-real-0119",
+    "id": "sub-real-0120",
     "userId": "user-e2303712@student.hech.be",
     "userName": "Michael Jamar",
     "userEmail": "e2303712@student.hech.be",
@@ -18974,7 +19597,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-12-10 14:00"
   },
   {
-    "id": "sub-real-0120",
+    "id": "sub-real-0121",
     "userId": "user-e2305392@student.hech.be",
     "userName": "Amadou Bamba Traoré",
     "userEmail": "e2305392@student.hech.be",
@@ -18985,7 +19608,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-01 14:00"
   },
   {
-    "id": "sub-real-0121",
+    "id": "sub-real-0122",
     "userId": "user-e2305392@student.hech.be",
     "userName": "Amadou Bamba Traoré",
     "userEmail": "e2305392@student.hech.be",
@@ -18996,7 +19619,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-01 14:00"
   },
   {
-    "id": "sub-real-0122",
+    "id": "sub-real-0123",
     "userId": "user-e2305392@student.hech.be",
     "userName": "Amadou Bamba Traoré",
     "userEmail": "e2305392@student.hech.be",
@@ -19007,7 +19630,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-01 14:00"
   },
   {
-    "id": "sub-real-0123",
+    "id": "sub-real-0124",
     "userId": "user-e2305392@student.hech.be",
     "userName": "Amadou Bamba Traoré",
     "userEmail": "e2305392@student.hech.be",
@@ -19018,7 +19641,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-20 14:00"
   },
   {
-    "id": "sub-real-0124",
+    "id": "sub-real-0125",
     "userId": "user-e2305392@student.hech.be",
     "userName": "Amadou Bamba Traoré",
     "userEmail": "e2305392@student.hech.be",
@@ -19029,7 +19652,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-06 14:00"
   },
   {
-    "id": "sub-real-0125",
+    "id": "sub-real-0126",
     "userId": "user-e2305392@student.hech.be",
     "userName": "Amadou Bamba Traoré",
     "userEmail": "e2305392@student.hech.be",
@@ -19040,7 +19663,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-07 14:00"
   },
   {
-    "id": "sub-real-0126",
+    "id": "sub-real-0127",
     "userId": "user-e2305392@student.hech.be",
     "userName": "Amadou Bamba Traoré",
     "userEmail": "e2305392@student.hech.be",
@@ -19051,7 +19674,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-23 14:00"
   },
   {
-    "id": "sub-real-0127",
+    "id": "sub-real-0128",
     "userId": "user-e2305392@student.hech.be",
     "userName": "Amadou Bamba Traoré",
     "userEmail": "e2305392@student.hech.be",
@@ -19062,7 +19685,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-12-02 14:00"
   },
   {
-    "id": "sub-real-0128",
+    "id": "sub-real-0129",
     "userId": "user-e2306390@student.hech.be",
     "userName": "Florence D’Archambeau",
     "userEmail": "e2306390@student.hech.be",
@@ -19073,7 +19696,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-05 14:00"
   },
   {
-    "id": "sub-real-0129",
+    "id": "sub-real-0130",
     "userId": "user-e2306390@student.hech.be",
     "userName": "Florence D’Archambeau",
     "userEmail": "e2306390@student.hech.be",
@@ -19084,7 +19707,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-05 14:00"
   },
   {
-    "id": "sub-real-0130",
+    "id": "sub-real-0131",
     "userId": "user-e2306390@student.hech.be",
     "userName": "Florence D’Archambeau",
     "userEmail": "e2306390@student.hech.be",
@@ -19095,7 +19718,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-15 14:00"
   },
   {
-    "id": "sub-real-0131",
+    "id": "sub-real-0132",
     "userId": "user-e2306390@student.hech.be",
     "userName": "Florence D’Archambeau",
     "userEmail": "e2306390@student.hech.be",
@@ -19106,7 +19729,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-15 14:00"
   },
   {
-    "id": "sub-real-0132",
+    "id": "sub-real-0133",
     "userId": "user-e2306390@student.hech.be",
     "userName": "Florence D’Archambeau",
     "userEmail": "e2306390@student.hech.be",
@@ -19117,7 +19740,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-24 14:00"
   },
   {
-    "id": "sub-real-0133",
+    "id": "sub-real-0134",
     "userId": "user-e2306390@student.hech.be",
     "userName": "Florence D’Archambeau",
     "userEmail": "e2306390@student.hech.be",
@@ -19128,7 +19751,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-16 14:00"
   },
   {
-    "id": "sub-real-0134",
+    "id": "sub-real-0135",
     "userId": "user-e2306390@student.hech.be",
     "userName": "Florence D’Archambeau",
     "userEmail": "e2306390@student.hech.be",
@@ -19139,7 +19762,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-16 14:00"
   },
   {
-    "id": "sub-real-0135",
+    "id": "sub-real-0136",
     "userId": "user-e2306390@student.hech.be",
     "userName": "Florence D’Archambeau",
     "userEmail": "e2306390@student.hech.be",
@@ -19150,7 +19773,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-25 14:00"
   },
   {
-    "id": "sub-real-0136",
+    "id": "sub-real-0137",
     "userId": "user-e2306513@student.hech.be",
     "userName": "Sara Cheng",
     "userEmail": "e2306513@student.hech.be",
@@ -19161,7 +19784,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-14 14:00"
   },
   {
-    "id": "sub-real-0137",
+    "id": "sub-real-0138",
     "userId": "user-e2306513@student.hech.be",
     "userName": "Sara Cheng",
     "userEmail": "e2306513@student.hech.be",
@@ -19172,7 +19795,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-14 14:00"
   },
   {
-    "id": "sub-real-0138",
+    "id": "sub-real-0139",
     "userId": "user-e2306513@student.hech.be",
     "userName": "Sara Cheng",
     "userEmail": "e2306513@student.hech.be",
@@ -19183,7 +19806,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-14 14:00"
   },
   {
-    "id": "sub-real-0139",
+    "id": "sub-real-0140",
     "userId": "user-e2306513@student.hech.be",
     "userName": "Sara Cheng",
     "userEmail": "e2306513@student.hech.be",
@@ -19194,7 +19817,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-19 14:00"
   },
   {
-    "id": "sub-real-0140",
+    "id": "sub-real-0141",
     "userId": "user-e2306513@student.hech.be",
     "userName": "Sara Cheng",
     "userEmail": "e2306513@student.hech.be",
@@ -19205,7 +19828,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-19 14:00"
   },
   {
-    "id": "sub-real-0141",
+    "id": "sub-real-0142",
     "userId": "user-e2306513@student.hech.be",
     "userName": "Sara Cheng",
     "userEmail": "e2306513@student.hech.be",
@@ -19216,7 +19839,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-19 14:00"
   },
   {
-    "id": "sub-real-0142",
+    "id": "sub-real-0143",
     "userId": "user-e2306513@student.hech.be",
     "userName": "Sara Cheng",
     "userEmail": "e2306513@student.hech.be",
@@ -19227,7 +19850,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-19 14:00"
   },
   {
-    "id": "sub-real-0143",
+    "id": "sub-real-0144",
     "userId": "user-e2306513@student.hech.be",
     "userName": "Sara Cheng",
     "userEmail": "e2306513@student.hech.be",
@@ -19238,7 +19861,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-23 14:00"
   },
   {
-    "id": "sub-real-0144",
+    "id": "sub-real-0145",
     "userId": "user-e2505429@student.hech.be",
     "userName": "Juliette Renard",
     "userEmail": "e2505429@student.hech.be",
@@ -19249,7 +19872,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-01 14:00"
   },
   {
-    "id": "sub-real-0145",
+    "id": "sub-real-0146",
     "userId": "user-e2505429@student.hech.be",
     "userName": "Juliette Renard",
     "userEmail": "e2505429@student.hech.be",
@@ -19260,7 +19883,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-13 14:00"
   },
   {
-    "id": "sub-real-0146",
+    "id": "sub-real-0147",
     "userId": "user-e2505429@student.hech.be",
     "userName": "Juliette Renard",
     "userEmail": "e2505429@student.hech.be",
@@ -19271,7 +19894,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-04 14:00"
   },
   {
-    "id": "sub-real-0147",
+    "id": "sub-real-0148",
     "userId": "user-e2505429@student.hech.be",
     "userName": "Juliette Renard",
     "userEmail": "e2505429@student.hech.be",
@@ -19282,7 +19905,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-04 14:00"
   },
   {
-    "id": "sub-real-0148",
+    "id": "sub-real-0149",
     "userId": "user-e2505429@student.hech.be",
     "userName": "Juliette Renard",
     "userEmail": "e2505429@student.hech.be",
@@ -19293,7 +19916,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-04 14:00"
   },
   {
-    "id": "sub-real-0149",
+    "id": "sub-real-0150",
     "userId": "user-e2505429@student.hech.be",
     "userName": "Juliette Renard",
     "userEmail": "e2505429@student.hech.be",
@@ -19304,7 +19927,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-16 14:00"
   },
   {
-    "id": "sub-real-0150",
+    "id": "sub-real-0151",
     "userId": "user-e2505429@student.hech.be",
     "userName": "Juliette Renard",
     "userEmail": "e2505429@student.hech.be",
@@ -19315,7 +19938,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-05 14:00"
   },
   {
-    "id": "sub-real-0151",
+    "id": "sub-real-0152",
     "userId": "user-e2505429@student.hech.be",
     "userName": "Juliette Renard",
     "userEmail": "e2505429@student.hech.be",
@@ -19326,7 +19949,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-26 14:00"
   },
   {
-    "id": "sub-real-0152",
+    "id": "sub-real-0153",
     "userId": "user-e2604966@student.hech.be",
     "userName": "Nathalie D'accardo",
     "userEmail": "e2604966@student.hech.be",
@@ -19337,7 +19960,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0153",
+    "id": "sub-real-0154",
     "userId": "user-e2604966@student.hech.be",
     "userName": "Nathalie D'accardo",
     "userEmail": "e2604966@student.hech.be",
@@ -19348,7 +19971,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0154",
+    "id": "sub-real-0155",
     "userId": "user-e2604966@student.hech.be",
     "userName": "Nathalie D'accardo",
     "userEmail": "e2604966@student.hech.be",
@@ -19359,7 +19982,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-19 14:00"
   },
   {
-    "id": "sub-real-0155",
+    "id": "sub-real-0156",
     "userId": "user-e2604966@student.hech.be",
     "userName": "Nathalie D'accardo",
     "userEmail": "e2604966@student.hech.be",
@@ -19370,7 +19993,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-10 14:00"
   },
   {
-    "id": "sub-real-0156",
+    "id": "sub-real-0157",
     "userId": "user-e2604966@student.hech.be",
     "userName": "Nathalie D'accardo",
     "userEmail": "e2604966@student.hech.be",
@@ -19381,7 +20004,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-14 14:00"
   },
   {
-    "id": "sub-real-0157",
+    "id": "sub-real-0158",
     "userId": "user-e2604966@student.hech.be",
     "userName": "Nathalie D'accardo",
     "userEmail": "e2604966@student.hech.be",
@@ -19392,7 +20015,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-06 14:00"
   },
   {
-    "id": "sub-real-0158",
+    "id": "sub-real-0159",
     "userId": "user-e2604966@student.hech.be",
     "userName": "Nathalie D'accardo",
     "userEmail": "e2604966@student.hech.be",
@@ -19403,7 +20026,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-22 14:00"
   },
   {
-    "id": "sub-real-0159",
+    "id": "sub-real-0160",
     "userId": "user-e2604966@student.hech.be",
     "userName": "Nathalie D'accardo",
     "userEmail": "e2604966@student.hech.be",
@@ -19414,7 +20037,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-19 14:00"
   },
   {
-    "id": "sub-real-0160",
+    "id": "sub-real-0161",
     "userId": "user-g.vromen@student.hech.be",
     "userName": "Gérard Vromen",
     "userEmail": "g.vromen@student.hech.be",
@@ -19425,7 +20048,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-02 14:00"
   },
   {
-    "id": "sub-real-0161",
+    "id": "sub-real-0162",
     "userId": "user-g.vromen@student.hech.be",
     "userName": "Gérard Vromen",
     "userEmail": "g.vromen@student.hech.be",
@@ -19436,7 +20059,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-22 14:00"
   },
   {
-    "id": "sub-real-0162",
+    "id": "sub-real-0163",
     "userId": "user-g.vromen@student.hech.be",
     "userName": "Gérard Vromen",
     "userEmail": "g.vromen@student.hech.be",
@@ -19447,7 +20070,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-22 14:00"
   },
   {
-    "id": "sub-real-0163",
+    "id": "sub-real-0164",
     "userId": "user-g.vromen@student.hech.be",
     "userName": "Gérard Vromen",
     "userEmail": "g.vromen@student.hech.be",
@@ -19458,7 +20081,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-22 14:00"
   },
   {
-    "id": "sub-real-0164",
+    "id": "sub-real-0165",
     "userId": "user-g.vromen@student.hech.be",
     "userName": "Gérard Vromen",
     "userEmail": "g.vromen@student.hech.be",
@@ -19469,7 +20092,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-30 14:00"
   },
   {
-    "id": "sub-real-0165",
+    "id": "sub-real-0166",
     "userId": "user-g.vromen@student.hech.be",
     "userName": "Gérard Vromen",
     "userEmail": "g.vromen@student.hech.be",
@@ -19480,7 +20103,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-22 14:00"
   },
   {
-    "id": "sub-real-0166",
+    "id": "sub-real-0167",
     "userId": "user-g.vromen@student.hech.be",
     "userName": "Gérard Vromen",
     "userEmail": "g.vromen@student.hech.be",
@@ -19491,7 +20114,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-30 14:00"
   },
   {
-    "id": "sub-real-0167",
+    "id": "sub-real-0168",
     "userId": "user-g.vromen@student.hech.be",
     "userName": "Gérard Vromen",
     "userEmail": "g.vromen@student.hech.be",
@@ -19502,7 +20125,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-05 14:00"
   },
   {
-    "id": "sub-real-0168",
+    "id": "sub-real-0169",
     "userId": "user-g.vromen@student.hech.be",
     "userName": "Gérard Vromen",
     "userEmail": "g.vromen@student.hech.be",
@@ -19513,7 +20136,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-12-02 14:00"
   },
   {
-    "id": "sub-real-0169",
+    "id": "sub-real-0170",
     "userId": "user-hockers.caroline@outlook.com",
     "userName": "Caroline Hockers",
     "userEmail": "hockers.caroline@outlook.com",
@@ -19524,7 +20147,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0170",
+    "id": "sub-real-0171",
     "userId": "user-hockers.caroline@outlook.com",
     "userName": "Caroline Hockers",
     "userEmail": "hockers.caroline@outlook.com",
@@ -19535,7 +20158,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0171",
+    "id": "sub-real-0172",
     "userId": "user-hockers.caroline@outlook.com",
     "userName": "Caroline Hockers",
     "userEmail": "hockers.caroline@outlook.com",
@@ -19546,7 +20169,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0172",
+    "id": "sub-real-0173",
     "userId": "user-hockers.caroline@outlook.com",
     "userName": "Caroline Hockers",
     "userEmail": "hockers.caroline@outlook.com",
@@ -19557,7 +20180,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-11 14:00"
   },
   {
-    "id": "sub-real-0173",
+    "id": "sub-real-0174",
     "userId": "user-hockers.caroline@outlook.com",
     "userName": "Caroline Hockers",
     "userEmail": "hockers.caroline@outlook.com",
@@ -19568,7 +20191,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-11 14:00"
   },
   {
-    "id": "sub-real-0174",
+    "id": "sub-real-0175",
     "userId": "user-hockers.caroline@outlook.com",
     "userName": "Caroline Hockers",
     "userEmail": "hockers.caroline@outlook.com",
@@ -19579,7 +20202,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-12 14:00"
   },
   {
-    "id": "sub-real-0175",
+    "id": "sub-real-0176",
     "userId": "user-hockers.caroline@outlook.com",
     "userName": "Caroline Hockers",
     "userEmail": "hockers.caroline@outlook.com",
@@ -19590,7 +20213,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-11 14:00"
   },
   {
-    "id": "sub-real-0176",
+    "id": "sub-real-0177",
     "userId": "user-hockers.caroline@outlook.com",
     "userName": "Caroline Hockers",
     "userEmail": "hockers.caroline@outlook.com",
@@ -19601,7 +20224,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-11 14:00"
   },
   {
-    "id": "sub-real-0177",
+    "id": "sub-real-0178",
     "userId": "user-hockers.caroline@outlook.com",
     "userName": "Caroline Hockers",
     "userEmail": "hockers.caroline@outlook.com",
@@ -19612,7 +20235,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-24 14:00"
   },
   {
-    "id": "sub-real-0178",
+    "id": "sub-real-0179",
     "userId": "user-j.wasterlain@student.hech.be",
     "userName": "Justin Wasterlain",
     "userEmail": "j.wasterlain@student.hech.be",
@@ -19623,7 +20246,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0179",
+    "id": "sub-real-0180",
     "userId": "user-j.wasterlain@student.hech.be",
     "userName": "Justin Wasterlain",
     "userEmail": "j.wasterlain@student.hech.be",
@@ -19634,7 +20257,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0180",
+    "id": "sub-real-0181",
     "userId": "user-j.wasterlain@student.hech.be",
     "userName": "Justin Wasterlain",
     "userEmail": "j.wasterlain@student.hech.be",
@@ -19645,7 +20268,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-17 14:00"
   },
   {
-    "id": "sub-real-0181",
+    "id": "sub-real-0182",
     "userId": "user-j.wasterlain@student.hech.be",
     "userName": "Justin Wasterlain",
     "userEmail": "j.wasterlain@student.hech.be",
@@ -19656,7 +20279,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-14 14:00"
   },
   {
-    "id": "sub-real-0182",
+    "id": "sub-real-0183",
     "userId": "user-j.wasterlain@student.hech.be",
     "userName": "Justin Wasterlain",
     "userEmail": "j.wasterlain@student.hech.be",
@@ -19667,7 +20290,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-12-17 14:00"
   },
   {
-    "id": "sub-real-0183",
+    "id": "sub-real-0184",
     "userId": "user-j.wasterlain@student.hech.be",
     "userName": "Justin Wasterlain",
     "userEmail": "j.wasterlain@student.hech.be",
@@ -19678,7 +20301,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-19 14:00"
   },
   {
-    "id": "sub-real-0184",
+    "id": "sub-real-0185",
     "userId": "user-j.wasterlain@student.hech.be",
     "userName": "Justin Wasterlain",
     "userEmail": "j.wasterlain@student.hech.be",
@@ -19689,7 +20312,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-12-03 14:00"
   },
   {
-    "id": "sub-real-0185",
+    "id": "sub-real-0186",
     "userId": "user-jonathan.valenzano@student.hech.be",
     "userName": "Jonathan Valenzano",
     "userEmail": "jonathan.valenzano@student.hech.be",
@@ -19700,7 +20323,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0186",
+    "id": "sub-real-0187",
     "userId": "user-jonathan.valenzano@student.hech.be",
     "userName": "Jonathan Valenzano",
     "userEmail": "jonathan.valenzano@student.hech.be",
@@ -19711,7 +20334,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-04 14:00"
   },
   {
-    "id": "sub-real-0187",
+    "id": "sub-real-0188",
     "userId": "user-jonathan.valenzano@student.hech.be",
     "userName": "Jonathan Valenzano",
     "userEmail": "jonathan.valenzano@student.hech.be",
@@ -19722,7 +20345,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-07 14:00"
   },
   {
-    "id": "sub-real-0188",
+    "id": "sub-real-0189",
     "userId": "user-jonathan.valenzano@student.hech.be",
     "userName": "Jonathan Valenzano",
     "userEmail": "jonathan.valenzano@student.hech.be",
@@ -19733,7 +20356,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-10 14:00"
   },
   {
-    "id": "sub-real-0189",
+    "id": "sub-real-0190",
     "userId": "user-jonathan.valenzano@student.hech.be",
     "userName": "Jonathan Valenzano",
     "userEmail": "jonathan.valenzano@student.hech.be",
@@ -19744,7 +20367,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-10 14:00"
   },
   {
-    "id": "sub-real-0190",
+    "id": "sub-real-0191",
     "userId": "user-jonathan.valenzano@student.hech.be",
     "userName": "Jonathan Valenzano",
     "userEmail": "jonathan.valenzano@student.hech.be",
@@ -19755,7 +20378,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-31 14:00"
   },
   {
-    "id": "sub-real-0191",
+    "id": "sub-real-0192",
     "userId": "user-jonathan.valenzano@student.hech.be",
     "userName": "Jonathan Valenzano",
     "userEmail": "jonathan.valenzano@student.hech.be",
@@ -19766,7 +20389,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-14 14:00"
   },
   {
-    "id": "sub-real-0192",
+    "id": "sub-real-0193",
     "userId": "user-jonathan.valenzano@student.hech.be",
     "userName": "Jonathan Valenzano",
     "userEmail": "jonathan.valenzano@student.hech.be",
@@ -19777,7 +20400,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-21 14:00"
   },
   {
-    "id": "sub-real-0193",
+    "id": "sub-real-0194",
     "userId": "user-josephine.staffe@student.hech.be",
     "userName": "Joséphine Staffe",
     "userEmail": "josephine.staffe@student.hech.be",
@@ -19788,7 +20411,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-23 14:00"
   },
   {
-    "id": "sub-real-0194",
+    "id": "sub-real-0195",
     "userId": "user-josephine.staffe@student.hech.be",
     "userName": "Joséphine Staffe",
     "userEmail": "josephine.staffe@student.hech.be",
@@ -19799,7 +20422,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-23 14:00"
   },
   {
-    "id": "sub-real-0195",
+    "id": "sub-real-0196",
     "userId": "user-josephine.staffe@student.hech.be",
     "userName": "Joséphine Staffe",
     "userEmail": "josephine.staffe@student.hech.be",
@@ -19810,7 +20433,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-23 14:00"
   },
   {
-    "id": "sub-real-0196",
+    "id": "sub-real-0197",
     "userId": "user-josephine.staffe@student.hech.be",
     "userName": "Joséphine Staffe",
     "userEmail": "josephine.staffe@student.hech.be",
@@ -19821,7 +20444,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-23 14:00"
   },
   {
-    "id": "sub-real-0197",
+    "id": "sub-real-0198",
     "userId": "user-josephine.staffe@student.hech.be",
     "userName": "Joséphine Staffe",
     "userEmail": "josephine.staffe@student.hech.be",
@@ -19832,7 +20455,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-19 14:00"
   },
   {
-    "id": "sub-real-0198",
+    "id": "sub-real-0199",
     "userId": "user-josephine.staffe@student.hech.be",
     "userName": "Joséphine Staffe",
     "userEmail": "josephine.staffe@student.hech.be",
@@ -19843,7 +20466,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-19 14:00"
   },
   {
-    "id": "sub-real-0199",
+    "id": "sub-real-0200",
     "userId": "user-josephine.staffe@student.hech.be",
     "userName": "Joséphine Staffe",
     "userEmail": "josephine.staffe@student.hech.be",
@@ -19854,7 +20477,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-19 14:00"
   },
   {
-    "id": "sub-real-0200",
+    "id": "sub-real-0201",
     "userId": "user-josephine.staffe@student.hech.be",
     "userName": "Joséphine Staffe",
     "userEmail": "josephine.staffe@student.hech.be",
@@ -19865,7 +20488,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-19 14:00"
   },
   {
-    "id": "sub-real-0201",
+    "id": "sub-real-0202",
     "userId": "user-josephine.staffe@student.hech.be",
     "userName": "Joséphine Staffe",
     "userEmail": "josephine.staffe@student.hech.be",
@@ -19876,7 +20499,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-24 14:00"
   },
   {
-    "id": "sub-real-0202",
+    "id": "sub-real-0203",
     "userId": "user-julien.esposito@student.hech.be",
     "userName": "Julien Esposito",
     "userEmail": "julien.esposito@student.hech.be",
@@ -19887,7 +20510,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0203",
+    "id": "sub-real-0204",
     "userId": "user-julien.esposito@student.hech.be",
     "userName": "Julien Esposito",
     "userEmail": "julien.esposito@student.hech.be",
@@ -19898,7 +20521,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0204",
+    "id": "sub-real-0205",
     "userId": "user-julien.esposito@student.hech.be",
     "userName": "Julien Esposito",
     "userEmail": "julien.esposito@student.hech.be",
@@ -19909,7 +20532,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-04 14:00"
   },
   {
-    "id": "sub-real-0205",
+    "id": "sub-real-0206",
     "userId": "user-julien.esposito@student.hech.be",
     "userName": "Julien Esposito",
     "userEmail": "julien.esposito@student.hech.be",
@@ -19920,7 +20543,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-09 14:00"
   },
   {
-    "id": "sub-real-0206",
+    "id": "sub-real-0207",
     "userId": "user-julien.esposito@student.hech.be",
     "userName": "Julien Esposito",
     "userEmail": "julien.esposito@student.hech.be",
@@ -19931,7 +20554,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-13 14:00"
   },
   {
-    "id": "sub-real-0207",
+    "id": "sub-real-0208",
     "userId": "user-julien.esposito@student.hech.be",
     "userName": "Julien Esposito",
     "userEmail": "julien.esposito@student.hech.be",
@@ -19942,7 +20565,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-06 14:00"
   },
   {
-    "id": "sub-real-0208",
+    "id": "sub-real-0209",
     "userId": "user-julien.esposito@student.hech.be",
     "userName": "Julien Esposito",
     "userEmail": "julien.esposito@student.hech.be",
@@ -19953,7 +20576,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-20 14:00"
   },
   {
-    "id": "sub-real-0209",
+    "id": "sub-real-0210",
     "userId": "user-julien.esposito@student.hech.be",
     "userName": "Julien Esposito",
     "userEmail": "julien.esposito@student.hech.be",
@@ -19964,7 +20587,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-19 14:00"
   },
   {
-    "id": "sub-real-0210",
+    "id": "sub-real-0211",
     "userId": "user-laura.mokeddem@student.hech.be",
     "userName": "Laura Mokeddem",
     "userEmail": "laura.mokeddem@student.hech.be",
@@ -19975,7 +20598,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-21 14:00"
   },
   {
-    "id": "sub-real-0211",
+    "id": "sub-real-0212",
     "userId": "user-laura.mokeddem@student.hech.be",
     "userName": "Laura Mokeddem",
     "userEmail": "laura.mokeddem@student.hech.be",
@@ -19986,7 +20609,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-27 14:00"
   },
   {
-    "id": "sub-real-0212",
+    "id": "sub-real-0213",
     "userId": "user-laura.mokeddem@student.hech.be",
     "userName": "Laura Mokeddem",
     "userEmail": "laura.mokeddem@student.hech.be",
@@ -19997,7 +20620,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-27 14:00"
   },
   {
-    "id": "sub-real-0213",
+    "id": "sub-real-0214",
     "userId": "user-laura.mokeddem@student.hech.be",
     "userName": "Laura Mokeddem",
     "userEmail": "laura.mokeddem@student.hech.be",
@@ -20008,7 +20631,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-10 14:00"
   },
   {
-    "id": "sub-real-0214",
+    "id": "sub-real-0215",
     "userId": "user-laura.mokeddem@student.hech.be",
     "userName": "Laura Mokeddem",
     "userEmail": "laura.mokeddem@student.hech.be",
@@ -20019,7 +20642,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-21 14:00"
   },
   {
-    "id": "sub-real-0215",
+    "id": "sub-real-0216",
     "userId": "user-laura.mokeddem@student.hech.be",
     "userName": "Laura Mokeddem",
     "userEmail": "laura.mokeddem@student.hech.be",
@@ -20030,7 +20653,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-06 14:00"
   },
   {
-    "id": "sub-real-0216",
+    "id": "sub-real-0217",
     "userId": "user-laura.mokeddem@student.hech.be",
     "userName": "Laura Mokeddem",
     "userEmail": "laura.mokeddem@student.hech.be",
@@ -20041,7 +20664,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-21 14:00"
   },
   {
-    "id": "sub-real-0217",
+    "id": "sub-real-0218",
     "userId": "user-laura.mokeddem@student.hech.be",
     "userName": "Laura Mokeddem",
     "userEmail": "laura.mokeddem@student.hech.be",
@@ -20052,7 +20675,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-20 14:00"
   },
   {
-    "id": "sub-real-0218",
+    "id": "sub-real-0219",
     "userId": "user-mathis.rodes@student.hech.be",
     "userName": "Mathis Rodès",
     "userEmail": "mathis.rodes@student.hech.be",
@@ -20063,7 +20686,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0219",
+    "id": "sub-real-0220",
     "userId": "user-mathis.rodes@student.hech.be",
     "userName": "Mathis Rodès",
     "userEmail": "mathis.rodes@student.hech.be",
@@ -20074,7 +20697,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0220",
+    "id": "sub-real-0221",
     "userId": "user-mathis.rodes@student.hech.be",
     "userName": "Mathis Rodès",
     "userEmail": "mathis.rodes@student.hech.be",
@@ -20085,7 +20708,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-14 14:00"
   },
   {
-    "id": "sub-real-0221",
+    "id": "sub-real-0222",
     "userId": "user-mathis.rodes@student.hech.be",
     "userName": "Mathis Rodès",
     "userEmail": "mathis.rodes@student.hech.be",
@@ -20096,7 +20719,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-20 14:00"
   },
   {
-    "id": "sub-real-0222",
+    "id": "sub-real-0223",
     "userId": "user-mathis.rodes@student.hech.be",
     "userName": "Mathis Rodès",
     "userEmail": "mathis.rodes@student.hech.be",
@@ -20107,7 +20730,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-12-02 14:00"
   },
   {
-    "id": "sub-real-0223",
+    "id": "sub-real-0224",
     "userId": "user-nbats@student.hech.be",
     "userName": "Nathalie Bats",
     "userEmail": "nbats@student.hech.be",
@@ -20118,7 +20741,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-04 14:00"
   },
   {
-    "id": "sub-real-0224",
+    "id": "sub-real-0225",
     "userId": "user-nbats@student.hech.be",
     "userName": "Nathalie Bats",
     "userEmail": "nbats@student.hech.be",
@@ -20129,7 +20752,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-19 14:00"
   },
   {
-    "id": "sub-real-0225",
+    "id": "sub-real-0226",
     "userId": "user-olivier.henrion@student.hech.be",
     "userName": "Olivier Henrion",
     "userEmail": "olivier.henrion@student.hech.be",
@@ -20140,7 +20763,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-04 14:00"
   },
   {
-    "id": "sub-real-0226",
+    "id": "sub-real-0227",
     "userId": "user-olivier.henrion@student.hech.be",
     "userName": "Olivier Henrion",
     "userEmail": "olivier.henrion@student.hech.be",
@@ -20151,7 +20774,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-04 14:00"
   },
   {
-    "id": "sub-real-0227",
+    "id": "sub-real-0228",
     "userId": "user-olivier.henrion@student.hech.be",
     "userName": "Olivier Henrion",
     "userEmail": "olivier.henrion@student.hech.be",
@@ -20162,7 +20785,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-15 14:00"
   },
   {
-    "id": "sub-real-0228",
+    "id": "sub-real-0229",
     "userId": "user-olivier.henrion@student.hech.be",
     "userName": "Olivier Henrion",
     "userEmail": "olivier.henrion@student.hech.be",
@@ -20173,7 +20796,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-27 14:00"
   },
   {
-    "id": "sub-real-0229",
+    "id": "sub-real-0230",
     "userId": "user-olivier.henrion@student.hech.be",
     "userName": "Olivier Henrion",
     "userEmail": "olivier.henrion@student.hech.be",
@@ -20184,7 +20807,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-12-01 14:00"
   },
   {
-    "id": "sub-real-0230",
+    "id": "sub-real-0231",
     "userId": "user-olivier.henrion@student.hech.be",
     "userName": "Olivier Henrion",
     "userEmail": "olivier.henrion@student.hech.be",
@@ -20195,7 +20818,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-12-01 14:00"
   },
   {
-    "id": "sub-real-0231",
+    "id": "sub-real-0232",
     "userId": "user-sabrina.siragusa@student.hech.be",
     "userName": "Sabrina Siragusa",
     "userEmail": "sabrina.siragusa@student.hech.be",
@@ -20206,7 +20829,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-04 14:00"
   },
   {
-    "id": "sub-real-0232",
+    "id": "sub-real-0233",
     "userId": "user-sabrina.siragusa@student.hech.be",
     "userName": "Sabrina Siragusa",
     "userEmail": "sabrina.siragusa@student.hech.be",
@@ -20217,7 +20840,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-07 14:00"
   },
   {
-    "id": "sub-real-0233",
+    "id": "sub-real-0234",
     "userId": "user-sabrina.siragusa@student.hech.be",
     "userName": "Sabrina Siragusa",
     "userEmail": "sabrina.siragusa@student.hech.be",
@@ -20228,7 +20851,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-10 14:00"
   },
   {
-    "id": "sub-real-0234",
+    "id": "sub-real-0235",
     "userId": "user-sabrina.siragusa@student.hech.be",
     "userName": "Sabrina Siragusa",
     "userEmail": "sabrina.siragusa@student.hech.be",
@@ -20239,7 +20862,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-10 14:00"
   },
   {
-    "id": "sub-real-0235",
+    "id": "sub-real-0236",
     "userId": "user-sabrina.siragusa@student.hech.be",
     "userName": "Sabrina Siragusa",
     "userEmail": "sabrina.siragusa@student.hech.be",
@@ -20250,7 +20873,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-31 14:00"
   },
   {
-    "id": "sub-real-0236",
+    "id": "sub-real-0237",
     "userId": "user-sabrina.siragusa@student.hech.be",
     "userName": "Sabrina Siragusa",
     "userEmail": "sabrina.siragusa@student.hech.be",
@@ -20261,7 +20884,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-24 14:00"
   },
   {
-    "id": "sub-real-0237",
+    "id": "sub-real-0238",
     "userId": "user-sabrina.siragusa@student.hech.be",
     "userName": "Sabrina Siragusa",
     "userEmail": "sabrina.siragusa@student.hech.be",
@@ -20272,7 +20895,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-21 14:00"
   },
   {
-    "id": "sub-real-0238",
+    "id": "sub-real-0239",
     "userId": "user-vanhee.anais.mail@gmail.com",
     "userName": "Anaïs Vanhee",
     "userEmail": "vanhee.anais.mail@gmail.com",
@@ -20283,7 +20906,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-01 14:00"
   },
   {
-    "id": "sub-real-0239",
+    "id": "sub-real-0240",
     "userId": "user-vanhee.anais.mail@gmail.com",
     "userName": "Anaïs Vanhee",
     "userEmail": "vanhee.anais.mail@gmail.com",
@@ -20294,7 +20917,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-12-17 14:00"
   },
   {
-    "id": "sub-real-0240",
+    "id": "sub-real-0241",
     "userId": "user-vanhee.anais.mail@gmail.com",
     "userName": "Anaïs Vanhee",
     "userEmail": "vanhee.anais.mail@gmail.com",
@@ -20305,7 +20928,95 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-12-17 14:00"
   },
   {
-    "id": "sub-real-0241",
+    "id": "sub-real-0242",
+    "userId": "user-victor.weishaupt@student.hech.be",
+    "userName": "Victor Weishaupt",
+    "userEmail": "victor.weishaupt@student.hech.be",
+    "exerciseId": "exercice-01",
+    "exerciseTitle": "Atelier 1 : Diagnostic de compétences (DigComp 2.2)",
+    "answer": "Exercice 1.1A — Compétent, partiellement compétent ou incompétent ?\nObjectif\nVous allez analyser différentes situations afin de réfléchir à ce que signifie réellement être compétent numériquement.\nL'objectif n'est pas de déterminer qui maîtrise le plus d'outils, mais d'identifier les différentes dimensions qui permettent de caractériser une compétence numérique.\nConsigne\nEn groupe de 3 à 4 étudiants, prenez connaissance des profils distribués.\nPour chaque profil, vous devez attribuer une seule des trois catégories suivantes :\nCOMPÉTENT\nLa personne dispose de ressources suffisantes pour agir de manière pertinente, autonome et responsable dans les situations décrites.\nPARTIELLEMENT COMPÉTENT\nLa personne maîtrise certaines dimensions de la compétence numérique, mais présente des limites importantes dans d'autres dimensions.\nINCOMPÉTENT\nLa personne ne dispose pas des ressources nécessaires pour agir de manière pertinente dans les situations décrites.\nAttention : « incompétent » ne signifie pas que la personne est incapable d'utiliser le numérique. Elle peut posséder certaines habiletés techniques tout en étant insuffisamment compétente dans la situation considérée.\nPour chaque profil\nDiscutez collectivement des questions suivantes :\nQue sait faire cette personne ?\nIdentifiez ses connaissances et ses savoir-faire.\nQue ne sait-elle pas faire ou ne comprend-elle pas ?\nRepérez ses limites.\nEst-elle capable de s'adapter ?\nQue fait-elle lorsqu'elle rencontre une situation nouvelle ou un problème ?\nEst-elle autonome ?\nPeut-elle trouver seule une solution ou dépend-elle systématiquement d'une personne, d'un tutoriel ou d'une procédure ?\nEst-elle capable de porter un regard critique ?\nVérifie-t-elle les informations ? Questionne-t-elle les outils et leurs résultats ?\nAgit-elle de manière responsable ?\nPrend-elle en compte les questions de sécurité, de vie privée, de droit, d'éthique ou les conséquences de ses actions ?\nLes 10 profils\nProfil 1 — Sarah : l'experte en IA\nSarah util",
+    "fileUrl": "/travaux-etudiants/WEISHAUPT_Victor_Exercice_1_Diagnostic_de_compe_2026-12-23.docx",
+    "submittedAt": "2026-12-23 14:00"
+  },
+  {
+    "id": "sub-real-0243",
+    "userId": "user-victor.weishaupt@student.hech.be",
+    "userName": "Victor Weishaupt",
+    "userEmail": "victor.weishaupt@student.hech.be",
+    "exerciseId": "exercice-02",
+    "exerciseTitle": "Atelier 2 : Évaluation critique d'une information",
+    "answer": "Exercice 02 — Peut-on faire confiance à cette information ?\nVotre mission\nVous découvrez sur Internet l'affirmation suivante :\n« Une étude scientifique vient de prouver que regarder son téléphone avant de dormir fait perdre 2 heures de sommeil chaque nuit. »\nAvant de la partager avec des élèves, vous devez déterminer si cette information est suffisamment fiable.\nPar groupes de 3 à 4 :\nConstruisez votre méthode de vérification\nQui est l’auteur ? Quelles sont les sources ? Quel est le site ?\nMenez l'enquête\nUtilisez Internet pour vérifier l'information. Recherchez notamment :\nl'origine de l'affirmation ; Mauvaise interprétation de cette article : https://actu.fr/sciences-technologie/vous-regardez-votre-telephone-avant-de-dormir-comment-une-heure-d-ecran-peut-detruire-votre-sommeil_62466891.html#google_vi gnette\nla source scientifique éventuelle ; https://www.sciencedirect.com/science/article/abs/pii/S1166341317301847\nl'auteur ou l'organisme à l'origine de l'information ; Marie Françoise Vecchierini\nd'autres sources permettant de confirmer ou de nuancer l'affirmation. https://stm.cairn.info/revue-environnement-risques-et-sante-2019-4-page-309?lang=f  r\nhttps://actu.fr/sciences-technologie/vous-regardez-votre-telephone-avant-de-dormir-comment-une-heure-d-ecran-peut-detruire-votre-sommeil_62466891.html#google_vi gnette\nPrenez une décision\nRépondez à la question :\n« Partageriez-vous cette information avec des élèves ? »\nNon, je ne partagerai pas cette information car l’impact de l’utilisation du téléphone varie en fonction des articles. Mais il faut en parler aux élèves pour leur expliquer qu’il y a quand même un impact.\nPréparez une restitution de 2 minutes :\nvotre décision ; Non\nles éléments qui ont guidé votre choix ; On n’a pas retrouvé l’article exacte mais un article sur lequel la fake news a été basé\nvotre méthode de vérification ;\ndéfinir des mots clés\nchercher sur les sites scientifiques\nchercher sur Internet grâce à l’IA\nlire les articles\nfaire une conclusion\nun",
+    "fileUrl": "/travaux-etudiants/WEISHAUPT_Victor_Exercice_2_Peut-on_faire_confi_2026-12-23.docx",
+    "submittedAt": "2026-12-23 14:00"
+  },
+  {
+    "id": "sub-real-0244",
+    "userId": "user-victor.weishaupt@student.hech.be",
+    "userName": "Victor Weishaupt",
+    "userEmail": "victor.weishaupt@student.hech.be",
+    "exerciseId": "exercice-03",
+    "exerciseTitle": "Atelier 3 : Conception d'un guide numérique élèves",
+    "answer": "Exercice 03 — Concevoir un guide numérique pour les élèves\nVotre mission\nVotre établissement constate que les nouveaux élèves rencontrent des difficultés pour s'organiser et collaborer dans leur environnement numérique.\nVotre groupe doit concevoir un guide numérique destiné à ces élèves pour les aider à utiliser efficacement les outils numériques de l'école.\nConsignes\nIdentifiez les besoins\nDéterminez les principales difficultés auxquelles votre guide devra répondre.\nComprendre et savoir utiliser la plateforme de l’école (teams) \n-se connecter et gérer les notifications \n-utiliser la messagerie/ partager des documents\n-utiliser le calendrier et créer et participer à des réunions \n-déposer un devoir\nDéfinissez votre projet\nChoisissez les contenus à transmettre, le public cible et le format le plus pertinent : vidéo, tutoriel interactif, site, infographie, podcast…\nVidéo/ tuto avec une capture vidéo + voix. (pas le temps) \nDonc affiche générée par IA. \nOrganisez votre travail\nRépartissez les rôles en fonction des compétences et des intérêts de chacun et planifiez les différentes étapes de réalisation.\nRéalisez votre production\nUtilisez les outils numériques de votre choix pour créer votre guide.\nTestez et améliorez\nFaites tester votre production par un autre groupe. Recueillez leurs remarques et apportez au moins une amélioration.\nPour améliorer, faire une mind map interactive. \nPrésentation\nPrésentez votre guide au groupe en 3 minutes.\nVous devrez expliquer :\nle besoin auquel vous avez répondu ;\nL’utilisation de base de la plateforme qui permet elle-même de collaborer et s’organiser. \nvos principaux choix ;\nPar manque de temps car on aurait préférer une vidéo comme il en existe déjà. A refaire, une mind map interactive serait peut-être plus judicieuse. \nla contribution des différents membres du groupe ;\nNous avons réfléchi et créé le prompt ensemble. \nune amélioration apportée à la suite des tests.\nVoir mind map.",
+    "fileUrl": "/travaux-etudiants/WEISHAUPT_Victor_Exercice_3_Concevoir_un_guide__2026-12-23.docx",
+    "submittedAt": "2026-12-23 14:00"
+  },
+  {
+    "id": "sub-real-0245",
+    "userId": "user-victor.weishaupt@student.hech.be",
+    "userName": "Victor Weishaupt",
+    "userEmail": "victor.weishaupt@student.hech.be",
+    "exerciseId": "exercice-04",
+    "exerciseTitle": "Atelier 4 : Escape Game FMTTN (Cyber-Enquête)",
+    "answer": "",
+    "fileUrl": "/travaux-etudiants/WEISHAUPT_Victor_Exercice_4_Escape_Game_FMTTN_C_2026-12-23.docx",
+    "submittedAt": "2026-12-23 14:00"
+  },
+  {
+    "id": "sub-real-0246",
+    "userId": "user-victor.weishaupt@student.hech.be",
+    "userName": "Victor Weishaupt",
+    "userEmail": "victor.weishaupt@student.hech.be",
+    "exerciseId": "exercice-05",
+    "exerciseTitle": "Atelier 5 : Défi — Créer une vidéo pour les réseaux sociaux",
+    "answer": "https://hech-my.sharepoint.com/:v:/g/personal/e2304950_student_hech_be/IQANmCzdGT1tTL0vDyvA1_OzAZFz5zkIXID7Tvmhvi2FqAU?e=BpgztX",
+    "fileUrl": "/travaux-etudiants/WEISHAUPT_Victor_Exercice_5_Defi_Creer_une_vide_2026-12-23.docx",
+    "submittedAt": "2026-12-23 14:00"
+  },
+  {
+    "id": "sub-real-0247",
+    "userId": "user-victor.weishaupt@student.hech.be",
+    "userName": "Victor Weishaupt",
+    "userEmail": "victor.weishaupt@student.hech.be",
+    "exerciseId": "exercice-06",
+    "exerciseTitle": "Atelier 6 : Démarche itérative (Concevoir & tester un mini-jeu)",
+    "answer": "Google forms\nhttps://docs.google.com/forms/d/e/1FAIpQLScTJIvLL2wkesDkV0Tp6MyTY91VJqPOuDYL9Jl2KX24dFFhDg/viewform?usp=header\nGenialy\nhttps://view.genially.com/6acca92aced5b93ae1804504",
+    "fileUrl": "/travaux-etudiants/WEISHAUPT_Victor_Exercice_6_Demarche_iterative__2026-12-23.docx",
+    "submittedAt": "2026-12-23 14:00"
+  },
+  {
+    "id": "sub-real-0248",
+    "userId": "user-victor.weishaupt@student.hech.be",
+    "userName": "Victor Weishaupt",
+    "userEmail": "victor.weishaupt@student.hech.be",
+    "exerciseId": "exercice-08",
+    "exerciseTitle": "Atelier 8 : Construire des grilles d'évaluation critériées",
+    "answer": "Exercice 08 – Construire des grilles d’évaluation critériées\nObjectif\nL’objectif de cet exercice est de vous apprendre à construire une grille d’évaluation critériée adaptée à différents types d’apprentissages numériques.\nVous devrez être capables d’identifier les apprentissages réellement visés, de sélectionner des critères pertinents et de construire des indicateurs permettant d’observer différents niveaux de maîtrise.\nOrganisation\nTravail par groupes de 2 ou 3 étudiants.\nChaque groupe choisit 3 cas parmi les 10 proposés.\nPour chacun des trois cas, vous construisez une grille critériée différente.\nLes trois grilles doivent être accompagnées d’une justification de vos choix.\nPour chaque cas\n1. Identifiez les apprentissages visés\nDéterminez ce que l’élève doit :\nsavoir ;\nsavoir-faire ;\nmobiliser comme compétence ;\néventuellement développer comme capacité réflexive, autonomie ou esprit critique.\n2. Construisez la grille\nVotre grille doit comporter :\n3 à 5 critères directement liés aux apprentissages visés ;\n2 à 4 indicateurs observables par critère ;\n4 niveaux de maîtrise décrivant une progression qualitative.\nÉvitez les formulations vagues telles que « bon travail », « maîtrise bien » ou « production réussie ». Les descripteurs doivent permettre d'observer concrètement ce que l'élève est capable de faire.\n3. Précisez le dispositif d’évaluation\nIndiquez si votre grille est destinée à une :\névaluation diagnostique ;\névaluation formative ;\névaluation sommative ;\nauto-évaluation ;\névaluation par les pairs ;\nco-évaluation.\nPlusieurs modalités peuvent être combinées.\n4. Justifiez vos choix\nPour chaque grille, expliquez brièvement :\npourquoi vous avez retenu ces critères ;\npourquoi ces indicateurs permettent d’observer les apprentissages ;\ncomment les niveaux de maîtrise traduisent une progression ;\npourquoi vous avez choisi cette modalité d’évaluation.\nLes 10 cas de figure\n1. Recherche d’information \nRechercher des informations sur Internet concernant une personnalité sci",
+    "fileUrl": "/travaux-etudiants/WEISHAUPT_Victor_Exercice_8_Construire_des_gril_2026-12-23.docx",
+    "submittedAt": "2026-12-23 14:00"
+  },
+  {
+    "id": "sub-real-0249",
+    "userId": "user-victor.weishaupt@student.hech.be",
+    "userName": "Victor Weishaupt",
+    "userEmail": "victor.weishaupt@student.hech.be",
+    "exerciseId": "projet-jeu",
+    "exerciseTitle": "Travail Final — Projet Jeu de Société Didactique (Exercices + Préparation FMTTN + Jeu)",
+    "answer": "Niveau : S1 \nHAUTE ÉCOLE CHARLEMAGNE • TRONC COMMUN (FWB) \nFICHE DE PRÉPARATION PÉDAGOGIQUE — FMTTN \nFormation Manuelle, Technique, Technologique et Numérique \nTitre de la leçon : Rappel sur les chapitres de l'année  \nDurée prévue : 200 minutes \nPublic / Classe : classique \nPrérequis : Les chapitres vus en classe  \n \n1. ANCRAGE DANS LE RÉFÉRENTIEL FMTTN — CONTENUS ET ATTENDUS \n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire spécifique au hardware* \nAttendu officiel (élève) : « Distinguer hardware* de software*, mémoire vive de mémoire morte, stockage interne de \nstockage externe. » \n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire spécifique au hardware* \nAttendu officiel (élève) : « Utiliser, adéquatement et en contexte, le terme périphérique. » \n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire spécifique au software* \nAttendu officiel (élève) : « Utiliser, adéquatement en contexte, les termes dont extension, favori (du navigateur \nWeb). » \n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire spécifique au réseau \nAttendu officiel (élève) : « Utiliser, adéquatement en contexte, les termes dont connexion, routeur, réseau, adresse \nIP. » \n• [Savoir] Volet 2 : Numérique — Informations et données : Réseaux socionumériques \nAttendu officiel (élève) : « Expliciter des spécificités de différents réseaux socionumériques. » \n• [Savoir] Volet 2 : Numérique — Informations et données : Outils de production, de collaboration, de partage et \nd'interaction \nAttendu officiel (élève) : « Citer deux applications* de messagerie instantanée et une application* de gestion de \ncourriel. » \n• [Savoir] Volet 2 : Numérique — Informations et données : Vocabulaire invariant spécifique à la production, la \ncollaboration, le partage et l'interaction de médias numériques \nAttendu officiel (élève) : « Utiliser, adéquatement en contexte, les termes dont email/courriel, expéditeur, destinataire, \nobjet, pièce join",
+    "fileUrl": "/travaux-etudiants/WEISHAUPT_Victor_Travail_Final_Projet_Jeu_de_So_2026-12-23.pdf",
+    "submittedAt": "2026-12-23 14:00"
+  },
+  {
+    "id": "sub-real-0250",
     "userId": "user-vincianne.schoonbroodt@student.hech.be",
     "userName": "Vincianne SCHOONBROODT",
     "userEmail": "vincianne.schoonbroodt@student.hech.be",
@@ -20316,7 +21027,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0242",
+    "id": "sub-real-0251",
     "userId": "user-vincianne.schoonbroodt@student.hech.be",
     "userName": "Vincianne SCHOONBROODT",
     "userEmail": "vincianne.schoonbroodt@student.hech.be",
@@ -20327,7 +21038,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0243",
+    "id": "sub-real-0252",
     "userId": "user-vincianne.schoonbroodt@student.hech.be",
     "userName": "Vincianne SCHOONBROODT",
     "userEmail": "vincianne.schoonbroodt@student.hech.be",
@@ -20338,7 +21049,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-09-30 14:00"
   },
   {
-    "id": "sub-real-0244",
+    "id": "sub-real-0253",
     "userId": "user-vincianne.schoonbroodt@student.hech.be",
     "userName": "Vincianne SCHOONBROODT",
     "userEmail": "vincianne.schoonbroodt@student.hech.be",
@@ -20349,7 +21060,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-07 14:00"
   },
   {
-    "id": "sub-real-0245",
+    "id": "sub-real-0254",
     "userId": "user-vincianne.schoonbroodt@student.hech.be",
     "userName": "Vincianne SCHOONBROODT",
     "userEmail": "vincianne.schoonbroodt@student.hech.be",
@@ -20360,7 +21071,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-12 14:00"
   },
   {
-    "id": "sub-real-0246",
+    "id": "sub-real-0255",
     "userId": "user-vincianne.schoonbroodt@student.hech.be",
     "userName": "Vincianne SCHOONBROODT",
     "userEmail": "vincianne.schoonbroodt@student.hech.be",
@@ -20371,7 +21082,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-27 14:00"
   },
   {
-    "id": "sub-real-0247",
+    "id": "sub-real-0256",
     "userId": "user-vincianne.schoonbroodt@student.hech.be",
     "userName": "Vincianne SCHOONBROODT",
     "userEmail": "vincianne.schoonbroodt@student.hech.be",
@@ -20382,7 +21093,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-11-08 14:00"
   },
   {
-    "id": "sub-real-0248",
+    "id": "sub-real-0257",
     "userId": "user-vincianne.schoonbroodt@student.hech.be",
     "userName": "Vincianne SCHOONBROODT",
     "userEmail": "vincianne.schoonbroodt@student.hech.be",
@@ -20393,7 +21104,7 @@ export const INITIAL_REAL_SUBMISSIONS: Submission[] = [
     "submittedAt": "2026-10-29 14:00"
   },
   {
-    "id": "sub-real-0249",
+    "id": "sub-real-0258",
     "userId": "user-vincianne.schoonbroodt@student.hech.be",
     "userName": "Vincianne SCHOONBROODT",
     "userEmail": "vincianne.schoonbroodt@student.hech.be",

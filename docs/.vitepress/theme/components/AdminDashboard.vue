@@ -1391,6 +1391,45 @@ const currentGridMention = computed(() => {
   return { label: 'Ajourné (< 10/20)', class: 'mention-fail' }
 })
 
+const linkingItemId = ref('')
+const linkTargetEmail = ref('')
+
+function getTeammatesForGridItem(itemId) {
+  if (!selectedGridStudentEmail.value || !itemId || itemId === 'quiz' || !userStore.getLinkedTeammates) return []
+  return userStore.getLinkedTeammates(itemId, selectedGridStudentEmail.value)
+}
+
+function addTeammateToGridItem(itemId) {
+  if (!selectedGridStudentEmail.value || !linkTargetEmail.value) return
+  userStore.linkStudentsForExercise(itemId, selectedGridStudentEmail.value, linkTargetEmail.value)
+  linkTargetEmail.value = ''
+  linkingItemId.value = ''
+  saveGridStatus.value = '✓ Coéquipier lié : les notes seront désormais synchronisées automatiquement !'
+  setTimeout(() => { saveGridStatus.value = '' }, 4000)
+}
+
+function removeTeammateFromGridItem(itemId, mateEmail) {
+  userStore.unlinkStudentFromExercise(itemId, mateEmail)
+  saveGridStatus.value = 'Coéquipier retiré du groupe.'
+  setTimeout(() => { saveGridStatus.value = '' }, 3000)
+}
+
+function onGridScoreChange(item) {
+  if (!selectedGridStudentEmail.value || !item || item.id === 'quiz') return
+  const res = userStore.saveExerciseFeedback(
+    selectedGridStudentEmail.value,
+    item.id,
+    item.feedback || '',
+    Number(item.teacherScore || 0),
+    item.title,
+    true
+  )
+  if (res?.propagatedCount && res.propagatedCount > 0) {
+    saveGridStatus.value = `✓ Note ${item.teacherScore}/${item.maxPoints} synchronisée avec ${res.propagatedNames.join(', ')} !`
+    setTimeout(() => { saveGridStatus.value = '' }, 4500)
+  }
+}
+
 function saveActiveStudentGrid() {
   if (!selectedGridStudentEmail.value) return
   const result = userStore.saveFullStudentEvaluation(
@@ -2788,6 +2827,42 @@ function toggleQuizExpand(id) {
                         <div v-else class="item-file-link missing">
                           ⚠️ En attente de dépôt étudiant (Échéance : {{ item.deadlineLabel || 'Non définie' }})
                         </div>
+                        <div v-if="item.id !== 'quiz'" class="grid-group-bar">
+                          <span
+                            v-for="mate in getTeammatesForGridItem(item.id)"
+                            :key="mate.email"
+                            class="grid-group-pill"
+                            :title="mate.source === 'manual' ? 'Groupe manuel (note synchronisée)' : 'Fichier identique (note synchronisée)'"
+                          >
+                            👥 {{ mate.name }}
+                            <button
+                              v-if="mate.source === 'manual'"
+                              type="button"
+                              class="ggp-remove"
+                              @click="removeTeammateFromGridItem(item.id, mate.email)"
+                              title="Retirer du groupe"
+                            >×</button>
+                          </span>
+                          <button
+                            v-if="linkingItemId !== item.id"
+                            type="button"
+                            class="btn-link-group-mini"
+                            @click="linkingItemId = item.id; linkTargetEmail = ''"
+                            title="Lier ce travail à un autre étudiant du groupe"
+                          >+ Groupe</button>
+                          <span v-else class="link-group-inline">
+                            <select v-model="linkTargetEmail" class="link-group-select">
+                              <option value="">Choisir un coéquipier...</option>
+                              <option
+                                v-for="cand in users.filter(u => u.status !== 'archived' && u.email.toLowerCase() !== selectedGridStudentEmail.toLowerCase())"
+                                :key="cand.email"
+                                :value="cand.email"
+                              >{{ cand.lastName }} {{ cand.firstName }}</option>
+                            </select>
+                            <button type="button" class="btn-link-group-ok" @click="addTeammateToGridItem(item.id)" :disabled="!linkTargetEmail">OK</button>
+                            <button type="button" class="btn-link-group-cancel" @click="linkingItemId = ''">✕</button>
+                          </span>
+                        </div>
                       </div>
                     </div>
                   </td>
@@ -2830,6 +2905,7 @@ function toggleQuizExpand(id) {
                     <div class="teacher-input-cell-wrap">
                       <input 
                         v-model.number="item.teacherScore" 
+                        @change="onGridScoreChange(item)"
                         type="number" 
                         :min="0" 
                         :max="item.maxPoints" 
@@ -2886,6 +2962,42 @@ function toggleQuizExpand(id) {
                         <div v-else class="item-file-link missing">
                           ℹ️ Étape de projet (Échéance : {{ item.deadlineLabel || '20/11/2026' }})
                         </div>
+                        <div v-if="item.maxPoints > 0" class="grid-group-bar">
+                          <span
+                            v-for="mate in getTeammatesForGridItem(item.id)"
+                            :key="mate.email"
+                            class="grid-group-pill"
+                            :title="mate.source === 'manual' ? 'Groupe manuel (note synchronisée)' : 'Fichier identique (note synchronisée)'"
+                          >
+                            👥 {{ mate.name }}
+                            <button
+                              v-if="mate.source === 'manual'"
+                              type="button"
+                              class="ggp-remove"
+                              @click="removeTeammateFromGridItem(item.id, mate.email)"
+                              title="Retirer du groupe"
+                            >×</button>
+                          </span>
+                          <button
+                            v-if="linkingItemId !== item.id"
+                            type="button"
+                            class="btn-link-group-mini"
+                            @click="linkingItemId = item.id; linkTargetEmail = ''"
+                            title="Lier ce travail à un autre étudiant du groupe"
+                          >+ Groupe</button>
+                          <span v-else class="link-group-inline">
+                            <select v-model="linkTargetEmail" class="link-group-select">
+                              <option value="">Choisir un coéquipier...</option>
+                              <option
+                                v-for="cand in users.filter(u => u.status !== 'archived' && u.email.toLowerCase() !== selectedGridStudentEmail.toLowerCase())"
+                                :key="cand.email"
+                                :value="cand.email"
+                              >{{ cand.lastName }} {{ cand.firstName }}</option>
+                            </select>
+                            <button type="button" class="btn-link-group-ok" @click="addTeammateToGridItem(item.id)" :disabled="!linkTargetEmail">OK</button>
+                            <button type="button" class="btn-link-group-cancel" @click="linkingItemId = ''">✕</button>
+                          </span>
+                        </div>
                       </div>
                     </div>
                   </td>
@@ -2932,6 +3044,7 @@ function toggleQuizExpand(id) {
                     <div v-if="item.maxPoints > 0" class="teacher-input-cell-wrap">
                       <input 
                         v-model.number="item.teacherScore" 
+                        @change="onGridScoreChange(item)"
                         type="number" 
                         :min="0" 
                         :max="item.maxPoints" 
@@ -4564,6 +4677,78 @@ function toggleQuizExpand(id) {
 </template>
 
 <style scoped>
+/* GROUPES / BINÔMES (SYNCHRONISATION DES NOTES) */
+.grid-group-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3rem;
+  margin-top: 0.3rem;
+}
+.grid-group-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  background: #dbeafe;
+  color: #1e40af;
+  border: 1px solid #93c5fd;
+  border-radius: 999px;
+  padding: 1px 6px;
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+.ggp-remove {
+  border: none;
+  background: transparent;
+  color: #1e40af;
+  cursor: pointer;
+  font-weight: 700;
+  padding: 0 2px;
+  line-height: 1;
+}
+.btn-link-group-mini {
+  border: 1px dashed #94a3b8;
+  background: #f8fafc;
+  color: #475569;
+  border-radius: 999px;
+  padding: 1px 6px;
+  font-size: 0.68rem;
+  cursor: pointer;
+}
+.btn-link-group-mini:hover {
+  border-color: #2563eb;
+  color: #2563eb;
+}
+.link-group-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+}
+.link-group-select {
+  font-size: 0.72rem;
+  padding: 1px 4px;
+  border-radius: 4px;
+  border: 1px solid #cbd5e1;
+}
+.btn-link-group-ok {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 1px 5px;
+  font-size: 0.68rem;
+  cursor: pointer;
+}
+.btn-link-group-cancel {
+  background: #e2e8f0;
+  color: #334155;
+  border: none;
+  border-radius: 4px;
+  padding: 1px 5px;
+  font-size: 0.68rem;
+  cursor: pointer;
+}
+
 /* COLONNE ÉTUDIANT FIGÉE (GESTION DE LA CLASSE) */
 .students-class-table th:first-child,
 .students-class-table td:first-child {

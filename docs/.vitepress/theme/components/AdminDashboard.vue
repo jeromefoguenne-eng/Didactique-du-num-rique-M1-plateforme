@@ -1205,6 +1205,16 @@ const saveGridStatus = ref('')
 
 const classStats = computed(() => userStore.getClassEvaluationStats())
 
+const summaryRows = computed(() => {
+  return users.value
+    .filter(u => u.status !== 'archived')
+    .map(u => {
+      const ev = userStore.getStudentEvaluation(u.email)
+      const late = userStore.getStudentLateStatus(u.email)
+      return { user: u, ev, late }
+    })
+})
+
 function initGridForFirstStudent() {
   const activeUsers = users.value.filter(u => u.status !== 'archived')
   if (activeUsers.length > 0 && (!selectedGridStudentEmail.value || !activeUsers.some(u => u.email === selectedGridStudentEmail.value))) {
@@ -1872,6 +1882,12 @@ function toggleQuizExpand(id) {
         >
           🏆 Notes & Évaluation (/ 200 pts)
           <span v-if="lateStudentsCount > 0" class="tab-late-badge" :style="{ background: classLateStats.redStudentsCount > 0 ? '#dc2626' : (classLateStats.bordeauxStudentsCount > 0 ? '#881337' : '#ea580c') }" title="Retards détectés par l'IA">🔔</span>
+        </button>
+        <button 
+          :class="['admin-tab-btn summary-tab-highlight', { active: adminTab === 'summary' }]"
+          @click="adminTab = 'summary'"
+        >
+          📊 Tableau récapitulatif (/20)
         </button>
         <button 
           :class="['admin-tab-btn', { active: adminTab === 'quizzes' }]"
@@ -2917,89 +2933,6 @@ function toggleQuizExpand(id) {
           </div>
         </div>
 
-        <!-- VUE D'ENSEMBLE DE LA CLASSE (MOYENNES & TOTAUX) -->
-        <div class="class-summary-card">
-          <div class="css-header">
-            <h4>📊 Tableau Récapitulatif de la Classe (Notes Officielles sur 20)</h4>
-            <span class="css-count">{{ users.filter(u => u.status !== 'archived').length }} étudiants inscrits</span>
-          </div>
-
-          <div class="table-responsive">
-            <table class="data-table class-overview-table">
-              <thead>
-                <tr>
-                  <th>Étudiant</th>
-                  <th style="text-align: center;">Quiz (/20)</th>
-                  <th style="text-align: center;">Devoirs (/80)</th>
-                  <th style="text-align: center;">Partie 1 (/100)</th>
-                  <th style="text-align: center;">Projet Jeu (/100)</th>
-                  <th style="text-align: center;">Total (/200)</th>
-                  <th style="text-align: center; background: #e0f2fe;">Note Finale (/20)</th>
-                  <th style="text-align: center;">Statut</th>
-                  <th style="text-align: right;">Action</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr v-for="u in users.filter(u => u.status !== 'archived')" :key="u.id" :class="{ 'row-late-alert': getStudentLateInfo(u.email).isLate }">
-                  <td>
-                    <div class="student-name-container">
-                      <span 
-                        v-if="getStudentLateInfo(u.email).isLate" 
-                        class="alarm-bell" 
-                        :style="{ color: getStudentLateInfo(u.email).highestAlarmColor }" 
-                        :title="getStudentLateInfo(u.email).tooltip"
-                      >🔔</span>
-                      <span 
-                        :class="['student-name-text', { 'is-late': getStudentLateInfo(u.email).isLate }]" 
-                        :style="{ color: getStudentLateInfo(u.email).isLate ? getStudentLateInfo(u.email).highestAlarmColor + ' !important' : '' }" 
-                        :title="getStudentLateInfo(u.email).tooltip"
-                      >
-                        <strong>{{ u.lastName }}</strong> {{ u.firstName }}
-                      </span>
-                      <span 
-                        v-if="getStudentLateInfo(u.email).isLate" 
-                        class="late-badge-pill" 
-                        :style="{ 
-                          background: getStudentLateInfo(u.email).highestAlarmBgColor, 
-                          color: getStudentLateInfo(u.email).highestAlarmColor, 
-                          borderColor: getStudentLateInfo(u.email).highestAlarmBorderColor 
-                        }" 
-                        :title="getStudentLateInfo(u.email).tooltip"
-                      >
-                        {{ getStudentLateInfo(u.email).highestAlarmIcon }} {{ getStudentLateInfo(u.email).highestAlarmLabel }}
-                      </span>
-                    </div>
-                    <div class="student-sub-mail">{{ u.email }}</div>
-                  </td>
-                  <td style="text-align: center;">{{ getStudentEvalData(u.email).pillar1.quizPoints }}</td>
-                  <td style="text-align: center;">{{ getStudentEvalData(u.email).pillar1.exercisesTotal }}</td>
-                  <td style="text-align: center;"><strong>{{ getStudentEvalData(u.email).part1.total }}</strong></td>
-                  <td style="text-align: center;"><strong>{{ getStudentEvalData(u.email).part2.total }}</strong></td>
-                  <td style="text-align: center;" class="total-200-cell"><strong>{{ getStudentEvalData(u.email).totalScore }}</strong></td>
-                  <td style="text-align: center;" class="grade-20-cell-highlight">
-                    <strong>{{ getStudentEvalData(u.email).totalOutOf20 }}</strong> / 20
-                  </td>
-                  <td style="text-align: center;">
-                    <span :class="['status-badge', getStudentEvalData(u.email).isPassing ? 'active' : 'archived']">
-                      {{ getStudentEvalData(u.email).isPassing ? 'Admis' : 'Ajourné' }}
-                    </span>
-                  </td>
-                  <td style="text-align: right;">
-                    <div style="display: inline-flex; gap: 0.35rem; justify-content: flex-end;">
-                      <button @click="openStudentDossier(u)" class="btn-row-action dossier-btn" title="Consulter l'ensemble des travaux, quiz et feedbacks IA de cet étudiant">
-                        📁 Dossier
-                      </button>
-                      <button @click="loadStudentForGrid(u.email)" class="btn-row-action edit-grade" title="Ouvrir la grille détaillée">
-                        ✏️ Évaluer
-                      </button>
-                    </div>
-                  </td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-
         <!-- MODAL D'ÉDITION DES POINTS ET DU FEEDBACK -->
         <div v-if="selectedStudentEval" class="modal-overlay" @click.self="selectedStudentEval = null">
           <div class="modal-card eval-modal">
@@ -3178,6 +3111,62 @@ function toggleQuizExpand(id) {
               </div>
             </div>
           </div>
+        </div>
+      </div>
+
+      <!-- ONGLET DÉDIÉ : TABLEAU RÉCAPITULATIF DES COTES (SANS DÉFILEMENT) -->
+      <div v-if="adminTab === 'summary'" class="tab-panel summary-fullpage-panel">
+        <div class="summary-compact-card">
+          <div class="summary-compact-header">
+            <div class="sch-left">
+              <h4>📊 Tableau Récapitulatif de la Classe (Notes Officielles sur 20)</h4>
+              <span class="sch-pill">{{ summaryRows.length }} étudiants</span>
+              <span class="sch-pill moy">Moy : {{ classStats.averageOutOf20 }}/20</span>
+              <span class="sch-pill pass">Réussite : {{ classStats.passingRate }}% ({{ classStats.passingCount }}/{{ classStats.totalStudents }})</span>
+            </div>
+            <button @click="exportAllResultsToExcel" class="btn-export-excel-compact" title="Exporter vers Excel">
+              📊 Exporter Excel
+            </button>
+          </div>
+
+          <table class="summary-noscroll-table">
+            <thead>
+              <tr>
+                <th class="col-student">Étudiant</th>
+                <th>Quiz /20</th>
+                <th>Ateliers /80</th>
+                <th>Partie 1 /100</th>
+                <th>Projet /100</th>
+                <th>Total /200</th>
+                <th class="col-final">Note /20</th>
+                <th>Statut</th>
+                <th class="col-actions">Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr v-for="row in summaryRows" :key="row.user.id" :class="{ 'row-late-compact': row.late.isLate }">
+                <td class="col-student" :title="row.user.email + (row.late.isLate ? ' • ' + row.late.tooltip : '')">
+                  <span v-if="row.late.isLate" class="mini-bell" :style="{ color: row.late.highestAlarmColor }">🔔</span>
+                  <strong>{{ row.user.lastName }}</strong> {{ row.user.firstName }}
+                </td>
+                <td>{{ row.ev.pillar1.quizPoints }}</td>
+                <td>{{ row.ev.pillar1.exercisesTotal }}</td>
+                <td><strong>{{ row.ev.part1.total }}</strong></td>
+                <td><strong>{{ row.ev.part2.total }}</strong></td>
+                <td><strong>{{ row.ev.totalScore }}</strong></td>
+                <td class="col-final"><strong>{{ row.ev.totalOutOf20 }}</strong>/20</td>
+                <td>
+                  <span :class="['mini-status-pill', row.ev.isPassing ? 'pass' : 'fail']">
+                    {{ row.ev.isPassing ? 'Admis' : 'Ajourné' }}
+                  </span>
+                </td>
+                <td class="col-actions">
+                  <button @click="openStudentDossier(row.user)" class="mini-action-btn dossier" title="Ouvrir le dossier">📁</button>
+                  <button @click="adminTab = 'evaluation'; loadStudentForGrid(row.user.email)" class="mini-action-btn eval" title="Évaluer dans la grille">✏️</button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </div>
 
@@ -4488,6 +4477,143 @@ function toggleQuizExpand(id) {
 </template>
 
 <style scoped>
+/* ONGLET DÉDIÉ : TABLEAU RÉCAPITULATIF COMPACT SANS DÉFILEMENT */
+.summary-tab-highlight {
+  font-weight: 700;
+  color: #0369a1;
+}
+.summary-fullpage-panel {
+  padding: 0;
+}
+.summary-compact-card {
+  background: var(--vp-c-bg-soft, #ffffff);
+  border: 1px solid var(--vp-c-divider, #e2e8f0);
+  border-radius: 10px;
+  padding: 0.5rem 0.65rem;
+  overflow: visible;
+}
+.summary-compact-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.4rem;
+}
+.sch-left {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+}
+.sch-left h4 {
+  margin: 0;
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+.sch-pill {
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 0.12rem 0.45rem;
+  border-radius: 999px;
+  background: #f1f5f9;
+  color: #334155;
+}
+.sch-pill.moy {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+.sch-pill.pass {
+  background: #dcfce7;
+  color: #166534;
+}
+.btn-export-excel-compact {
+  background: #16a34a;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.25rem 0.65rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.summary-noscroll-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: auto;
+  font-size: 0.72rem;
+  line-height: 1.15;
+}
+.summary-noscroll-table thead th {
+  background: #f8fafc;
+  color: #334155;
+  font-weight: 700;
+  padding: 4px 5px;
+  border-bottom: 2px solid #cbd5e1;
+  text-align: center;
+  white-space: nowrap;
+}
+.summary-noscroll-table tbody td {
+  padding: 2px 5px;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: center;
+  white-space: nowrap;
+}
+.summary-noscroll-table tbody tr:hover {
+  background: #f1f5f9;
+}
+.summary-noscroll-table tbody tr.row-late-compact {
+  background: #fff7ed;
+}
+.summary-noscroll-table .col-student {
+  text-align: left;
+  padding-left: 6px;
+}
+.summary-noscroll-table .col-final {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+.summary-noscroll-table .col-actions {
+  text-align: right;
+  padding-right: 4px;
+}
+.mini-bell {
+  margin-right: 2px;
+  font-size: 0.7rem;
+}
+.mini-status-pill {
+  display: inline-block;
+  padding: 1px 6px;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+.mini-status-pill.pass {
+  background: #dcfce7;
+  color: #166534;
+}
+.mini-status-pill.fail {
+  background: #fee2e2;
+  color: #991b1b;
+}
+.mini-action-btn {
+  border: 1px solid #cbd5e1;
+  background: #fff;
+  border-radius: 4px;
+  padding: 1px 5px;
+  font-size: 0.7rem;
+  cursor: pointer;
+  margin-left: 2px;
+}
+.mini-action-btn.dossier:hover {
+  background: #e0f2fe;
+  border-color: #38bdf8;
+}
+.mini-action-btn.eval:hover {
+  background: #fef3c7;
+  border-color: #f59e0b;
+}
+
 /* ALERTE DOUBLON / BINÔME */
 .duplicate-alert-banner {
   margin-top: 0.65rem;

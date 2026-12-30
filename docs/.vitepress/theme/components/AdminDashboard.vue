@@ -2102,7 +2102,7 @@ function toggleQuizExpand(id) {
 
         <!-- TABLEAU DES ÉTUDIANTS -->
         <div class="table-responsive">
-          <table class="data-table">
+          <table class="data-table students-class-table">
             <thead>
               <tr>
                 <th class="sortable-th" :class="{ 'is-active-sort': studentSortKey === 'name' }" @click="toggleStudentSort('name')" title="Cliquer pour trier par Nom / Prénom">
@@ -4564,6 +4564,26 @@ function toggleQuizExpand(id) {
 </template>
 
 <style scoped>
+/* COLONNE ÉTUDIANT FIGÉE (GESTION DE LA CLASSE) */
+.students-class-table th:first-child,
+.students-class-table td:first-child {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  background: var(--vp-c-bg, #ffffff);
+  box-shadow: 2px 0 6px -2px rgba(15, 23, 42, 0.12);
+}
+.students-class-table thead th:first-child {
+  z-index: 4;
+  background: var(--vp-c-bg-soft, #f8fafc);
+}
+.students-class-table tbody tr:hover td:first-child {
+  background: var(--vp-c-bg-soft, #f1f5f9);
+}
+.students-class-table tbody tr.row-late-alert td:first-child {
+  background: #fff7ed;
+}
+
 /* BULLE DE RECHERCHE ÉTUDIANT (ONGLET NOTES & ÉVALUATION) */
 .eval-search-pill-wrap {
   display: flex;

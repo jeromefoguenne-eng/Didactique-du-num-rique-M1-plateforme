@@ -118,6 +118,7 @@ function saveStudentEval() {
     gamePawns3dScore: p3d,
     gameAiCardsScore: ai,
     gameVideoScore: vid,
+    encodedAt: new Date().toISOString().replace('T', ' ').substring(0, 16),
     gamePhotosScore: pho,
     gameProjectScore: calcTotalGame > 0 ? calcTotalGame : Number(evalForm.value.gameProjectScore || 0),
     oralDefenseScore: Number(evalForm.value.oralDefenseScore || 0),
@@ -1241,6 +1242,8 @@ const summaryRows = computed(() => {
       return { user: u, ev, late }
     })
 })
+
+const encodedCount = computed(() => summaryRows.value.filter(r => r.ev.isEncoded).length)
 
 function initGridForFirstStudent() {
   const activeUsers = users.value.filter(u => u.status !== 'archived')
@@ -3171,6 +3174,7 @@ function toggleQuizExpand(id) {
             <div class="sch-left">
               <h4>📊 Tableau Récapitulatif de la Classe (Notes Officielles sur 20)</h4>
               <span class="sch-pill">{{ summaryRows.length }} étudiants</span>
+              <span class="sch-pill encoded">✓ Encodés : {{ encodedCount }}/{{ summaryRows.length }}</span>
               <span class="sch-pill moy">Moy : {{ classStats.averageOutOf20 }}/20</span>
               <span class="sch-pill pass">Réussite : {{ classStats.passingRate }}% ({{ classStats.passingCount }}/{{ classStats.totalStudents }})</span>
             </div>
@@ -3182,6 +3186,7 @@ function toggleQuizExpand(id) {
           <table class="summary-noscroll-table">
             <thead>
               <tr>
+                <th class="col-encoded" title="Cotes officiellement encodées">✓</th>
                 <th class="col-student">Étudiant</th>
                 <th>Quiz /20</th>
                 <th>Ateliers /80</th>
@@ -3194,7 +3199,11 @@ function toggleQuizExpand(id) {
               </tr>
             </thead>
             <tbody>
-              <tr v-for="row in summaryRows" :key="row.user.id" :class="{ 'row-late-compact': row.late.isLate }">
+              <tr v-for="row in summaryRows" :key="row.user.id" :class="{ 'row-late-compact': row.late.isLate, 'row-encoded-compact': row.ev.isEncoded }">
+                <td class="col-encoded">
+                  <span v-if="row.ev.isEncoded" class="encoded-check" :title="'Cotes encodées le ' + row.ev.encodedAt">✓</span>
+                  <span v-else class="encoded-empty" title="Non encore encodé">·</span>
+                </td>
                 <td class="col-student" :title="row.user.email + (row.late.isLate ? ' • ' + row.late.tooltip : '')">
                   <span v-if="row.late.isLate" class="mini-bell" :style="{ color: row.late.highestAlarmColor }">🔔</span>
                   <strong>{{ row.user.lastName }}</strong> {{ row.user.firstName }}
@@ -4634,6 +4643,25 @@ function toggleQuizExpand(id) {
 .sch-pill.pass {
   background: #dcfce7;
   color: #166534;
+}
+.sch-pill.encoded {
+  background: #d1fae5;
+  color: #065f46;
+}
+.summary-noscroll-table .col-encoded {
+  width: 24px;
+  text-align: center;
+  padding: 2px 3px;
+}
+.encoded-check {
+  display: inline-block;
+  color: #15803d;
+  font-weight: 900;
+  font-size: 0.85rem;
+}
+.encoded-empty {
+  color: #cbd5e1;
+  font-weight: 700;
 }
 .btn-export-excel-compact {
   background: #16a34a;

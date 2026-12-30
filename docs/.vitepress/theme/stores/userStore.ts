@@ -156,6 +156,7 @@ export interface EvaluationRecord {
   gameEx15PlaytestScore?: number
   gameEx16PresentationScore?: number
   teacherFeedback?: string
+  encodedAt?: string
 }
 
 export interface EvaluationItemDefinition {
@@ -4120,6 +4121,8 @@ const file = state.submittedFiles.find(f => f && f.userEmail && allowedEmails.ha
       isPassing,
       mention,
       feedback: evalRec.teacherFeedback || '',
+      encodedAt: evalRec.encodedAt || '',
+      isEncoded: !!evalRec.encodedAt,
       // Compatibilité avec les composants d'affichage
       pillar1: {
         total: part1Total,
@@ -4376,7 +4379,8 @@ const file = state.submittedFiles.find(f => f && f.userEmail && allowedEmails.ha
       gameEx15PlaytestScore: ex15,
       gameEx16PresentationScore: ex16,
       oralDefenseScore: ex16,
-      teacherFeedback: generalFeedback !== undefined ? sanitizeText(generalFeedback, 10000) : undefined
+      teacherFeedback: generalFeedback !== undefined ? sanitizeText(generalFeedback, 10000) : undefined,
+      encodedAt: new Date().toISOString().replace('T', ' ').substring(0, 16)
     })
 
     return { 

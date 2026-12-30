@@ -1205,6 +1205,33 @@ const saveGridStatus = ref('')
 
 const classStats = computed(() => userStore.getClassEvaluationStats())
 
+const evalStudentSearch = ref('')
+
+const filteredGridStudents = computed(() => {
+  const active = users.value.filter(x => x.status !== 'archived')
+  const q = evalStudentSearch.value.trim().toLowerCase()
+  if (!q) return active
+  return active.filter(u =>
+    (u.lastName || '').toLowerCase().includes(q) ||
+    (u.firstName || '').toLowerCase().includes(q) ||
+    (u.email || '').toLowerCase().includes(q) ||
+    `${u.lastName || ''} ${u.firstName || ''}`.toLowerCase().includes(q) ||
+    `${u.firstName || ''} ${u.lastName || ''}`.toLowerCase().includes(q)
+  )
+})
+
+function selectFirstMatchingGridStudent() {
+  if (filteredGridStudents.value.length > 0) {
+    loadStudentForGrid(filteredGridStudents.value[0].email)
+  }
+}
+
+watch(evalStudentSearch, () => {
+  if (evalStudentSearch.value.trim() && filteredGridStudents.value.length === 1) {
+    loadStudentForGrid(filteredGridStudents.value[0].email)
+  }
+})
+
 const summaryRows = computed(() => {
   return users.value
     .filter(u => u.status !== 'archived')
@@ -2613,8 +2640,31 @@ function toggleQuizExpand(id) {
           <div class="gec-header-row">
             <div class="gec-selector-group">
               <label>👤 Sélectionner l'étudiant à évaluer :</label>
+              <div class="eval-search-pill-wrap">
+                <span class="eval-search-icon">🔍</span>
+                <input
+                  v-model="evalStudentSearch"
+                  type="text"
+                  class="eval-search-input"
+                  placeholder="Rechercher un étudiant (nom, prénom, email)..."
+                  @keyup.enter="selectFirstMatchingGridStudent"
+                />
+                <span v-if="evalStudentSearch.trim()" class="eval-search-count">
+                  {{ filteredGridStudents.length }}
+                </span>
+                <button
+                  v-if="evalStudentSearch"
+                  type="button"
+                  class="eval-search-clear"
+                  @click="evalStudentSearch = ''"
+                  title="Effacer la recherche"
+                >✕</button>
+              </div>
               <select v-model="selectedGridStudentEmail" @change="onSelectGridStudent" class="student-eval-select">
-                <option v-for="u in users.filter(x => x.status !== 'archived')" :key="u.email" :value="u.email" :class="{ 'opt-late': getStudentLateInfo(u.email).isLate }">
+                <option v-if="filteredGridStudents.length === 0" disabled value="">
+                  Aucun étudiant trouvé pour « {{ evalStudentSearch }} »
+                </option>
+                <option v-for="u in filteredGridStudents" :key="u.email" :value="u.email" :class="{ 'opt-late': getStudentLateInfo(u.email).isLate }">
                   {{ getStudentLateInfo(u.email).isLate ? '🔔 [RETARD] ' : '' }}{{ u.lastName }} {{ u.firstName }} ({{ u.email }}) — {{ getStudentLateInfo(u.email).isLate ? '⚠️ EN RETARD (' + getStudentLateInfo(u.email).lateCount + ' doc) • ' : '' }}Note : {{ getStudentEvalData(u.email).totalOutOf20 }}/20
                 </option>
               </select>
@@ -4477,6 +4527,64 @@ function toggleQuizExpand(id) {
 </template>
 
 <style scoped>
+/* BULLE DE RECHERCHE ÉTUDIANT (ONGLET NOTES & ÉVALUATION) */
+.eval-search-pill-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 999px;
+  padding: 0.25rem 0.7rem;
+  margin-bottom: 0.45rem;
+  max-width: 420px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.eval-search-pill-wrap:focus-within {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+.eval-search-icon {
+  font-size: 0.85rem;
+  opacity: 0.75;
+}
+.eval-search-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 0.85rem;
+  color: #1e293b;
+  min-width: 0;
+}
+.eval-search-count {
+  font-size: 0.72rem;
+  font-weight: 700;
+  background: #e0f2fe;
+  color: #0369a1;
+  padding: 0.05rem 0.45rem;
+  border-radius: 999px;
+}
+.eval-search-clear {
+  border: none;
+  background: #e2e8f0;
+  color: #475569;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  font-size: 0.7rem;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.eval-search-clear:hover {
+  background: #cbd5e1;
+  color: #0f172a;
+}
+
 /* ONGLET DÉDIÉ : TABLEAU RÉCAPITULATIF COMPACT SANS DÉFILEMENT */
 .summary-tab-highlight {
   font-weight: 700;

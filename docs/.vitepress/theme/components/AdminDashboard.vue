@@ -210,7 +210,7 @@ const filteredQuizAttempts = computed(() => {
       matchStd = allowed.has((q.userEmail || '').toLowerCase())
     }
     return matchMod && matchStd
-  })
+  }).sort(compareByStudentLastName)
 })
 
 // Filtres et recherche pour l'onglet étudiants
@@ -286,7 +286,35 @@ async function triggerCloudCleanup() {
   isCloudSyncing.value = false
 }
 
-const users = computed(() => userStore.users)
+function getStudentSortKey(entry) {
+  if (!entry) return { last: '', first: '' }
+  if (entry.lastName !== undefined || entry.firstName !== undefined) {
+    return { last: String(entry.lastName || ''), first: String(entry.firstName || '') }
+  }
+  const em = entry.userEmail || entry.email || ''
+  if (em && userStore.findUserByQuery) {
+    const u = userStore.findUserByQuery(em)
+    if (u) return { last: String(u.lastName || ''), first: String(u.firstName || '') }
+  }
+  const rawName = String(entry.userName || em).trim()
+  const parts = rawName.split(/\s+/)
+  if (parts.length >= 2) {
+    return { last: parts.slice(1).join(' '), first: parts[0] }
+  }
+  return { last: rawName, first: '' }
+}
+
+function compareByStudentLastName(a, b) {
+  const ka = getStudentSortKey(a)
+  const kb = getStudentSortKey(b)
+  const lnCmp = ka.last.localeCompare(kb.last, 'fr', { sensitivity: 'base' })
+  if (lnCmp !== 0) return lnCmp
+  return ka.first.localeCompare(kb.first, 'fr', { sensitivity: 'base' })
+}
+
+const users = computed(() => {
+  return [...userStore.users].sort(compareByStudentLastName)
+})
 const submissions = computed(() => userStore.submissions)
 const submittedFiles = computed(() => userStore.submittedFiles)
 
@@ -634,7 +662,7 @@ const filteredSubmissions = computed(() => {
       matchStudent = allowed.has((sub.userEmail || '').toLowerCase())
     }
     return matchEx && matchStudent
-  })
+  }).sort(compareByStudentLastName)
 })
 
 // Gestion des commentaires et notes sur les réponses écrites
@@ -814,7 +842,7 @@ const filteredFiles = computed(() => {
     }
 
     return matchStudent && matchEx && matchEval
-  })
+  }).sort(compareByStudentLastName)
 })
 
 function handleAdminResetStudentPassword(email) {

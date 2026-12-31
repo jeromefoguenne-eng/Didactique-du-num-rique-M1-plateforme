@@ -32,6 +32,18 @@ const OFFICIAL_WIKI_PROJECTS = [
     image: '/wiki/cluedo-cyberharcelement/pion.jpg',
     link: '/wiki/cluedo-cyberharcelement',
     linkLabel: 'Ouvrir la fiche du projet →'
+  },
+  {
+    id: 'cyber-enquete',
+    title: 'Cyber-Enquête : Sauve le réseau de l\'école !',
+    authors: 'Stéphanie Mulverstedt (Promo 2026-2027)',
+    year: '2026-2027',
+    category: 'jeu',
+    summary: 'Jeu coopératif pour classe entière (P6-S1, 50 min) : course contre la montre face à un hacker autour des cybermenaces, de la sécurité numérique et des fake news. Inclut guide PDF 21 pages, PowerPoint interactif, vidéo immersive, VectorCraft et 3D.',
+    tags: ['FMTTN', 'Cybersécurité', 'Coopératif', 'PowerPoint interactif', '3D'],
+    image: '/wiki/cyber-enquete/cover.jpg',
+    link: '/wiki/cyber-enquete',
+    linkLabel: 'Ouvrir la fiche du projet →'
   }
 ]
 

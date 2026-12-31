@@ -64,7 +64,7 @@ function closeLightbox() {
           <a
             v-for="(act, idx) in project.heroActions"
             :key="act.label"
-            :href="act.url"
+            :href="resolveAsset(act.url)"
             target="_blank"
             rel="noopener noreferrer"
             :class="idx === 0 ? 'wpp-btn-primary' : 'wpp-btn-secondary'"
@@ -288,7 +288,7 @@ function closeLightbox() {
           <p v-if="group.description" class="wpp-res-desc">{{ group.description }}</p>
           <ul class="wpp-res-list">
             <li v-for="file in group.items" :key="file.url">
-              <a :href="file.url" target="_blank" rel="noopener noreferrer" class="wpp-res-link">
+              <a :href="resolveAsset(file.url)" target="_blank" rel="noopener noreferrer" class="wpp-res-link">
                 <span class="wpp-res-file-icon">{{ file.icon || '📄' }}</span>
                 <span class="wpp-res-file-name">{{ file.label }}</span>
                 <span v-if="file.badge" class="wpp-res-badge">{{ file.badge }}</span>

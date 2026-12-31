@@ -357,6 +357,11 @@ function closeLightbox() {
   border-radius: 18px;
   padding: 2rem;
   margin-bottom: 1rem;
+  overflow: hidden;
+}
+
+.wpp-hero-content {
+  min-width: 0;
 }
 
 .wpp-hero-badges {
@@ -407,23 +412,31 @@ function closeLightbox() {
 
 .wpp-meta-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
   gap: 0.65rem;
   margin-bottom: 1.25rem;
 }
 
 .wpp-meta-chip {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 0.55rem;
   background: var(--vp-c-bg);
   border: 1px solid var(--vp-c-divider);
   border-radius: 10px;
-  padding: 0.5rem 0.75rem;
+  padding: 0.55rem 0.75rem;
+  min-width: 0;
+}
+
+.wpp-meta-chip > div {
+  min-width: 0;
+  flex: 1;
 }
 
 .wpp-meta-icon {
   font-size: 1.2rem;
+  flex-shrink: 0;
+  line-height: 1.2;
 }
 
 .wpp-meta-label {
@@ -431,12 +444,16 @@ function closeLightbox() {
   color: var(--vp-c-text-2);
   text-transform: uppercase;
   letter-spacing: 0.03em;
+  overflow-wrap: anywhere;
 }
 
 .wpp-meta-val {
-  font-size: 0.86rem;
+  font-size: 0.84rem;
   font-weight: 700;
   color: var(--vp-c-text-1);
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .wpp-hero-actions {
@@ -545,6 +562,9 @@ function closeLightbox() {
   border: 1px solid var(--vp-c-divider);
   border-radius: 14px;
   padding: 1.25rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .wpp-card h3 {
@@ -587,6 +607,9 @@ function closeLightbox() {
   padding: 1rem;
   display: flex;
   flex-direction: column;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .wpp-theme-head {
@@ -886,6 +909,7 @@ function closeLightbox() {
   color: var(--vp-c-text-1);
   font-size: 0.85rem;
   transition: border-color 0.15s ease;
+  min-width: 0;
 }
 
 .wpp-res-link:hover {
@@ -895,7 +919,10 @@ function closeLightbox() {
 
 .wpp-res-file-name {
   flex: 1;
+  min-width: 0;
   font-weight: 600;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .wpp-res-badge {

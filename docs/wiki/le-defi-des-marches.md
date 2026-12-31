@@ -12,20 +12,25 @@ const project = {
   year: '2026-2027',
   categoryIcon: '🪜',
   categoryLabel: 'Jeu de société',
+  cover: '/wiki/le-defi-des-marches/cover.jpg',
   tags: ['FMTTN', 'Sécurité numérique', 'IA ou pas ?', 'Mèmes & culture Internet', 'S1-S2', 'Stratégie', 'Évaluation formative'],
   meta: [
-    { icon: '🎓', label: 'Public cible', value: '1re secondaire (S1, adaptable S2)' },
-    { icon: '⏱️', label: 'Durée', value: '50 min (partie rapide 20 min)' },
-    { icon: '👥', label: 'Groupes', value: '4 à 5 élèves par îlot' },
-    { icon: '🎯', label: 'Rôle', value: 'Réinvestissement & consolidation' }
+    { icon: '🎓', label: 'Public cible', value: 'S1 (adaptable S2)' },
+    { icon: '⏱️', label: 'Durée', value: '50 min (jeu 20 min)' },
+    { icon: '👥', label: 'Joueurs', value: '2 à 6 joueurs' },
+    { icon: '🎯', label: 'Rôle', value: 'Réinvestissement' }
   ],
   heroActions: [
+    {
+      label: '📖 Livret de règles & cartes (50 p. PDF) ↗',
+      url: '/wiki/le-defi-des-marches/livret-regles.pdf'
+    },
     {
       label: '📂 Dossier complet OneDrive ↗',
       url: 'https://1drv.ms/f/c/9751c6dd72fa5b50/IgC74tAOGEUQSoG4canBjVrEAeMaXwncwvjEsThdn34GJ0o?e=ASDHqh'
     },
     {
-      label: '📄 Préparation de leçon & annexes (DOCX)',
+      label: '📄 Préparation de leçon (DOCX)',
       url: '/wiki/le-defi-des-marches/preparation-lecon.docx'
     }
   ],
@@ -141,14 +146,41 @@ const project = {
       teacher: 'Récupère les tickets pour ajuster la séance suivante.'
     }
   ],
+  gallery: [
+    {
+      src: '/wiki/le-defi-des-marches/cover.jpg',
+      caption: 'Couverture du livret de règles — Le Défi des Marches'
+    },
+    {
+      src: '/wiki/le-defi-des-marches/livret-bienvenue.jpg',
+      caption: 'Bienvenue dans le défi — But du jeu et matériel'
+    },
+    {
+      src: '/wiki/le-defi-des-marches/livret-de.jpg',
+      caption: 'Mise en place & faces du dé spécial (1-4, BOUUH !, EXTRA !)'
+    },
+    {
+      src: '/wiki/le-defi-des-marches/livret-cartes.jpg',
+      caption: 'Les 4 niveaux et les 4 familles de cartes'
+    },
+    {
+      src: '/wiki/le-defi-des-marches/livret-tour.jpg',
+      caption: 'Déroulement d\'un tour et actions stratégiques'
+    },
+    {
+      src: '/wiki/le-defi-des-marches/livret-aide-memoire.jpg',
+      caption: 'Aide-mémoire complet (dos du livret)'
+    }
+  ],
   resourceGroups: [
     {
       icon: '📂',
-      title: 'Dossier OneDrive & préparation complète',
-      description: 'Accès à tous les fichiers du jeu sur OneDrive (plateau, cartes, pions, dé, livret de règles) et au document Word complet.',
+      title: 'Livret, préparation & dossier OneDrive',
+      description: 'Accès au livret de règles illustré (50 pages avec corrigé des 46 questions), au document Word et au dossier OneDrive.',
       items: [
-        { label: 'Le Défi des Marches — Dossier OneDrive', badge: 'OneDrive', icon: '📁', url: 'https://1drv.ms/f/c/9751c6dd72fa5b50/IgC74tAOGEUQSoG4canBjVrEAeMaXwncwvjEsThdn34GJ0o?e=ASDHqh' },
-        { label: 'Préparation de leçon & 3 annexes (grille, synthèse, tickets)', badge: 'DOCX', icon: '📄', url: '/wiki/le-defi-des-marches/preparation-lecon.docx' }
+        { label: 'Livret de règles & corrigé complet (50 pages)', badge: 'PDF', icon: '📖', url: '/wiki/le-defi-des-marches/livret-regles.pdf' },
+        { label: 'Préparation de leçon & 3 annexes (grille, synthèse, tickets)', badge: 'DOCX', icon: '📄', url: '/wiki/le-defi-des-marches/preparation-lecon.docx' },
+        { label: 'Le Défi des Marches — Dossier OneDrive', badge: 'OneDrive', icon: '📁', url: 'https://1drv.ms/f/c/9751c6dd72fa5b50/IgC74tAOGEUQSoG4canBjVrEAeMaXwncwvjEsThdn34GJ0o?e=ASDHqh' }
       ]
     }
   ]

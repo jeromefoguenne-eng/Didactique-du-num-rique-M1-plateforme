@@ -73,6 +73,14 @@ const tiles = [
     desc: "Syllabus Google Docs, référentiels officiels (FMTTN, CSEM), présentations PowerPoint et bibliographie APA.",
     link: "/ressources/",
     image: "/images/tile-8-ressources.jpg"
+  },
+  {
+    id: 10,
+    title: "Wiki des travaux étudiants",
+    tag: "Galerie & Inspirations",
+    desc: "Découvrez des exemples concrets de projets et réalisations des étudiants (jeux de société, ateliers, médias et FabLab).",
+    link: "/wiki-travaux",
+    image: "/images/tile-5-projet-jeu.jpg"
   }
 ]
 </script>

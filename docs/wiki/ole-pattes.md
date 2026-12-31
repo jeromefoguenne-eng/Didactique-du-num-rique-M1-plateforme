@@ -8,7 +8,7 @@ sidebar: false
 const project = {
   title: 'Olé Pattes',
   subtitle: 'Jeu de révision dynamique de fin d\'année couvrant les 4 domaines du référentiel FMTTN de 1re secondaire en 8 manches rythmées.',
-  authors: 'Emma Di Mascia (et équipe — Promo 2026-2027)',
+  authors: 'Emma Di Mascia, Amélie Sarlet, Victor Weishaupt & Daphné Depuis',
   year: '2026-2027',
   categoryIcon: '🐾',
   categoryLabel: 'Jeu de société',

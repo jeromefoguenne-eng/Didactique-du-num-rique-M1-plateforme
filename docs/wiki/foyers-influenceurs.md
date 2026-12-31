@@ -8,7 +8,7 @@ sidebar: false
 const project = {
   title: 'Le Foyer des Influenceurs',
   subtitle: '« Derrière l\'écran » : s\'approprier les clés des réseaux sociaux par le jeu de plateau, les défis Kahoot et le prototypage FabLab.',
-  authors: 'Équipe étudiante M1 — Promo 2026-2027',
+  authors: 'Dalia Smaali, Chloé Steckx, Sara Cheng & Amadou Bamba Traoré',
   year: '2026-2027',
   categoryIcon: '🎲',
   categoryLabel: 'Jeu de société',

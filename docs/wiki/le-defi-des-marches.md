@@ -8,7 +8,7 @@ sidebar: false
 const project = {
   title: 'Le Défi des Marches',
   subtitle: 'Jouer pour réinvestir et consolider ses connaissances sur l\'IA, la sécurité numérique, la création de contenu et la culture Internet.',
-  authors: 'Mathis, Justin, Jordan Casamento & Thien (Haute École Charlemagne)',
+  authors: 'Jordan Casamento, Mathis Rodès, Justin Wasterlain & Thien-Phuong Truong',
   year: '2026-2027',
   categoryIcon: '🪜',
   categoryLabel: 'Jeu de société',

@@ -8,7 +8,7 @@ sidebar: false
 const project = {
   title: 'Cyber-Enquête : Sauve le réseau de l\'école !',
   subtitle: 'Jeu coopératif d\'éducation aux médias et au numérique pour toute la classe : cybersécurité, protection des données personnelles et désinformation.',
-  authors: 'Stéphanie Mulverstedt (et coéquipière — Promo 2026-2027)',
+  authors: 'Stéphanie Mülverstedt, Maude Pierre & Audrey Van Ceulebroeck',
   year: '2026-2027',
   categoryIcon: '🔐',
   categoryLabel: 'Jeu de société',

@@ -12,7 +12,7 @@ const OFFICIAL_WIKI_PROJECTS = [
   {
     id: 'foyers-influenceurs',
     title: 'Le Foyer des Influenceurs',
-    authors: 'Équipe étudiante M1 — Promo 2026-2027',
+    authors: 'Dalia Smaali, Chloé Steckx, Sara Cheng & Amadou Bamba Traoré',
     year: '2026-2027',
     category: 'jeu',
     summary: 'Jeu de plateau ludo-éducatif pour S1 (50 min) autour des réseaux sociaux : algorithme, fake news, vie privée et collaboration. Inclut livret de règles, fiche prépa FMTTN, 4 défis Kahoot, vidéo introductive, fichiers découpeuse laser et modélisations 3D.',
@@ -36,7 +36,7 @@ const OFFICIAL_WIKI_PROJECTS = [
   {
     id: 'cyber-enquete',
     title: 'Cyber-Enquête : Sauve le réseau de l\'école !',
-    authors: 'Stéphanie Mulverstedt (Promo 2026-2027)',
+    authors: 'Stéphanie Mülverstedt, Maude Pierre & Audrey Van Ceulebroeck',
     year: '2026-2027',
     category: 'jeu',
     summary: 'Jeu coopératif pour classe entière (P6-S1, 50 min) : course contre la montre face à un hacker autour des cybermenaces, de la sécurité numérique et des fake news. Inclut guide PDF 21 pages, PowerPoint interactif, vidéo immersive, VectorCraft et 3D.',
@@ -72,7 +72,7 @@ const OFFICIAL_WIKI_PROJECTS = [
   {
     id: 'le-defi-des-marches',
     title: 'Le Défi des Marches',
-    authors: 'Mathis, Justin, Jordan Casamento & Thien',
+    authors: 'Jordan Casamento, Mathis Rodès, Justin Wasterlain & Thien-Phuong Truong',
     year: '2026-2027',
     category: 'jeu',
     summary: 'Jeu de réinvestissement pour S1 (50 min, variante rapide 20 min) autour des mots de passe, des images générées par IA, de la création de contenu et des mèmes. Inclut fiche de prépa complète, grille d\'observation, fiche de synthèse et tickets de sortie.',
@@ -84,7 +84,7 @@ const OFFICIAL_WIKI_PROJECTS = [
   {
     id: 'ole-pattes',
     title: 'Olé Pattes',
-    authors: 'Emma Di Mascia (Promo 2026-2027)',
+    authors: 'Emma Di Mascia, Amélie Sarlet, Victor Weishaupt & Daphné Depuis',
     year: '2026-2027',
     category: 'jeu',
     summary: 'Jeu de révision de fin d\'année pour S1 couvrant les 4 domaines FMTTN en 8 manches chrono (232 cartes, dessin, 3 mots-clés, phishing, choix de logiciels, algorithmes). Inclut plateaux V1/V2/laser, pions 3D et fiche prépa complète.',

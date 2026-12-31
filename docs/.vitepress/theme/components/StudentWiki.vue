@@ -68,6 +68,18 @@ const OFFICIAL_WIKI_PROJECTS = [
     image: '/wiki/sector-67/logo.jpg',
     link: '/wiki/sector-67',
     linkLabel: 'Ouvrir la fiche du projet →'
+  },
+  {
+    id: 'le-defi-des-marches',
+    title: 'Le Défi des Marches',
+    authors: 'Mathis, Justin, Jordan Casamento & Thien',
+    year: '2026-2027',
+    category: 'jeu',
+    summary: 'Jeu de réinvestissement pour S1 (50 min, variante rapide 20 min) autour des mots de passe, des images générées par IA, de la création de contenu et des mèmes. Inclut fiche de prépa complète, grille d\'observation, fiche de synthèse et tickets de sortie.',
+    tags: ['FMTTN', 'IA ou pas ?', 'Sécurité numérique', 'Mèmes', 'Stratégie'],
+    image: '',
+    link: '/wiki/le-defi-des-marches',
+    linkLabel: 'Ouvrir la fiche du projet →'
   }
 ]
 

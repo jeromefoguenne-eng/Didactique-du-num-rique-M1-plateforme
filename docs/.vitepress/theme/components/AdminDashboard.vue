@@ -1811,15 +1811,17 @@ function adoptAiFeedbackInDossier(item) {
 
 function saveDossierItemGrade(item) {
   if (!selectedDossierEmail.value || !item) return
-  userStore.saveExerciseFeedback(
+  const res = userStore.saveExerciseFeedback(
     selectedDossierEmail.value,
     item.id,
     item.feedback,
     Number(item.teacherScore || 0),
-    item.title
+    item.title,
+    true
   )
-  saveGridStatus.value = `✓ Note et commentaire enregistrés pour ${item.shortTitle || item.title} (${item.teacherScore}/${item.maxPoints} pts)`
-  setTimeout(() => { saveGridStatus.value = '' }, 3500)
+  const dupSuffix = res?.propagatedCount > 0 ? ` • synchronisée avec ${res.propagatedNames.join(', ')}` : ''
+  saveGridStatus.value = `✓ Note et commentaire enregistrés pour ${item.shortTitle || item.title} (${item.teacherScore}/${item.maxPoints} pts)${dupSuffix}`
+  setTimeout(() => { saveGridStatus.value = '' }, 4000)
 }
 
 function toggleTextExpand(id) {
@@ -4624,6 +4626,7 @@ function toggleQuizExpand(id) {
                           <div class="score-input-wrap">
                             <input 
                               v-model.number="item.teacherScore" 
+                              @change="saveDossierItemGrade(item)"
                               type="number" 
                               min="0" 
                               :max="item.maxPoints || 10" 

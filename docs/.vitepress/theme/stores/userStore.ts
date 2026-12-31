@@ -2017,6 +2017,22 @@ if (typeof window !== 'undefined') {
     })
     setStorage(STORAGE_KEY_USERS, state.users)
 
+    // 1a. Fusion garantie des groupes de travail par défaut (Victor/Daphné, Jordan/Daphné...)
+    if (!state.workGroups || typeof state.workGroups !== 'object') state.workGroups = {}
+    Object.keys(DEFAULT_WORK_GROUPS).forEach(exId => {
+      if (!Array.isArray(state.workGroups[exId])) state.workGroups[exId] = []
+      DEFAULT_WORK_GROUPS[exId].forEach(defGrp => {
+        const cleanDef = defGrp.map(e => String(e || '').trim().toLowerCase()).filter(Boolean)
+        const exists = state.workGroups[exId].some(g =>
+          Array.isArray(g) && cleanDef.every(m => g.map(x => String(x || '').trim().toLowerCase()).includes(m))
+        )
+        if (!exists) {
+          state.workGroups[exId].push([...cleanDef])
+        }
+      })
+    })
+    setStorage(STORAGE_KEY_WORK_GROUPS, state.workGroups)
+
     // 1b. Auto-réparation de currentUser en session locale (évite toute page vide si ancien format localStorage)
     if (state.currentUser && typeof state.currentUser === 'object') {
       const rawCurrEmail = String(state.currentUser.email || (state.currentUser as any).name || '').trim().toLowerCase()
@@ -2856,6 +2872,7 @@ export const userStore = {
       if (existing.status === 'archived') {
         existing.status = 'active'
         setStorage(STORAGE_KEY_USERS, state.users)
+
       }
       state.currentUser = existing
       setStorage(STORAGE_KEY_CURRENT, state.currentUser)
@@ -2879,6 +2896,7 @@ export const userStore = {
     }
 
     setStorage(STORAGE_KEY_USERS, state.users)
+
     setStorage(STORAGE_KEY_CURRENT, state.currentUser)
     setStorage(STORAGE_KEY_PROGRESS, state.progress)
 
@@ -2908,6 +2926,7 @@ export const userStore = {
       existing.lastName = cleanLast
       existing.status = 'active'
       setStorage(STORAGE_KEY_USERS, state.users)
+
       try { cloudSync.pushUpdateStudent(existing) } catch (e) {}
       return { success: true, message: 'Étudiant déjà existant : profil réactivé et mis à jour.' }
     }
@@ -2928,6 +2947,7 @@ export const userStore = {
     }
 
     setStorage(STORAGE_KEY_USERS, state.users)
+
     setStorage(STORAGE_KEY_PROGRESS, state.progress)
     try { cloudSync.pushStudent(newUser) } catch (e) {}
     return { success: true, message: 'Étudiant ajouté avec succès !' }
@@ -2962,6 +2982,7 @@ export const userStore = {
     }
 
     setStorage(STORAGE_KEY_USERS, state.users)
+
     setStorage(STORAGE_KEY_PROGRESS, state.progress)
     setStorage(STORAGE_KEY_SUBMISSIONS, state.submissions)
     setStorage(STORAGE_KEY_FILES, state.submittedFiles)
@@ -2986,6 +3007,7 @@ export const userStore = {
     if (user) {
       user.status = user.status === 'archived' ? 'active' : 'archived'
       setStorage(STORAGE_KEY_USERS, state.users)
+
       return { success: true, status: user.status }
     }
     return { success: false, message: 'Étudiant non trouvé.' }
@@ -3049,6 +3071,7 @@ export const userStore = {
       if (user.status === 'archived') {
         user.status = 'active'
         setStorage(STORAGE_KEY_USERS, state.users)
+
       }
       state.currentUser = user
       setStorage(STORAGE_KEY_CURRENT, state.currentUser)
@@ -3753,6 +3776,8 @@ Réponds STRICTEMENT par un objet JSON valide sans balises markdown superflues a
     const file = state.submittedFiles.find(f => f.id === fileId)
     if (!file) return { success: false, message: "Document non trouvé." }
 
+    const canonicalSelf = findUserByQuery((file.userEmail || '').trim().toLowerCase())
+    const selfEmail = (canonicalSelf ? canonicalSelf.email : file.userEmail).trim().toLowerCase()
     const def = OFFICIAL_EVALUATION_ITEMS.find(i => i.id === file.exerciseId)
     const itemMax = def ? def.maxPoints : 10
     const numScore = Math.max(0, Math.min(itemMax, Number(score) || 0))
@@ -3768,9 +3793,9 @@ Réponds STRICTEMENT par un objet JSON valide sans balises markdown superflues a
     }
 
     // Synchronisation automatique dans les retours d'exercices de l'étudiant
-    const fbKey = `${file.userEmail.toLowerCase()}_${file.exerciseId}`
+    const fbKey = `${selfEmail}_${file.exerciseId}`
     state.exerciseFeedbacks[fbKey] = {
-      userEmail: file.userEmail.toLowerCase(),
+      userEmail: selfEmail,
       userName: file.userName,
       exerciseId: file.exerciseId,
       exerciseTitle: file.exerciseTitle,
@@ -3781,12 +3806,17 @@ Réponds STRICTEMENT par un objet JSON valide sans balises markdown superflues a
       status: 'graded'
     }
 
+    if (file.exerciseId === 'projet-jeu') {
+      this.updateStudentEvaluation(selfEmail, { gameProjectScore: numScore, encodedAt: now })
+    }
+
     // Propagation automatique à tous les membres du groupe (manuels + doublons automatiques)
     const propagatedNames: string[] = []
     if (propagateDuplicates) {
-      const teammates = this.getLinkedTeammates(file.exerciseId, file.userEmail)
+      const teammates = this.getLinkedTeammates(file.exerciseId, selfEmail)
       for (const mate of teammates) {
-        const mateEmail = mate.email.toLowerCase()
+        const canonicalMate = findUserByQuery(mate.email)
+        const mateEmail = (canonicalMate ? canonicalMate.email : mate.email).trim().toLowerCase()
         const mateFile = state.submittedFiles.find(f => f && f.exerciseId === file.exerciseId && (f.userEmail || '').trim().toLowerCase() === mateEmail)
         if (mateFile) {
           mateFile.teacherGrade = {
@@ -3808,6 +3838,9 @@ Réponds STRICTEMENT par un objet JSON valide sans balises markdown superflues a
           feedback: cleanFeedback,
           gradedAt: now,
           status: 'graded'
+        }
+        if (file.exerciseId === 'projet-jeu') {
+          this.updateStudentEvaluation(mateEmail, { gameProjectScore: numScore, encodedAt: now })
         }
         propagatedNames.push(mate.name)
         try {
@@ -3839,12 +3872,12 @@ Réponds STRICTEMENT par un objet JSON valide sans balises markdown superflues a
     exerciseTitle?: string,
     propagateDuplicates: boolean = true
   ): { success: boolean; message: string; feedbackRecord: ExerciseTeacherFeedback; propagatedCount?: number; propagatedNames?: string[] } {
-    const cleanEmail = (userEmail || '').trim().toLowerCase()
-    if (!cleanEmail) {
+    const rawEmail = (userEmail || '').trim().toLowerCase()
+    if (!rawEmail) {
       return { success: false, message: "Email étudiant manquant.", feedbackRecord: null as any }
     }
-
-    const user = state.users.find(u => u.email.toLowerCase() === cleanEmail)
+    const user = findUserByQuery(rawEmail)
+    const cleanEmail = (user ? user.email : rawEmail).trim().toLowerCase()
     const userName = user ? `${user.firstName} ${user.lastName}` : cleanEmail
     const now = new Date().toISOString().replace('T', ' ').substring(0, 16)
     const def = OFFICIAL_EVALUATION_ITEMS.find(i => i.id === exerciseId)
@@ -3885,12 +3918,17 @@ Réponds STRICTEMENT par un objet JSON valide sans balises markdown superflues a
       scheduleFilesStorageWrite()
     }
 
+    if (exerciseId === 'projet-jeu' && numScore !== undefined) {
+      this.updateStudentEvaluation(cleanEmail, { gameProjectScore: numScore, encodedAt: now })
+    }
+
     // Propagation automatique à tous les membres du groupe (manuels + doublons automatiques),
     // même si un coéquipier n'a pas déposé de fichier ou a déposé un fichier différent
     if (propagateDuplicates && numScore !== undefined) {
       const teammates = this.getLinkedTeammates(exerciseId, cleanEmail)
       for (const mate of teammates) {
-        const mateEmail = mate.email.toLowerCase()
+        const canonicalMate = findUserByQuery(mate.email)
+        const mateEmail = (canonicalMate ? canonicalMate.email : mate.email).trim().toLowerCase()
         const mateFile = state.submittedFiles.find(f => f && f.exerciseId === exerciseId && (f.userEmail || '').trim().toLowerCase() === mateEmail)
         if (mateFile) {
           mateFile.teacherGrade = {
@@ -3915,6 +3953,9 @@ Réponds STRICTEMENT par un objet JSON valide sans balises markdown superflues a
           status: 'graded'
         }
         state.exerciseFeedbacks[mateFbKey] = mateRecord
+        if (exerciseId === 'projet-jeu') {
+          this.updateStudentEvaluation(mateEmail, { gameProjectScore: numScore, encodedAt: now })
+        }
         propagatedNames.push(mate.name)
         try {
           cloudSync.pushExerciseFeedback(mateRecord).catch(() => {})
@@ -4702,6 +4743,7 @@ const file = state.submittedFiles.find(f => f && f.userEmail && allowedEmails.ha
     state.currentUser = user
 
     setStorage(STORAGE_KEY_USERS, state.users)
+
     setStorage(STORAGE_KEY_CURRENT, state.currentUser)
     try { cloudSync.pushUpdateStudent(user) } catch (e) {}
     try { this.syncWithCloud().catch(() => {}) } catch (e) {}
@@ -4731,6 +4773,7 @@ const file = state.submittedFiles.find(f => f && f.userEmail && allowedEmails.ha
     user.password = p
     user.passwordSet = true
     setStorage(STORAGE_KEY_USERS, state.users)
+
     if (state.currentUser?.email === cleanEmail) {
       state.currentUser = user
       setStorage(STORAGE_KEY_CURRENT, state.currentUser)
@@ -4751,6 +4794,7 @@ const file = state.submittedFiles.find(f => f && f.userEmail && allowedEmails.ha
     const code = Math.floor(100000 + Math.random() * 900000).toString()
     user.recoveryCode = code
     setStorage(STORAGE_KEY_USERS, state.users)
+
 
     return {
       success: true,
@@ -4787,6 +4831,7 @@ const file = state.submittedFiles.find(f => f && f.userEmail && allowedEmails.ha
     state.currentUser = user
 
     setStorage(STORAGE_KEY_USERS, state.users)
+
     setStorage(STORAGE_KEY_CURRENT, state.currentUser)
     try { cloudSync.pushUpdateStudent(user) } catch (e) {}
     try { this.syncWithCloud().catch(() => {}) } catch (e) {}
@@ -4804,6 +4849,7 @@ const file = state.submittedFiles.find(f => f && f.userEmail && allowedEmails.ha
     user.recoveryCode = undefined
 
     setStorage(STORAGE_KEY_USERS, state.users)
+
     try { cloudSync.pushUpdateStudent(user) } catch (e) {}
     try { this.syncWithCloud().catch(() => {}) } catch (e) {}
     return {
@@ -5009,6 +5055,7 @@ const file = state.submittedFiles.find(f => f && f.userEmail && allowedEmails.ha
       if (!exists) {
         state.users.push(state.currentUser)
         setStorage(STORAGE_KEY_USERS, state.users)
+
       }
       const aliases = Array.isArray((state.currentUser as any).aliases) ? (state.currentUser as any).aliases : []
       const studentRes = await cloudSync.fetchStudentData(state.currentUser.email, aliases)
@@ -5090,6 +5137,7 @@ const file = state.submittedFiles.find(f => f && f.userEmail && allowedEmails.ha
       })
       state.users = Array.from(uniqueUsersMap.values())
       setStorage(STORAGE_KEY_USERS, state.users)
+
     }
 
     // 2. Fusion des devoirs (supporte answer et content avec valeur par défaut vide)
@@ -5190,19 +5238,41 @@ const file = state.submittedFiles.find(f => f && f.userEmail && allowedEmails.ha
       setStorage(STORAGE_KEY_EVALUATIONS, state.evaluations)
     }
 
-    // 4b. Fusion des feedbacks enseignant par exercice
+    // 4b. Fusion des feedbacks enseignant par exercice (avec protection contre l'écrasement par un score vide ou plus ancien)
     if (data.exerciseFeedbacks && typeof data.exerciseFeedbacks === 'object') {
       if (!state.exerciseFeedbacks) state.exerciseFeedbacks = {}
+      let filesUpdated = false
       Object.keys(data.exerciseFeedbacks).forEach(fbKey => {
         const remFb = data.exerciseFeedbacks[fbKey]
         if (remFb && remFb.userEmail && remFb.exerciseId) {
-          const localFb = state.exerciseFeedbacks[fbKey]
-          if (!localFb || parseDateSafe(remFb.gradedAt) >= parseDateSafe(localFb.gradedAt)) {
-            state.exerciseFeedbacks[fbKey] = remFb
+          const cleanFbEmail = String(remFb.userEmail).trim().toLowerCase()
+          const normalizedKey = `${cleanFbEmail}_${remFb.exerciseId}`
+          const localFb = state.exerciseFeedbacks[normalizedKey] || state.exerciseFeedbacks[fbKey]
+          const remTime = parseDateSafe(remFb.gradedAt)
+          const localTime = parseDateSafe(localFb?.gradedAt)
+          const remHasScore = remFb.score !== undefined && remFb.score !== null && !isNaN(Number(remFb.score))
+          const localHasScore = localFb?.score !== undefined && localFb?.score !== null && !isNaN(Number(localFb.score))
+          if (!localFb || (remTime > localTime && (remHasScore || !localHasScore))) {
+            state.exerciseFeedbacks[normalizedKey] = {
+              ...remFb,
+              userEmail: cleanFbEmail
+            }
+            const f = state.submittedFiles.find(sf => sf && sf.exerciseId === remFb.exerciseId && (sf.userEmail || '').trim().toLowerCase() === cleanFbEmail)
+            if (f && remHasScore) {
+              f.teacherGrade = {
+                score: Number(remFb.score),
+                maxScore: Number(remFb.maxScore) || (remFb.exerciseId === 'projet-jeu' ? 100 : 10),
+                feedback: remFb.feedback || '',
+                gradedAt: remFb.gradedAt || '',
+                status: 'graded'
+              }
+              filesUpdated = true
+            }
           }
         }
       })
       setStorage(STORAGE_KEY_EXERCISE_FEEDBACKS, state.exerciseFeedbacks)
+      if (filesUpdated) scheduleFilesStorageWrite()
     }
 
     // 5. Fusion des résultats de Quiz passés par les étudiants (Strictement un seul par module par étudiant, le plus récent)
@@ -5388,6 +5458,7 @@ const file = state.submittedFiles.find(f => f && f.userEmail && allowedEmails.ha
       state.users.push({ ...user, password: newPass, passwordSet: newPassSet })
     }
     setStorage(STORAGE_KEY_USERS, state.users)
+
   },
 
   async findOrFetchStudent(email: string, forceRemote = false): Promise<User | null> {

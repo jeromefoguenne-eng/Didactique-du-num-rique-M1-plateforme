@@ -410,7 +410,8 @@ function saveGrade(item) {
     Number(item.teacherScore || 0),
     item.title
   )
-  gradeSaveFeedbacks.value[item.id] = '✓ Note enregistrée et moyenne recalculée !'
+  const dupMsg = res?.propagatedCount > 0 ? ` (+ synchronisé avec ${res.propagatedNames.join(', ')})` : ''
+  gradeSaveFeedbacks.value[item.id] = `✓ Note enregistrée et moyenne recalculée${dupMsg} !`
   setTimeout(() => {
     delete gradeSaveFeedbacks.value[item.id]
   }, 3500)

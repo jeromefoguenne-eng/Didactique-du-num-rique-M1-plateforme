@@ -56,6 +56,18 @@ const OFFICIAL_WIKI_PROJECTS = [
     image: '/wiki/gans/cover.jpg',
     link: '/wiki/gans',
     linkLabel: 'Ouvrir la fiche du projet →'
+  },
+  {
+    id: 'sector-67',
+    title: 'Sector 67 : IA Centrale',
+    authors: 'Mariëlle Van Dijk & Gérard Vromen',
+    year: '2026-2027',
+    category: 'jeu',
+    summary: 'Escape Game hybride pour S3 autour de l\'IA et de l\'esprit critique face aux algorithmes : plateau physique, jetons Pénalité 3D, Genially interactif, 3 mini-jeux (câblage, cadenas, radio), IA factice et fiche prépa FMTTN.',
+    tags: ['FMTTN', 'Intelligence artificielle', 'Escape Game', 'Genially', '3D'],
+    image: '/wiki/sector-67/logo.jpg',
+    link: '/wiki/sector-67',
+    linkLabel: 'Ouvrir la fiche du projet →'
   }
 ]
 

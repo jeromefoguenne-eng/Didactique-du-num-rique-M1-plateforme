@@ -850,7 +850,7 @@ function formatSize(bytes) {
           :class="['tab-btn eval-highlight', { active: activeTab === 'evaluation' }]"
           @click="activeTab = 'evaluation'"
         >
-          🏆 Mon Bilan & Notes
+          📋 Mon Bilan &amp; Suivi
         </button>
         <button 
           :class="['tab-btn', { active: activeTab === 'progress' }]"
@@ -878,26 +878,26 @@ function formatSize(bytes) {
         </button>
       </div>
 
-      <!-- VUE 0 : MON BILAN D'ÉVALUATION (SUR 200 POINTS) -->
+      <!-- VUE 0 : MON BILAN DE SUIVI (SANS NOTES DÉFINITIVES — FEEDBACKS IA UNIQUEMENT) -->
       <div v-if="activeTab === 'evaluation'" class="tab-content">
         <div class="eval-overview-card">
           <div class="eval-hero-banner">
             <div class="eval-score-circle">
-              <div class="score-big">{{ myEvaluation.totalScore }}</div>
-              <div class="score-denom">/ {{ myEvaluation.totalMax }} pts</div>
-              <div class="score-sub">{{ myEvaluation.totalOutOf20 }} / 20</div>
+              <div class="score-big">{{ myEvaluation.pillar1.exerciseDetails.filter(e => e.completed).length + (getFileForExercise('projet-jeu') ? 1 : 0) }}</div>
+              <div class="score-denom">/ 9 travaux</div>
+              <div class="score-sub">déposés</div>
             </div>
 
             <div class="eval-hero-info">
               <div class="eval-badge-line">
-                <span :class="['grade-status-pill', myEvaluation.isPassing ? 'pass' : 'ongoing']">
-                  {{ myEvaluation.isPassing ? '✓ Seuil de réussite atteint' : '⏳ En cours de validation' }}
+                <span class="grade-status-pill ongoing">
+                  🔒 Résultats définitifs non publiés
                 </span>
-                <span class="pct-pill">{{ myEvaluation.percentage }}%</span>
+                <span class="pct-pill">🤖 Feedbacks IA actifs</span>
               </div>
-              <h3 class="eval-title">Bilan d'Évaluation Didactique M1</h3>
+              <h3 class="eval-title">Suivi de mes travaux — Didactique M1</h3>
               <p class="eval-desc">
-                Pondération officielle : <strong>100 points</strong> pour les travaux sur la plateforme en ligne (20 pts Quiz diagnostiques + 80 pts pour les 8 Ateliers pratiques), et <strong>100 points</strong> pour la totalité du projet de jeu de société didactique (suivi des 8 étapes clés de réalisation et présentation en classe).
+                Cet espace affiche l'état de vos dépôts ainsi que les <strong>feedbacks formatifs générés par l'IA</strong> pour vous aider à progresser. Les résultats définitifs arrêtés par l'enseignant ne sont pas affichés ici.
               </p>
               <div class="eval-link-wrapper">
                 <a :href="withBase('/guide/evaluation')" class="link-eval-guide">
@@ -907,22 +907,13 @@ function formatSize(bytes) {
             </div>
           </div>
 
-          <!-- Feedback enseignant -->
-          <div v-if="myEvaluation.feedback" class="teacher-feedback-callout">
-            <div class="fb-icon">👨‍🏫</div>
-            <div class="fb-body">
-              <strong>Observation & Feedback de l'enseignant :</strong>
-              <p>{{ myEvaluation.feedback }}</p>
-            </div>
-          </div>
-
-          <!-- DÉTAIL DES 2 GRANDES PARTIES (100 PTS + 100 PTS = 200 PTS) -->
+          <!-- DÉTAIL DES 2 GRANDES PARTIES (PONDÉRATION OFFICIELLE) -->
           <div class="pillars-grid">
             <!-- PARTIE 1 : TRAVAUX SUR LA PLATEFORME (100 PTS) -->
             <div class="pillar-card p1">
               <div class="pillar-header">
                 <div class="pillar-badge">Partie 1 • 100 Pts</div>
-                <div class="pillar-score-badge">{{ myEvaluation.pillar1.total }} / 100 pts</div>
+                <div class="pillar-score-badge">Pondération : 100 pts</div>
               </div>
               <h4 class="pillar-title">Travaux sur la Plateforme en Ligne</h4>
               <p class="pillar-summary">Auto-évaluations diagnostiques continues et 8 devoirs pratiques déposés.</p>
@@ -934,11 +925,11 @@ function formatSize(bytes) {
                     <span class="sp-icon">📝</span>
                     <div>
                       <span class="sp-name">Évaluations diagnostiques (Quiz de cours)</span>
-                      <span class="sp-sub">{{ studentQuizzes.length }} quiz passé(s)</span>
+                      <span class="sp-sub">Réalisés en autonomie pour vous auto-évaluer</span>
                     </div>
                   </div>
                   <div class="sp-score">
-                    <strong>{{ myEvaluation.pillar1.quizPoints }}</strong> / 20 pts
+                    <strong>{{ studentQuizzes.length }}</strong> quiz passé(s)
                   </div>
                 </div>
 
@@ -952,7 +943,7 @@ function formatSize(bytes) {
                     </div>
                   </div>
                   <div class="sp-score">
-                    <strong>{{ myEvaluation.pillar1.exercisesTotal }}</strong> / 80 pts
+                    <strong>{{ myEvaluation.pillar1.exerciseDetails.filter(e => e.completed).length }}</strong> / 8 déposé(s)
                   </div>
                 </div>
               </div>
@@ -989,15 +980,15 @@ function formatSize(bytes) {
                       >
                         📥 Google Doc ↗
                       </a>
-                      <span :class="['ee-status', ex.completed ? 'ok' : 'pending', { graded: !!(ex.teacherFeedback || ex.feedback) }]">
-                        <template v-if="ex.teacherFeedback || ex.feedback">
-                          👨‍🏫 Noté : {{ ex.teacherScore ?? ex.points ?? ex.aiScore ?? 0 }} / 10 pts
+                      <span :class="['ee-status', ex.completed ? 'ok' : 'pending']">
+                        <template v-if="ex.completed && ex.aiScore !== undefined && ex.aiScore !== null">
+                          🤖 Feedback IA disponible
                         </template>
                         <template v-else-if="ex.completed">
-                          ✅ Déposé • {{ ex.teacherScore ?? ex.aiScore ?? ex.points ?? 8.5 }} / 10 pts
+                          ✅ Déposé
                         </template>
                         <template v-else>
-                          ⏳ Non rendu (0/10)
+                          ⏳ Non rendu
                         </template>
                       </span>
                       <button 
@@ -1017,7 +1008,7 @@ function formatSize(bytes) {
             <div class="pillar-card p2">
               <div class="pillar-header">
                 <div class="pillar-badge">Partie 2 • 100 Pts</div>
-                <div class="pillar-score-badge">{{ myEvaluation.pillar2.total }} / 100 pts</div>
+                <div class="pillar-score-badge">{{ getFileForExercise('projet-jeu') ? '✅ Dossier déposé' : '⏳ Non déposé' }}</div>
               </div>
               <h4 class="pillar-title">Projet Jeu de Société Didactique (Travail unique)</h4>
               <p class="pillar-summary">Le jeu de société est pondéré en <strong>un seul travail global sur 100 points</strong>. Vous remettez l'ensemble du dossier en une seule fois dans l'onglet « Devoirs & Dépôts ».</p>
@@ -1050,8 +1041,8 @@ function formatSize(bytes) {
               </div>
 
               <div class="pillar-note-box">
-                <span class="pnb-label">Total projet Jeu de société didactique :</span>
-                <span class="pnb-val">{{ myEvaluation.pillar2.total }} / 100 pts</span>
+                <span class="pnb-label">Statut du dossier Jeu de société didactique :</span>
+                <span class="pnb-val">{{ getFileForExercise('projet-jeu') ? '✅ Déposé (résultat final non publié)' : '⏳ En attente de dépôt' }}</span>
               </div>
               <div v-if="!getFileForExercise('projet-jeu')" style="margin-top: 0.9rem; text-align: right;">
                 <button @click="activeTab = 'exercises'" class="btn-quick-upload">
@@ -1506,26 +1497,7 @@ function formatSize(bytes) {
               </div>
             </div>
 
-            <!-- RETOUR & ÉVALUATION DE L'ENSEIGNANT -->
-            <div v-if="getTeacherFeedbackForExercise(ex.id)" class="ex-teacher-feedback-card">
-              <div class="tf-card-header">
-                <div class="tf-author-block">
-                  <span class="tf-avatar">👨‍🏫</span>
-                  <div>
-                    <div class="tf-author-title">Évaluation & Commentaire de votre enseignant</div>
-                    <div class="tf-author-date">Transmis le {{ getTeacherFeedbackForExercise(ex.id).gradedAt }}</div>
-                  </div>
-                </div>
-                <div v-if="getTeacherFeedbackForExercise(ex.id).score !== undefined && getTeacherFeedbackForExercise(ex.id).score !== null" class="tf-score-badge">
-                  Note : <strong>{{ getTeacherFeedbackForExercise(ex.id).score }}</strong> / 10 pts
-                </div>
-              </div>
-              <div class="tf-card-body">
-                <div class="tf-quote-bubble">
-                  <p class="tf-comment-text">« {{ getTeacherFeedbackForExercise(ex.id).feedback }} »</p>
-                </div>
-              </div>
-            </div>
+            <!-- Les résultats définitifs et évaluations finales de l'enseignant ne sont pas affichés dans l'espace membre -->
           </div>
         </div>
       </div>
@@ -1606,18 +1578,7 @@ function formatSize(bytes) {
                 </div>
               </div>
 
-              <!-- ÉVALUATION & COMMENTAIRE ENSEIGNANT POUR CE FICHIER -->
-              <div v-if="file.teacherGrade && (file.teacherGrade.feedback || file.teacherGrade.status === 'graded')" class="file-teacher-eval-box">
-                <div class="fte-header">
-                  <span class="fte-badge">👨‍🏫 Évaluation Enseignant</span>
-                  <span v-if="file.teacherGrade.score !== undefined" class="fte-score">
-                    Note : <strong>{{ file.teacherGrade.score }}</strong> / 10 pts
-                  </span>
-                </div>
-                <div v-if="file.teacherGrade.feedback" class="fte-quote">
-                  « {{ file.teacherGrade.feedback }} »
-                </div>
-              </div>
+              <!-- Les résultats définitifs et évaluations finales de l'enseignant ne sont pas affichés dans l'espace membre -->
 
               <div class="file-card-actions">
                 <button @click="downloadFile(file)" class="btn-file-dl">

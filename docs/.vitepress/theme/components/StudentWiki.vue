@@ -29,7 +29,7 @@ const OFFICIAL_WIKI_PROJECTS = [
     category: 'jeu',
     summary: 'Enquête Cluedo adaptée au cyberharcèlement pour S1-S2 et Forme 3 (2×50 min) : 6 suspects fictifs, 6 moyens de harcèlement, 8 lieux/plateformes, pions & jetons 3D (.3mf/.stl), aménagements raisonnables et vidéo YouTube.',
     tags: ['FMTTN', 'Cyberharcèlement', 'Investigation', 'Impression 3D', 'Forme 3'],
-    image: '/wiki/cluedo-cyberharcelement/pion.jpg',
+    image: '',
     link: '/wiki/cluedo-cyberharcelement',
     linkLabel: 'Ouvrir la fiche du projet →'
   },

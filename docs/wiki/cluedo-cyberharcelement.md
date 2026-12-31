@@ -76,9 +76,10 @@ const project = {
   ],
   video: {
     title: 'Vidéo de présentation du jeu',
-    embedUrl: 'https://www.youtube.com/embed/e3ZK-jdnZfA',
+    embedUrl: 'https://www.youtube.com/embed/e3ZK-jdnZfA?rel=0',
     url: 'https://www.youtube.com/watch?v=e3ZK-jdnZfA',
-    note: 'Présentation vidéo du jeu Cluedo : Cyberharcèlement réalisée par l\'équipe.'
+    linkLabel: 'Ouvrir la vidéo sur YouTube ↗',
+    note: 'Présentation vidéo du jeu Cluedo : Cyberharcèlement réalisée par l\'équipe (Enquête Cyberharcèlement 4).'
   },
   material: [
     '1 plateau de jeu avec 8 lieux, couloirs et passages secrets (Roblox ↔ Discord, Instagram ↔ TikTok)',

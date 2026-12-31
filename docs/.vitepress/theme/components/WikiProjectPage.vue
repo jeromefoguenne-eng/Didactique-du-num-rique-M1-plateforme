@@ -163,7 +163,9 @@ function closeLightbox() {
           <iframe
             :src="project.video.embedUrl"
             :title="project.video.title || 'Vidéo de présentation'"
-            allow="autoplay; fullscreen"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen"
+            referrerpolicy="strict-origin-when-cross-origin"
             allowfullscreen
             loading="lazy"
           ></iframe>
@@ -171,7 +173,7 @@ function closeLightbox() {
         <div v-if="project.video.url" class="wpp-video-footer">
           <span v-if="project.video.note" class="wpp-muted">{{ project.video.note }}</span>
           <a :href="project.video.url" target="_blank" rel="noopener noreferrer" class="wpp-inline-link">
-            Ouvrir la vidéo sur Google Drive ↗
+            {{ project.video.linkLabel || (project.video.url.includes('youtu') ? 'Ouvrir la vidéo sur YouTube ↗' : 'Ouvrir la vidéo sur Google Drive ↗') }}
           </a>
         </div>
       </div>

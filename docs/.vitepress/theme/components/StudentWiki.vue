@@ -17,7 +17,7 @@ const OFFICIAL_WIKI_PROJECTS = [
     category: 'jeu',
     summary: 'Jeu de plateau ludo-éducatif pour S1 (50 min) autour des réseaux sociaux : algorithme, fake news, vie privée et collaboration. Inclut livret de règles, fiche prépa FMTTN, 4 défis Kahoot, vidéo introductive, fichiers découpeuse laser et modélisations 3D.',
     tags: ['FMTTN', 'CSEM', 'Réseaux sociaux', 'FabLab', 'Kahoot'],
-    image: '/wiki/foyers-influenceurs/illustration.jpg',
+    image: '/wiki/foyers-influenceurs/logo.png',
     link: '/wiki/foyers-influenceurs',
     linkLabel: 'Ouvrir la fiche du projet →'
   },
@@ -328,7 +328,7 @@ function removeLocalProject(id) {
           :rel="isExternalUrl(proj.link) ? 'noopener noreferrer' : undefined"
           class="wiki-card-cover-link"
         >
-          <div v-if="proj.image" class="wiki-card-cover">
+          <div v-if="proj.image" class="wiki-card-cover" :class="{ 'is-logo': proj.image.includes('logo') }">
             <img :src="resolveProjectUrl(proj.image)" :alt="proj.title" loading="lazy" />
           </div>
           <div v-else class="wiki-card-cover placeholder">
@@ -336,7 +336,7 @@ function removeLocalProject(id) {
           </div>
         </a>
         <template v-else>
-          <div v-if="proj.image" class="wiki-card-cover">
+          <div v-if="proj.image" class="wiki-card-cover" :class="{ 'is-logo': proj.image.includes('logo') }">
             <img :src="resolveProjectUrl(proj.image)" :alt="proj.title" loading="lazy" />
           </div>
           <div v-else class="wiki-card-cover placeholder">
@@ -618,6 +618,15 @@ function removeLocalProject(id) {
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+
+.wiki-card-cover.is-logo {
+  background: var(--vp-c-bg);
+  padding: 0.75rem;
+}
+
+.wiki-card-cover.is-logo img {
+  object-fit: contain;
 }
 
 .wiki-card-cover.placeholder {

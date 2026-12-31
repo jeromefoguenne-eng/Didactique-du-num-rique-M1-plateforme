@@ -80,6 +80,18 @@ const OFFICIAL_WIKI_PROJECTS = [
     image: '',
     link: '/wiki/le-defi-des-marches',
     linkLabel: 'Ouvrir la fiche du projet →'
+  },
+  {
+    id: 'ole-pattes',
+    title: 'Olé Pattes',
+    authors: 'Emma Di Mascia (Promo 2026-2027)',
+    year: '2026-2027',
+    category: 'jeu',
+    summary: 'Jeu de révision de fin d\'année pour S1 couvrant les 4 domaines FMTTN en 8 manches chrono (232 cartes, dessin, 3 mots-clés, phishing, choix de logiciels, algorithmes). Inclut plateaux V1/V2/laser, pions 3D et fiche prépa complète.',
+    tags: ['FMTTN', 'Révision S1', 'Hardware', 'Sécurité', 'Algorithmes'],
+    image: '/wiki/ole-pattes/plateau-v1.png',
+    link: '/wiki/ole-pattes',
+    linkLabel: 'Ouvrir la fiche du projet →'
   }
 ]
 

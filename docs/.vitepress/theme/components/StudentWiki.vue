@@ -9,19 +9,18 @@ const STORAGE_KEY_WIKI = 'hech_didac_wiki_projects'
 // À compléter au fur et à mesure avec les travaux transmis par l'enseignant
 // =========================================================================
 const OFFICIAL_WIKI_PROJECTS = [
-  // Exemple de structure :
-  // {
-  //   id: 'proj-01',
-  //   title: 'Nom du jeu ou du projet',
-  //   authors: 'Prénom Nom, Prénom Nom',
-  //   year: '2026-2027',
-  //   category: 'jeu', // 'jeu' | 'video' | 'atelier' | 'fablab'
-  //   summary: 'Courte description pédagogique et ludique du projet.',
-  //   tags: ['Éducation aux médias', 'CSEM', 'FMTTN'],
-  //   image: '',
-  //   link: '',
-  //   linkLabel: 'Consulter le dossier ↗'
-  // }
+  {
+    id: 'foyers-influenceurs',
+    title: 'Le Foyer des Influenceurs',
+    authors: 'Équipe étudiante M1 — Promo 2026-2027',
+    year: '2026-2027',
+    category: 'jeu',
+    summary: 'Jeu de plateau ludo-éducatif pour S1 (50 min) autour des réseaux sociaux : algorithme, fake news, vie privée et collaboration. Inclut livret de règles, fiche prépa FMTTN, 4 défis Kahoot, vidéo introductive, fichiers découpeuse laser et modélisations 3D.',
+    tags: ['FMTTN', 'CSEM', 'Réseaux sociaux', 'FabLab', 'Kahoot'],
+    image: '/wiki/foyers-influenceurs/illustration.jpg',
+    link: '/wiki/foyers-influenceurs',
+    linkLabel: 'Ouvrir la fiche du projet →'
+  }
 ]
 
 const categories = [
@@ -83,6 +82,16 @@ const filteredProjects = computed(() => {
 
 function getCategoryMeta(catId) {
   return categories.find(c => c.id === catId) || { label: 'Projet', icon: '📄' }
+}
+
+function resolveProjectUrl(url) {
+  if (!url) return ''
+  if (url.startsWith('http://') || url.startsWith('https://')) return url
+  return withBase(url)
+}
+
+function isExternalUrl(url) {
+  return !!url && (url.startsWith('http://') || url.startsWith('https://'))
 }
 
 function handleAddProject() {
@@ -240,12 +249,28 @@ function removeLocalProject(id) {
     <!-- GRILLE DES TRAVAUX -->
     <div v-if="filteredProjects.length > 0" class="wiki-grid">
       <article v-for="proj in filteredProjects" :key="proj.id" class="wiki-card">
-        <div v-if="proj.image" class="wiki-card-cover">
-          <img :src="proj.image" :alt="proj.title" loading="lazy" />
-        </div>
-        <div v-else class="wiki-card-cover placeholder">
-          <span>{{ getCategoryMeta(proj.category).icon }}</span>
-        </div>
+        <a
+          v-if="proj.link"
+          :href="resolveProjectUrl(proj.link)"
+          :target="isExternalUrl(proj.link) ? '_blank' : undefined"
+          :rel="isExternalUrl(proj.link) ? 'noopener noreferrer' : undefined"
+          class="wiki-card-cover-link"
+        >
+          <div v-if="proj.image" class="wiki-card-cover">
+            <img :src="resolveProjectUrl(proj.image)" :alt="proj.title" loading="lazy" />
+          </div>
+          <div v-else class="wiki-card-cover placeholder">
+            <span>{{ getCategoryMeta(proj.category).icon }}</span>
+          </div>
+        </a>
+        <template v-else>
+          <div v-if="proj.image" class="wiki-card-cover">
+            <img :src="resolveProjectUrl(proj.image)" :alt="proj.title" loading="lazy" />
+          </div>
+          <div v-else class="wiki-card-cover placeholder">
+            <span>{{ getCategoryMeta(proj.category).icon }}</span>
+          </div>
+        </template>
 
         <div class="wiki-card-body">
           <div class="wiki-card-top">
@@ -261,9 +286,9 @@ function removeLocalProject(id) {
           <div class="wiki-card-footer">
             <a
               v-if="proj.link"
-              :href="proj.link"
-              target="_blank"
-              rel="noopener noreferrer"
+              :href="resolveProjectUrl(proj.link)"
+              :target="isExternalUrl(proj.link) ? '_blank' : undefined"
+              :rel="isExternalUrl(proj.link) ? 'noopener noreferrer' : undefined"
               class="wiki-card-link"
             >
               {{ proj.linkLabel || 'Consulter le travail ↗' }}

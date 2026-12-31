@@ -9,6 +9,7 @@ import QuizBox from './components/QuizBox.vue'
 import CourseEvaluationForm from './components/CourseEvaluationForm.vue'
 import StudentDossierView from './components/StudentDossierView.vue'
 import StudentWiki from './components/StudentWiki.vue'
+import WikiProjectPage from './components/WikiProjectPage.vue'
 import { userStore } from './stores/userStore'
 import './custom.css'
 
@@ -22,6 +23,7 @@ export default {
     app.component('AdminDashboard', AdminDashboard)
     app.component('StudentDossierView', StudentDossierView)
     app.component('StudentWiki', StudentWiki)
+    app.component('WikiProjectPage', WikiProjectPage)
     app.component('ExerciseBox', ExerciseBox)
     app.component('QuizBox', QuizBox)
     app.component('CourseEvaluationForm', CourseEvaluationForm)

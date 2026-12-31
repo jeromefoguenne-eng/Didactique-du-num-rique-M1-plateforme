@@ -44,6 +44,18 @@ const OFFICIAL_WIKI_PROJECTS = [
     image: '/wiki/cyber-enquete/cover.jpg',
     link: '/wiki/cyber-enquete',
     linkLabel: 'Ouvrir la fiche du projet →'
+  },
+  {
+    id: 'gans',
+    title: 'GANS : Le jeu de sécurité numérique',
+    authors: 'Anita Langohr, Sabrina Siragusa & Jonathan Valenzano',
+    year: '2026-2027',
+    category: 'jeu',
+    summary: 'Jeu de l\'oie cybersécurité pour S1 (2-4 joueurs, 25-35 min) : plateau gravé à la découpeuse laser, 4 pions 3D (Tinkercad & Gemini/Meshy), 108 cartes, 88 boucliers, dossier PDF 20 pages et version web jouable en ligne.',
+    tags: ['FMTTN', 'Sécurité numérique', 'Découpeuse laser', '3D', 'Version web'],
+    image: '/wiki/gans/cover.jpg',
+    link: '/wiki/gans',
+    linkLabel: 'Ouvrir la fiche du projet →'
   }
 ]
 
